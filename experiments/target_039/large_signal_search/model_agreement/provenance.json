@@ -1,0 +1,125 @@
+{
+  "fold_audit": {
+    "fit": {
+      "rows": 5006,
+      "OOF_rows_with_later_training_feed": 5006,
+      "OOF_rows_with_same_training_max_timestamp": 0
+    },
+    "cal": {
+      "rows": 2524,
+      "OOF_rows_with_later_training_feed": 2519,
+      "OOF_rows_with_same_training_max_timestamp": 4
+    }
+  },
+  "periods": {
+    "fit": {
+      "feeds": 5006,
+      "first_timestamp": 1790024448,
+      "last_timestamp": 1790085248
+    },
+    "cal": {
+      "feeds": 2524,
+      "first_timestamp": 1790085376,
+      "last_timestamp": 1790110848
+    },
+    "early": {
+      "feeds": 2069,
+      "first_timestamp": 1790197248,
+      "last_timestamp": 1790233728
+    },
+    "late": {
+      "feeds": 4811,
+      "first_timestamp": 1790233856,
+      "last_timestamp": 1790283648
+    }
+  },
+  "excluded_feeds": 13,
+  "production_source_buyer_overlap": {
+    "r02_source": {
+      "train_feeds": 3151208,
+      "validation_known_users": 4369,
+      "validation_known_feeds": 7156,
+      "test_known_users": 8262,
+      "test_known_feeds": 13341,
+      "anonymous_source_feeds": 123904
+    },
+    "hstu_family": {
+      "train_feeds": 3144052,
+      "validation_known_users": 0,
+      "validation_known_feeds": 0,
+      "test_known_users": 8208,
+      "test_known_feeds": 13218,
+      "anonymous_source_feeds": 123904
+    },
+    "catboost_source": {
+      "train_feeds": 3144046,
+      "validation_known_users": 0,
+      "validation_known_feeds": 0,
+      "test_known_users": 8208,
+      "test_known_feeds": 13218,
+      "anonymous_source_feeds": 123904
+    },
+    "organizer16_sensitivity": {
+      "train_feeds": 98444,
+      "validation_known_users": 227,
+      "validation_known_feeds": 229,
+      "test_known_users": 431,
+      "test_known_feeds": 442,
+      "anonymous_source_feeds": 3882
+    }
+  },
+  "r02_selected_epoch": {
+    "42": 4,
+    "666": 5,
+    "2026": 3
+  },
+  "sid_selected_epoch": {
+    "42": 3,
+    "666": 3
+  },
+  "input_sha256": {
+    "/tmp/avito-metric-policy/data.npz": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/folds.parquet": "6ba9554cd3783b0bb7abe7350aa61658a5e697e3b25d8873cbcae869eb21cc92",
+    "/tmp/avito-cross-source-stack/strong-val.parquet": "b474de02e4bc808a6dcb23250b7fc28c986337a0766aebb06e57cc1b3f1aa048",
+    "/tmp/avito-choice-expert/validation-predictions-equal-42-666.parquet": "14963e1cd6eb3c52175514d6f212e947f9d139e76dbed97b7c1f2b9636e1f1f8",
+    "/home/lockr/projects/AvitoTech_ML_CUP_2026/experiments/target_039/large_signal_search/exact_covisits/recent/submission-choice-covisits-two-periods.parquet": "442ca90aec0cf03ea906cec5a29a2ce6e98f97021ad0d3e9e19bd1c9134938ac",
+    "/home/lockr/projects/AvitoTech_ML_CUP_2026/solution/sid-next-item-20261118/submission-sid-next-r02.parquet": "cb3abfb0ad390f98c5f3d033555c470e418139814fe915cf58773b89987b6a9e",
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof_nn_seed-42.parquet": "13a2dddb170f6b08d299b09f56be4ca75f9562338284fb6b5aee02bace8db2d1",
+    "/tmp/avito-fulltrain/results/train-r02/seed-42/model.pt": "5328b3c02655eb52920ec2b47141665abf60cbc17a446831f562566a381d8d1e",
+    "/tmp/avito-fulltrain/results/train-r02/seed-42/pretrained.pt": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+    "/tmp/avito-fulltrain/results/train-r02/seed-42/validation_predictions.parquet": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+    "/tmp/avito-fulltrain/results/train-r02/seed-42/submission.parquet": "a973bc992ba41be3c69054380aa7127fb7318d47598afc23af4a4db9ca2c43c9",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-42/warm.pt": "7e91c46b663522b79e4125a83d43cb5f41f19bf7e0c45c6253c3ea79c18bd8d8",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-42/model.pt": "56f87768f507f82af85c5d494e82fb2f9a23588e0353db08a20e7e13e9789155",
+    "/tmp/avito-choice-expert/expert-42.pt": "ad03290b10d8ea992e27381a808ec6222a3b8b0120aedaae19d02929a77cb05c",
+    "/tmp/avito-choice-expert/test-predictions-42.parquet": "28f2a4f1f879c8740b768779dc4c1b682bc3b3973bdfe4ce430637f8047d3c3a",
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof_nn_seed-666.parquet": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/model.pt": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/pretrained.pt": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/submission.parquet": "33221ef1cd2324e9e20fc997deea4db525c3b831c98a2f7ceaba1d8b08b725cb",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-666/warm.pt": "03a6152ec0b554807e42c6f18cf7d510001511307ab17e0549d57dd0ce24f12f",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-666/model.pt": "478ed05180f31c5f41f616aeac6ae0266e212f661669093eef5948f35a959678",
+    "/tmp/avito-choice-expert/expert-666.pt": "0a36cfc67087b4c3bd157fead00c93b48e18c00724803fc929da9ea4edeb6a3e",
+    "/tmp/avito-choice-expert/test-predictions-666.parquet": "821623803ca21b96a53b6080ff4857fff14b48bf70615f6fcd729785d08a9bf4",
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof_nn_seed-2026.parquet": "8c412960e8494468b5fc6d2255f22cd71c33c11b05e6ecdd916f9e79217cd08d",
+    "/tmp/avito-fulltrain/results/train-r02/seed-2026/model.pt": "bfa96332840c464e7785ee5d6315be9fbd7cc1816c7496e8abad33bfa023d24a",
+    "/tmp/avito-fulltrain/results/train-r02/seed-2026/pretrained.pt": "cb9b1c3d4cbeb6010918bc3519e3a9bb36f52bd657c4127c3fa8c1dfa5f878dd",
+    "/tmp/avito-fulltrain/results/train-r02/seed-2026/validation_predictions.parquet": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325",
+    "/tmp/avito-fulltrain/results/train-r02/seed-2026/submission.parquet": "c79c9634c0dba5f0cf7613a8db78bf6ee29297c76efcb943c80f3ee0488f7b42",
+    "/tmp/avito-all-shards-boost/gpu-all512/ranker.cbm": "6aa6ad7527e05dd3c63eced4f7f9c2413030b2f2ae0c8399705ca3b343648315",
+    "/tmp/avito-sequential-transducer/weights/512/hstu-42-source.pt": "5ed5785255d13e590be851e59d407e6b398a8a4191b08f384975949df9aa60cc"
+  },
+  "additional_test_in_order": {
+    "/tmp/avito-model-agreement/sid-warm-test.parquet": "02b753b2c2c2c37a8ca703ff671a996abb59fc996a4d021f934653c6ea1efc3b",
+    "/tmp/avito-model-agreement/catboost-test.parquet": "86bbc4505079117307cdc9d4de5425239c8c38c6cce5a839b15c263b1d452ef2",
+    "/tmp/avito-model-agreement/hstu-test.parquet": "25328031bcd6ec632183183e082b879cbb4aa71daf2b381b82657252221cbc2c",
+    "/tmp/avito-model-agreement/r02_source-test.parquet": "49c440937176ec49d63aa0cbc065f850109991764a222a771027751bba6f02e8"
+  },
+  "test_dates": {
+    "first": 1790370048,
+    "last": 1790715520,
+    "feeds": 28595,
+    "strictly_after_all_val": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "weight": 0.0,
+  "selection_sha256": "455302dc5a352d8b6828d87cdb95e6e57ded30f1988ca5e2a6ac94411e568c57",
+  "recipe": "Float32((1-w) * Float64(SWA512 issued-scale score) + w * Float64(FT200 issued-scale score)); no additional standardization.",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "full_ndcg": {
+        "swa512": 0.39080576133831924,
+        "ft200": 0.3906701305476351,
+        "selected": 0.39080576133831924
+      },
+      "versus": {
+        "swa512": {
+          "delta": 0.0,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 0,
+          "feeds_helped": 0,
+          "feeds_hurt": 0
+        },
+        "ft200": {
+          "delta": 0.00013563079068379762,
+          "top1_helped": 31,
+          "top1_hurt": 34,
+          "top1_changed": 405,
+          "feeds_helped": 746,
+          "feeds_hurt": 717
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "full_ndcg": {
+        "swa512": 0.39122878751218293,
+        "ft200": 0.39059215521221996,
+        "selected": 0.39122878751218293
+      },
+      "versus": {
+        "swa512": {
+          "delta": 0.0,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 0,
+          "feeds_helped": 0,
+          "feeds_hurt": 0
+        },
+        "ft200": {
+          "delta": 0.0006366322999634115,
+          "top1_helped": 67,
+          "top1_hurt": 78,
+          "top1_changed": 899,
+          "feeds_helped": 1757,
+          "feeds_hurt": 1629
+        }
+      }
+    }
+  },
+  "strict_win_over_both_models_on_both_waves": false,
+  "external_tuned_fit_feeds": 7533,
+  "official_source200_sha256": "129d71de70a60412847627dcb4f3b152f5e744ed431395dfa2c856e58653a37e",
+  "source512_sha256": "2d1ec5e4aca081a7c8e3ee1303ac184246b456fbc96905a694443521aa243872",
+  "ft200_forecasts": {
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/42-val.parquet": "ee37d1c2be0c31c49d2d28869df74c1ffffd6f66c6bb91fa6686b5539c0c543f",
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/666-val.parquet": "a7cdd55637952416fb8281764e76eeeff697e71bd4def7334cff616c533418f8"
+  },
+  "issued_files_sha256": {
+    "swa512": "cba3ea669166abdb8fd8b4c226e96dd83cfe4ebbbb791c9058bc023f31a570f8",
+    "ft200": "2570ff35f58fd69cf5db296898d8483c30dafb5fdcf54faa2aa30174d26b3894"
+  },
+  "test_status": "ineligible; no new submission"
+}

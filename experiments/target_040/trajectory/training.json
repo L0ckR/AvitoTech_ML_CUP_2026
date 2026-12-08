@@ -1,0 +1,77 @@
+{
+  "corpus": {
+    "seed": 67117,
+    "requested_donors": 262144,
+    "selected_donors": 262144,
+    "represented_donors": 245416,
+    "events": 950886,
+    "unique_targets": 879364,
+    "excluded_users": 40956,
+    "context_windows": [
+      0,
+      4,
+      16,
+      48
+    ],
+    "max_train_time": 1789851648,
+    "first_val_time": 1790024448,
+    "example_sha": "0893791d1bbb03bc0fcf5906c55606c02430300e0f9eda019308c612419d47e9"
+  },
+  "config": {
+    "corpus": "0893791d1bbb03bc0fcf5906c55606c02430300e0f9eda019308c612419d47e9",
+    "batch": 256,
+    "seed": 67117,
+    "learning_rate": 0.0007,
+    "epochs": 2
+  },
+  "records": [
+    {
+      "epoch": 1,
+      "training": {
+        "events": 869790,
+        "loss": [
+          4.130720060633207,
+          1.5874998774233313
+        ]
+      },
+      "held": {
+        "events": 45318,
+        "loss": [
+          4.09164433144393,
+          1.4752717318465511
+        ],
+        "recall_at_10": [
+          0.4253056180767024,
+          0.8900657575356371
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "training": {
+        "events": 870052,
+        "loss": [
+          4.028187774709723,
+          1.4200357376789885
+        ]
+      },
+      "held": {
+        "events": 45318,
+        "loss": [
+          4.080096306997183,
+          1.423007433011413
+        ],
+        "recall_at_10": [
+          0.41191138179089987,
+          0.8972814334260117
+        ]
+      }
+    }
+  ],
+  "fit_events": 903703,
+  "held_events": 47183,
+  "arms": [
+    "permuted",
+    "next_open"
+  ]
+}

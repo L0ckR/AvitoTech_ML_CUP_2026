@@ -1,0 +1,55 @@
+{
+  "archive_member_count": 651,
+  "archived_shards": {
+    "train": 512,
+    "val": 64,
+    "test": 64
+  },
+  "unexplained_paths": [],
+  "r02_complete_shards_in_each_seed": true,
+  "r02_loader_sha256": "f0ace4c08d83e102b6545fc514cfcc255f9e3d73af5ebf5f7f7419a3e27319bf",
+  "val_feeds": 14423,
+  "val_candidates": 1389971,
+  "metrics_from_official_raw_targets": {
+    "early": {
+      "groups": 2069,
+      "rows": 202266,
+      "ndcg": 0.3799999636700825,
+      "ndcg_at_30": 0.32273997263452003,
+      "independent_numpy_check": "passed"
+    },
+    "late": {
+      "groups": 4811,
+      "rows": 459944,
+      "ndcg": 0.38059048279388985,
+      "ndcg_at_30": 0.3248333782540861,
+      "independent_numpy_check": "passed"
+    }
+  },
+  "tensors": {
+    "train": {
+      "shard": "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "feeds": 48,
+      "candidates": 4390,
+      "history_events": 9327,
+      "missing_candidate_emb": 0,
+      "missing_event_emb": 1119
+    },
+    "val": {
+      "shard": "part-00000-b97f3a7d-a812-46c8-b086-324d0cb671b2-c000.zstd.parquet",
+      "feeds": 48,
+      "candidates": 3610,
+      "history_events": 7993,
+      "missing_candidate_emb": 1,
+      "missing_event_emb": 958
+    },
+    "test": {
+      "shard": "part-00000-91a0162e-5e20-42a2-994f-eaeb4e2fda4b-c000.zstd.parquet",
+      "feeds": 48,
+      "candidates": 4962,
+      "history_events": 8163,
+      "missing_candidate_emb": 0,
+      "missing_event_emb": 1091
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "identity": {
+    "members": {
+      "public": {
+        "root": ".cache/target040/tree-mixture-544-graph-student64-target-mix",
+        "step": "ensemble",
+        "weights_sha": "ffb7c69c593ff1f5b7bbbe1fe38a9a850fac945eb5650f9148126f088514ea50",
+        "val_sha": "74ca2d86a007fad4c3c6f81a9d6e6357fd6b48b0a63393d8327ceb3909311c07",
+        "held_folds": [
+          "f3e7ccbb4b5f4c00be3076a8b6936607610f96dc919480be1293818138fc1bde",
+          "412ff9dc1444c56c54f71cdc2ba4181c79a01ce649bad09720c2e292bdf384b4",
+          "f1e72b9254eab72b8c4c63c78d9bdabec1c4cff13abfaca3c3cb5b7c5c2b3cec",
+          "49b1143f9e4de1673a3411c05a234877d17335b589d816c8639c11d1fce41aaf",
+          "1eb228f2394333d8f8bd273512803a1c66786dc5cd559afd4144c79fdafb4454"
+        ]
+      },
+      "graph704": {
+        "root": ".cache/target040/graph192-601/batch256-640-768",
+        "step": 704,
+        "weights_sha": "d7037960d7432c3854af4b4d758ebfab84536b7199d92d791ea230dbddce2ca9",
+        "val_sha": "369425052b5fc19e4b2e30c69f366cca555aaa56ddea7b347df7e3bf3759fe77"
+      }
+    },
+    "columns": [
+      "public",
+      "graph704"
+    ],
+    "selection": "prespecified",
+    "coefficients": [
+      0.75,
+      0.25
+    ]
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "public": 0.3923012736607999,
+        "graph704": 0.3896923521953677,
+        "equal": 0.39144607143879157,
+        "prespecified": 0.391853652869691
+      },
+      "paired": {
+        "graph704_minus_public": {
+          "delta": -0.0026089214654322827,
+          "ci95": [
+            -0.004098657316934977,
+            -0.001040711269613528
+          ],
+          "better": 5408,
+          "worse": 5776
+        },
+        "equal_minus_public": {
+          "delta": -0.0008552022220083847,
+          "ci95": [
+            -0.001850259342307974,
+            0.0002100986211974034
+          ],
+          "better": 4838,
+          "worse": 4881
+        },
+        "prespecified_minus_public": {
+          "delta": -0.00044762079110900006,
+          "ci95": [
+            -0.0011579881210132732,
+            0.00028363093087767604
+          ],
+          "better": 4126,
+          "worse": 4005
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "public": 0.3923702123828933,
+        "graph704": 0.38643033657802156,
+        "equal": 0.38920190569988,
+        "prespecified": 0.3912469471440976,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "graph704_minus_public": {
+          "delta": -0.005939875804871803,
+          "ci95": [
+            -0.009890525819032341,
+            -0.001915989345189466
+          ],
+          "better": 777,
+          "worse": 851
+        },
+        "equal_minus_public": {
+          "delta": -0.003168306683013381,
+          "ci95": [
+            -0.006075104327135734,
+            -0.00032254081317749123
+          ],
+          "better": 698,
+          "worse": 717
+        },
+        "prespecified_minus_public": {
+          "delta": -0.0011232652387957243,
+          "ci95": [
+            -0.003111605367617692,
+            0.0008084975965441581
+          ],
+          "better": 616,
+          "worse": 597
+        },
+        "prespecified_minus_issued_swa512": {
+          "delta": 0.00044118580577853843,
+          "ci95": [
+            -0.00357324341147008,
+            0.004725077439475931
+          ],
+          "better": 887,
+          "worse": 769
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "public": 0.3942242962981447,
+        "graph704": 0.3916303759553988,
+        "equal": 0.39369707456381015,
+        "prespecified": 0.39333174037813884,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "graph704_minus_public": {
+          "delta": -0.0025939203427458872,
+          "ci95": [
+            -0.005337248862161199,
+            3.868453798481384e-05
+          ],
+          "better": 1804,
+          "worse": 1909
+        },
+        "equal_minus_public": {
+          "delta": -0.0005272217343345381,
+          "ci95": [
+            -0.0022428095218769103,
+            0.001158612611928298
+          ],
+          "better": 1577,
+          "worse": 1634
+        },
+        "prespecified_minus_public": {
+          "delta": -0.0008925559200059083,
+          "ci95": [
+            -0.0020292515876507615,
+            0.00026398811795948945
+          ],
+          "better": 1328,
+          "worse": 1307
+        },
+        "prespecified_minus_issued_swa512": {
+          "delta": 0.0021029528659593528,
+          "ci95": [
+            -0.0006385060608304827,
+            0.0049955100616652925
+          ],
+          "better": 1907,
+          "worse": 1861
+        }
+      }
+    }
+  },
+  "fit_feeds": 0,
+  "fit_rows": 0,
+  "fit_ndcg": {},
+  "model_sha": "68a59c9cddb3b19663e583956d2e9de30845331dd854f4e1d53ae2f723fad419",
+  "val_sha": "2423f391527fc93e85a5def62e706c36bca6074fcfca0a3fbe14ffa22a9eb9a5",
+  "validation_design": "Fixed weights on within-feed z-scores. Fine-tunes are out of fold on validation."
+}

@@ -1,0 +1,41 @@
+{
+  "created_at_utc": "2026-11-17T16:44:33.908064+00:00",
+  "status": "revised_exploratory_method_before_recalculation",
+  "purpose": "Statistical screening of additional signals; no predictive-model training or feature-weight optimization",
+  "baseline": "history-neural-production-r01 selected epoch 2; existing saved out-of-fit predictions",
+  "discovery": "2069 tune feeds (1790110848 < timestamp <= 1790233728)",
+  "replication": "4811 later feeds (timestamp > 1790233728)",
+  "limitations": [
+    "Both slices have been used for prior model research; replication is not a pristine confirmatory holdout",
+    "NN rank/score matching is approximate conditioning, not a causal analysis or proof of incremental NDCG",
+    "Inference sign-flip assumes approximately symmetric user-cluster residual contrasts",
+    "No external dataset will be incorporated without checking competition rules and field compatibility",
+    "Residual p/q values are descriptive exploratory diagnostics; only separately frozen direct NDCG tests can support proposed reranking improvements."
+  ],
+  "statistic": "As original fixed feature family, but matching/interpolation use NN within-feed midrank. Float64 difference interpolation preserves constant and monotone-NN negative controls exactly. This estimates an exploratory local residual association, NOT a conditional independence test or a predicted NDCG gain.",
+  "uncertainty": "2000 user-cluster bootstrap resamples for 95% CI; 9999 user-cluster Rademacher sign-flip samples for two-sided p; BH adjustment separately over every preregistered feature for primary and category-matched discovery/replication families. Residual association flagged only if discovery and replication have the same effect sign and q <= .05 in each. Exploratory same-category results reported separately.",
+  "seed": 20261117,
+  "feature_names": [
+    "history_category_unique_share",
+    "history_category_recent_shift",
+    "history_category_type_entropy",
+    "history_source0_recent_share",
+    "history_source1_recent_share",
+    "history_source2_recent_share",
+    "history_type1_recent_share",
+    "history_type2_recent_share",
+    "history_type3_recent_share",
+    "history_item_revisit_gap",
+    "embedding_history_trend",
+    "embedding_history_unique_max",
+    "embedding_candidate_density",
+    "embedding_candidate_max",
+    "graph_item_recent_cooc",
+    "graph_category_transition_lift",
+    "graph_category_secondorder_lift",
+    "existing_tree_rank",
+    "existing_embedding_dot"
+  ],
+  "past_only_graph": "16 existing production impression shards, all before val. Graphs use histories only, no target or pos. Item graph: unordered adjacent distinct items in latest 32 events, deduplicated per user. Category graphs: first and second order chronological transitions in latest 64 events, counts with fixed additive smoothing.",
+  "known_previous_work": "history event-type x category counts and recency shares were previously trained in a LightGBM ablation without improvement; current NN already consumes full event type/source/order. These are controls or alternative inductive biases, not new raw information."
+}

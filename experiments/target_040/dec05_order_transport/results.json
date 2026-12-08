@@ -1,0 +1,1267 @@
+{
+  "retrieval": {
+    "source_feeds": 520710,
+    "source_rows": 40273449,
+    "source_last_timestamp": 1789739264,
+    "held_feeds": 5500,
+    "held_first_timestamp": 1789739520,
+    "roster": 596680,
+    "teacher_fit_feeds": 16000,
+    "splits": {
+      "held": {
+        "feeds": 5500,
+        "halves": 11000,
+        "any_anchor": 10977,
+        "multiple_anchor": 8379,
+        "largest_overlap": 33,
+        "single_anchor": 10976
+      },
+      "val": {
+        "feeds": 14423,
+        "halves": 28846,
+        "any_anchor": 28197,
+        "multiple_anchor": 14690,
+        "largest_overlap": 14,
+        "single_anchor": 28196
+      },
+      "test": {
+        "feeds": 28595,
+        "halves": 57190,
+        "any_anchor": 55439,
+        "multiple_anchor": 26935,
+        "largest_overlap": 32,
+        "single_anchor": 55438
+      }
+    },
+    "unique_donor_and_fit_feeds": 222808
+  },
+  "audit": {
+    "held": {
+      "sampled_query_feeds": 160,
+      "verified_donor_references": 1257,
+      "retained_rows": 93080,
+      "placebo_rows_changed": 88722
+    },
+    "val": {
+      "sampled_query_feeds": 160,
+      "verified_donor_references": 906,
+      "retained_rows": 69304,
+      "placebo_rows_changed": 66120
+    },
+    "test": {
+      "sampled_query_feeds": 160,
+      "verified_donor_references": 998,
+      "retained_rows": 80275,
+      "placebo_rows_changed": 76671
+    }
+  },
+  "standalone": {
+    "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "waves": {
+      "all": {
+        "feeds": 14423,
+        "ndcg": {
+          "scalar": 0.30646981277177215,
+          "control": 0.30597532545037553,
+          "single": 0.30580490531928717,
+          "joint": 0.30590520424886375,
+          "placebo": 0.30597904177693735
+        },
+        "joint_vs_control": -7.012120151176039e-05,
+        "ci95": [
+          -0.00042279180651201407,
+          0.0003001331454269611
+        ]
+      },
+      "early": {
+        "feeds": 2069,
+        "ndcg": {
+          "scalar": 0.302159450959358,
+          "control": 0.3009874721874202,
+          "single": 0.3006142172729256,
+          "joint": 0.30077317038085444,
+          "placebo": 0.3010712584977902
+        },
+        "joint_vs_control": -0.00021430180656578952,
+        "ci95": [
+          -0.0009975561877231772,
+          0.0005183653133127219
+        ]
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": {
+          "scalar": 0.3076284356304992,
+          "control": 0.3070866476083945,
+          "single": 0.3066371544978232,
+          "joint": 0.3067957177901629,
+          "placebo": 0.3068818151019785
+        },
+        "joint_vs_control": -0.0002909298182316109,
+        "ci95": [
+          -0.0009242852810135648,
+          0.0003472906608305769
+        ]
+      },
+      "late_both_halves": {
+        "feeds": 1839,
+        "ndcg": {
+          "scalar": 0.23370111401936453,
+          "control": 0.23351888925599426,
+          "single": 0.23341408179242717,
+          "joint": 0.23349271325735738,
+          "placebo": 0.23340017593676401
+        },
+        "joint_vs_control": -2.617599863689357e-05,
+        "ci95": [
+          -0.00039169868573875213,
+          0.00032087564039279774
+        ]
+      }
+    }
+  },
+  "position": {
+    "fit": 3028,
+    "held": 2472,
+    "last_fit_time": 1789816960,
+    "first_held_time": 1789817088,
+    "scores": {
+      "scalar": {
+        "spearman": 0.1803814755663099,
+        "top1": 0.1343042071197411,
+        "rmse": 0.5633767401537397
+      },
+      "control": {
+        "spearman": 0.18084161929627016,
+        "top1": 0.13551779935275082,
+        "rmse": 0.5633582106433656
+      },
+      "single": {
+        "spearman": 0.18030445523060873,
+        "top1": 0.13349514563106796,
+        "rmse": 0.5633659385143708
+      },
+      "joint": {
+        "spearman": 0.18045354369297573,
+        "top1": 0.1343042071197411,
+        "rmse": 0.5633622214363133
+      },
+      "placebo": {
+        "spearman": 0.18070051532227618,
+        "top1": 0.13632686084142395,
+        "rmse": 0.5633742756318714
+      }
+    },
+    "paired_spearman": {
+      "joint_vs_control": {
+        "delta": -0.00038807560329442244,
+        "ci95": [
+          -0.0010524516811019281,
+          0.00026148201806521946
+        ]
+      },
+      "joint_vs_single": {
+        "delta": 0.00014908846236701237,
+        "ci95": [
+          -0.00023698306032581064,
+          0.0004959696373688138
+        ]
+      },
+      "joint_vs_placebo": {
+        "delta": -0.0002469716293004625,
+        "ci95": [
+          -0.0008818821495691592,
+          0.0004156171963585423
+        ]
+      }
+    }
+  },
+  "position-anchors": {
+    "fit": 3028,
+    "held": 2472,
+    "last_fit_time": 1789816960,
+    "first_held_time": 1789817088,
+    "scores": {
+      "scalar": {
+        "spearman": 0.18038162826704426,
+        "top1": 0.1343042071197411,
+        "rmse": 0.5633767404319326
+      },
+      "control": {
+        "spearman": 0.18068997966082212,
+        "top1": 0.13551779935275082,
+        "rmse": 0.5633560455315509
+      },
+      "single": {
+        "spearman": 0.18069773725969857,
+        "top1": 0.13592233009708737,
+        "rmse": 0.5633615224099907
+      },
+      "joint": {
+        "spearman": 0.18042968178508215,
+        "top1": 0.13592233009708737,
+        "rmse": 0.5633624625287441
+      },
+      "placebo": {
+        "spearman": 0.18049006067771753,
+        "top1": 0.13592233009708737,
+        "rmse": 0.5633551157491231
+      }
+    },
+    "paired_spearman": {
+      "joint_vs_control": {
+        "delta": -0.00026029787573996936,
+        "ci95": [
+          -0.0006366245640177768,
+          0.0001286074906318119
+        ]
+      },
+      "joint_vs_single": {
+        "delta": -0.0002680554746164248,
+        "ci95": [
+          -0.0006165667572748011,
+          9.072384029428994e-05
+        ]
+      },
+      "joint_vs_placebo": {
+        "delta": -6.0378892635399255e-05,
+        "ci95": [
+          -0.0003936605149759468,
+          0.0002727104949683064
+        ]
+      }
+    }
+  },
+  "held-transfer": {
+    "donor_target_rows": 2334830,
+    "exact_ids_removed": 102439,
+    "other_rows": 3262813,
+    "permuted": 3104897
+  },
+  "held-anchors": {
+    "donor_sets": 22339,
+    "anchors": 63241,
+    "changed_under_permutation": 41058,
+    "eligible_target_rows": 463703
+  },
+  "val-transfer": {
+    "donor_target_rows": 5709074,
+    "exact_ids_removed": 141589,
+    "other_rows": 6982729,
+    "permuted": 6655872
+  },
+  "val-anchors": {
+    "donor_sets": 35325,
+    "anchors": 77886,
+    "changed_under_permutation": 42339,
+    "eligible_target_rows": 1110138
+  },
+  "test-transfer": {
+    "donor_target_rows": 11460531,
+    "exact_ids_removed": 260037,
+    "other_rows": 13395373,
+    "permuted": 12767876
+  },
+  "test-anchors": {
+    "donor_sets": 63555,
+    "anchors": 137568,
+    "changed_under_permutation": 74018,
+    "eligible_target_rows": 2198835
+  },
+  "strict/results": {
+    "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "configs": [
+      {
+        "fold": -1,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.2,
+        "placebo": 0.2,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 0,
+        "control": 0.0,
+        "single": 0.2,
+        "joint": 0.2,
+        "placebo": 0.0,
+        "teacher_only": 0.0
+      },
+      {
+        "fold": 1,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.2,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 2,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.2,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 3,
+        "control": 0.5,
+        "single": 1.0,
+        "joint": 0.0,
+        "placebo": 1.0,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 4,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      }
+    ],
+    "mode": "strict",
+    "fit_feeds": 7492,
+    "early_tune": 2052,
+    "waves": {
+      "all": {
+        "ndcg": {
+          "base": 0.3851055628288176,
+          "control": 0.3850260830618658,
+          "single": 0.38500735939161035,
+          "joint": 0.3850204706491051,
+          "placebo": 0.38512318302640824,
+          "matched_placebo": 0.3850385685040935,
+          "teacher_only": 0.3850687017862559
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": -7.947976695181177e-05,
+            "ci95": [
+              -0.00029676466726257037,
+              0.00013371273349953303
+            ]
+          },
+          "joint_vs_control": {
+            "delta": -5.612412760637468e-06,
+            "ci95": [
+              -6.481144519504499e-05,
+              5.266708349191904e-05
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 1.311125749476844e-05,
+            "ci95": [
+              -0.00013577566321220372,
+              0.0001566651430443299
+            ]
+          },
+          "joint_vs_base": {
+            "delta": -8.509217971244922e-05,
+            "ci95": [
+              -0.0003066717514166558,
+              0.00013038320334895551
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": -0.00010271237730311571,
+            "ci95": [
+              -0.00029159631485141873,
+              7.326514455214645e-05
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": -1.8097854988362006e-05,
+            "ci95": [
+              -0.00015327211075661585,
+              0.00010830321710874809
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": -3.686104256164595e-05,
+            "ci95": [
+              -0.0002678647884713364,
+              0.00019656051302703595
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "base": 0.3843399177766298,
+          "control": 0.384576212531676,
+          "single": 0.384576212531676,
+          "joint": 0.3846112893452965,
+          "placebo": 0.3846745756329318,
+          "matched_placebo": 0.3846745756329318,
+          "teacher_only": 0.3844427406421739
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 0.0002362947550462011,
+            "ci95": [
+              -0.00043293112263642625,
+              0.0009308644657631232
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 3.507681362047353e-05,
+            "ci95": [
+              -0.0005398468903636488,
+              0.0006217445711460897
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 3.507681362047353e-05,
+            "ci95": [
+              -0.0005398468903636488,
+              0.0006217445711460897
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 0.0002713715686666745,
+            "ci95": [
+              -0.0005804117169336975,
+              0.0011298067618186803
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": -6.328628763537822e-05,
+            "ci95": [
+              -0.0005876872021692784,
+              0.0004982103156529997
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": -6.328628763537822e-05,
+            "ci95": [
+              -0.0005876872021692784,
+              0.0004982103156529997
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.00010282286554406608,
+            "ci95": [
+              -0.0007089885825688333,
+              0.0009375959352877863
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "base": 0.3876950475801794,
+          "control": 0.38729328816828595,
+          "single": 0.38729328816828595,
+          "joint": 0.3874968986803906,
+          "placebo": 0.3873696327399584,
+          "matched_placebo": 0.3873696327399584,
+          "teacher_only": 0.38761500149196676
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": -0.0004017594118934763,
+            "ci95": [
+              -0.0008902986857417274,
+              6.031147303504901e-05
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0002036105121046574,
+            "ci95": [
+              -2.2423224181951982e-05,
+              0.0004693276034786583
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 0.0002036105121046574,
+            "ci95": [
+              -2.2423224181951982e-05,
+              0.0004693276034786583
+            ]
+          },
+          "joint_vs_base": {
+            "delta": -0.00019814889978881885,
+            "ci95": [
+              -0.0006828083793076075,
+              0.0002886695063842998
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.00012726594043228025,
+            "ci95": [
+              -0.00014393832536391577,
+              0.00042695136979446015
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.00012726594043228025,
+            "ci95": [
+              -0.00014393832536391577,
+              0.00042695136979446015
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": -8.004608821271931e-05,
+            "ci95": [
+              -0.0006786607854779689,
+              0.0005267767978038173
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_order_transport/strict/submission-joint.parquet",
+      "rows": 2904806,
+      "sha256": "af708f5f1b9fbe46cf30d13f2922771d4d036c0582998e36949d82946d184e6b"
+    }
+  },
+  "historical/results": {
+    "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "configs": [
+      {
+        "fold": -1,
+        "control": 1.0,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.0
+      },
+      {
+        "fold": 0,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 1.0,
+        "placebo": 0.0,
+        "teacher_only": 0.2
+      },
+      {
+        "fold": 1,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.2
+      },
+      {
+        "fold": 2,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.2,
+        "placebo": 0.2,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 3,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 4,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.5,
+        "placebo": 0.0,
+        "teacher_only": 0.5
+      }
+    ],
+    "mode": "historical",
+    "fit_feeds": 7492,
+    "early_tune": 2052,
+    "waves": {
+      "all": {
+        "ndcg": {
+          "base": 0.3962142476486379,
+          "control": 0.3962322788569812,
+          "single": 0.39622838624860324,
+          "joint": 0.3962361310112927,
+          "placebo": 0.39624847717683626,
+          "matched_placebo": 0.39624347301834667,
+          "teacher_only": 0.39621633575691595
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 1.8031208343303253e-05,
+            "ci95": [
+              -0.00013005265743819307,
+              0.00016241073384778604
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 3.852154311490071e-06,
+            "ci95": [
+              -0.00012704353129448852,
+              0.0001362423654564255
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 7.744762689477267e-06,
+            "ci95": [
+              -0.0001074125134315773,
+              0.00013683790844295262
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 2.1883362654793342e-05,
+            "ci95": [
+              -0.0001568888906727676,
+              0.00020103601836428766
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": -1.2346165543602069e-05,
+            "ci95": [
+              -0.00013837960424879442,
+              0.00011522136346708577
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": -7.342007053997355e-06,
+            "ci95": [
+              -0.00011520675280792514,
+              0.00010023611520119474
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 2.0881082780890606e-06,
+            "ci95": [
+              -0.0001453745259944166,
+              0.00014536952489361011
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "base": 0.3965008147213715,
+          "control": 0.39674112241102705,
+          "single": 0.39676582244508757,
+          "joint": 0.39674112241102705,
+          "placebo": 0.39674112241102705,
+          "matched_placebo": 0.39674112241102705,
+          "teacher_only": 0.3965008147213715
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 0.00024030768965555666,
+            "ci95": [
+              -0.0009571740330347147,
+              0.0015317496925856444
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": -2.4700034060512302e-05,
+            "ci95": [
+              -8.698356424681278e-05,
+              3.210250803980585e-05
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 0.00024030768965555666,
+            "ci95": [
+              -0.0009571740330347147,
+              0.0015317496925856444
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "base": 0.3968079072080273,
+          "control": 0.3966910539975757,
+          "single": 0.3967596071359613,
+          "joint": 0.3966910539975757,
+          "placebo": 0.3966910539975757,
+          "matched_placebo": 0.3966910539975757,
+          "teacher_only": 0.3968079072080273
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": -0.00011685321045149191,
+            "ci95": [
+              -0.0008800705393869031,
+              0.0006438319506006154
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": -6.855313838553844e-05,
+            "ci95": [
+              -0.00022077027689038065,
+              6.734695333501743e-05
+            ]
+          },
+          "joint_vs_base": {
+            "delta": -0.00011685321045149191,
+            "ci95": [
+              -0.0008800705393869031,
+              0.0006438319506006154
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_order_transport/historical/submission-joint.parquet",
+      "rows": 2904806,
+      "sha256": "7e3fc913690ab0ea2af607ff3124bf37f1d5992cb5b59a6c336b3a6ee2947adc"
+    }
+  },
+  "anchor-strict/results": {
+    "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "configs": [
+      {
+        "fold": -1,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 0,
+        "control": 0.0,
+        "single": 1.0,
+        "joint": 0.5,
+        "placebo": 0.0,
+        "teacher_only": 0.0
+      },
+      {
+        "fold": 1,
+        "control": 0.2,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 2,
+        "control": 0.0,
+        "single": 1.0,
+        "joint": 0.2,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 3,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      },
+      {
+        "fold": 4,
+        "control": 0.2,
+        "single": 1.0,
+        "joint": 1.0,
+        "placebo": 0.0,
+        "teacher_only": 1.0
+      }
+    ],
+    "mode": "strict",
+    "fit_feeds": 7492,
+    "early_tune": 2052,
+    "waves": {
+      "all": {
+        "ndcg": {
+          "base": 0.3851055628288176,
+          "control": 0.38505570237788633,
+          "single": 0.3851275518563723,
+          "joint": 0.3851676563530628,
+          "placebo": 0.38505570237788633,
+          "matched_placebo": 0.3850374190750161,
+          "teacher_only": 0.3850795779124824
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": -4.986045093124153e-05,
+            "ci95": [
+              -0.0002497870687968343,
+              0.00014068538610621708
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0001119539751764569,
+            "ci95": [
+              -1.3023508854100682e-05,
+              0.00025199234228598394
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 4.01044966904528e-05,
+            "ci95": [
+              -3.711558522846876e-05,
+              0.00013306225347384243
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 6.209352424521536e-05,
+            "ci95": [
+              -0.00014472550815479836,
+              0.00028164714696337983
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0001119539751764569,
+            "ci95": [
+              -1.3023508854100682e-05,
+              0.00025199234228598394
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.00013023727804666195,
+            "ci95": [
+              -3.693276723309627e-05,
+              0.0003172023897442732
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": -2.5984916335179804e-05,
+            "ci95": [
+              -0.00025802889287265075,
+              0.00021450179938160843
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "base": 0.3843399177766298,
+          "control": 0.38455478514973773,
+          "single": 0.38455478514973773,
+          "joint": 0.38455478514973773,
+          "placebo": 0.38455478514973773,
+          "matched_placebo": 0.38455478514973773,
+          "teacher_only": 0.3844703225464695
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 0.00021486737310795313,
+            "ci95": [
+              -0.0006456843603592397,
+              0.0010725208505605382
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 0.00021486737310795313,
+            "ci95": [
+              -0.0006456843603592397,
+              0.0010725208505605382
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.00013040476983966286,
+            "ci95": [
+              -0.0006942860083643276,
+              0.0009375082032685066
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "base": 0.3876950475801794,
+          "control": 0.38754094610307854,
+          "single": 0.38754094610307854,
+          "joint": 0.38754094610307854,
+          "placebo": 0.38754094610307854,
+          "matched_placebo": 0.38754094610307854,
+          "teacher_only": 0.38755643443735077
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": -0.00015410147710093148,
+            "ci95": [
+              -0.0006348431549680318,
+              0.00032031892634274507
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_base": {
+            "delta": -0.00015410147710093148,
+            "ci95": [
+              -0.0006348431549680318,
+              0.00032031892634274507
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": -0.00013861314282865406,
+            "ci95": [
+              -0.0007436821246874575,
+              0.00047416888808131114
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_order_transport/anchor-strict/submission-joint.parquet",
+      "rows": 2904806,
+      "sha256": "14f6751b5ed3b4c0c761f8cb44d2bf6cf783a62b769d9aa48ec56765c71c71d7"
+    }
+  },
+  "anchor-historical/results": {
+    "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "configs": [
+      {
+        "fold": -1,
+        "control": 0.0,
+        "single": 0.0,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.0
+      },
+      {
+        "fold": 0,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 1.0,
+        "teacher_only": 0.2
+      },
+      {
+        "fold": 1,
+        "control": 0.2,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 0.0,
+        "teacher_only": 0.2
+      },
+      {
+        "fold": 2,
+        "control": 0.0,
+        "single": 0.5,
+        "joint": 0.5,
+        "placebo": 1.0,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 3,
+        "control": 0.5,
+        "single": 0.2,
+        "joint": 0.0,
+        "placebo": 0.2,
+        "teacher_only": 0.5
+      },
+      {
+        "fold": 4,
+        "control": 0.2,
+        "single": 1.0,
+        "joint": 0.0,
+        "placebo": 0.5,
+        "teacher_only": 0.5
+      }
+    ],
+    "mode": "historical",
+    "fit_feeds": 7492,
+    "early_tune": 2052,
+    "waves": {
+      "all": {
+        "ndcg": {
+          "base": 0.3962142476486379,
+          "control": 0.39625078570550515,
+          "single": 0.3962644589772634,
+          "joint": 0.39622766614010335,
+          "placebo": 0.39620805244361124,
+          "matched_placebo": 0.3962285082726746,
+          "teacher_only": 0.39623779562899253
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 3.653805686726119e-05,
+            "ci95": [
+              -0.00012512731312257084,
+              0.0001961197346568531
+            ]
+          },
+          "joint_vs_control": {
+            "delta": -2.3119565401848973e-05,
+            "ci95": [
+              -9.580240331268844e-05,
+              2.677791203849974e-05
+            ]
+          },
+          "joint_vs_single": {
+            "delta": -3.6792837160103646e-05,
+            "ci95": [
+              -0.00011074808436786047,
+              1.600869584122083e-05
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 1.3418491465412225e-05,
+            "ci95": [
+              -0.00016369742203855048,
+              0.00018398817296639633
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 1.9613696492005332e-05,
+            "ci95": [
+              -6.23609296789904e-05,
+              0.00010042563447318981
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": -8.421325712773022e-07,
+            "ci95": [
+              -3.8329520133118635e-05,
+              2.9073110484595645e-05
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 2.354798035465973e-05,
+            "ci95": [
+              -0.0001229396003460162,
+              0.00016843276275157912
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "base": 0.3965008147213715,
+          "control": 0.3965008147213715,
+          "single": 0.3965008147213715,
+          "joint": 0.3965008147213715,
+          "placebo": 0.3965008147213715,
+          "matched_placebo": 0.3965008147213715,
+          "teacher_only": 0.3965008147213715
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "base": 0.3968079072080273,
+          "control": 0.3968079072080273,
+          "single": 0.3968079072080273,
+          "joint": 0.3968079072080273,
+          "placebo": 0.3968079072080273,
+          "matched_placebo": 0.3968079072080273,
+          "teacher_only": 0.3968079072080273
+        },
+        "paired": {
+          "control_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_single": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "joint_vs_matched_placebo": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "teacher_only_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_order_transport/anchor-historical/submission-joint.parquet",
+      "rows": 2904806,
+      "sha256": "97293ca27389123688f9446cebbd61d3095e819bb02e87359efc4fb23a03d2d9"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "tune": {
+    "ndcg": {
+      "r02": 0.3786964730277443,
+      "catboost": 0.35867226892555376
+    },
+    "oracle_feed_gain": 0.03623132934427642,
+    "catboost_wins": 0.39101014983083615,
+    "router": {
+      "context": {
+        "switch_share": 0.15853069115514742,
+        "delta": {
+          "delta_ndcg": -0.003227172244649231,
+          "ci95": [
+            -0.006438319978356205,
+            -0.00011805981778883336
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 127,
+          "degraded_feeds": 163
+        },
+        "payoff_spearman": -0.023777261751589642,
+        "mean_payoff_among_switches": -0.020356766384692863
+      },
+      "disagreement": {
+        "switch_share": 0.1933301111648139,
+        "delta": {
+          "delta_ndcg": -0.002117716461839429,
+          "ci95": [
+            -0.005062944497427552,
+            0.0009421051485209584
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 147,
+          "degraded_feeds": 193
+        },
+        "payoff_spearman": 0.04415718692738656,
+        "mean_payoff_among_switches": -0.010953888398864449
+      }
+    }
+  },
+  "late": {
+    "ndcg": {
+      "r02": 0.37923958770993094,
+      "catboost": 0.36379842100686677
+    },
+    "oracle_feed_gain": 0.03758393548013478,
+    "catboost_wins": 0.3974225732695905,
+    "router": {
+      "context": {
+        "switch_share": 0.16898773643733112,
+        "delta": {
+          "delta_ndcg": -0.004481552364295941,
+          "ci95": [
+            -0.006488129471398098,
+            -0.0024977847033264495
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 313,
+          "degraded_feeds": 419
+        },
+        "payoff_spearman": -0.00943709640343616,
+        "mean_payoff_among_switches": -0.026519985762149784
+      },
+      "disagreement": {
+        "switch_share": 0.20182914155061318,
+        "delta": {
+          "delta_ndcg": -0.0018228658518948848,
+          "ci95": [
+            -0.0038146240308997927,
+            0.0001520659809500288
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 367,
+          "degraded_feeds": 466
+        },
+        "payoff_spearman": 0.055500765121937586,
+        "mean_payoff_among_switches": -0.009031727717267036
+      }
+    }
+  }
+}

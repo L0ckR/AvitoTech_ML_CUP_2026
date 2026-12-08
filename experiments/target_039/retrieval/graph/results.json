@@ -1,0 +1,149 @@
+{
+  "graph": {
+    "shards": 16,
+    "known_users": 93816,
+    "edges_before_filtering": 7494161,
+    "edges_in_graph": 2242545,
+    "nodes_with_two_or_more_users": 826946,
+    "latest_source_timestamp": 1789851648
+  },
+  "fraction_of_nodes_permuted": 0.9997327515944209,
+  "validation": {
+    "early": {
+      "coverage": {
+        "rows": 202266,
+        "with_degree_two_or_more": 0.06299625245963236,
+        "graph_supported": 0.05251994897807837,
+        "feeds_with_any_graph_supported_item": 0.666022232962784
+      },
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "blend05_graph": 0.3780081122650556,
+        "support_control": 0.3783823823941176,
+        "graph": 0.3784143333499136,
+        "permuted_graph": 0.37805426645195006
+      },
+      "paired": {
+        "graph_vs_r02": {
+          "delta_ndcg": -0.0002821396778306604,
+          "ci95": [
+            -0.00232659219807745,
+            0.0016965491807944635
+          ],
+          "p_signflip_two_sided": 0.78415,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 480,
+          "degraded_feeds": 584
+        },
+        "graph_vs_support_control": {
+          "delta_ndcg": 3.195095579600753e-05,
+          "ci95": [
+            -0.0007993402043142581,
+            0.0008288144085511599
+          ],
+          "p_signflip_two_sided": 0.9397,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 134,
+          "degraded_feeds": 152
+        },
+        "graph_vs_permuted_graph": {
+          "delta_ndcg": 0.00036006689796358823,
+          "ci95": [
+            -0.000525313497818749,
+            0.0012599169366959418
+          ],
+          "p_signflip_two_sided": 0.4413,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 146,
+          "degraded_feeds": 160
+        },
+        "blend05_graph_vs_r02": {
+          "delta_ndcg": -0.0006883607626886983,
+          "ci95": [
+            -0.002311820478301692,
+            0.0009077552197354509
+          ],
+          "p_signflip_two_sided": 0.4059,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 171,
+          "degraded_feeds": 191
+        }
+      }
+    },
+    "late": {
+      "coverage": {
+        "rows": 459944,
+        "with_degree_two_or_more": 0.06281634285913068,
+        "graph_supported": 0.05073878559128937,
+        "feeds_with_any_graph_supported_item": 0.6385366867595095
+      },
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "blend05_graph": 0.37819855376136596,
+        "support_control": 0.3786735459642952,
+        "graph": 0.37812513122054686,
+        "permuted_graph": 0.37841726720132873
+      },
+      "paired": {
+        "graph_vs_r02": {
+          "delta_ndcg": -0.0011144564893840808,
+          "ci95": [
+            -0.0025415124461101325,
+            0.00032344470959560487
+          ],
+          "p_signflip_two_sided": 0.12505,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 1120,
+          "degraded_feeds": 1408
+        },
+        "graph_vs_support_control": {
+          "delta_ndcg": -0.0005484147437483136,
+          "ci95": [
+            -0.001051752394176716,
+            -7.914178312881561e-05
+          ],
+          "p_signflip_two_sided": 0.02645,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 333,
+          "degraded_feeds": 351
+        },
+        "graph_vs_permuted_graph": {
+          "delta_ndcg": -0.00029213598078185217,
+          "ci95": [
+            -0.0007985883580053616,
+            0.00020674867471765244
+          ],
+          "p_signflip_two_sided": 0.2551,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 357,
+          "degraded_feeds": 353
+        },
+        "blend05_graph_vs_r02": {
+          "delta_ndcg": -0.0010410339485649762,
+          "ci95": [
+            -0.0021722605725793924,
+            0.00010107858756896135
+          ],
+          "p_signflip_two_sided": 0.0651,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 399,
+          "degraded_feeds": 421
+        }
+      }
+    }
+  },
+  "test_coverage": {
+    "rows": 2904806,
+    "with_degree_two_or_more": 0.057999398238643134,
+    "graph_supported": 0.04685648542449995,
+    "feeds_with_any_graph_supported_item": 0.6263332750480853
+  }
+}

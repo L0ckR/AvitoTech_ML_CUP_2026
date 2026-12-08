@@ -1,0 +1,237 @@
+{
+  "mode": "full",
+  "training": {
+    "arguments": {
+      "feeds": 0,
+      "sample_seed": 20261202,
+      "seed": 951,
+      "epochs": 10,
+      "width": 192,
+      "history": 256,
+      "max_candidates": 8192,
+      "max_feeds": 128,
+      "device": "cuda"
+    },
+    "feeds": 3151208,
+    "candidates": 246745836,
+    "feed_indices_sha256": "44a94475416135076aca0e17fbe853bc6aa79981c6b1358636f2be311ae94c0e",
+    "manifest_sha256": "d54f6adf5f28aba36afcedcaa3a6e5d9aeb69290ac22a5da4f777f0e814ce036",
+    "stages": {
+      "baseline": {
+        "checkpoint_sha256": "8b3ae793ef54e6d1e3b159d686d44f3fd647676088cfddbe4fb6969baae9f32f",
+        "predictions_sha256": {
+          "val": "9aac29668710f8adda5331a78dffef7c1c725f69d69b89383804fb5c96290297",
+          "test": "f05a57f088de991b8095a4660b9bae79056ac552a5d552a12db4a87301d7fe2b",
+          "train": "973fa46f08c95e101be3c6472a8dbe6b308d5c10351ab89a41639de5321cba1d"
+        },
+        "stats": {
+          "steps": 400340,
+          "epochs": 10,
+          "pseudo_feeds": 0,
+          "cooldown_replacements": 1596,
+          "seconds": 47090.199829875986
+        }
+      },
+      "teacher": {
+        "checkpoint_sha256": "d3c8892a1b87b0b72f90e277390f58bf59865b774f4be8fe1d87b70aca129407",
+        "predictions_sha256": {
+          "val": "ef9cbc8dea5ce8690d2e2001bd7c9fd559ba716087c74684f26b5d4da738a034",
+          "test": "91fd3bb851e566511d5cf295e80432c6114ef7f801e295db541a86e695b18cc8",
+          "train": "2335d972d323507a58fcb10f141fb22afc09e1781a049f26064a3c453c988b34"
+        },
+        "stats": {
+          "steps": 400340,
+          "epochs": 10,
+          "pseudo_feeds": 0,
+          "cooldown_replacements": 1595,
+          "seconds": 35223.818401760975
+        }
+      },
+      "fdx": {
+        "checkpoint_sha256": "9321c20b8f3d6fd8dc45e62e3bc5de8b7b2f06710d25889e768d5669a4cd0b3f",
+        "predictions_sha256": {
+          "val": "2503b3022fc3560b92e773a44d15b6954e2cbb8a50c424ff1f9192b7ea3dcbff",
+          "test": "beddd08d768e357e9318b94bf243752f79adc675ac8810b1c1cf492437e32e0c"
+        },
+        "stats": {
+          "steps": 400340,
+          "epochs": 10,
+          "pseudo_feeds": 21718706,
+          "cooldown_replacements": 1596,
+          "seconds": 51007.20647410996
+        }
+      }
+    }
+  },
+  "tree_validation": {
+    "chronological": {
+      "waves": {
+        "early": {
+          "feeds": 2069,
+          "rows": 202266,
+          "ndcg": {
+            "reference_20pct": 0.3890305195375092,
+            "candidate": 0.38930534579194603
+          },
+          "paired": {
+            "delta_ndcg": 0.0002748262544362002,
+            "cluster_bootstrap_ci95": [
+              -0.0008655757160329174,
+              0.001351065630154247
+            ],
+            "better_feeds": 419,
+            "worse_feeds": 379
+          }
+        },
+        "late": {
+          "feeds": 4811,
+          "rows": 459944,
+          "ndcg": {
+            "reference_20pct": 0.3936268827881339,
+            "candidate": 0.39428532478499495
+          },
+          "paired": {
+            "delta_ndcg": 0.0006584419968610045,
+            "cluster_bootstrap_ci95": [
+              5.4100568166454755e-05,
+              0.0012594115323622788
+            ],
+            "better_feeds": 931,
+            "worse_feeds": 871
+          }
+        },
+        "held": {
+          "feeds": 6880,
+          "rows": 662210,
+          "ndcg": {
+            "reference_20pct": 0.39224463343267124,
+            "candidate": 0.3927877119162943
+          },
+          "paired": {
+            "delta_ndcg": 0.0005430784836230801,
+            "cluster_bootstrap_ci95": [
+              3.400778581836582e-05,
+              0.0010890908881842827
+            ],
+            "better_feeds": 1350,
+            "worse_feeds": 1250
+          }
+        }
+      },
+      "reference_recipe_sha256": "fd911a8cef26137797c838feab7c706791df0269ecfc79c4f1d1847131e9adae",
+      "candidate_recipe_sha256": "192d86930885fc65e5d7110d9c01cf75968131b401be51c2a7716556bd5f59d4",
+      "reference_val_sha256": "6ec623eb34c39ca89638c9aab89dd01ac543e0dbaabcbfe9488b6680b86bb6a2",
+      "candidate_val_sha256": "8d29be40c4e8ade7f257adb66aea91bc212e4d200184286af6d8562ce6fda489"
+    },
+    "oof": {
+      "waves": {
+        "early": {
+          "feeds": 2069,
+          "rows": 202266,
+          "ndcg": {
+            "reference_20pct": 0.39256763053362703,
+            "candidate": 0.39281269575597116
+          },
+          "paired": {
+            "delta_ndcg": 0.00024506522234416834,
+            "cluster_bootstrap_ci95": [
+              -0.0010705845337710088,
+              0.0014365871308784554
+            ],
+            "better_feeds": 518,
+            "worse_feeds": 355
+          }
+        },
+        "late": {
+          "feeds": 4811,
+          "rows": 459944,
+          "ndcg": {
+            "reference_20pct": 0.39433136357775533,
+            "candidate": 0.3948774691436026
+          },
+          "paired": {
+            "delta_ndcg": 0.0005461055658487964,
+            "cluster_bootstrap_ci95": [
+              -9.452261443630132e-05,
+              0.0012396787321003271
+            ],
+            "better_feeds": 1169,
+            "worse_feeds": 863
+          }
+        },
+        "held": {
+          "feeds": 6880,
+          "rows": 662210,
+          "ndcg": {
+            "reference_20pct": 0.3938009618817754,
+            "candidate": 0.3942565365652541
+          },
+          "paired": {
+            "delta_ndcg": 0.0004555746834780005,
+            "cluster_bootstrap_ci95": [
+              -0.00016713113429353853,
+              0.0010944372116172387
+            ],
+            "better_feeds": 1687,
+            "worse_feeds": 1218
+          }
+        },
+        "all": {
+          "feeds": 14423,
+          "rows": 1389971,
+          "ndcg": {
+            "reference_20pct": 0.3924424001130245,
+            "candidate": 0.39321795240090485
+          },
+          "paired": {
+            "delta_ndcg": 0.0007755522878803075,
+            "cluster_bootstrap_ci95": [
+              0.00029647334374878053,
+              0.0012618542871671672
+            ],
+            "better_feeds": 3539,
+            "worse_feeds": 2557
+          }
+        }
+      },
+      "reference_recipe_sha256": "fae23bc2b6b7e0ddf7ec1d81e535888887180938d931a87ecba91d8d4c6e7c3e",
+      "candidate_recipe_sha256": "f0050a040df62d28f59294b6e0e0632fc1bce38d8a556f2d77421508cc532340",
+      "reference_val_sha256": "0660d4a89b134ad2d7ecdc97574158a964f5058e0c8a7173fd382c9ec002666a",
+      "candidate_val_sha256": "f18e4294945ab77c0a6964e3e71a0145ed684a48f66f3f69cbde41e4abaecccd"
+    }
+  },
+  "organizer_scorer_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "tree_submission_sha256": "941535d7dc9fb5769558071c2f27cbb8f46e0dd30f71a78beb4b9d7ee29e5e60",
+  "base_sha256": "87ab7f7a1d7e9d7625961d3b9bd86726f21dcead7028c594e597852b7c123a6e",
+  "base_receipt_sha256": "4850340ad9bbff7525bf14a095a56ba0785f32e2a6d5bb72ad0ef6bdd2baf38c",
+  "public_reference": {
+    "sha256": "cb5524a4066634edaf66e081913f28fb31100fb59aa034add217851688dd7da8",
+    "public_ndcg": "0.3850848647440879",
+    "replayed_sha256": "71f270f2e5565c5b7f1a1392614422ddabb875844417ab3fe39954f7a04778c4",
+    "all_score_bits_and_keys_match": true
+  },
+  "weights_percent": {
+    "leader": 80,
+    "E155": 10,
+    "E125b": 10
+  },
+  "external_sha256": {
+    "E155": "19522cdf1fe45ed624b54dc6e3a1939434197a559fd118f6eb69e3eefed940c0",
+    "E125b": "8ca1f7a9cd78df16bc2011d7a4f5baf7d640626ba72328cf785125accfac2df5"
+  },
+  "submission": "submission.parquet",
+  "submission_sha256": "5fd8ba57b5b5aa8f16b78464654adc31b881e4130b3549748abc5590325ac1fe",
+  "rows": 2904806,
+  "feeds": 28595,
+  "template_sha256": "7837aabc8084c244c30c3da6ed28fdd666fda5ea6ae19075c00bb4204de7b53c",
+  "score_bits_and_rank_replay_verified": true,
+  "changes_vs_20pct_public": {
+    "first_changed": 761,
+    "any_rank_changed": 23894,
+    "candidate_ranks_changed": 1096450,
+    "top10_set_changed": 4584
+  },
+  "candidate_public_ndcg": null,
+  "candidate_ensemble_validation_ndcg": null,
+  "validation_scope": "Tree comparisons only. E155, E125b and SWA512 lack matching candidate validation scores."
+}

@@ -1,0 +1,100 @@
+{
+  "common_roster_feeds": 630241,
+  "known_eval_buyer_overlap_in_base_roster": 4098,
+  "archive_50pct_feeds_before_click_filter": 1574913,
+  "archive_50pct_overlap_with_common_roster": 314240,
+  "no_click_feeds": 0,
+  "without_replacement_sample": 4096,
+  "source_only_sample_seed": 55143,
+  "clicks_per_slate_quantiles": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    198.0
+  ],
+  "uncapped_slates_with_inverse_pos_mass_below_one": 625,
+  "candidate_capped_distribution_note": "Only uncapped inverse-position mass measured here; original softmax normalizes fractional targets exactly. Adapter mean_listwise_loss clamps sums below one.",
+  "official": {
+    "steps_per_epoch": 2455,
+    "five_epoch_steps": 12275,
+    "feeds_per_update": [
+      46.0,
+      156.0,
+      166.0,
+      645.0,
+      717.0
+    ]
+  },
+  "adapter": {
+    "steps_per_epoch": 7988,
+    "five_epoch_steps": 39940,
+    "feeds_per_update": [
+      5.0,
+      30.0,
+      73.0,
+      128.0,
+      128.0
+    ]
+  },
+  "size_bands": {
+    "1-32": {
+      "feeds": 250070,
+      "archive_mass": 0.23008230087813517,
+      "adapter_mass": 0.24474211316975464,
+      "normalized_per_feed_ratio": 0.9401009817977205
+    },
+    "33-64": {
+      "feeds": 120994,
+      "archive_mass": 0.15279864645072877,
+      "adapter_mass": 0.11842764146219328,
+      "normalized_per_feed_ratio": 1.2902278941315237
+    },
+    "65-128": {
+      "feeds": 122976,
+      "archive_mass": 0.2611970724110703,
+      "adapter_mass": 0.18803204807210813,
+      "normalized_per_feed_ratio": 1.3891093305057458
+    },
+    "129-192": {
+      "feeds": 59714,
+      "archive_mass": 0.15608171161168596,
+      "adapter_mass": 0.15285428142213317,
+      "normalized_per_feed_ratio": 1.0211144245324715
+    },
+    "193+": {
+      "feeds": 76487,
+      "archive_mass": 0.19984026864837984,
+      "adapter_mass": 0.2959439158738107,
+      "normalized_per_feed_ratio": 0.6752639872941025
+    }
+  },
+  "normalized_per_feed_ratio_quantiles": [
+    0.5840096088568594,
+    0.6253487703589536,
+    1.063731787560708,
+    1.6079666556150238,
+    2.6697582119170713
+  ],
+  "exact_agreements": {
+    "architecture": true,
+    "click_loss": "Mean click normalized per slate",
+    "aux_weight": 0.3,
+    "aux_target": "Original 1/(1+pos) with exact normalization within the feed",
+    "positive_only_impact_on_common": 0,
+    "epochs": 5,
+    "history": 256,
+    "cap": 128,
+    "adamw_lr": 0.001,
+    "weight_decay": 0.0001,
+    "clip": 1.0,
+    "warmup_steps": 200
+  },
+  "differences": {
+    "source_roster": "Original hashes raw feed_id with cutoff 0.5. Current common roster uses fixed sampled time blocks, cutoff 0.2.",
+    "scheduler": "Archive uses min((step+1)/200,0.5*(1+cos(pi*step/total))) to zero; common uses warmup product and cosine with floor 0.12.",
+    "precision": "Original trains FP16 + GradScaler, evaluates FP32. Adapter trains BF16 and evaluates BF16 with only last relevance layer always FP32.",
+    "original_checkpoint": "Checks every half-epoch on all val and restores max val score. Our clean alternative chooses among saved full epochs on earlier waves.",
+    "eval_tokens": "50000 original, 8192/128 current, all candidates ranked in both."
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "device": "cpu",
+  "dry_run": true,
+  "card": null,
+  "shard": 0,
+  "shard_setup_seconds": 46.56323783303378,
+  "max_slots": 14000,
+  "normalization": "joint",
+  "effective_batch": 128,
+  "strata": {
+    "short": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            744,
+            768,
+            768,
+            744,
+            768,
+            248
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            2048,
+            2048
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            4096
+          ],
+          "history_widths": [
+            256
+          ]
+        }
+      },
+      "cpu_smoke": {
+        "feeds": 2,
+        "candidate_rows": 39,
+        "length_min": 18,
+        "length_max": 21,
+        "microbatch_feeds": [
+          2
+        ],
+        "padded_slots": [
+          42
+        ],
+        "history_widths": [
+          256
+        ],
+        "warmup_steps": 1,
+        "timed_steps": 1,
+        "seconds": 0.05075280100572854,
+        "last_loss": 2.8435537815093994,
+        "phase_ms_per_step": {
+          "convert": 2.231741033028811,
+          "dense": 2.3016310296952724,
+          "forward_loss": 15.155943983700126,
+          "backward": 10.408692003693432,
+          "adamw": 2.523850998841226,
+          "muon": 16.113099991343915
+        },
+        "unassigned_wall_ms_per_step": 2.0178419654257596,
+        "peak_gpu_allocated_mib": null,
+        "peak_gpu_reserved_mib": null
+      }
+    },
+    "medium": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            2256,
+            2304,
+            2304,
+            2304,
+            2304,
+            744
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            6144,
+            6144
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            12288
+          ],
+          "history_widths": [
+            256
+          ]
+        }
+      },
+      "cpu_smoke": {
+        "feeds": 2,
+        "candidate_rows": 183,
+        "length_min": 89,
+        "length_max": 94,
+        "microbatch_feeds": [
+          2
+        ],
+        "padded_slots": [
+          188
+        ],
+        "history_widths": [
+          182
+        ],
+        "warmup_steps": 1,
+        "timed_steps": 1,
+        "seconds": 0.055500144022516906,
+        "last_loss": 4.470524787902832,
+        "phase_ms_per_step": {
+          "convert": 2.443431003484875,
+          "dense": 2.7980789891444147,
+          "forward_loss": 17.917563032824546,
+          "backward": 10.818201000802219,
+          "adamw": 2.07391194999218,
+          "muon": 17.363905033562332
+        },
+        "unassigned_wall_ms_per_step": 2.0850530127063394,
+        "peak_gpu_allocated_mib": null,
+        "peak_gpu_reserved_mib": null
+      }
+    },
+    "long": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            4584,
+            4608,
+            4584,
+            4608,
+            4608,
+            1456
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            12288,
+            12288
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            72,
+            56
+          ],
+          "padded_slots": [
+            13824,
+            10752
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        }
+      },
+      "cpu_smoke": {
+        "feeds": 2,
+        "candidate_rows": 360,
+        "length_min": 175,
+        "length_max": 185,
+        "microbatch_feeds": [
+          2
+        ],
+        "padded_slots": [
+          370
+        ],
+        "history_widths": [
+          222
+        ],
+        "warmup_steps": 1,
+        "timed_steps": 1,
+        "seconds": 0.13116492197150365,
+        "last_loss": 5.490821838378906,
+        "phase_ms_per_step": {
+          "convert": 4.183704033493996,
+          "dense": 7.799790997523814,
+          "forward_loss": 52.426325040869415,
+          "backward": 28.89538195449859,
+          "adamw": 5.188994982745498,
+          "muon": 28.89036404667422
+        },
+        "unassigned_wall_ms_per_step": 3.780360915698111,
+        "peak_gpu_allocated_mib": null,
+        "peak_gpu_reserved_mib": null
+      }
+    }
+  }
+}

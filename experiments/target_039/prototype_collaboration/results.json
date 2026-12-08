@@ -1,0 +1,134 @@
+{
+  "production": {
+    "production_shards": 62,
+    "fit_users": 85961,
+    "fit_user_node_edges": 802438,
+    "hold_users": 27619,
+    "semantic_centers": 64,
+    "category_count": 53,
+    "shifted_supported_codes": 803,
+    "supported_codes": 807,
+    "average_shifted_center_cosine": 0.6785164475440979,
+    "median_shifted_abs_log_mass": 0.15572021901607513,
+    "within_production_witness": {
+      "matched_pairs": 25973,
+      "pairs_changing_code": 17352,
+      "graph_paired_win": 0.5557887036537943,
+      "center_cosine_paired_win": 0.5382705116852116,
+      "mean_graph_contrast": 0.17484770715236664
+    }
+  },
+  "ranking": {
+    "fit_feeds": 7533,
+    "slices": {
+      "early": {
+        "candidate_coverage": 0.9531409134506047,
+        "exact_id_coverage_in_sample": 0.09418785164090851,
+        "prototype_coverage_without_exact_id": 0.9514231913325873,
+        "positive_coverage": 0.94528,
+        "placebo_shifted_coverage": 0.9423086430739719,
+        "ndcg": {
+          "r02": 0.3786964730277443,
+          "cosine": 0.3779766279785921,
+          "graph": 0.37784882477300014,
+          "placebo": 0.37790240198567726
+        },
+        "paired": {
+          "r02": {
+            "delta_ndcg": -0.000847648254744137,
+            "ci95": [
+              -0.002088035411872569,
+              0.00035270596137772426
+            ],
+            "p_signflip_two_sided": 0.1708,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 495,
+            "degraded_feeds": 491,
+            "hindsight_best_tested_order": 0.004084271214836199
+          },
+          "cosine": {
+            "delta_ndcg": -0.00012780320559195306,
+            "ci95": [
+              -0.0007478044281082073,
+              0.00041854985035137774
+            ],
+            "p_signflip_two_sided": 0.6776,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 286,
+            "degraded_feeds": 328,
+            "hindsight_best_tested_order": 0.0011825451812983898
+          },
+          "placebo": {
+            "delta_ndcg": -5.357721267708318e-05,
+            "ci95": [
+              -0.0007906014799493389,
+              0.0005908428984600276
+            ],
+            "p_signflip_two_sided": 0.8847,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 353,
+            "degraded_feeds": 352,
+            "hindsight_best_tested_order": 0.0015914655117628524
+          }
+        }
+      },
+      "late": {
+        "candidate_coverage": 0.9474588210738699,
+        "exact_id_coverage_in_sample": 0.09346572626232759,
+        "prototype_coverage_without_exact_id": 0.9462076243239678,
+        "positive_coverage": 0.9362858307295204,
+        "placebo_shifted_coverage": 0.9359465500147844,
+        "ndcg": {
+          "r02": 0.37923958770993094,
+          "cosine": 0.37889206679920817,
+          "graph": 0.37864858854835476,
+          "placebo": 0.37839448261425834
+        },
+        "paired": {
+          "r02": {
+            "delta_ndcg": -0.0005909991615762274,
+            "ci95": [
+              -0.001410093628077595,
+              0.0002455236933245664
+            ],
+            "p_signflip_two_sided": 0.16585,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1164,
+            "degraded_feeds": 1136,
+            "hindsight_best_tested_order": 0.00451801000135538
+          },
+          "cosine": {
+            "delta_ndcg": -0.0002434782508535052,
+            "ci95": [
+              -0.0007552058799371931,
+              0.00026690331914494547
+            ],
+            "p_signflip_two_sided": 0.34555,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 717,
+            "degraded_feeds": 672,
+            "hindsight_best_tested_order": 0.0013012705883200663
+          },
+          "placebo": {
+            "delta_ndcg": 0.000254105934096413,
+            "ci95": [
+              -0.00023115661533841124,
+              0.0007342927976524761
+            ],
+            "p_signflip_two_sided": 0.31035,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 785,
+            "degraded_feeds": 770,
+            "hindsight_best_tested_order": 0.0017466760949384804
+          }
+        }
+      }
+    }
+  }
+}

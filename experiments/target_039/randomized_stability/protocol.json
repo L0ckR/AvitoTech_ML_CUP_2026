@@ -1,0 +1,29 @@
+{
+  "id": "randomized-stability-039",
+  "state": "prepared",
+  "seed": 666,
+  "source": "Epoch-zero checkpoints of v1 late-interaction, after all 12,335 matched production updates",
+  "checkpoint_dataset": "locker222/avito-039-interaction-checkpoints-20261118",
+  "checkpoint_dataset_version": 1,
+  "parents": ["broad", "conditional"],
+  "arms": {
+    "full": "Train all parameters",
+    "head": "Train original head and late-interaction branch with frozen original backbone, while all modules use training-mode dropout"
+  },
+  "fit_feeds": 7543,
+  "tuning_feeds": 2069,
+  "late_feeds": 4811,
+  "randomized_epochs": 2,
+  "batch_size": 32,
+  "steps_per_epoch": 236,
+  "loss": "ListNet",
+  "optimizer": "AdamW, original fixed rates 0.0001 for inherited parameters and 0.0003 for interaction, cosine horizon 20",
+  "epoch_selection": "fixed epoch 2",
+  "blend_weight_selection": "fixed 0.25 as secondary",
+  "primary": "Full-list standalone NDCG on epoch 2, head vs full within each parent using the same randomized supervision",
+  "secondary": [
+    "Both chronological validation slices at epochs 0, 1, and 2",
+    "Individual and fixed 25% full-order or category-slot ensembles vs r02"
+  ],
+  "output": "Raw validation predictions for every arm at epochs 0–2, raw test scores exclusively from fixed epoch 2"
+}

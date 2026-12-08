@@ -1,0 +1,324 @@
+{
+  "source_train_pairs": 524538,
+  "source_hold_pairs": 853158,
+  "source": {
+    "common": {
+      "all": {
+        "pairs": 853158,
+        "correct": 0.5678043402683459,
+        "logloss": 0.6717427035533154
+      },
+      "one_eligible": {
+        "pairs": 239269,
+        "correct": 0.5620558037279073,
+        "logloss": 0.6761370519430364
+      },
+      "both_eligible": {
+        "pairs": 38539,
+        "correct": 0.5600422948159235,
+        "logloss": 0.6785931004018769
+      }
+    },
+    "real": {
+      "all": {
+        "pairs": 853158,
+        "correct": 0.5675927154748017,
+        "logloss": 0.6718065617915401
+      },
+      "one_eligible": {
+        "pairs": 239269,
+        "correct": 0.5612457416544306,
+        "logloss": 0.6763770869140263
+      },
+      "both_eligible": {
+        "pairs": 38539,
+        "correct": 0.5565169899101786,
+        "logloss": 0.6793240973186809
+      }
+    },
+    "sham": {
+      "all": {
+        "pairs": 853158,
+        "correct": 0.5677236309791115,
+        "logloss": 0.671751682255539
+      },
+      "one_eligible": {
+        "pairs": 239269,
+        "correct": 0.561746862922385,
+        "logloss": 0.6761717801187995
+      },
+      "both_eligible": {
+        "pairs": 38539,
+        "correct": 0.5578899245151071,
+        "logloss": 0.6786761704964255
+      }
+    }
+  },
+  "banks": [
+    {
+      "recent_from": 4,
+      "recent_through": 5,
+      "older_pairs": 1308333,
+      "old_ids": 1098793,
+      "fade_shuffled": 0.799270654254259,
+      "focal_with_activity_after_a_rival_fell_quiet": 161764,
+      "old_opponents_later_quiet": 285148
+    },
+    {
+      "recent_from": 8,
+      "recent_through": 9,
+      "older_pairs": 2544953,
+      "old_ids": 2000985,
+      "fade_shuffled": 0.747687264022469,
+      "focal_with_activity_after_a_rival_fell_quiet": 265282,
+      "old_opponents_later_quiet": 544932
+    },
+    {
+      "recent_from": 10,
+      "recent_through": 14,
+      "older_pairs": 3083536,
+      "old_ids": 2381304,
+      "fade_shuffled": 0.7563301451641622,
+      "focal_with_activity_after_a_rival_fell_quiet": 372386,
+      "old_opponents_later_quiet": 887207
+    }
+  ],
+  "columns": [
+    "own_old",
+    "own_new",
+    "own_fade",
+    "prior_lost",
+    "prior_won",
+    "past_balance",
+    "rival_prior_count",
+    "rival_recent_visibility",
+    "all_rivals_fade",
+    "past_winner_decline",
+    "past_loser_decline",
+    "past_winner_quiet",
+    "past_loser_quiet",
+    "own_active_winner_decline"
+  ],
+  "calibration": {
+    "common": {
+      "scale": [
+        0.04944365187904153
+      ],
+      "coef": [
+        1.0037521683195183,
+        0.027199575140465643
+      ]
+    },
+    "primary": {
+      "scale": [
+        0.021822379211442932
+      ],
+      "coef": [
+        1.000099656829406,
+        -0.0015160699996444513
+      ]
+    },
+    "sham": {
+      "scale": [
+        0.007183386802385893
+      ],
+      "coef": [
+        1.0002559370221416,
+        0.003913582732110783
+      ]
+    },
+    "contrast": {
+      "scale": [
+        0.02137093627349513
+      ],
+      "coef": [
+        1.0001298854152065,
+        -0.0028446775009907128
+      ]
+    },
+    "direct": {
+      "scale": [
+        0.10366204808814106
+      ],
+      "coef": [
+        1.0026552741373616,
+        -0.014986538449866695
+      ]
+    },
+    "direct_sham": {
+      "scale": [
+        0.10532671174297666
+      ],
+      "coef": [
+        1.0023223381676545,
+        -0.01243801000350366
+      ]
+    }
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "coverage": {
+        "any_rival": {
+          "rows": 20524,
+          "positives": 373,
+          "deep_positives": 109,
+          "oracle_delta": 0.08804150222683148
+        },
+        "former_winner_quiet_own_still_seen": {
+          "rows": 8199,
+          "positives": 165,
+          "deep_positives": 43,
+          "oracle_delta": 0.03529129066322673
+        }
+      },
+      "scores": {
+        "base": {
+          "ndcg": 0.3836177174603257,
+          "delta": 0.0,
+          "perfect_feed_switch": 0.0,
+          "fixed": 0,
+          "lost": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "common": {
+          "ndcg": 0.3820930861397275,
+          "delta": -0.0015246313205983667,
+          "perfect_feed_switch": 0.0033114365582110374,
+          "fixed": 8,
+          "lost": 19,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "primary": {
+          "ndcg": 0.3834328191154864,
+          "delta": -0.0001848983448392299,
+          "perfect_feed_switch": 0.00010141623451068998,
+          "fixed": 0,
+          "lost": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham": {
+          "ndcg": 0.38300381151429524,
+          "delta": -0.0006139059460303135,
+          "perfect_feed_switch": 0.00035297132266109965,
+          "fixed": 0,
+          "lost": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "contrast": {
+          "ndcg": 0.38342403103728767,
+          "delta": -0.000193686423038001,
+          "perfect_feed_switch": 0.0003151418130232854,
+          "fixed": 1,
+          "lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct": {
+          "ndcg": 0.382860487662384,
+          "delta": -0.000757229797941312,
+          "perfect_feed_switch": 0.0013190882356618342,
+          "fixed": 5,
+          "lost": 6,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct_sham": {
+          "ndcg": 0.38320176901185643,
+          "delta": -0.0004159484484689107,
+          "perfect_feed_switch": 0.0011379266749077948,
+          "fixed": 4,
+          "lost": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "coverage": {
+        "any_rival": {
+          "rows": 46460,
+          "positives": 915,
+          "deep_positives": 233,
+          "oracle_delta": 0.09708789392136802
+        },
+        "former_winner_quiet_own_still_seen": {
+          "rows": 18207,
+          "positives": 374,
+          "deep_positives": 79,
+          "oracle_delta": 0.040135595181436085
+        }
+      },
+      "scores": {
+        "base": {
+          "ndcg": 0.3829634213681432,
+          "delta": 0.0,
+          "perfect_feed_switch": 0.0,
+          "fixed": 0,
+          "lost": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "common": {
+          "ndcg": 0.38298564261607526,
+          "delta": 2.2221247932121275e-05,
+          "perfect_feed_switch": 0.003770641221129413,
+          "fixed": 26,
+          "lost": 25,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "primary": {
+          "ndcg": 0.382948835425404,
+          "delta": -1.4585942738944239e-05,
+          "perfect_feed_switch": 0.00018022162817164984,
+          "fixed": 1,
+          "lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham": {
+          "ndcg": 0.3827829495148242,
+          "delta": -0.00018047185331861645,
+          "perfect_feed_switch": 0.0004002421421499295,
+          "fixed": 2,
+          "lost": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "contrast": {
+          "ndcg": 0.3829211259158893,
+          "delta": -4.229545225377236e-05,
+          "perfect_feed_switch": 0.0002893339092744778,
+          "fixed": 2,
+          "lost": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct": {
+          "ndcg": 0.3825304699330982,
+          "delta": -0.0004329514350445892,
+          "perfect_feed_switch": 0.0012379637129665115,
+          "fixed": 5,
+          "lost": 11,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct_sham": {
+          "ndcg": 0.3830902515577274,
+          "delta": 0.00012683018958460025,
+          "perfect_feed_switch": 0.0012169219313441395,
+          "fixed": 7,
+          "lost": 9,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    }
+  }
+}

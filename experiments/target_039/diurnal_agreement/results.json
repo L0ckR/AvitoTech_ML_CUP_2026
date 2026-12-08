@@ -1,0 +1,140 @@
+{
+  "production": {
+    "production_shards": 62,
+    "fit_users": 135699,
+    "held_users": 20756,
+    "fit_recent_item_events": 1190908,
+    "held_recent_item_events": 181755,
+    "held_user_phase": {
+      "baseline_mse": 0.48513973408148336,
+      "model_mse": 0.48000745319077526,
+      "relative_mse_reduction": 0.010578974530760843,
+      "first_phase_rms": 0.06296297162771225,
+      "second_phase_rms": 0.07262647897005081
+    },
+    "held_recent_item_phase": {
+      "baseline_mse": 0.4850303881836206,
+      "model_mse": 0.48216933078802776,
+      "relative_mse_reduction": 0.00589871782324225,
+      "first_phase_rms": 0.04627353015423962,
+      "second_phase_rms": 0.05545487008968636
+    }
+  },
+  "ranking": {
+    "fit_feeds": 7533,
+    "slices": {
+      "early": {
+        "feeds": 2069,
+        "rows": 202266,
+        "coverage": 0.9868045049588166,
+        "positive_coverage": 0.9888,
+        "ndcg": {
+          "r02": 0.3786964730277443,
+          "phase_main": 0.37779589610152137,
+          "agreement": 0.37828201949422247,
+          "placebo": 0.377564686937133
+        },
+        "paired": {
+          "r02": {
+            "delta_ndcg": -0.00041445353352176974,
+            "ci95": [
+              -0.0017943309730865736,
+              0.0009141926908538675
+            ],
+            "p_signflip_two_sided": 0.55085,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 481,
+            "degraded_feeds": 484,
+            "short_delta": -3.2959631321712255e-05,
+            "best_tested_order_oracle": 0.0047285158593574255
+          },
+          "phase_main": {
+            "delta_ndcg": 0.000486123392701161,
+            "ci95": [
+              -0.0005434383289886652,
+              0.0015724109335416864
+            ],
+            "p_signflip_two_sided": 0.36205,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 292,
+            "degraded_feeds": 294,
+            "short_delta": 0.0010763028293087002,
+            "best_tested_order_oracle": 0.001981550264531485
+          },
+          "placebo": {
+            "delta_ndcg": 0.000717332557089485,
+            "ci95": [
+              -0.0002657515347157378,
+              0.001771646355057904
+            ],
+            "p_signflip_two_sided": 0.1715,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 417,
+            "degraded_feeds": 426,
+            "short_delta": 0.0014355592166973527,
+            "best_tested_order_oracle": 0.0026013243332696817
+          }
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "rows": 459944,
+        "coverage": 0.9799366879446193,
+        "positive_coverage": 0.9831544627088711,
+        "ndcg": {
+          "r02": 0.37923958770993094,
+          "phase_main": 0.37825329001155644,
+          "agreement": 0.37875990231546464,
+          "placebo": 0.3783090454533881
+        },
+        "paired": {
+          "r02": {
+            "delta_ndcg": -0.0004796853944662809,
+            "ci95": [
+              -0.0014545380867864656,
+              0.0004898194848792549
+            ],
+            "p_signflip_two_sided": 0.33145,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1165,
+            "degraded_feeds": 1065,
+            "short_delta": -0.0007140662104832509,
+            "best_tested_order_oracle": 0.005146000429193931
+          },
+          "phase_main": {
+            "delta_ndcg": 0.0005066123039082192,
+            "ci95": [
+              -8.341078249641592e-05,
+              0.0011214687599849415
+            ],
+            "p_signflip_two_sided": 0.0932,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 694,
+            "degraded_feeds": 601,
+            "short_delta": 0.0006225872447129286,
+            "best_tested_order_oracle": 0.0018161914635221323
+          },
+          "placebo": {
+            "delta_ndcg": 0.0004508568620765948,
+            "ci95": [
+              -0.00020330876034055286,
+              0.0010631023165652805
+            ],
+            "p_signflip_two_sided": 0.1546,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 963,
+            "degraded_feeds": 856,
+            "short_delta": 0.00038466435801127205,
+            "best_tested_order_oracle": 0.0023834274300702056
+          }
+        }
+      }
+    }
+  }
+}

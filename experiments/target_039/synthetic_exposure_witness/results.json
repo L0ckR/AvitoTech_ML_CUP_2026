@@ -1,0 +1,2228 @@
+{
+  "state": "completed",
+  "source_sha256": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "sid": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108"
+  },
+  "held_candidates": 662210,
+  "depth_full_atom_probability": 0.35,
+  "fit_eligible_feeds": 7533,
+  "recipes": {
+    "uniform": {
+      "coarsening": {
+        "raw_candidates": 158712,
+        "truly_visible": 136829,
+        "native_positives": 4070,
+        "observed_positives": 3577,
+        "censored_positives": 493,
+        "known_negatives_after_anchor": 36184,
+        "anchor_position": 99441,
+        "eligible_chronological_fit_feeds": 7533,
+        "synthetic_selected_feeds": 1204,
+        "expected_selected_given_order_and_native_targets": 1225.9555473910038,
+        "selected_feed_sha256": "0e2384435f18b3df361ca6413442bc568cf7caac66fc30a1e2fd77a60e1a92e6",
+        "selected_feeds_by_original_width": {
+          "short": 292,
+          "mid": 335,
+          "long": 577
+        },
+        "arm_fit": {
+          "censor_zero": {
+            "rows": 157508,
+            "positive_labels": 2373
+          },
+          "oracle_mask": {
+            "rows": 135625,
+            "positive_labels": 2373
+          },
+          "anchor": {
+            "rows": 99441,
+            "positive_labels": 2373
+          },
+          "matched_count": {
+            "rows": 99441,
+            "positive_labels": 2373
+          },
+          "full_labels": {
+            "rows": 157508,
+            "positive_labels": 2866
+          }
+        }
+      },
+      "validation": {
+        "early": {
+          "feeds": 2069,
+          "ndcg": {
+            "r02": 0.3786964730277443,
+            "sid": 0.37880390188504537,
+            "censor_zero": 0.3759620778885041,
+            "preserve_sid_censor_zero": 0.3788874147393347,
+            "oracle_mask": 0.3762982564677499,
+            "preserve_sid_oracle_mask": 0.3788056559723704,
+            "anchor": 0.37775480311716814,
+            "preserve_sid_anchor": 0.37878705421293224,
+            "matched_count": 0.3762575379314097,
+            "preserve_sid_matched_count": 0.3786763226488295,
+            "full_labels": 0.37703409153849193,
+            "preserve_sid_full_labels": 0.3789028216252225
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": 0.0017927252286639617,
+              "ci95": [
+                -0.0005896708219370582,
+                0.0041781158333709136
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 722,
+              "degraded_feeds": 708
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": 0.001497265185758416,
+              "ci95": [
+                -0.0008954808228475981,
+                0.0038488970379608714
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 682,
+              "degraded_feeds": 743
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": 0.0003361785792457573,
+              "ci95": [
+                -0.001565907293304677,
+                0.0022949639922281973
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 637,
+              "degraded_feeds": 699
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": 0.0014565466494182039,
+              "ci95": [
+                -0.0008624543732336277,
+                0.003737135271796622
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 695,
+              "degraded_feeds": 711
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": 0.0010720136499878016,
+              "ci95": [
+                -0.0009963779682876117,
+                0.003280520785877342
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 720,
+              "degraded_feeds": 689
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": 0.0007358350707420442,
+              "ci95": [
+                -0.0014267105950098815,
+                0.0029327891142359244
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 755,
+              "degraded_feeds": 676
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.0009416699105762178,
+              "ci95": [
+                -0.003526391979555081,
+                0.0016679439875250655
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 657,
+              "degraded_feeds": 830
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.0016623814892523776,
+              "ci95": [
+                -0.004151676536279131,
+                0.000846152999181169
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 679,
+              "degraded_feeds": 819
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00010036052640239359,
+              "ci95": [
+                -0.000367777247654199,
+                0.00015056066613078817
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 282,
+              "degraded_feeds": 288
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": 0.00011073156410275578,
+              "ci95": [
+                -0.00033804980599193204,
+                0.0006320014278285493
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 276,
+              "degraded_feeds": 305
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -8.175876696424895e-05,
+              "ci95": [
+                -0.00034635601801295227,
+                0.00017450910619640973
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 279,
+              "degraded_feeds": 255
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -1.860175943814465e-05,
+              "ci95": [
+                -0.000284475305532537,
+                0.00022662340424705056
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 271,
+              "degraded_feeds": 294
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 1.5406885887827964e-05,
+              "ci95": [
+                -0.0002507669735793364,
+                0.00028102607535848966
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 292,
+              "degraded_feeds": 269
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 9.71656528520769e-05,
+              "ci95": [
+                -0.00012888178416003285,
+                0.00032945191113907193
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 295,
+              "degraded_feeds": 294
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": 8.351285428929181e-05,
+              "ci95": [
+                -0.00018234319065302195,
+                0.00035027214029653144
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 288,
+              "degraded_feeds": 282
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": 1.7540873250428558e-06,
+              "ci95": [
+                -0.0003098716398494129,
+                0.0003132044475216266
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 290,
+              "degraded_feeds": 287
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -1.6847672113101797e-05,
+              "ci95": [
+                -0.0002991923442637354,
+                0.0002503663242027381
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 286,
+              "degraded_feeds": 311
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.00012757923621585764,
+              "ci95": [
+                -0.0006466596964585527,
+                0.0003159246765759209
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 290,
+              "degraded_feeds": 301
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": 9.891974017711976e-05,
+              "ci95": [
+                -0.0001620039684929685,
+                0.00035388300762925935
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 306,
+              "degraded_feeds": 280
+            }
+          }
+        },
+        "late": {
+          "feeds": 4811,
+          "ndcg": {
+            "r02": 0.37923958770993094,
+            "sid": 0.37992989190798493,
+            "censor_zero": 0.37538158896113294,
+            "preserve_sid_censor_zero": 0.3798129465498922,
+            "oracle_mask": 0.37499492549257774,
+            "preserve_sid_oracle_mask": 0.3797129239443952,
+            "anchor": 0.3761189215469968,
+            "preserve_sid_anchor": 0.3798359746956642,
+            "matched_count": 0.37532285823658584,
+            "preserve_sid_matched_count": 0.3796945108969156,
+            "full_labels": 0.37610883852327004,
+            "preserve_sid_full_labels": 0.3797078157711171
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": 0.0007373325858638542,
+              "ci95": [
+                -0.0007839483274456818,
+                0.0022308039774712623
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1646,
+              "degraded_feeds": 1634
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": 0.0007960633104109537,
+              "ci95": [
+                -0.000838865567543355,
+                0.0023817981318253914
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1711,
+              "degraded_feeds": 1666
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": -0.0003866634685551859,
+              "ci95": [
+                -0.0016233244583013233,
+                0.000836288648041629
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1580,
+              "degraded_feeds": 1529
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": 0.0011239960544190404,
+              "ci95": [
+                -0.00020300139868753163,
+                0.0024382825749689426
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1597,
+              "degraded_feeds": 1619
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": 0.0007272495621371075,
+              "ci95": [
+                -0.0008369507307202113,
+                0.0023121953383660947
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1738,
+              "degraded_feeds": 1539
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": 0.0011139130306922933,
+              "ci95": [
+                -0.0004185281574236912,
+                0.002741882988052077
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1709,
+              "degraded_feeds": 1605
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.003120666162934204,
+              "ci95": [
+                -0.004873593495289094,
+                -0.0013659196737698274
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1529,
+              "degraded_feeds": 1923
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.003130749186660951,
+              "ci95": [
+                -0.004879171306623368,
+                -0.0013352065906169913
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1548,
+              "degraded_feeds": 1898
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 2.302814577199864e-05,
+              "ci95": [
+                -0.00019561577182149032,
+                0.000244961192753096
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 661,
+              "degraded_feeds": 659
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": 0.00014146379874866574,
+              "ci95": [
+                -8.699670550450274e-05,
+                0.00037083978459709094
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 682,
+              "degraded_feeds": 674
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00010002260549701574,
+              "ci95": [
+                -0.00029647387827114435,
+                9.677414481905168e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 624,
+              "degraded_feeds": 617
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 0.00012305075126901435,
+              "ci95": [
+                -0.00010062622454520812,
+                0.00035038985374092593
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 662,
+              "degraded_feeds": 677
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00010513077877511317,
+              "ci95": [
+                -0.00037076608188990774,
+                0.00012414954936281993
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 662,
+              "degraded_feeds": 634
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -5.108173278097431e-06,
+              "ci95": [
+                -0.00025552450802465503,
+                0.00022249844496700666
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 694,
+              "degraded_feeds": 635
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": -0.00011694535809275427,
+              "ci95": [
+                -0.00032317609110914177,
+                9.101672747368546e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 644,
+              "degraded_feeds": 688
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": -0.00021696796358976997,
+              "ci95": [
+                -0.0004296621784619432,
+                -7.1857429477194585e-06
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 655,
+              "degraded_feeds": 688
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -9.39172123207556e-05,
+              "ci95": [
+                -0.0003167860578188078,
+                0.00013046099913295868
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 683,
+              "degraded_feeds": 709
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.00023538101106942137,
+              "ci95": [
+                -0.0004910000722559363,
+                1.755586131917213e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 673,
+              "degraded_feeds": 696
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": -0.00022207613686786744,
+              "ci95": [
+                -0.0004701145175004892,
+                -6.660659525882321e-06
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 662,
+              "degraded_feeds": 675
+            }
+          }
+        },
+        "early_short": {
+          "feeds": 844,
+          "ndcg": {
+            "r02": 0.5016207589254611,
+            "sid": 0.5016207589254611,
+            "censor_zero": 0.49360626523469764,
+            "preserve_sid_censor_zero": 0.5016937671330999,
+            "oracle_mask": 0.49659592785237366,
+            "preserve_sid_oracle_mask": 0.5016299153088207,
+            "anchor": 0.5003713888300039,
+            "preserve_sid_anchor": 0.5015595242186051,
+            "matched_count": 0.4956579423751111,
+            "preserve_sid_matched_count": 0.5011834888124963,
+            "full_labels": 0.496962479643927,
+            "preserve_sid_full_labels": 0.5018920080098871
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": 0.006765123595306267,
+              "ci95": [
+                0.002098575900612948,
+                0.011430373663641072
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 208,
+              "degraded_feeds": 174
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": 0.004713446454892757,
+              "ci95": [
+                -0.0001971546758486345,
+                0.009537763169693583
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 199,
+              "degraded_feeds": 171
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": 0.002989662617675994,
+              "ci95": [
+                -0.0010132396454266806,
+                0.006882040517081957
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 158,
+              "degraded_feeds": 168
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": 0.0037754609776302728,
+              "ci95": [
+                -0.0007837012032540651,
+                0.008240017197401342
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 191,
+              "degraded_feeds": 168
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": 0.003356214409229342,
+              "ci95": [
+                -0.0007361304010440487,
+                0.0074336207069893604
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 199,
+              "degraded_feeds": 160
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": 0.00036655179155334854,
+              "ci95": [
+                -0.003966352445465469,
+                0.004781672469289485
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 204,
+              "degraded_feeds": 175
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.0012493700954571488,
+              "ci95": [
+                -0.006759699235629467,
+                0.004236267397480598
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 186,
+              "degraded_feeds": 227
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.004658279281534074,
+              "ci95": [
+                -0.009824119407645628,
+                0.0003914902794771603
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 191,
+              "degraded_feeds": 224
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.000134242914494729,
+              "ci95": [
+                -0.0005566380964699308,
+                0.0002679485401064437
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 48,
+              "degraded_feeds": 40
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": 0.0003760354061088874,
+              "ci95": [
+                -0.0006409877117536482,
+                0.001638736028313497
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 52,
+              "degraded_feeds": 43
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -6.385182427910897e-05,
+              "ci95": [
+                -0.0005377726651149124,
+                0.0004535925783003626
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 34,
+              "degraded_feeds": 40
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -7.039109021562e-05,
+              "ci95": [
+                -0.0005969850630483635,
+                0.0003801397323435217
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 45,
+              "degraded_feeds": 42
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 0.0001982408767872542,
+              "ci95": [
+                -0.00023433752985715508,
+                0.0006850114690926649
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 47,
+              "degraded_feeds": 41
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 0.0002620927010663632,
+              "ci95": [
+                -0.00012990366366004817,
+                0.00066689933814533
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 47,
+              "degraded_feeds": 44
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": 7.30082076387916e-05,
+              "ci95": [
+                -0.0002452866497145391,
+                0.00040901537815427123
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 45,
+              "degraded_feeds": 39
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": 9.156383359682625e-06,
+              "ci95": [
+                -0.0004695071839133695,
+                0.000570478345880857
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 46,
+              "degraded_feeds": 44
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -6.123470685593739e-05,
+              "ci95": [
+                -0.0005215900781056147,
+                0.0003875245629535305
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 48,
+              "degraded_feeds": 46
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.0004372701129648247,
+              "ci95": [
+                -0.0016531473742513424,
+                0.0005494757030403921
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 41,
+              "degraded_feeds": 48
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": 0.0002712490844260458,
+              "ci95": [
+                -8.049944307199771e-05,
+                0.0007202085441338002
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 46,
+              "degraded_feeds": 40
+            }
+          }
+        },
+        "late_short": {
+          "feeds": 2015,
+          "ndcg": {
+            "r02": 0.4865571063439169,
+            "sid": 0.4865571063439169,
+            "censor_zero": 0.483344288375676,
+            "preserve_sid_censor_zero": 0.48645518794836756,
+            "oracle_mask": 0.482634883517187,
+            "preserve_sid_oracle_mask": 0.48619929645376764,
+            "anchor": 0.4847067164991873,
+            "preserve_sid_anchor": 0.48643291162201796,
+            "matched_count": 0.48245195967139837,
+            "preserve_sid_matched_count": 0.4860690004767397,
+            "full_labels": 0.48239191644556945,
+            "preserve_sid_full_labels": 0.48610121807949835
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": 0.0013624281235112713,
+              "ci95": [
+                -0.0016460467525293706,
+                0.004441346738762161
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 452,
+              "degraded_feeds": 423
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": 0.002254756827788913,
+              "ci95": [
+                -0.0010253182328716318,
+                0.005596622277500349
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 487,
+              "degraded_feeds": 446
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": -0.0007094048584890852,
+              "ci95": [
+                -0.0032219244075196883,
+                0.0018626806259623059
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 404,
+              "degraded_feeds": 375
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": 0.0020718329820003565,
+              "ci95": [
+                -0.00041507110080810523,
+                0.004747931060493467
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 415,
+              "degraded_feeds": 414
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": -0.0009523719301066186,
+              "ci95": [
+                -0.004181163560914345,
+                0.0022838170128958056
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 422,
+              "degraded_feeds": 454
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": -0.0002429670716175333,
+              "ci95": [
+                -0.00346614370564439,
+                0.0029489543079756425
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 435,
+              "degraded_feeds": 457
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.001850389844729637,
+              "ci95": [
+                -0.005260448042747117,
+                0.001576398209515497
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 443,
+              "degraded_feeds": 526
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.004165189898347528,
+              "ci95": [
+                -0.0077088631044642175,
+                -0.0005577855490966048
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 425,
+              "degraded_feeds": 554
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -2.2276326349630786e-05,
+              "ci95": [
+                -0.00048304024500814833,
+                0.00043653619439177206
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 101,
+              "degraded_feeds": 102
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": 0.00036391114527825245,
+              "ci95": [
+                -5.340836445357829e-05,
+                0.0008053315281675068
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 110,
+              "degraded_feeds": 100
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00025589149459993794,
+              "ci95": [
+                -0.0006436444992672713,
+                0.00013273250172960083
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 89,
+              "degraded_feeds": 93
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 0.0002336151682503072,
+              "ci95": [
+                -0.0002141813325959269,
+                0.0006935951459965727
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 110,
+              "degraded_feeds": 106
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00035396986886921723,
+              "ci95": [
+                -0.0009168610499892892,
+                0.00014783850758389016
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 93,
+              "degraded_feeds": 108
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -9.807837426927922e-05,
+              "ci95": [
+                -0.0006277366863008419,
+                0.00035786192933461237
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 100,
+              "degraded_feeds": 106
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": -0.00010191839554936733,
+              "ci95": [
+                -0.0004799263882981098,
+                0.00027671516236185223
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 91,
+              "degraded_feeds": 105
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": -0.0003578098901493053,
+              "ci95": [
+                -0.000726187556608088,
+                1.7807748418196046e-06
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 96,
+              "degraded_feeds": 110
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -0.00012419472189899807,
+              "ci95": [
+                -0.0005623788252031544,
+                0.0003202329688765588
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 98,
+              "degraded_feeds": 118
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.00048810586717725054,
+              "ci95": [
+                -0.0009813723228128566,
+                -4.822346507991403e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 95,
+              "degraded_feeds": 115
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": -0.0004558882644185845,
+              "ci95": [
+                -0.0009705675664366124,
+                -3.001245741494976e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 89,
+              "degraded_feeds": 115
+            }
+          }
+        }
+      }
+    },
+    "r02_order": {
+      "coarsening": {
+        "raw_candidates": 196876,
+        "truly_visible": 154446,
+        "native_positives": 4745,
+        "observed_positives": 4403,
+        "censored_positives": 342,
+        "known_negatives_after_anchor": 72627,
+        "anchor_position": 80353,
+        "eligible_chronological_fit_feeds": 7533,
+        "synthetic_selected_feeds": 1466,
+        "expected_selected_given_order_and_native_targets": 1465.2414778183345,
+        "selected_feed_sha256": "b836cdbc207cb010ee27e00a370596b23f0f756cf31620a05ba3b2cbb535ea4b",
+        "selected_feeds_by_original_width": {
+          "short": 321,
+          "mid": 444,
+          "long": 701
+        },
+        "arm_fit": {
+          "censor_zero": {
+            "rows": 195410,
+            "positive_labels": 2937
+          },
+          "oracle_mask": {
+            "rows": 152980,
+            "positive_labels": 2937
+          },
+          "anchor": {
+            "rows": 80353,
+            "positive_labels": 2937
+          },
+          "matched_count": {
+            "rows": 80353,
+            "positive_labels": 2937
+          },
+          "full_labels": {
+            "rows": 195410,
+            "positive_labels": 3279
+          }
+        }
+      },
+      "validation": {
+        "early": {
+          "feeds": 2069,
+          "ndcg": {
+            "r02": 0.3786964730277443,
+            "sid": 0.37880390188504537,
+            "censor_zero": 0.3770643007710051,
+            "preserve_sid_censor_zero": 0.3788294566710172,
+            "oracle_mask": 0.3764655150688516,
+            "preserve_sid_oracle_mask": 0.37871211305741764,
+            "anchor": 0.3704009798375345,
+            "preserve_sid_anchor": 0.37817210781252264,
+            "matched_count": 0.3753121801360151,
+            "preserve_sid_matched_count": 0.37867050318679935,
+            "full_labels": 0.3757166636199876,
+            "preserve_sid_full_labels": 0.37885175753240025
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": -0.006663320933470575,
+              "ci95": [
+                -0.010060898633041566,
+                -0.003306965994534105
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 750,
+              "degraded_feeds": 875
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": -0.004911200298480653,
+              "ci95": [
+                -0.008226725791400128,
+                -0.0018136947647638536
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 743,
+              "degraded_feeds": 872
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": -0.0005987857021534624,
+              "ci95": [
+                -0.0030140984699130275,
+                0.0018309169807600436
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 640,
+              "degraded_feeds": 617
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": -0.006064535231317113,
+              "ci95": [
+                -0.009318434128471243,
+                -0.002805846688137648
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 723,
+              "degraded_feeds": 898
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": -0.0013476371510174733,
+              "ci95": [
+                -0.003009219900681545,
+                0.0002968949368868194
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 582,
+              "degraded_feeds": 596
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": -0.000748851448864011,
+              "ci95": [
+                -0.0031261139990267205,
+                0.001726890388550636
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 615,
+              "degraded_feeds": 668
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.008295493190209773,
+              "ci95": [
+                -0.011810787414620858,
+                -0.004974540040229335
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 738,
+              "degraded_feeds": 883
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.0029798094077566725,
+              "ci95": [
+                -0.005094679194413576,
+                -0.0008343418211622774
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 600,
+              "degraded_feeds": 667
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.0006573488584945026,
+              "ci95": [
+                -0.0012628647179846438,
+                -0.00011600758535446928
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 312,
+              "degraded_feeds": 354
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": -0.0004983953742766906,
+              "ci95": [
+                -0.0011132518030420833,
+                6.639596118557105e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 321,
+              "degraded_feeds": 359
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00011734361359950356,
+              "ci95": [
+                -0.0004461619420137103,
+                0.00017979270228965714
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 217,
+              "degraded_feeds": 217
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -0.0005400052448949991,
+              "ci95": [
+                -0.0011337154844296064,
+                7.951673773203106e-06
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 309,
+              "degraded_feeds": 368
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 2.2300861383100932e-05,
+              "ci95": [
+                -0.00014746146994545946,
+                0.00021312781946944428
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 203,
+              "degraded_feeds": 206
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 0.00013964447498260446,
+              "ci95": [
+                -0.0001905293863815281,
+                0.00048066476701612526
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 228,
+              "degraded_feeds": 240
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": 2.555478597180469e-05,
+              "ci95": [
+                -0.0001979478752179569,
+                0.00024307425458412613
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 224,
+              "degraded_feeds": 207
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": -9.178882762769885e-05,
+              "ci95": [
+                -0.00034529224588049015,
+                0.000130919138964676
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 219,
+              "degraded_feeds": 215
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -0.000631794072522698,
+              "ci95": [
+                -0.001231829910116634,
+                -9.306522749876988e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 313,
+              "degraded_feeds": 369
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.0001333986982460074,
+              "ci95": [
+                -0.0004755880266436285,
+                0.00017907939686271723
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 224,
+              "degraded_feeds": 224
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": 4.785564735490562e-05,
+              "ci95": [
+                -0.00020533041924215197,
+                0.00030417733893399766
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2066,
+              "feeds": 2069,
+              "improved_feeds": 214,
+              "degraded_feeds": 231
+            }
+          }
+        },
+        "late": {
+          "feeds": 4811,
+          "ndcg": {
+            "r02": 0.37923958770993094,
+            "sid": 0.37992989190798493,
+            "censor_zero": 0.3776751465610872,
+            "preserve_sid_censor_zero": 0.37982352395656255,
+            "oracle_mask": 0.37784086960383395,
+            "preserve_sid_oracle_mask": 0.37989672460856283,
+            "anchor": 0.37307319210328493,
+            "preserve_sid_anchor": 0.37965085085402844,
+            "matched_count": 0.37688269281313214,
+            "preserve_sid_matched_count": 0.37981108440941674,
+            "full_labels": 0.37678196290022464,
+            "preserve_sid_full_labels": 0.3798414666977731
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": -0.004601954457802297,
+              "ci95": [
+                -0.006812803877861408,
+                -0.0024912816094460853
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1732,
+              "degraded_feeds": 1961
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": -0.003809500709847256,
+              "ci95": [
+                -0.005915062294546637,
+                -0.0017904798744262768
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1709,
+              "degraded_feeds": 1974
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": 0.00016572304274679184,
+              "ci95": [
+                -0.0011705647587065579,
+                0.0014815130544319317
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1431,
+              "degraded_feeds": 1411
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": -0.004767677500549088,
+              "ci95": [
+                -0.006904814372666046,
+                -0.0027069104380719553
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1724,
+              "degraded_feeds": 1969
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": -0.0008931836608625592,
+              "ci95": [
+                -0.0019216283141412045,
+                0.00013480898747907173
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1396,
+              "degraded_feeds": 1369
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": -0.0010589067036093508,
+              "ci95": [
+                -0.0024423222165034573,
+                0.0003643132384656207
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1440,
+              "degraded_feeds": 1437
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.006166395606646058,
+              "ci95": [
+                -0.00849513845654993,
+                -0.003922962826975856
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1691,
+              "degraded_feeds": 1996
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.00245762480970632,
+              "ci95": [
+                -0.0038204574328725934,
+                -0.0011123023863904445
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 1379,
+              "degraded_feeds": 1496
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00017267310253402582,
+              "ci95": [
+                -0.0005078343466377257,
+                0.00017025137562969814
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 767,
+              "degraded_feeds": 746
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": -0.00016023355538819086,
+              "ci95": [
+                -0.0004919389394931603,
+                0.00018020640676763013
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 766,
+              "degraded_feeds": 733
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 7.320065200028651e-05,
+              "ci95": [
+                -8.22433911785071e-05,
+                0.0002253114943138373
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 511,
+              "degraded_feeds": 497
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -0.00024587375453431233,
+              "ci95": [
+                -0.0005980953633882504,
+                0.00010497957253418875
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 770,
+              "degraded_feeds": 747
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 1.7942741210565766e-05,
+              "ci95": [
+                -8.819535850201789e-05,
+                0.000117542167935218
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 527,
+              "degraded_feeds": 429
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -5.5257910789720745e-05,
+              "ci95": [
+                -0.00022270173804947343,
+                0.00010672869428396173
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 524,
+              "degraded_feeds": 500
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": -0.00010636795142244325,
+              "ci95": [
+                -0.00022371209728693997,
+                6.895129227381013e-06
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 443,
+              "degraded_feeds": 499
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": -3.316729942215672e-05,
+              "ci95": [
+                -0.00017351426784648947,
+                0.00010413509497948609
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 492,
+              "degraded_feeds": 515
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -0.000279041053956469,
+              "ci95": [
+                -0.0006223624626720488,
+                6.3017836656934e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 752,
+              "degraded_feeds": 746
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.00011880749856827818,
+              "ci95": [
+                -0.00029130528058054974,
+                4.1654939295493095e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 512,
+              "degraded_feeds": 513
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": -8.842521021187747e-05,
+              "ci95": [
+                -0.00022309000048657037,
+                4.159475610089345e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 4809,
+              "feeds": 4811,
+              "improved_feeds": 506,
+              "degraded_feeds": 499
+            }
+          }
+        },
+        "early_short": {
+          "feeds": 844,
+          "ndcg": {
+            "r02": 0.5016207589254611,
+            "sid": 0.5016207589254611,
+            "censor_zero": 0.4983621230956749,
+            "preserve_sid_censor_zero": 0.5015354498538565,
+            "oracle_mask": 0.49681242974358675,
+            "preserve_sid_oracle_mask": 0.5014329894058756,
+            "anchor": 0.4912406862818554,
+            "preserve_sid_anchor": 0.5007664422963622,
+            "matched_count": 0.4963049148758066,
+            "preserve_sid_matched_count": 0.5012286994284478,
+            "full_labels": 0.4960969229998224,
+            "preserve_sid_full_labels": 0.5015904576611344
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": -0.007121436813819503,
+              "ci95": [
+                -0.014232129898726435,
+                -0.00038548294806573137
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 248,
+              "degraded_feeds": 263
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": -0.0050642285939511925,
+              "ci95": [
+                -0.01173882335520206,
+                0.0015597077689814313
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 244,
+              "degraded_feeds": 263
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": -0.0015496933520881895,
+              "ci95": [
+                -0.006377013965063304,
+                0.003187483917042615
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 144,
+              "degraded_feeds": 140
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": -0.005571743461731313,
+              "ci95": [
+                -0.012549041325416378,
+                0.0014372199648078443
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 246,
+              "degraded_feeds": 269
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": -0.002265200095852539,
+              "ci95": [
+                -0.005231109657551756,
+                0.0005843205501236434
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 127,
+              "degraded_feeds": 122
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": -0.0007155067437643497,
+              "ci95": [
+                -0.005142864790645094,
+                0.004001093804154801
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 136,
+              "degraded_feeds": 147
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.010380072643605638,
+              "ci95": [
+                -0.017272738506459304,
+                -0.003696351489285619
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 238,
+              "degraded_feeds": 267
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.0055238359256386755,
+              "ci95": [
+                -0.009202815309479173,
+                -0.001780161619402388
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 113,
+              "degraded_feeds": 151
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.0007690075574941921,
+              "ci95": [
+                -0.0019829742455155465,
+                0.00018465704906122114
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 69,
+              "degraded_feeds": 67
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": -0.00046225713208556345,
+              "ci95": [
+                -0.0017047466368386621,
+                0.0005098293666104235
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 72,
+              "degraded_feeds": 68
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00010246044798094461,
+              "ci95": [
+                -0.0006339169539440658,
+                0.00031312357098293715
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 20,
+              "degraded_feeds": 10
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -0.0006665471095132475,
+              "ci95": [
+                -0.0019384284810815436,
+                0.00039891449969985614
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 66,
+              "degraded_feeds": 74
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 5.500780727793557e-05,
+              "ci95": [
+                -5.716651158790368e-05,
+                0.00017408583866218547
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 13,
+              "degraded_feeds": 12
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": 0.00015746825525888019,
+              "ci95": [
+                -0.0002628246129506159,
+                0.0006897084437000134
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 10,
+              "degraded_feeds": 20
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": -8.530907160454997e-05,
+              "ci95": [
+                -0.00019679588578110676,
+                2.0571027841333822e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 9,
+              "degraded_feeds": 13
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": -0.00018776951958549457,
+              "ci95": [
+                -0.0007192887824199587,
+                0.00021649512961720437
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 14,
+              "degraded_feeds": 9
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -0.0008543166290987421,
+              "ci95": [
+                -0.0020702005108214267,
+                0.00010576463625503244
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 66,
+              "degraded_feeds": 69
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -0.00039205949701317865,
+              "ci95": [
+                -0.0009037972146386179,
+                -1.3497748312028631e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 6,
+              "degraded_feeds": 13
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": -3.0301264326614396e-05,
+              "ci95": [
+                -0.00013438863378988398,
+                7.714840013120866e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 11,
+              "degraded_feeds": 14
+            }
+          }
+        },
+        "late_short": {
+          "feeds": 2015,
+          "ndcg": {
+            "r02": 0.4865571063439169,
+            "sid": 0.4865571063439169,
+            "censor_zero": 0.48578372575329365,
+            "preserve_sid_censor_zero": 0.4864917837225072,
+            "oracle_mask": 0.48620240630487843,
+            "preserve_sid_oracle_mask": 0.48660142498975745,
+            "anchor": 0.47930612702419334,
+            "preserve_sid_anchor": 0.4862901910017675,
+            "matched_count": 0.48426252345345216,
+            "preserve_sid_matched_count": 0.48649059794638333,
+            "full_labels": 0.484377719916068,
+            "preserve_sid_full_labels": 0.4864949217168753
+          },
+          "comparisons": {
+            "anchor_vs_censor_zero": {
+              "delta_ndcg": -0.006477598729100374,
+              "ci95": [
+                -0.010632045821191882,
+                -0.002471075726652946
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 521,
+              "degraded_feeds": 637
+            },
+            "anchor_vs_matched_count": {
+              "delta_ndcg": -0.004956396429258854,
+              "ci95": [
+                -0.008948808559797853,
+                -0.0011151930671486965
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 524,
+              "degraded_feeds": 619
+            },
+            "oracle_mask_vs_censor_zero": {
+              "delta_ndcg": 0.00041868055158473085,
+              "ci95": [
+                -0.0017139212856329229,
+                0.0026826360994491585
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 295,
+              "degraded_feeds": 300
+            },
+            "anchor_vs_oracle_mask": {
+              "delta_ndcg": -0.0068962792806851044,
+              "ci95": [
+                -0.011030755255326584,
+                -0.0030310618442814822
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 534,
+              "degraded_feeds": 632
+            },
+            "full_labels_vs_censor_zero": {
+              "delta_ndcg": -0.0014060058372257539,
+              "ci95": [
+                -0.0030923108516587336,
+                0.0002769992980486713
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 267,
+              "degraded_feeds": 289
+            },
+            "full_labels_vs_oracle_mask": {
+              "delta_ndcg": -0.0018246863888104845,
+              "ci95": [
+                -0.004109517678257049,
+                0.0004114997853541986
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 297,
+              "degraded_feeds": 309
+            },
+            "anchor_vs_r02": {
+              "delta_ndcg": -0.007250979319723674,
+              "ci95": [
+                -0.011538972819983683,
+                -0.003165523442715621
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 512,
+              "degraded_feeds": 632
+            },
+            "full_labels_vs_r02": {
+              "delta_ndcg": -0.0021793864278490532,
+              "ci95": [
+                -0.004355446989224338,
+                -2.223300193542777e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 266,
+              "degraded_feeds": 332
+            },
+            "preserve_sid_anchor_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": -0.00020159272073969812,
+              "ci95": [
+                -0.000836705502314991,
+                0.00047342157243139706
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 156,
+              "degraded_feeds": 136
+            },
+            "preserve_sid_anchor_vs_preserve_sid_matched_count": {
+              "delta_ndcg": -0.00020040694461586866,
+              "ci95": [
+                -0.0008500612659685037,
+                0.00047551518770921566
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 142,
+              "degraded_feeds": 131
+            },
+            "preserve_sid_oracle_mask_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 0.00010964126725025273,
+              "ci95": [
+                -5.227592284792222e-06,
+                0.00022829577005711903
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 41,
+              "degraded_feeds": 27
+            },
+            "preserve_sid_anchor_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -0.0003112339879899508,
+              "ci95": [
+                -0.0009535720789571634,
+                0.00037081393885565473
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 145,
+              "degraded_feeds": 141
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_censor_zero": {
+              "delta_ndcg": 3.1379943681118335e-06,
+              "ci95": [
+                -0.0001091928246003125,
+                0.00011228215911672624
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 29,
+              "degraded_feeds": 25
+            },
+            "preserve_sid_full_labels_vs_preserve_sid_oracle_mask": {
+              "delta_ndcg": -0.0001065032728821409,
+              "ci95": [
+                -0.00022291627891882283,
+                1.0750797441313922e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 27,
+              "degraded_feeds": 41
+            },
+            "preserve_sid_censor_zero_vs_sid": {
+              "delta_ndcg": -6.53226214097687e-05,
+              "ci95": [
+                -0.00016888088806274524,
+                3.113447802498482e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 19,
+              "degraded_feeds": 30
+            },
+            "preserve_sid_oracle_mask_vs_sid": {
+              "delta_ndcg": 4.431864584048403e-05,
+              "ci95": [
+                -5.577476364837404e-05,
+                0.0001402172006210954
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 26,
+              "degraded_feeds": 20
+            },
+            "preserve_sid_anchor_vs_sid": {
+              "delta_ndcg": -0.0002669153421494668,
+              "ci95": [
+                -0.0009046613067021141,
+                0.00042361280357604487
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 142,
+              "degraded_feeds": 136
+            },
+            "preserve_sid_matched_count_vs_sid": {
+              "delta_ndcg": -6.650839753359813e-05,
+              "ci95": [
+                -0.00016147081220077453,
+                2.0240525545282314e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 26,
+              "degraded_feeds": 29
+            },
+            "preserve_sid_full_labels_vs_sid": {
+              "delta_ndcg": -6.218462704165686e-05,
+              "ci95": [
+                -0.00017073621213448733,
+                4.3782996796117925e-05
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 21,
+              "degraded_feeds": 29
+            }
+          }
+        }
+      }
+    }
+  }
+}

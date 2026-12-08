@@ -1,0 +1,115 @@
+{
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "aligned": 0.3596826645659996,
+        "cosine": 0.3598197209465293,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired_delta": -0.00013705638052966232,
+      "paired_ci95": [
+        -0.0009056743245832894,
+        0.0006026574463728406
+      ],
+      "improved_feeds": 476,
+      "degraded_feeds": 380
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "aligned": 0.36649980040660357,
+        "cosine": 0.3661239545132083,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired_delta": 0.0003758458933952955,
+      "paired_ci95": [
+        -0.0002674453300613413,
+        0.0010179332023607741
+      ],
+      "improved_feeds": 1035,
+      "degraded_feeds": 897
+    }
+  },
+  "training": {
+    "arms": [
+      "cosine",
+      "aligned"
+    ],
+    "source": "val",
+    "seed": 93,
+    "epochs": 4,
+    "plan": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "microbatch": 64,
+    "code": "65189dac049ff8bd9e06a3d032e627b1aea37d0f94f0f69dcf48157310706544",
+    "device": "cuda"
+  },
+  "milestone": 4,
+  "records": [
+    {
+      "milestone": 1,
+      "part": 0,
+      "feeds": 7533,
+      "candidates": 726714,
+      "arms": {
+        "cosine": {
+          "click_loss": 4.014990292712067
+        },
+        "aligned": {
+          "click_loss": 4.014946475092924
+        }
+      },
+      "elapsed_seconds": 34.98884865199943
+    },
+    {
+      "milestone": 2,
+      "part": 1,
+      "feeds": 7533,
+      "candidates": 726714,
+      "arms": {
+        "cosine": {
+          "click_loss": 3.8853935911157573
+        },
+        "aligned": {
+          "click_loss": 3.885151168193283
+        }
+      },
+      "elapsed_seconds": 29.556757949998428
+    },
+    {
+      "milestone": 3,
+      "part": 2,
+      "feeds": 7533,
+      "candidates": 726714,
+      "arms": {
+        "cosine": {
+          "click_loss": 3.8418075053099696
+        },
+        "aligned": {
+          "click_loss": 3.84175772434621
+        }
+      },
+      "elapsed_seconds": 31.048857685993426
+    },
+    {
+      "milestone": 4,
+      "part": 3,
+      "feeds": 7533,
+      "candidates": 726714,
+      "arms": {
+        "cosine": {
+          "click_loss": 3.8156273853378466
+        },
+        "aligned": {
+          "click_loss": 3.8154780424465686
+        }
+      },
+      "elapsed_seconds": 54.811363452994556
+    }
+  ]
+}

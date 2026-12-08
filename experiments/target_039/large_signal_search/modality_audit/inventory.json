@@ -1,0 +1,111 @@
+{
+  "train": {
+    "shards": 512,
+    "n": 3151208,
+    "items": 246745836,
+    "history": 583586378,
+    "from": 1788642048,
+    "to": 1789851648,
+    "fields": {
+      "feed_id": "Int32",
+      "timestamp": "Int32",
+      "user_id": "Int32",
+      "category_id": "List(Int8)",
+      "f1": "List(Float32)",
+      "f2": "List(Float32)",
+      "f3": "List(Float32)",
+      "f4": "List(Float32)",
+      "f5": "List(Float32)",
+      "pos": "List(Int16)",
+      "target": "List(Int8)",
+      "item_id__embedding_idx": "List(Int32)",
+      "item_id": "List(Int32)",
+      "user_embedding": "List(Int8)",
+      "history__item_id": "List(Int32)",
+      "history__category_id": "List(Int8)",
+      "history__event_type": "List(Int8)",
+      "history__event_source": "List(Int8)",
+      "history__item_id__embedding_idx": "List(Int32)"
+    },
+    "item_table": {
+      "dtype": "int8",
+      "shape": [
+        81557944,
+        128
+      ],
+      "order": "C"
+    }
+  },
+  "val": {
+    "shards": 64,
+    "n": 14423,
+    "items": 1389971,
+    "history": 2499547,
+    "from": 1790024448,
+    "to": 1790283648,
+    "fields": {
+      "feed_id": "Int32",
+      "timestamp": "Int32",
+      "user_id": "Int32",
+      "category_id": "List(Int8)",
+      "f1": "List(Float32)",
+      "f2": "List(Float32)",
+      "f3": "List(Float32)",
+      "f4": "List(Float32)",
+      "f5": "List(Float32)",
+      "target": "List(Int8)",
+      "item_id__embedding_idx": "List(Int32)",
+      "item_id": "List(Int32)",
+      "user_embedding": "List(Int8)",
+      "history__item_id": "List(Int32)",
+      "history__category_id": "List(Int8)",
+      "history__event_type": "List(Int8)",
+      "history__event_source": "List(Int8)",
+      "history__item_id__embedding_idx": "List(Int32)"
+    },
+    "item_table": {
+      "dtype": "int8",
+      "shape": [
+        2516711,
+        128
+      ],
+      "order": "C"
+    }
+  },
+  "test": {
+    "shards": 64,
+    "n": 28595,
+    "items": 2904806,
+    "history": 4973106,
+    "from": 1790370048,
+    "to": 1790715520,
+    "fields": {
+      "feed_id": "Int32",
+      "timestamp": "Int32",
+      "user_id": "Int32",
+      "category_id": "List(Int8)",
+      "f1": "List(Float32)",
+      "f2": "List(Float32)",
+      "f3": "List(Float32)",
+      "f4": "List(Float32)",
+      "f5": "List(Float32)",
+      "item_id__embedding_idx": "List(Int32)",
+      "item_id": "List(Int32)",
+      "user_embedding": "List(Int8)",
+      "history__item_id": "List(Int32)",
+      "history__category_id": "List(Int8)",
+      "history__event_type": "List(Int8)",
+      "history__event_source": "List(Int8)",
+      "history__item_id__embedding_idx": "List(Int32)"
+    },
+    "item_table": {
+      "dtype": "int8",
+      "shape": [
+        4710948,
+        128
+      ],
+      "order": "C"
+    }
+  },
+  "retrieved_earlier_profiles": 20374
+}

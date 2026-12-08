@@ -1,0 +1,85 @@
+{
+  "step": 16,
+  "share": 0.125,
+  "reference_sha": "cba3ea669166abdb8fd8b4c226e96dd83cfe4ebbbb791c9058bc023f31a570f8",
+  "inputs": {
+    "ckpt_sha": "84b63c843da489e7afbd4b20d1d24d1d3194b8f138286f45e25bf900e8e8e097",
+    "pred_sha": "ae09737bd74e62797f2464e5d84dabf85319d8e5c29f3ead685ddf4eb8570ccc",
+    "rows": 1389971,
+    "split": "val"
+  },
+  "waves": {
+    "cal": {
+      "ndcg": {
+        "swa512": 0.3755675238276386,
+        "plus_v9": 0.3747260228405405,
+        "plus_shuffled": 0.3737923477924322
+      },
+      "versus_swa": {
+        "delta": -0.0008415009870965755,
+        "top1_helped": 22,
+        "top1_hurt": 21,
+        "top1_changed": 279,
+        "feeds_helped": 731,
+        "feeds_hurt": 786
+      },
+      "versus_shuffle": {
+        "delta": 0.0009336750481088716,
+        "top1_helped": 49,
+        "top1_hurt": 53,
+        "top1_changed": 770,
+        "feeds_helped": 929,
+        "feeds_hurt": 1042
+      }
+    },
+    "early": {
+      "ndcg": {
+        "swa512": 0.39080576133831924,
+        "plus_v9": 0.38991449628110253,
+        "plus_shuffled": 0.38740440088661493
+      },
+      "versus_swa": {
+        "delta": -0.0008912650572163095,
+        "top1_helped": 17,
+        "top1_hurt": 21,
+        "top1_changed": 223,
+        "feeds_helped": 588,
+        "feeds_hurt": 643
+      },
+      "versus_shuffle": {
+        "delta": 0.0025100953944886054,
+        "top1_helped": 49,
+        "top1_hurt": 45,
+        "top1_changed": 619,
+        "feeds_helped": 797,
+        "feeds_hurt": 795
+      }
+    },
+    "late": {
+      "ndcg": {
+        "swa512": 0.39122878751218293,
+        "plus_v9": 0.3902383022066577,
+        "plus_shuffled": 0.38964575295940934
+      },
+      "versus_swa": {
+        "delta": -0.000990485305524823,
+        "top1_helped": 39,
+        "top1_hurt": 39,
+        "top1_changed": 475,
+        "feeds_helped": 1340,
+        "feeds_hurt": 1438
+      },
+      "versus_shuffle": {
+        "delta": 0.0005925492472498226,
+        "top1_helped": 112,
+        "top1_hurt": 105,
+        "top1_changed": 1416,
+        "feeds_helped": 1723,
+        "feeds_hurt": 1893
+      }
+    }
+  },
+  "eligible": false,
+  "selection": "Fixed one-eighth native v9 weight from the earlier architecture comparison.",
+  "public": null
+}

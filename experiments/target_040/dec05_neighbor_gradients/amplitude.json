@@ -1,0 +1,162 @@
+{
+  "scope": "post-primary fixed per-query scale control under the frozen teacher distribution",
+  "cap": 0.1,
+  "anchor_share": 0.125,
+  "steps": {
+    "oof": {
+      "local": {
+        "median": 0.2760341609616157,
+        "mean": 0.2905480374182892,
+        "q90": 0.4299742437276577
+      },
+      "shuffled": {
+        "median": 0.20789107778260543,
+        "mean": 0.20954725954933962,
+        "q90": 0.28731263413587615
+      },
+      "matched": {
+        "median": 0.1,
+        "mean": 0.09704973794238729,
+        "q90": 0.1
+      }
+    },
+    "temporal": {
+      "local": {
+        "median": 0.27734056190734135,
+        "mean": 0.2933700245509884,
+        "q90": 0.4334682932168197
+      },
+      "shuffled": {
+        "median": 0.20885955281713361,
+        "mean": 0.21055408477054624,
+        "q90": 0.28863576979736305
+      },
+      "matched": {
+        "median": 0.1,
+        "mean": 0.09705611996708637,
+        "q90": 0.1
+      }
+    },
+    "test": {
+      "local": {
+        "median": 0.2857514019489868,
+        "mean": 0.3083267063334217,
+        "q90": 0.4478460392359496
+      },
+      "shuffled": {
+        "median": 0.21063033141197132,
+        "mean": 0.21734830996197954,
+        "q90": 0.2897378011342689
+      },
+      "matched": {
+        "median": 0.1,
+        "mean": 0.09979733712127727,
+        "q90": 0.1
+      }
+    }
+  },
+  "results": {
+    "oof": {
+      "standalone": {
+        "local": 0.3812579479307899,
+        "shuffled": 0.38100296437478465,
+        "raw": 0.38173961286103536,
+        "local_minus_raw": {
+          "delta_ndcg": -0.0004816649302455322,
+          "cluster_bootstrap_ci95": [
+            -0.0016166803894759722,
+            0.0006643536255258444
+          ],
+          "better_feeds": 4748,
+          "worse_feeds": 5103
+        },
+        "local_minus_shuffled": {
+          "delta_ndcg": 0.0002549835560051686,
+          "cluster_bootstrap_ci95": [
+            -0.001032093507603721,
+            0.0014833459564133065
+          ],
+          "better_feeds": 5138,
+          "worse_feeds": 5211
+        }
+      },
+      "fixed": {
+        "local": 0.3867254678901457,
+        "shuffled": 0.3865327970737024,
+        "raw": 0.38678388590293994,
+        "local_minus_raw": {
+          "delta_ndcg": -5.8418012794322725e-05,
+          "cluster_bootstrap_ci95": [
+            -0.00043505119902164676,
+            0.00034431551868278096
+          ],
+          "better_feeds": 2295,
+          "worse_feeds": 2291
+        },
+        "local_minus_shuffled": {
+          "delta_ndcg": 0.00019267081644327506,
+          "cluster_bootstrap_ci95": [
+            -0.00025220908282981466,
+            0.0006832775605947533
+          ],
+          "better_feeds": 2569,
+          "worse_feeds": 2574
+        }
+      }
+    },
+    "temporal": {
+      "standalone": {
+        "local": 0.38257237808043054,
+        "shuffled": 0.3831769740577165,
+        "raw": 0.3835021510628418,
+        "local_minus_raw": {
+          "delta_ndcg": -0.000929772982411267,
+          "cluster_bootstrap_ci95": [
+            -0.002872288097022914,
+            0.0009741263806873362
+          ],
+          "better_feeds": 1600,
+          "worse_feeds": 1748
+        },
+        "local_minus_shuffled": {
+          "delta_ndcg": -0.0006045959772858975,
+          "cluster_bootstrap_ci95": [
+            -0.0027741638845897518,
+            0.0016358192388793355
+          ],
+          "better_feeds": 1829,
+          "worse_feeds": 1707
+        }
+      },
+      "fixed": {
+        "local": 0.38880085717594953,
+        "shuffled": 0.388766239790729,
+        "raw": 0.3886596707117121,
+        "local_minus_raw": {
+          "delta_ndcg": 0.00014118646423669055,
+          "cluster_bootstrap_ci95": [
+            -0.0005209022661375595,
+            0.0008286961684360804
+          ],
+          "better_feeds": 792,
+          "worse_feeds": 798
+        },
+        "local_minus_shuffled": {
+          "delta_ndcg": 3.4617385220736024e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0007423134118895762,
+            0.0008054567510994055
+          ],
+          "better_feeds": 919,
+          "worse_feeds": 949
+        }
+      }
+    }
+  },
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "test_submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_neighbor_gradients/neighbor-gradient-amplitude-fixed.parquet",
+    "rows": 2904806,
+    "sha256": "f5a68924dc907e5442087689d91b57b77d070aa7657fed4f5f435e9ccc2a9079"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "members": {
+      "student": {
+        "root": ".cache/target040/student512-1621",
+        "step": 64,
+        "weights_sha": "0c16ab566f47bbf8042e437b2e3a088fe8a6d47b9ae11e1be0a168bd913cae70",
+        "val_sha": "aa366c1ad0a7819c60ce9bffa60207650f2f4d7224a28d443e3723632269388f"
+      },
+      "adapted": {
+        "root": ".cache/target040/graph192-601/folds-512-expanded",
+        "step": "adapted",
+        "weights_sha": "919566a3fbe7611c28b7ad22d59a609032a23436c3d21b30f6e1a49a347fb585",
+        "val_sha": "57aae9f363297a1d02aab0542faba7f358d41b6f3492ff0a1b80dfc9b7c55ba4",
+        "held_folds": [
+          "f3e7ccbb4b5f4c00be3076a8b6936607610f96dc919480be1293818138fc1bde",
+          "412ff9dc1444c56c54f71cdc2ba4181c79a01ce649bad09720c2e292bdf384b4",
+          "f1e72b9254eab72b8c4c63c78d9bdabec1c4cff13abfaca3c3cb5b7c5c2b3cec",
+          "49b1143f9e4de1673a3411c05a234877d17335b589d816c8639c11d1fce41aaf",
+          "1eb228f2394333d8f8bd273512803a1c66786dc5cd559afd4144c79fdafb4454"
+        ]
+      }
+    },
+    "columns": [
+      "student",
+      "adapted"
+    ],
+    "selection": "equal",
+    "coefficients": [
+      0.5,
+      0.5
+    ],
+    "fixed_equal": true
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "student": 0.38839145584937274,
+        "adapted": 0.3909185656497782,
+        "equal": 0.39091705289140866
+      },
+      "paired": {
+        "adapted_minus_student": {
+          "delta": 0.002527109800405428,
+          "ci95": [
+            0.0010346997985038633,
+            0.004107187426305494
+          ],
+          "better": 5668,
+          "worse": 5535
+        },
+        "equal_minus_student": {
+          "delta": 0.0025255970420358523,
+          "ci95": [
+            0.0014810306222453305,
+            0.003599808269598082
+          ],
+          "better": 5133,
+          "worse": 4571
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "student": 0.38402328947679903,
+        "adapted": 0.38891225040586974,
+        "equal": 0.3891577363213396,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "adapted_minus_student": {
+          "delta": 0.004888960929070751,
+          "ci95": [
+            0.0008019605841451898,
+            0.00881510362837675
+          ],
+          "better": 837,
+          "worse": 776
+        },
+        "equal_minus_student": {
+          "delta": 0.005134446844540546,
+          "ci95": [
+            0.00248878048360172,
+            0.007749147534370521
+          ],
+          "better": 770,
+          "worse": 636
+        },
+        "equal_minus_issued_swa512": {
+          "delta": -0.0016480250169794784,
+          "ci95": [
+            -0.006066974561938923,
+            0.003023135478314307
+          ],
+          "better": 852,
+          "worse": 829
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "student": 0.3903064896619439,
+        "adapted": 0.3916330642869887,
+        "equal": 0.39265513691527476,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "adapted_minus_student": {
+          "delta": 0.0013265746250447057,
+          "ci95": [
+            -0.0012097880339044902,
+            0.003885201048858249
+          ],
+          "better": 1819,
+          "worse": 1882
+        },
+        "equal_minus_student": {
+          "delta": 0.0023486472533307983,
+          "ci95": [
+            0.0005920203221443559,
+            0.004152378866575163
+          ],
+          "better": 1640,
+          "worse": 1568
+        },
+        "equal_minus_issued_swa512": {
+          "delta": 0.0014263494030952969,
+          "ci95": [
+            -0.0017002913816840089,
+            0.00454275871317161
+          ],
+          "better": 1921,
+          "worse": 1919
+        }
+      }
+    }
+  },
+  "fit_feeds": 0,
+  "fit_rows": 0,
+  "fit_ndcg": {},
+  "model_sha": "2ae72becd9627819d841ae5f22cef531da373aeaed949984953932f920d027f3",
+  "val_sha": "dec708ac58cf886d90a6a41f16804c77788db4569d0bb43310e7af3df526948d",
+  "validation_design": "Fixed equal-weight mean of within-feed z-scores. Fine-tunes are out of fold on validation."
+}

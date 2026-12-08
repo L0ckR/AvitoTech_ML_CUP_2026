@@ -1,0 +1,7 @@
+{
+  "question": "Can older user events discriminate the user's held-out newest history event from another user's real event with the same category, event type and source?",
+  "sources": "train: all 16 locally staged production shards, feed_id modulo 8 equal to zero; replication: all late randomized validation feeds; no candidate labels, scores, user embeddings or test data",
+  "unit": "at most one eligible feed per known user in each split, no anonymous users; within (target category, type, source) pair feeds after a fixed seeded shuffle; skip identical target item or target IDs known to the other context",
+  "context": "From newest-first history hold out event 0. Drop all repeats of its item, unknown IDs, missing and all-zero vectors. Select 48 distinct older items with nonzero embeddings, maximum supplied history 256. Recent mean direction uses the first 16, distant direction uses items 33-48. Centering or training are not used.",
+  "outcomes": "Paired cosine matching accuracy with tie=0.5, symmetric difference between summed correct and swapped cosine. Compare recent vs chance and recent vs distant. Report 5000 pair-bootstrap CIs and exact two-sided sign/McNemar tests (discount exact ties for tests). Shuffle fixes one independent pairing per split. Relevance to primary click NDCG remains to be tested in training."
+}

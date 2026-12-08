@@ -1,0 +1,137 @@
+{
+  "device": "cpu",
+  "numba_threads": 2,
+  "torch_threads": 2,
+  "parts": [
+    {
+      "part": 264,
+      "rows": 486004,
+      "file_bytes": 14031599,
+      "file_sha": "dc4bfd00424e061d2139212910662ebd35f63b7b5057843189a484b090857453",
+      "ctx_sha": "e556ae039e35de971a581cadec0eb464effb523ba6e1ca268e05184e40c3920f",
+      "input_sha": "0b3a50af0e9ba9a0e59ed9f48fb073b4bceda2e97d5f37122539c3959def2f4a",
+      "cpu_forecast_sha": "8cbd1502b99207d6206b8197fb09208c8d9ab7e34c2c0a55f5772151a3ad9a84",
+      "cpu_forecast_rows": 291,
+      "preparations": {
+        "with_cache": [
+          {
+            "seconds": 1.9295025509782135,
+            "read_seconds": 0.09631956904195249
+          },
+          {
+            "seconds": 0.702962220995687,
+            "read_seconds": 0.06080413900781423
+          }
+        ],
+        "original": [
+          {
+            "seconds": 6.0210360959754325,
+            "read_seconds": 0
+          }
+        ]
+      }
+    },
+    {
+      "part": 335,
+      "rows": 479231,
+      "file_bytes": 13879439,
+      "file_sha": "729ad3c0dc83e5d383cbeea4606898913196f563765b058e10cdf0ab5b607e7d",
+      "ctx_sha": "54d41c0e7832c72bd4d43fb3f69002ff9480aedcda8390cd9aaab10c52a982c6",
+      "input_sha": "5301ce92901368a069ea30f08e533d8a016eed73d22c896afd114b544a4514c2",
+      "cpu_forecast_sha": "e1c99eafb7e573e73ade598fe95444c9ea7299185830d2d5d8296c907b58142b",
+      "cpu_forecast_rows": 237,
+      "preparations": {
+        "original": [
+          {
+            "seconds": 5.325084177951794,
+            "read_seconds": 0
+          }
+        ],
+        "with_cache": [
+          {
+            "seconds": 0.9007721419911832,
+            "read_seconds": 0.1021393520059064
+          },
+          {
+            "seconds": 0.8229547740193084,
+            "read_seconds": 0.09065087500493973
+          }
+        ]
+      }
+    },
+    {
+      "part": 319,
+      "rows": 472221,
+      "file_bytes": 13686383,
+      "file_sha": "20f22908be88f53577e81a0f4d69d11c64dc082531eb8fafa358dbbd6a2b8662",
+      "ctx_sha": "bdddb2d59502776a928cd924d394d528f47874a46bbea9b6343d3d23db25c9cb",
+      "input_sha": "2dc696f311e5920bb988afea3d38fbf80c9637d7a4fabbcc08523dcfe8dcc352",
+      "cpu_forecast_sha": "bcaf438ffd3477591a024e3f449ff94517a2e0d71f272745c8d67f24ad84f527",
+      "cpu_forecast_rows": 243,
+      "preparations": {
+        "with_cache": [
+          {
+            "seconds": 0.620317063992843,
+            "read_seconds": 0.04791253694565967
+          },
+          {
+            "seconds": 0.6249405239941552,
+            "read_seconds": 0.057152736000716686
+          }
+        ],
+        "original": [
+          {
+            "seconds": 6.664044064003974,
+            "read_seconds": 0
+          }
+        ]
+      }
+    },
+    {
+      "part": 233,
+      "rows": 491851,
+      "file_bytes": 14023567,
+      "file_sha": "00b73be02cbb453ec9ab24f26a8775914e26241e0c360460aff659013f2e9ebf",
+      "ctx_sha": "75869486e70ef14228da2220d7778caf97b7ce5a35cf82067c0591b9e689fc46",
+      "input_sha": "11a95fea1ada6915dea3895632fe64635bca1719391e74d43c714f437967ec4c",
+      "cpu_forecast_sha": "5e415a89513ac606efb9e20040b1a83e46646c7b3e27b70e9fec1d2aed1562e4",
+      "cpu_forecast_rows": 387,
+      "preparations": {
+        "original": [
+          {
+            "seconds": 7.136421043018345,
+            "read_seconds": 0
+          }
+        ],
+        "with_cache": [
+          {
+            "seconds": 0.7067284100339748,
+            "read_seconds": 0.0573265670100227
+          },
+          {
+            "seconds": 0.6569264190038666,
+            "read_seconds": 0.049503652029670775
+          }
+        ]
+      }
+    }
+  ],
+  "sample_method": "Fixed pilot 264/335 plus 5th/95th percentiles by native row count (319/233).",
+  "reference_sha": "6705d1b983456faff55e8dde970ad22ac50d097ca51a286bbd7ed74776a3f163",
+  "checkpoint_sha": "af48428e2e2453ce2093b5de131deacb468b508a2b09f29fad900ed778818eb3",
+  "physical_cache_bytes": 55620988,
+  "bytes_per_row": 28.829516505149257,
+  "corpus_rows": 246745836,
+  "estimated_full_GiB": 6.625021948980961,
+  "estimated_full_GiB_minmax": [
+    6.552015218951995,
+    6.660293306092787
+  ],
+  "read_seconds": 0.07022617838083534,
+  "mean_prepare_seconds": {
+    "original": 6.286646345237386,
+    "with_cache": 0.870638013126154
+  },
+  "warm_prepare_speedup": 7.22073496729629,
+  "validation": "All native model inputs (28 x float16) and all CPU logits for the fixed 3 feeds/shard are bit-identical to the archived pre-cache trainer."
+}

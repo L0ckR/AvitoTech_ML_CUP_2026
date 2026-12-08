@@ -1,0 +1,146 @@
+{
+  "roster": {
+    "before_evaluation": 20374,
+    "original": 7156,
+    "primary": 936,
+    "original_primary": 326,
+    "test_only_primary": 610,
+    "excluded_sha": "533c03254f2e634af4a9fd3ed59b8f27847d1675a3fc27a270b3eae0a1b254b3",
+    "native_primary_sha256": "41930c6e9b9e3d6231bce838424dde943c2727f87b800d9ff20d25e1559f680b",
+    "original_primary_sha256": "3f130942947d77100c08467de2111e946f94e819b5f7eba82ee97b53329c1b98",
+    "calibration_sha256": "641b32b5ce1d16e252c5ea43569e6724d23024eda3ab6725315b5b425c8815b7",
+    "minimum_length": 50,
+    "primary_probability": 0.5,
+    "sensitivity_probability": 0.8,
+    "primary_file_sha256": "2f280512ade935ddfbcadac6f0d66ce8f69035ae427f5bee8c0b9cdb5300f2ef"
+  },
+  "checkpoint_sha256": {
+    "128": "db6abb6131de9951dd12ddd011f4f65efc7fbfcb48e05fa78714607c03f5348f",
+    "256": "a48f4e7b2cbe2f2c0f1dd000f7d6810e30db88e6d8424fc2f8efd2cf22473d47",
+    "512": "3ad590c211a8a18051c4d0022328c2e43331cae8354fbf2d27291fedcf970de5"
+  },
+  "cohorts": {
+    "original_val_primary": {
+      "feeds": 326,
+      "buyers": 310,
+      "candidates": 42656,
+      "ndcg": {
+        "128": 0.3313834335518063,
+        "256": 0.3393995576417278,
+        "512": 0.3469942328123694
+      },
+      "paired": {
+        "256_minus_128": {
+          "delta": 0.00801612408992148,
+          "ci95": [
+            0.00040607760612710654,
+            0.015469482298997255
+          ],
+          "better": 156,
+          "worse": 136
+        },
+        "512_minus_256": {
+          "delta": 0.0075946751706415915,
+          "ci95": [
+            -0.0004942981156877771,
+            0.015702941827192424
+          ],
+          "better": 164,
+          "worse": 136
+        }
+      }
+    },
+    "original_val_strict": {
+      "feeds": 115,
+      "buyers": 113,
+      "candidates": 9766,
+      "ndcg": {
+        "128": 0.371842997482605,
+        "256": 0.3780437025402579,
+        "512": 0.384689481529785
+      },
+      "paired": {
+        "256_minus_128": {
+          "delta": 0.006200705057652862,
+          "ci95": [
+            -0.003749842741653664,
+            0.017362943554904475
+          ],
+          "better": 51,
+          "worse": 50
+        },
+        "512_minus_256": {
+          "delta": 0.00664577898952709,
+          "ci95": [
+            -0.006213048164240056,
+            0.01910091443131519
+          ],
+          "better": 59,
+          "worse": 42
+        }
+      }
+    },
+    "test_only_primary": {
+      "feeds": 610,
+      "buyers": 591,
+      "candidates": 80029,
+      "ndcg": {
+        "128": 0.3235556992380275,
+        "256": 0.3267833996257495,
+        "512": 0.327871781492725
+      },
+      "paired": {
+        "256_minus_128": {
+          "delta": 0.0032277003877219275,
+          "ci95": [
+            -0.002169280228231917,
+            0.008857896682892736
+          ],
+          "better": 274,
+          "worse": 288
+        },
+        "512_minus_256": {
+          "delta": 0.001088381866975477,
+          "ci95": [
+            -0.005629763245344101,
+            0.007776326122225682
+          ],
+          "better": 289,
+          "worse": 282
+        }
+      }
+    },
+    "test_only_strict": {
+      "feeds": 222,
+      "buyers": 218,
+      "candidates": 21569,
+      "ndcg": {
+        "128": 0.3426384477922444,
+        "256": 0.34731739161364444,
+        "512": 0.3499483857394574
+      },
+      "paired": {
+        "256_minus_128": {
+          "delta": 0.004678943821400088,
+          "ci95": [
+            -0.005552503842532695,
+            0.01457455433537579
+          ],
+          "better": 98,
+          "worse": 104
+        },
+        "512_minus_256": {
+          "delta": 0.002630994125812871,
+          "ci95": [
+            -0.010608877699764438,
+            0.016724988455726147
+          ],
+          "better": 109,
+          "worse": 101
+        }
+      }
+    }
+  },
+  "device": "cpu",
+  "evaluation": "Logged train clicks of known excluded buyers before their first official evaluation. The position-based posterior is a proxy for randomized display."
+}

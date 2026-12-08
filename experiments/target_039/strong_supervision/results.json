@@ -1,0 +1,270 @@
+{
+  "settings": {
+    "teacher_fit_pairs": 135770,
+    "teacher_fit_feeds": 12883,
+    "teacher_fit_median_negative_match_gap": 1.0,
+    "teacher_fit_files": [
+      "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+    ],
+    "teacher_hold_files": [
+      "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+    ],
+    "randomized_fit_anchors": 10172,
+    "randomized_fit_positive_rows": 11497,
+    "randomized_fit_same_category_pseudolabel_rows": 222431,
+    "randomized_fit_reallocated_mass": 0.17252296884107834
+  },
+  "teacher": {
+    "production_held": {
+      "pairs": 41040,
+      "feeds": 4183,
+      "learned_accuracy": 0.6029338869517504,
+      "cosine_accuracy": 0.5991118951100168,
+      "learned_minus_cosine": {
+        "ci95": [
+          -0.006184331456400414,
+          0.01370626450642635
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4179,
+        "feeds": 4183,
+        "improved_feeds": 1125,
+        "degraded_feeds": 1130,
+        "delta_accuracy": 0.0038219918417336488
+      }
+    },
+    "tune": {
+      "pairs": 2852,
+      "feeds": 302,
+      "learned_accuracy": 0.637687279856469,
+      "cosine_accuracy": 0.6278598638133557,
+      "learned_minus_cosine": {
+        "ci95": [
+          -0.024745696114180357,
+          0.04587909353457347
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 302,
+        "feeds": 302,
+        "improved_feeds": 85,
+        "degraded_feeds": 74,
+        "delta_accuracy": 0.00982741604311337
+      }
+    },
+    "late": {
+      "pairs": 7634,
+      "feeds": 718,
+      "learned_accuracy": 0.6604726557711994,
+      "cosine_accuracy": 0.6382091753853659,
+      "learned_minus_cosine": {
+        "ci95": [
+          0.0007736486515358731,
+          0.044091480194352925
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 718,
+        "feeds": 718,
+        "improved_feeds": 213,
+        "degraded_feeds": 165,
+        "delta_accuracy": 0.022263480385833555
+      }
+    }
+  },
+  "student": {
+    "tune": {
+      "feeds": 2069,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "hard": 0.3733731447386449,
+        "same_category": 0.3730228395988638,
+        "teacher": 0.3732261143495366
+      },
+      "comparisons": {
+        "hard_minus_r02": {
+          "delta_ndcg": -0.005323328289099413,
+          "ci95": [
+            -0.007600023076712275,
+            -0.0030150989950676913
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 577,
+          "degraded_feeds": 684
+        },
+        "same_category_minus_r02": {
+          "delta_ndcg": -0.005673633428880489,
+          "ci95": [
+            -0.008184531131826435,
+            -0.0032356486655758456
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 620,
+          "degraded_feeds": 788
+        },
+        "teacher_minus_r02": {
+          "delta_ndcg": -0.005470358678207702,
+          "ci95": [
+            -0.007960480233902346,
+            -0.003074018895489851
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 600,
+          "degraded_feeds": 760
+        },
+        "same_category_minus_hard": {
+          "delta_ndcg": -0.0003503051397810769,
+          "ci95": [
+            -0.0020006701547883553,
+            0.001280725446115162
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 643,
+          "degraded_feeds": 672
+        },
+        "teacher_minus_same_category": {
+          "delta_ndcg": 0.0002032747506727869,
+          "ci95": [
+            -0.001390944524192464,
+            0.0017438389925918088
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 636,
+          "degraded_feeds": 609
+        },
+        "teacher_minus_hard": {
+          "delta_ndcg": -0.0001470303891082899,
+          "ci95": [
+            -0.0019394978217694488,
+            0.0016004594238853615
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 655,
+          "degraded_feeds": 670
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "hard": 0.3766815631498895,
+        "same_category": 0.3762761103377943,
+        "teacher": 0.3768663859275135
+      },
+      "comparisons": {
+        "hard_minus_r02": {
+          "delta_ndcg": -0.002558024560041513,
+          "ci95": [
+            -0.0042446608863671515,
+            -0.0008320330565339468
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1428,
+          "degraded_feeds": 1521
+        },
+        "same_category_minus_r02": {
+          "delta_ndcg": -0.0029634773721367077,
+          "ci95": [
+            -0.004489311074930222,
+            -0.0013612235659432581
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1494,
+          "degraded_feeds": 1749
+        },
+        "teacher_minus_r02": {
+          "delta_ndcg": -0.002373201782417449,
+          "ci95": [
+            -0.003957294567335796,
+            -0.0007943447462819952
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1461,
+          "degraded_feeds": 1692
+        },
+        "same_category_minus_hard": {
+          "delta_ndcg": -0.0004054528120951944,
+          "ci95": [
+            -0.0015503661954177203,
+            0.0007709100029171306
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1446,
+          "degraded_feeds": 1597
+        },
+        "teacher_minus_same_category": {
+          "delta_ndcg": 0.0005902755897192588,
+          "ci95": [
+            -0.00041090975156469404,
+            0.0015739896696293138
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1512,
+          "degraded_feeds": 1343
+        },
+        "teacher_minus_hard": {
+          "delta_ndcg": 0.0001848227776240642,
+          "ci95": [
+            -0.0009842207306216973,
+            0.001347477262652392
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1425,
+          "degraded_feeds": 1547
+        }
+      }
+    }
+  }
+}

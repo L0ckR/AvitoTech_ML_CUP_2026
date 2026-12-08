@@ -1,0 +1,1689 @@
+{
+  "roster": {
+    "common": 630241,
+    "excluded_panel_union": 361766,
+    "three_panels": [
+      "panel-context-gaps/adapted",
+      "panel-context-gaps/uniform",
+      "panel-density160/adapted"
+    ],
+    "prob_ge_05": 32847,
+    "prob_ge_08": 6322,
+    "known_buyers_deduplicated": 114,
+    "split_counts": [
+      {
+        "feeds": 5632,
+        "rows": 330336,
+        "above_08": 1477,
+        "mean_p": 0.7009068727493286,
+        "length_histogram": [
+          485,
+          1060,
+          1460,
+          904,
+          458,
+          372,
+          320,
+          256,
+          317
+        ],
+        "time": [
+          1788644352,
+          1789191680
+        ]
+      },
+      {
+        "feeds": 2048,
+        "rows": 140709,
+        "above_08": 514,
+        "mean_p": 0.697546660900116,
+        "length_histogram": [
+          154,
+          337,
+          465,
+          334,
+          185,
+          160,
+          137,
+          122,
+          154
+        ],
+        "time": [
+          1789191808,
+          1789621504
+        ]
+      },
+      {
+        "feeds": 2560,
+        "rows": 137581,
+        "above_08": 649,
+        "mean_p": 0.7010320425033569,
+        "length_histogram": [
+          238,
+          520,
+          716,
+          378,
+          195,
+          147,
+          141,
+          111,
+          114
+        ],
+        "time": [
+          1789621632,
+          1789847936
+        ]
+      }
+    ],
+    "test_length_histogram": [
+      1144,
+      2498,
+      3441,
+      4078,
+      4031,
+      3844,
+      3525,
+      2473,
+      3561
+    ],
+    "length_edges": [
+      8,
+      16,
+      30,
+      50,
+      80,
+      120,
+      180,
+      240
+    ],
+    "rows": 608626,
+    "known_eval_or_training_buyer_overlap": 0
+  },
+  "inference": {
+    "feeds": 10240,
+    "rows": 608626,
+    "domain": "same frozen inference domain as val/test, unobserved positions",
+    "members": {
+      "native_early": {
+        "sha256": "4b3fd1146009c0dcb0d18e07c58a5765142094e314b68a1474454f4e285e99cc",
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/exam-adapted/early.pt",
+        "columns": 20,
+        "headroom_before_gib": 14.124
+      },
+      "native_swa": {
+        "sha256": "f2416f70f8e34c4f107cbbb5a585eb8791ba2633d4bcb9c61f3f6d466a5ff2b2",
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/exam-adapted/swa.pt",
+        "columns": 20,
+        "headroom_before_gib": 14.411
+      },
+      "rich_early": {
+        "sha256": "f55d9bbebc4b316ea2258904762a923170f20aa86af5f07008b4cfd27e0baf41",
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/panel-density160/covis/exam-adapted/early.pt",
+        "columns": 28,
+        "headroom_before_gib": 14.411
+      },
+      "rich_swa": {
+        "sha256": "0cc70fd822b3458ea9f3c6685a17f477b18f681a44e1b7b1b92a003d360dbc79",
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/panel-density160/covis/exam-adapted/swa.pt",
+        "columns": 28,
+        "headroom_before_gib": 14.411
+      },
+      "rich_mean2345": {
+        "sha256": "42c008576eeff2c2460266953e23286b29bc96d5f6d087e8512aad2be561aa4d",
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/panel-density160/covis/exam-adapted/average_2345.pt",
+        "columns": 28,
+        "headroom_before_gib": 14.411
+      }
+    },
+    "peak_allocated_gib": 0.659,
+    "elapsed_seconds": 87.3
+  },
+  "source-results": {
+    "models": [
+      "native_early",
+      "native_swa",
+      "rich_early",
+      "rich_swa",
+      "rich_mean2345"
+    ],
+    "convex_weights": [
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "placebo_weights": [
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224
+    ],
+    "mixture": {
+      "mixed": {
+        "reg": null,
+        "exam": null,
+        "dev": 0.3737549043376799
+      },
+      "shuffled": {
+        "reg": null,
+        "exam": null,
+        "dev": 0.3737549043376799
+      },
+      "grid": [
+        {
+          "reg": null,
+          "exam": null,
+          "dev": 0.3737549043376799
+        },
+        {
+          "reg": 0.0,
+          "exam": 0.0,
+          "dev": 0.37255962283539723
+        },
+        {
+          "reg": 0.02,
+          "exam": 0.0,
+          "dev": 0.37265980835865764
+        },
+        {
+          "reg": 0.15,
+          "exam": 0.0,
+          "dev": 0.37373454445551607
+        },
+        {
+          "reg": 0.0,
+          "exam": 0.85,
+          "dev": 0.3724200621132
+        },
+        {
+          "reg": 0.02,
+          "exam": 0.85,
+          "dev": 0.37256396512878615
+        },
+        {
+          "reg": 0.15,
+          "exam": 0.85,
+          "dev": 0.3737505359658883
+        }
+      ],
+      "placebo_grid": [
+        {
+          "reg": null,
+          "exam": null,
+          "dev": 0.3737549043376799
+        },
+        {
+          "reg": 0.0,
+          "exam": 0.0,
+          "dev": 0.37325593310139726
+        },
+        {
+          "reg": 0.02,
+          "exam": 0.0,
+          "dev": 0.3731814888835461
+        },
+        {
+          "reg": 0.15,
+          "exam": 0.0,
+          "dev": 0.37327992841258895
+        },
+        {
+          "reg": 0.0,
+          "exam": 0.85,
+          "dev": 0.37348477105304656
+        },
+        {
+          "reg": 0.02,
+          "exam": 0.85,
+          "dev": 0.3733763745542894
+        },
+        {
+          "reg": 0.15,
+          "exam": 0.85,
+          "dev": 0.3732490252499624
+        }
+      ]
+    },
+    "heads": {
+      "gate": {
+        "dev": 0.3737549043376799,
+        "exam": 0.0,
+        "reg": 0.0,
+        "scale": 0.0
+      },
+      "conditional": {
+        "dev": 0.3741174902492441,
+        "exam": 0.85,
+        "reg": 4.0,
+        "scale": 0.15
+      },
+      "permuted": {
+        "dev": 0.3737576513784455,
+        "exam": 0.85,
+        "reg": 0.25,
+        "scale": 0.45
+      }
+    },
+    "source": {
+      "fit": {
+        "feeds": 5632,
+        "effective_feeds": 3838.618417718447,
+        "raw": {
+          "equal": 0.434725530995326,
+          "convex": 0.434725530995326,
+          "identity_shuffled": 0.434725530995326,
+          "gate": 0.434725530995326,
+          "conditional": 0.43440027229022654,
+          "permuted": 0.4358201430627059,
+          "native_early": 0.43162038124652435,
+          "native_swa": 0.4320190822525788,
+          "rich_early": 0.4293698512777189,
+          "rich_swa": 0.431808921920519,
+          "rich_mean2345": 0.4329612903890595,
+          "equal_raw": 0.43429339011708235
+        },
+        "target_length_weighted": {
+          "equal": 0.3651038613859317,
+          "convex": 0.3651038613859317,
+          "identity_shuffled": 0.3651038613859317,
+          "gate": 0.3651038613859317,
+          "conditional": 0.3648844260271998,
+          "permuted": 0.3658980741342728,
+          "native_early": 0.3631556590641462,
+          "native_swa": 0.36388204408136654,
+          "rich_early": 0.36015147469996234,
+          "rich_swa": 0.36281262100360234,
+          "rich_mean2345": 0.3633187087686587,
+          "equal_raw": 0.3647504661176642
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": -0.00021943535873192058,
+            "ci95": [
+              -0.0005553274457938332,
+              7.677026519727519e-05
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": -0.0010136481070730189,
+            "ci95": [
+              -0.0021559297093032294,
+              9.066623557768487e-05
+            ]
+          },
+          "gate_vs_convex": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "dev": {
+        "feeds": 2048,
+        "effective_feeds": 1617.1637761552681,
+        "raw": {
+          "equal": 0.42661413167332995,
+          "convex": 0.42661413167332995,
+          "identity_shuffled": 0.42661413167332995,
+          "gate": 0.42661413167332995,
+          "conditional": 0.4274836231841763,
+          "permuted": 0.4267922143269078,
+          "native_early": 0.42545405740267506,
+          "native_swa": 0.4220358248651099,
+          "rich_early": 0.42056323734500634,
+          "rich_swa": 0.4227132295039743,
+          "rich_mean2345": 0.42398710670582657,
+          "equal_raw": 0.42587047946763174
+        },
+        "target_length_weighted": {
+          "equal": 0.3737549043376799,
+          "convex": 0.3737549043376799,
+          "identity_shuffled": 0.3737549043376799,
+          "gate": 0.3737549043376799,
+          "conditional": 0.3741174902492441,
+          "permuted": 0.3737576513784455,
+          "native_early": 0.3723061431679425,
+          "native_swa": 0.36861860973390437,
+          "rich_early": 0.3681152074511209,
+          "rich_swa": 0.37094652255873983,
+          "rich_mean2345": 0.3722776967327334,
+          "equal_raw": 0.3729619818661717
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": 0.00036258591156428837,
+            "ci95": [
+              -0.0004940643778471496,
+              0.0011591349585625607
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.0003598388707985829,
+            "ci95": [
+              -0.001514050551328097,
+              0.002279279074224058
+            ]
+          },
+          "gate_vs_convex": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "held": {
+        "feeds": 2560,
+        "effective_feeds": 1583.6140264741546,
+        "raw": {
+          "equal": 0.44945020237731265,
+          "convex": 0.44945020237731265,
+          "identity_shuffled": 0.44945020237731265,
+          "gate": 0.44945020237731265,
+          "conditional": 0.4492347218457359,
+          "permuted": 0.4498907365674416,
+          "native_early": 0.4476782795727212,
+          "native_swa": 0.44698511728658363,
+          "rich_early": 0.4500837003498237,
+          "rich_swa": 0.4499430339871154,
+          "rich_mean2345": 0.45116288002926364,
+          "equal_raw": 0.45031092695829295
+        },
+        "target_length_weighted": {
+          "equal": 0.37518625822715335,
+          "convex": 0.37518625822715335,
+          "identity_shuffled": 0.37518625822715335,
+          "gate": 0.37518625822715335,
+          "conditional": 0.37516732401426617,
+          "permuted": 0.37499581649502794,
+          "native_early": 0.3713854077368901,
+          "native_swa": 0.3698602412517831,
+          "rich_early": 0.37396108153798147,
+          "rich_swa": 0.3783689739804475,
+          "rich_mean2345": 0.3777830197781854,
+          "equal_raw": 0.3757402073483876
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": -1.893421288722988e-05,
+            "ci95": [
+              -0.0005708248386017528,
+              0.000545710529959845
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.00017150751923818557,
+            "ci95": [
+              -0.0014635792202365063,
+              0.0017083517574089735
+            ]
+          },
+          "gate_vs_convex": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "held_p08": {
+        "feeds": 649,
+        "effective_feeds": 277.9639534878337,
+        "raw": {
+          "equal": 0.4871759199310436,
+          "convex": 0.4871759199310436,
+          "identity_shuffled": 0.4871759199310436,
+          "gate": 0.4871759199310436,
+          "conditional": 0.48726618925056364,
+          "permuted": 0.4884576902734487,
+          "native_early": 0.48026562947390405,
+          "native_swa": 0.48125158335917084,
+          "rich_early": 0.4872470501349194,
+          "rich_swa": 0.4873584787236194,
+          "rich_mean2345": 0.4953978939914005,
+          "equal_raw": 0.4889815525362888
+        },
+        "target_length_weighted": {
+          "equal": 0.3769109504590575,
+          "convex": 0.3769109504590575,
+          "identity_shuffled": 0.3769109504590575,
+          "gate": 0.3769109504590575,
+          "conditional": 0.3770042761990709,
+          "permuted": 0.376662722594818,
+          "native_early": 0.3683681114921312,
+          "native_swa": 0.36997897257727164,
+          "rich_early": 0.3761042104064246,
+          "rich_swa": 0.38273959909827027,
+          "rich_mean2345": 0.38400480072087434,
+          "equal_raw": 0.3784053208779015
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": 9.332574001335928e-05,
+            "ci95": [
+              -0.0014674728186419438,
+              0.001797842714699473
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.00034155360425294946,
+            "ci95": [
+              -0.003729441529916352,
+              0.0049164398237516345
+            ]
+          },
+          "gate_vs_convex": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "dim": 51,
+    "gating_dim": 25,
+    "permuted_rows": 578964,
+    "chosen": "conditional"
+  },
+  "official": {
+    "official_sha": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "source_locked_candidate": "conditional",
+    "standalone": {
+      "all": {
+        "ndcg": {
+          "equal": 0.38157756237950513,
+          "convex": 0.38157756237950513,
+          "identity_shuffled": 0.38157756237950513,
+          "gate": 0.38157756237950513,
+          "conditional": 0.3817423252298353,
+          "permuted": 0.3809538830967252,
+          "equal_raw": 0.3813938305417648,
+          "native_early": 0.3766607837488356,
+          "native_swa": 0.37643836858594704,
+          "rich_early": 0.3781671558328226,
+          "rich_swa": 0.38184012684697766,
+          "rich_mean2345": 0.3813882237374503,
+          "source_chosen": 0.3817423252298353
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": 0.0001647628503301931,
+            "ci95": [
+              -0.00014084775637015047,
+              0.00047850387451872384
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.0007884421331101148,
+            "ci95": [
+              2.8473085047277675e-05,
+              0.0015258533572833793
+            ]
+          },
+          "source_chosen_vs_rich_swa": {
+            "delta": -9.780161714232221e-05,
+            "ci95": [
+              -0.001754545342905599,
+              0.0014997752707198201
+            ]
+          },
+          "source_chosen_vs_equal": {
+            "delta": 0.0001647628503301931,
+            "ci95": [
+              -0.00014084775637015047,
+              0.00047850387451872384
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "equal": 0.380352367195925,
+          "convex": 0.380352367195925,
+          "identity_shuffled": 0.380352367195925,
+          "gate": 0.380352367195925,
+          "conditional": 0.3798873258396943,
+          "permuted": 0.37977165076700276,
+          "equal_raw": 0.3796393708339342,
+          "native_early": 0.37788802601144444,
+          "native_swa": 0.37492934351961293,
+          "rich_early": 0.3764558708290709,
+          "rich_swa": 0.37742873014613815,
+          "rich_mean2345": 0.38015524651811566,
+          "source_chosen": 0.3798873258396943
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": -0.0004650413562306964,
+            "ci95": [
+              -0.001340379796980898,
+              0.00033891049922012243
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.00011567507269155023,
+            "ci95": [
+              -0.0018695207418562424,
+              0.002024873805512134
+            ]
+          },
+          "source_chosen_vs_rich_swa": {
+            "delta": 0.002458595693556162,
+            "ci95": [
+              -0.0016599062998028723,
+              0.006669096967780389
+            ]
+          },
+          "source_chosen_vs_equal": {
+            "delta": -0.0004650413562306964,
+            "ci95": [
+              -0.001340379796980898,
+              0.00033891049922012243
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "equal": 0.38384483660404384,
+          "convex": 0.38384483660404384,
+          "identity_shuffled": 0.38384483660404384,
+          "gate": 0.38384483660404384,
+          "conditional": 0.3838985466122954,
+          "permuted": 0.38331021846988017,
+          "equal_raw": 0.38392260191139627,
+          "native_early": 0.37883150835038876,
+          "native_swa": 0.38000809328581436,
+          "rich_early": 0.3803713333655383,
+          "rich_swa": 0.3842680209108954,
+          "rich_mean2345": 0.38338564797337216,
+          "source_chosen": 0.3838985466122954
+        },
+        "paired": {
+          "convex_vs_equal": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "convex_vs_identity_shuffled": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditional_vs_convex": {
+            "delta": 5.371000825162002e-05,
+            "ci95": [
+              -0.0004560812275274897,
+              0.00062593230886187
+            ]
+          },
+          "conditional_vs_permuted": {
+            "delta": 0.0005883281424152428,
+            "ci95": [
+              -0.000669719484530516,
+              0.0018256690436286094
+            ]
+          },
+          "source_chosen_vs_rich_swa": {
+            "delta": -0.00036947429860002167,
+            "ci95": [
+              -0.003180718259068244,
+              0.002475873690419758
+            ]
+          },
+          "source_chosen_vs_equal": {
+            "delta": 5.371000825162002e-05,
+            "ci95": [
+              -0.0004560812275274897,
+              0.00062593230886187
+            ]
+          }
+        }
+      }
+    },
+    "transfers": {
+      "strict_gradient": {
+        "base": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_checkpoints/strict_gradient-test.npy",
+        "weights": {
+          "equal": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "convex": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "conditional": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3857762173527566,
+              "equal": 0.3857762173527566,
+              "convex": 0.3857762173527566,
+              "conditional": 0.3857762173527566,
+              "source_chosen": 0.3857762173527566
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3854531653727908,
+              "equal": 0.3854531653727908,
+              "convex": 0.3854531653727908,
+              "conditional": 0.3854531653727908,
+              "source_chosen": 0.3854531653727908
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.38774155060222826,
+              "equal": 0.38774155060222826,
+              "convex": 0.38774155060222826,
+              "conditional": 0.38774155060222826,
+              "source_chosen": 0.38774155060222826
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "historical_gradient": {
+        "base": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_checkpoints/historical_gradient-test.npy",
+        "weights": {
+          "equal": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "convex": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "conditional": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3964476498421285,
+              "equal": 0.3964476498421285,
+              "convex": 0.3964476498421285,
+              "conditional": 0.3964476498421285,
+              "source_chosen": 0.3964476498421285
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3965759997924087,
+              "equal": 0.3965759997924087,
+              "convex": 0.3965759997924087,
+              "conditional": 0.3965759997924087,
+              "source_chosen": 0.3965759997924087
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.3974481423590525,
+              "equal": 0.3974481423590525,
+              "convex": 0.3974481423590525,
+              "conditional": 0.3974481423590525,
+              "source_chosen": 0.3974481423590525
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "test": {
+      "standalone": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/submission-source.parquet",
+        "rows": 2904806,
+        "sha256": "af2437281782adf9c218272e3b2105e1c019bf9c3da420da51c143734c25facf"
+      },
+      "strict_gradient": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/strict_gradient/submission.parquet",
+        "rows": 2904806,
+        "sha256": "d157c3d81880f825f928e8b4985d89a76138ffa86abff7b896cd0ba908bc3895"
+      },
+      "historical_gradient": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/historical_gradient/submission.parquet",
+        "rows": 2904806,
+        "sha256": "14762ab72fe29c131e1fa3a71481f485b5d6eb4d90e038ac485e8fb9e63f55b4"
+      }
+    }
+  },
+  "residual/results": {
+    "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "kind": "linear",
+    "transfers": {
+      "strict_gradient": {
+        "weights": {
+          "-1": 0.0,
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.5,
+          "4": 0.0
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3857762173527566,
+              "selected": 0.3858006302917418,
+              "fixed_half": 0.3856738064438108
+            },
+            "delta": 2.4412938985249773e-05,
+            "ci95": [
+              -6.517874383833651e-05,
+              0.00011579306702465906
+            ]
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3854531653727908,
+              "selected": 0.3854531653727908,
+              "fixed_half": 0.3852066354841915
+            },
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.38774155060222826,
+              "selected": 0.38774155060222826,
+              "fixed_half": 0.3877133273939383
+            },
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/residual/strict_gradient-submission.parquet",
+          "rows": 2904806,
+          "sha256": "d157c3d81880f825f928e8b4985d89a76138ffa86abff7b896cd0ba908bc3895"
+        }
+      },
+      "historical_gradient": {
+        "weights": {
+          "-1": 1.0,
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.0
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3964476498421285,
+              "selected": 0.3964348757029312,
+              "fixed_half": 0.3963575836983934
+            },
+            "delta": -1.2774139197358115e-05,
+            "ci95": [
+              -0.00014707893984597183,
+              0.00012041982521312983
+            ]
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3965759997924087,
+              "selected": 0.39664820829035874,
+              "fixed_half": 0.39649099320025444
+            },
+            "delta": 7.220849794994347e-05,
+            "ci95": [
+              -0.0002504629984773649,
+              0.00036832538893230517
+            ]
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.3974481423590525,
+              "selected": 0.3972341900823438,
+              "fixed_half": 0.3973915813534792
+            },
+            "delta": -0.00021395227670869535,
+            "ci95": [
+              -0.0004795250474091191,
+              7.437115036441973e-06
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/residual/historical_gradient-submission.parquet",
+          "rows": 2904806,
+          "sha256": "7bbdac2dc9887cd2a5d23fc3070ad515138033bdad46d2822c42a740b10d1aaf"
+        }
+      }
+    }
+  },
+  "trees/source": {
+    "base": "source-selected conditional Newton correction",
+    "source_fit": 5632,
+    "source_dev": 2048,
+    "source_held": 2560,
+    "selected": {
+      "real": {
+        "dev": 0.3741174902492441,
+        "rounds": 0,
+        "weight": 0.0
+      },
+      "permuted": {
+        "dev": 0.37413855940018903,
+        "rounds": 16,
+        "weight": 0.45
+      }
+    },
+    "held": {
+      "weighted": {
+        "base": 0.37516732401426617,
+        "real": 0.37516732401426617,
+        "permuted": 0.3745449461051965,
+        "matched": 0.37516732401426617
+      },
+      "unweighted": {
+        "base": 0.4492347218457359,
+        "real": 0.4492347218457359,
+        "permuted": 0.4494760544047609,
+        "matched": 0.4492347218457359
+      },
+      "real_vs_base": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "real_vs_matched": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev_search": {
+      "real": [
+        {
+          "dev": 0.3741174902492441,
+          "rounds": 0,
+          "weight": 0.0
+        },
+        {
+          "dev": 0.37296059680776406,
+          "rounds": 16,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.37238623492479783,
+          "rounds": 16,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3714142857227173,
+          "rounds": 16,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.37218970001179486,
+          "rounds": 32,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.37189319209980815,
+          "rounds": 32,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3711423629562225,
+          "rounds": 32,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.3721217486075096,
+          "rounds": 64,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.37210536390151033,
+          "rounds": 64,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3703005286803966,
+          "rounds": 64,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.3717881349253267,
+          "rounds": 96,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.3709230161917909,
+          "rounds": 96,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3679630563138997,
+          "rounds": 96,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.37181599773885055,
+          "rounds": 128,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.3712031168828207,
+          "rounds": 128,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.36620264328918006,
+          "rounds": 128,
+          "weight": 1.0
+        }
+      ],
+      "permuted": [
+        {
+          "dev": 0.3741174902492441,
+          "rounds": 0,
+          "weight": 0.0
+        },
+        {
+          "dev": 0.373678747996648,
+          "rounds": 16,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.37413855940018903,
+          "rounds": 16,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.373401665027149,
+          "rounds": 16,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.373801394245292,
+          "rounds": 32,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.3738613069734219,
+          "rounds": 32,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3724997179761952,
+          "rounds": 32,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.3737125287746136,
+          "rounds": 64,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.37386632371758044,
+          "rounds": 64,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.37220513046793346,
+          "rounds": 64,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.3738202910768967,
+          "rounds": 96,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.3729744302692631,
+          "rounds": 96,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3716440706792016,
+          "rounds": 96,
+          "weight": 1.0
+        },
+        {
+          "dev": 0.37390462302010935,
+          "rounds": 128,
+          "weight": 0.15
+        },
+        {
+          "dev": 0.3731145566141434,
+          "rounds": 128,
+          "weight": 0.45
+        },
+        {
+          "dev": 0.3704303493997276,
+          "rounds": 128,
+          "weight": 1.0
+        }
+      ]
+    }
+  },
+  "trees/official": {
+    "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "standalone": {
+      "all": {
+        "ndcg": {
+          "base": 0.3817423252298353,
+          "real": 0.3817423252298353,
+          "permuted": 0.3813153275069991,
+          "matched": 0.3817423252298353
+        },
+        "paired": {
+          "real_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "real_vs_matched": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "early": {
+        "ndcg": {
+          "base": 0.3798873258396943,
+          "real": 0.3798873258396943,
+          "permuted": 0.3792194839535373,
+          "matched": 0.3798873258396943
+        },
+        "paired": {
+          "real_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "real_vs_matched": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "late": {
+        "ndcg": {
+          "base": 0.3838985466122954,
+          "real": 0.3838985466122954,
+          "permuted": 0.3837368899735677,
+          "matched": 0.3838985466122954
+        },
+        "paired": {
+          "real_vs_base": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "real_vs_matched": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "transfers": {
+      "strict_gradient": {
+        "base": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_checkpoints/strict_gradient-test.npy",
+        "weights": {
+          "equal": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "convex": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "conditional": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3857762173527566,
+              "equal": 0.3857762173527566,
+              "convex": 0.3857762173527566,
+              "conditional": 0.3857762173527566,
+              "source_chosen": 0.3857762173527566
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3854531653727908,
+              "equal": 0.3854531653727908,
+              "convex": 0.3854531653727908,
+              "conditional": 0.3854531653727908,
+              "source_chosen": 0.3854531653727908
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.38774155060222826,
+              "equal": 0.38774155060222826,
+              "convex": 0.38774155060222826,
+              "conditional": 0.38774155060222826,
+              "source_chosen": 0.38774155060222826
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "historical_gradient": {
+        "base": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_checkpoints/historical_gradient-test.npy",
+        "weights": {
+          "equal": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "convex": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          },
+          "conditional": {
+            "-1": 0.0,
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        },
+        "waves": {
+          "all": {
+            "ndcg": {
+              "base": 0.3964476498421285,
+              "equal": 0.3964476498421285,
+              "convex": 0.3964476498421285,
+              "conditional": 0.3964476498421285,
+              "source_chosen": 0.3964476498421285
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "early": {
+            "ndcg": {
+              "base": 0.3965759997924087,
+              "equal": 0.3965759997924087,
+              "convex": 0.3965759997924087,
+              "conditional": 0.3965759997924087,
+              "source_chosen": 0.3965759997924087
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "late": {
+            "ndcg": {
+              "base": 0.3974481423590525,
+              "equal": 0.3974481423590525,
+              "convex": 0.3974481423590525,
+              "conditional": 0.3974481423590525,
+              "source_chosen": 0.3974481423590525
+            },
+            "paired": {
+              "source_chosen_vs_base": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "source_chosen_vs_equal": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "conditional_vs_convex": {
+                "delta": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "test": {
+      "standalone": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/submission-source.parquet",
+        "rows": 2904806,
+        "sha256": "af2437281782adf9c218272e3b2105e1c019bf9c3da420da51c143734c25facf"
+      },
+      "strict_gradient": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/strict_gradient/submission.parquet",
+        "rows": 2904806,
+        "sha256": "d157c3d81880f825f928e8b4985d89a76138ffa86abff7b896cd0ba908bc3895"
+      },
+      "historical_gradient": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_source_witness/historical_gradient/submission.parquet",
+        "rows": 2904806,
+        "sha256": "14762ab72fe29c131e1fa3a71481f485b5d6eb4d90e038ac485e8fb9e63f55b4"
+      }
+    },
+    "identity": "Source-dev selected zero. Confirmed exact equality with frozen conditional scores on every val and test row."
+  }
+}

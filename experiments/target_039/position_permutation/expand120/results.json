@@ -1,0 +1,271 @@
+{
+  "metric": "Full binary NDCG, mean equally weighted over whole feeds",
+  "gate": "Change the ensemble only at 120 or more candidates, including feeds of exactly 120",
+  "references": "Existing selected 19223-feed three-seed rank ensemble on 120+, archived SID at 51..119, temporal antecedent of the public refit below 51. All deltas are independent of the latter.",
+  "seeds": [
+    666,
+    42,
+    2026
+  ],
+  "waves": {
+    "early": {
+      "all": {
+        "feeds": 2069,
+        "candidates": 202266,
+        "positives": 3125,
+        "ndcg": {
+          "incumbent": 0.37999996367008193,
+          "selected": 0.37991474349634924,
+          "matched": 0.379840420272674
+        },
+        "comparisons": {
+          "selected_minus_incumbent": {
+            "delta_ndcg": -8.522017373265008e-05,
+            "ci95": [
+              -0.0006067802451791049,
+              0.0003989386872618629
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 230,
+            "degraded_feeds": 208,
+            "unchanged_feeds": 1631
+          },
+          "matched_minus_incumbent": {
+            "delta_ndcg": -0.00015954339740796138,
+            "ci95": [
+              -0.000853151416809841,
+              0.0004768770392170032
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 265,
+            "degraded_feeds": 266,
+            "unchanged_feeds": 1538
+          },
+          "selected_minus_matched": {
+            "delta_ndcg": 7.432322367531135e-05,
+            "ci95": [
+              -0.0006389354014597288,
+              0.0007728635335981768
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 289,
+            "degraded_feeds": 227,
+            "unchanged_feeds": 1553
+          }
+        }
+      },
+      "segment": {
+        "feeds": 639,
+        "candidates": 134212,
+        "positives": 1244,
+        "ndcg": {
+          "incumbent": 0.26952455361380123,
+          "selected": 0.26924862162717705,
+          "matched": 0.26900797256648185
+        },
+        "comparisons": {
+          "selected_minus_incumbent": {
+            "delta_ndcg": -0.0002759319866241832,
+            "ci95": [
+              -0.0020343493641823726,
+              0.0012746389417856501
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 638,
+            "feeds": 639,
+            "improved_feeds": 230,
+            "degraded_feeds": 208,
+            "unchanged_feeds": 201
+          },
+          "matched_minus_incumbent": {
+            "delta_ndcg": -0.0005165810473193619,
+            "ci95": [
+              -0.002788638349935411,
+              0.0017250651965370135
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 638,
+            "feeds": 639,
+            "improved_feeds": 265,
+            "degraded_feeds": 266,
+            "unchanged_feeds": 108
+          },
+          "selected_minus_matched": {
+            "delta_ndcg": 0.00024064906069517873,
+            "ci95": [
+              -0.002075974932550618,
+              0.002501440363695493
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 638,
+            "feeds": 639,
+            "improved_feeds": 289,
+            "degraded_feeds": 227,
+            "unchanged_feeds": 123
+          }
+        }
+      },
+      "long_ndcg_by_seed": {
+        "selected-666": 0.2684229833839222,
+        "matched-666": 0.2668466500477114,
+        "selected-42": 0.26511376999477176,
+        "matched-42": 0.2641801161752241,
+        "selected-2026": 0.26778190187753004,
+        "matched-2026": 0.26772675905540905
+      }
+    },
+    "late": {
+      "all": {
+        "feeds": 4811,
+        "candidates": 459944,
+        "positives": 7361,
+        "ndcg": {
+          "incumbent": 0.38059048279388674,
+          "selected": 0.380693404534955,
+          "matched": 0.3803719888486186
+        },
+        "comparisons": {
+          "selected_minus_incumbent": {
+            "delta_ndcg": 0.00010292174106823313,
+            "ci95": [
+              -0.00021217981406855037,
+              0.00044905589411935106
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 517,
+            "degraded_feeds": 536,
+            "unchanged_feeds": 3758
+          },
+          "matched_minus_incumbent": {
+            "delta_ndcg": -0.00021849394526813988,
+            "ci95": [
+              -0.0007047584579305584,
+              0.0002798206040762548
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 571,
+            "degraded_feeds": 664,
+            "unchanged_feeds": 3576
+          },
+          "selected_minus_matched": {
+            "delta_ndcg": 0.000321415686336373,
+            "ci95": [
+              -0.00016608107041946645,
+              0.0008212830578227844
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 661,
+            "degraded_feeds": 551,
+            "unchanged_feeds": 3599
+          }
+        }
+      },
+      "segment": {
+        "feeds": 1487,
+        "candidates": 306880,
+        "positives": 2934,
+        "ndcg": {
+          "incumbent": 0.27080168980583424,
+          "selected": 0.27113468005215513,
+          "matched": 0.27009478034336953
+        },
+        "comparisons": {
+          "selected_minus_incumbent": {
+            "delta_ndcg": 0.00033299024632096126,
+            "ci95": [
+              -0.0006506600462328303,
+              0.0014326196137980584
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 1486,
+            "feeds": 1487,
+            "improved_feeds": 517,
+            "degraded_feeds": 536,
+            "unchanged_feeds": 434
+          },
+          "matched_minus_incumbent": {
+            "delta_ndcg": -0.000706909462464708,
+            "ci95": [
+              -0.002295724697804524,
+              0.0009006286446288209
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 1486,
+            "feeds": 1487,
+            "improved_feeds": 571,
+            "degraded_feeds": 664,
+            "unchanged_feeds": 252
+          },
+          "selected_minus_matched": {
+            "delta_ndcg": 0.0010398997087856696,
+            "ci95": [
+              -0.0005221033482664905,
+              0.0026673526790431
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 1486,
+            "feeds": 1487,
+            "improved_feeds": 661,
+            "degraded_feeds": 551,
+            "unchanged_feeds": 275
+          }
+        }
+      },
+      "long_ndcg_by_seed": {
+        "selected-666": 0.27220000764515395,
+        "matched-666": 0.27254981963424735,
+        "selected-42": 0.27022211172126226,
+        "matched-42": 0.26894135919331424,
+        "selected-2026": 0.2689367302525627,
+        "matched-2026": 0.2679843134070372
+      }
+    }
+  },
+  "hashes": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "archived_seed_666": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+    "checkpoint_666": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+    "archived_seed_42": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+    "checkpoint_42": "5328b3c02655eb52920ec2b47141665abf60cbc17a446831f562566a381d8d1e",
+    "archived_seed_2026": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325",
+    "checkpoint_2026": "bfa96332840c464e7785ee5d6315be9fbd7cc1816c7496e8abad33bfa023d24a",
+    "behavioral_sid_42": "5e5a4ba9a0278d4bf3e2a3140fe443d8ed311ecdc7ac9f2d3d41d2e7c6170b55",
+    "behavioral_sid_666": "4351a11629334eb53deca566e207a6bf6fc47ccd950f9516f05ca9d574ace7b6",
+    "training_audit": "d20afb29e81fdd347428273a0db2b49070dd9fb23daa7667fa331d1733067879",
+    "pairs": "7c95242246644ea0ebdbefa6f986fb45fbd7493a42937edf47d16985ad3baef5",
+    "keys": "3d9ba86a1ac053415496965bd2b26b74472dc842853b8e453e750001b6a00ff3",
+    "selected-666": "b7fa35a0e15eddfa1267f973643ad4e7249de13770a95fd39daf11891db6d806",
+    "matched-666": "69322ebef0b2444aa7a5aeeb358f8284d1c3a150a8f0925354f16caa73b7a5a0",
+    "selected-42": "2b03484ae366d66dccc3b2896c696c85d30548a974071e35ef3705901fd99de6",
+    "matched-42": "3973c62d143d6582cbc0a0e5c17f7b02f996cf7654b70c6e717bb8ea94038621",
+    "selected-2026": "0d65a88ae3d49fd498fd0fdedc8c534090e78190e9892cbcc841c96101ffd4e7",
+    "matched-2026": "fafb31861e376e2ffe7431fdf4c4a22c9109e4af5eb5ea4d782fe8824be068ba",
+    "per_feed": "9884325f4ac644dcbd16495812d6bf6f6708623a0245c191548ed1ee8d00225e",
+    "official_scorer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "evaluation_source": "ea8a3365c74348f728b22c6327ac99ac1311099e52350ade1d0667d82968f2fb"
+  }
+}

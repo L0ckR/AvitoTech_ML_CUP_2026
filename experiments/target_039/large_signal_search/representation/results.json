@@ -1,0 +1,103 @@
+{
+  "build": {
+    "paired_positive_choices": 1155981,
+    "usable_distinct_users": 709894,
+    "source_shards": 128,
+    "positive_pairs": 430711,
+    "positive_votes": 432358,
+    "negative_pairs": 391249,
+    "negative_votes": 392210
+  },
+  "fit_feeds": 7533,
+  "rank_curve": [
+    0.29415501225715757,
+    0.5442595543138684
+  ],
+  "fit_rows_supported": 2890,
+  "coefficients": {
+    "popularity_control": [
+      0.10963341214555533,
+      0.02518747444719513,
+      0.12810010267307442
+    ],
+    "choice_edges": [
+      0.1623013083637237,
+      -0.09832434993431187,
+      0.25001035502517627,
+      0.07040189002458891,
+      -0.5252187276145339,
+      0.4811543333504935,
+      0.22557359364406118
+    ]
+  },
+  "waves": {
+    "early": {
+      "n": 2069,
+      "rows": 202266,
+      "supported_candidates": 672,
+      "supported_pos": 25,
+      "positives": 3125,
+      "supported_feeds": 461,
+      "mean_ndcg": {
+        "popularity_control": 0.3800811434512849,
+        "choice_edges": 0.3797965512168423,
+        "incumbent": 0.37999996367008193,
+        "support_ceiling": 0.38503979465856614
+      },
+      "delta": {
+        "popularity_control": 8.117978120297532e-05,
+        "choice_edges": -0.00020341245323956424,
+        "incumbent": 0.0,
+        "support_ceiling": 0.005039830988484189
+      },
+      "enhanced_vs_control": -0.00028459223444253956,
+      "paired": {
+        "delta_ndcg": -0.00020341245323956424,
+        "ci95": [
+          -0.0011182490690913414,
+          0.0006312082564344807
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 12,
+        "degraded_feeds": 75
+      }
+    },
+    "late": {
+      "n": 4811,
+      "rows": 459944,
+      "supported_candidates": 1403,
+      "supported_pos": 51,
+      "positives": 7361,
+      "supported_feeds": 916,
+      "mean_ndcg": {
+        "popularity_control": 0.38053815419752124,
+        "choice_edges": 0.38063295843499517,
+        "incumbent": 0.38059048279388674,
+        "support_ceiling": 0.38546545148735967
+      },
+      "delta": {
+        "popularity_control": -5.2328596365553414e-05,
+        "choice_edges": 4.2475641108432586e-05,
+        "incumbent": 0.0,
+        "support_ceiling": 0.004874968693472983
+      },
+      "enhanced_vs_control": 9.480423747398599e-05,
+      "paired": {
+        "delta_ndcg": 4.2475641108432586e-05,
+        "ci95": [
+          -0.0005245226789745206,
+          0.0005955784055242385
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 38,
+        "degraded_feeds": 154
+      }
+    }
+  }
+}

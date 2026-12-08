@@ -1,0 +1,102 @@
+{
+  "checkpoint": ".cache/target040/dec04_neural/e125/source-epoch2.pt",
+  "train_feeds": 4096,
+  "train_candidates": 252398,
+  "ridge": 0.2,
+  "weights": "Normalized inverse update size in first seeded epoch of each batching policy; actual rosters. Both optimize the same 128-dimensional original click head and same fixed candidate subsets, regularized about epoch 2. Shared encoder and position head are frozen.",
+  "source_draw": "Uniform source slates in common20, known validation/test buyers excluded. Source checkpoint previously trained on these slates.",
+  "capped_inverse_pos_mass_below_one": 2,
+  "official": {
+    "base": {
+      "all": 0.3792539187036029,
+      "early": 0.37567832739805973,
+      "late": 0.3801651259278733
+    },
+    "current": {
+      "all": 0.3795494889806564,
+      "early": 0.3763626826730702,
+      "late": 0.38013400568239886
+    },
+    "original": {
+      "all": 0.3796244379567411,
+      "early": 0.37661832966786324,
+      "late": 0.38017700500825213
+    }
+  },
+  "paired": {
+    "original_minus_base": {
+      "all": {
+        "delta_ndcg": 0.0003705192531382788,
+        "cluster_bootstrap_ci95": [
+          -6.318473538145359e-05,
+          0.000818780788102673
+        ],
+        "better_feeds": 2645,
+        "worse_feeds": 2116
+      },
+      "early": {
+        "delta_ndcg": 0.0009400022698038323,
+        "cluster_bootstrap_ci95": [
+          -0.0002645515443960922,
+          0.0020767738315850687
+        ],
+        "better_feeds": 404,
+        "worse_feeds": 293
+      },
+      "late": {
+        "delta_ndcg": 1.187908037787857e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0007810813162845947,
+          0.0007509990495629606
+        ],
+        "better_feeds": 847,
+        "worse_feeds": 725
+      }
+    },
+    "original_minus_current": {
+      "all": {
+        "delta_ndcg": 7.49489760849003e-05,
+        "cluster_bootstrap_ci95": [
+          -0.00011012496937436175,
+          0.0002703449671855245
+        ],
+        "better_feeds": 908,
+        "worse_feeds": 934
+      },
+      "early": {
+        "delta_ndcg": 0.0002556469947929626,
+        "cluster_bootstrap_ci95": [
+          -0.00038488003860834085,
+          0.0009565738847102191
+        ],
+        "better_feeds": 137,
+        "worse_feeds": 121
+      },
+      "late": {
+        "delta_ndcg": 4.2999325853374156e-05,
+        "cluster_bootstrap_ci95": [
+          -0.00016358851920998246,
+          0.0002757936955580842
+        ],
+        "better_feeds": 306,
+        "worse_feeds": 319
+      }
+    }
+  },
+  "optim": {
+    "current": {
+      "success": true,
+      "objective": 3.8926269674709753,
+      "iterations": 9,
+      "max_gradient": 1.357740256935358e-05
+    },
+    "original": {
+      "success": true,
+      "objective": 3.809689547725255,
+      "iterations": 8,
+      "max_gradient": 1.8748105503618717e-05
+    }
+  },
+  "scorer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "wall_seconds": 80.0
+}

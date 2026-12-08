@@ -1,0 +1,123 @@
+{
+  "sources": {
+    "spring": "https://www.kaggle.com/datasets/nikitakuznetsof/avito-ml-cup-2026",
+    "official_spring": "https://ods.ai/competitions/avitotechmlcup2026/dataset",
+    "official_fall": "https://ods.ai/competitions/avitotechrecsys2026/dataset",
+    "single_file_public_endpoint": "https://api.kaggle.com/v1/datasets/download/nikitakuznetsof/avito-ml-cup-2026/item_features.parquet"
+  },
+  "spring_source_class": "Public participant mirror; listed column names and official ODS schema agree. Official S3 bucket NoSuchBucket at time of check; no official byte checksum available.",
+  "spring_rows": 178327659,
+  "spring_columns": [
+    "item_id",
+    "vertical_id",
+    "category_ext_y",
+    "region_id_y",
+    "loc_id_y",
+    "sid_0_y",
+    "sid_1_y",
+    "sid_2_y",
+    "sid_3_y"
+  ],
+  "spring_row_groups": 681,
+  "used_row_groups": [
+    0,
+    48,
+    96,
+    144,
+    192,
+    240,
+    288,
+    336,
+    384,
+    415
+  ],
+  "rows_sampled": 2621440,
+  "sample_id_range": [
+    2,
+    110624767
+  ],
+  "remote_total_bytes": 1941832743,
+  "network_range_bytes_including_footer": 9804234,
+  "fall_filtered_unique_candidate_ids": 3401427,
+  "fall_val_test_same_id_positive_control": {
+    "common_unambiguous_ids": 219515,
+    "same_category_exact": 219451
+  },
+  "items_with_equal_numeric_item_id": 80360,
+  "fitted": 39985,
+  "held": 40375,
+  "held_fall_majority_acc": 0.13991331269349847,
+  "permutation": "96 shuffles of spring category within floor(item_id / 8192). Sort matched unique item IDs. NumPy default_rng(498032) selects fit with random(n) < 0.5, then generates independent within-block order for every permutation.",
+  "observed": {
+    "held_optimal_relabel_accuracy": 0.1393188854489164,
+    "held_mean_log_likelihood_gain_over_fall_prior_nats": -0.024036683715651416,
+    "held_equal_numeric_category_fraction": 0.023306501547987617,
+    "held_pair_same_fall_category_given_same_spring_category": 0.056366880467300144
+  },
+  "null_mean": {
+    "held_optimal_relabel_accuracy": 0.13949174406604747,
+    "held_mean_log_likelihood_gain_over_fall_prior_nats": -0.023632481257354444,
+    "held_equal_numeric_category_fraction": 0.023471362229102167,
+    "held_pair_same_fall_category_given_same_spring_category": 0.056306974399045494
+  },
+  "null_2p5": {
+    "held_optimal_relabel_accuracy": 0.13879876160990712,
+    "held_mean_log_likelihood_gain_over_fall_prior_nats": -0.026456534689694788,
+    "held_equal_numeric_category_fraction": 0.022235294117647058,
+    "held_pair_same_fall_category_given_same_spring_category": 0.0556182284254131
+  },
+  "null_97p5": {
+    "held_optimal_relabel_accuracy": 0.13991331269349847,
+    "held_mean_log_likelihood_gain_over_fall_prior_nats": -0.02126806527401678,
+    "held_equal_numeric_category_fraction": 0.02471517027863777,
+    "held_pair_same_fall_category_given_same_spring_category": 0.05696715008619882
+  },
+  "semantic_replay": {
+    "spring_sid": "sid_0_y",
+    "row_groups": [
+      0,
+      96,
+      240,
+      384
+    ],
+    "pairs_numeric_id_to_test_vector": 22444,
+    "fit": 11055,
+    "held": 11389,
+    "number_different_spring_sid": 977,
+    "definition": "Out-of-item held mean of dot(unit autumn vector, early same-SID mean minus global early mean); means shrink by 8. Within-category variant subtracts early mean vector for each autumn category before both fitting and scoring.",
+    "randomization": "64 shuffles spring SID within item_id // 8192, fixed seed 415036. Zero/random expectation corresponds to no held geometric information.",
+    "observed": {
+      "raw_vectors": -8.076281860105426e-05,
+      "subtract_early_mean_by_autumn_category": -1.7630292843422643e-05
+    },
+    "null_mean": {
+      "raw_vectors": 2.72660340376921e-05,
+      "subtract_early_mean_by_autumn_category": 5.796029480618559e-07
+    },
+    "null_2p5": {
+      "raw_vectors": -0.0002646691246334545,
+      "subtract_early_mean_by_autumn_category": -0.00014861653304401189
+    },
+    "null_97p5": {
+      "raw_vectors": 0.00035691974770356706,
+      "subtract_early_mean_by_autumn_category": 0.00015732661815999198
+    }
+  },
+  "network_range_bytes_including_footer_and_sid": 11110386,
+  "original_s3_error": {
+    "status": 404,
+    "xml_code": "NoSuchBucket",
+    "checked_utc": "2026-11-20"
+  },
+  "checksums_available": "Official publication lists a size, not a checksum. Both public mirrors report exactly 1941832743 bytes for item_features.parquet. Only the nikitakuznetsof copy was sampled.",
+  "replication_details": {
+    "category_mapping": "Count autumn categories over fit IDs for every spring category. Add 48 observations at the fit autumn category prior (half-count prior smoothing). Predict held argmax. Permutations repeat the whole fit.",
+    "scope": "Distinct autumn validation/test candidate IDs with a unique consistent category both within each split and across their observed splits. All test labels and validation labels excluded. The semantic check only uses test candidates whose vector index and category are unambiguous.",
+    "second_kaggle_mirror": "https://www.kaggle.com/datasets/osself/avitotech-ml-cup-2026-full",
+    "spring_parquet_numerical_columns_fetched": [
+      "item_id",
+      "category_ext_y",
+      "sid_0_y"
+    ]
+  }
+}

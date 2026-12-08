@@ -1,0 +1,371 @@
+{
+  "metric": "Full-list NDCG on every feed; ties in predicted scores are broken by ascending item_id.",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "positives": 3125,
+      "available_feeds": 2044,
+      "available_candidates": 199443,
+      "available_positives": 3093,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "signal": 0.3792225305192403,
+        "reverse": 0.37891834330291607,
+        "history": 0.3787289438915754
+      },
+      "contrasts": {
+        "signal_vs_r02": {
+          "delta_ndcg": 0.00052605749149595,
+          "ci95": [
+            -0.00011735112667515003,
+            0.0012172254118957956
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 412,
+          "degraded_feeds": 439,
+          "neutral_feeds": 1218,
+          "top1": {
+            "changed": 23,
+            "fixed": 2,
+            "spoiled": 0,
+            "same_target_among_changed": 21
+          },
+          "top10": {
+            "new_slots": 510,
+            "positives_in": 15,
+            "positives_out": 19
+          }
+        },
+        "reverse_vs_r02": {
+          "delta_ndcg": 0.0002218702751717505,
+          "ci95": [
+            -0.00033057617055921314,
+            0.0008072293857081333
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 407,
+          "degraded_feeds": 448,
+          "neutral_feeds": 1214,
+          "top1": {
+            "changed": 19,
+            "fixed": 1,
+            "spoiled": 0,
+            "same_target_among_changed": 18
+          },
+          "top10": {
+            "new_slots": 493,
+            "positives_in": 14,
+            "positives_out": 20
+          }
+        },
+        "history_vs_r02": {
+          "delta_ndcg": 3.2470863831148315e-05,
+          "ci95": [
+            -0.00039986179917809984,
+            0.00044125995892795836
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 436,
+          "degraded_feeds": 465,
+          "neutral_feeds": 1168,
+          "top1": {
+            "changed": 6,
+            "fixed": 0,
+            "spoiled": 0,
+            "same_target_among_changed": 6
+          },
+          "top10": {
+            "new_slots": 523,
+            "positives_in": 13,
+            "positives_out": 19
+          }
+        },
+        "signal_vs_reverse": {
+          "delta_ndcg": 0.0003041872163241995,
+          "ci95": [
+            -9.877769900203586e-06,
+            0.0007517773584806571
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 275,
+          "degraded_feeds": 255,
+          "neutral_feeds": 1539,
+          "top1": {
+            "changed": 6,
+            "fixed": 1,
+            "spoiled": 0,
+            "same_target_among_changed": 5
+          },
+          "top10": {
+            "new_slots": 150,
+            "positives_in": 6,
+            "positives_out": 4
+          }
+        },
+        "signal_vs_history": {
+          "delta_ndcg": 0.0004935866276648017,
+          "ci95": [
+            8.169721709023831e-07,
+            0.001114294709220493
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 334,
+          "degraded_feeds": 313,
+          "neutral_feeds": 1422,
+          "top1": {
+            "changed": 21,
+            "fixed": 2,
+            "spoiled": 0,
+            "same_target_among_changed": 19
+          },
+          "top10": {
+            "new_slots": 234,
+            "positives_in": 8,
+            "positives_out": 6
+          }
+        }
+      },
+      "oracle_signal_or_r02_delta": 0.0019350032829275607
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "positives": 7361,
+      "available_feeds": 4742,
+      "available_candidates": 453378,
+      "available_positives": 7280,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "signal": 0.37932438695536286,
+        "reverse": 0.3793807169430028,
+        "history": 0.3792791635933341
+      },
+      "contrasts": {
+        "signal_vs_r02": {
+          "delta_ndcg": 8.479924543191638e-05,
+          "ci95": [
+            -0.0002971603335415755,
+            0.00044632819013366707
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 957,
+          "degraded_feeds": 1069,
+          "neutral_feeds": 2785,
+          "top1": {
+            "changed": 34,
+            "fixed": 1,
+            "spoiled": 2,
+            "same_target_among_changed": 31
+          },
+          "top10": {
+            "new_slots": 1236,
+            "positives_in": 43,
+            "positives_out": 36
+          }
+        },
+        "reverse_vs_r02": {
+          "delta_ndcg": 0.00014112923307180985,
+          "ci95": [
+            -0.00023719533347810876,
+            0.0004998670528409214
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 909,
+          "degraded_feeds": 1039,
+          "neutral_feeds": 2863,
+          "top1": {
+            "changed": 26,
+            "fixed": 1,
+            "spoiled": 3,
+            "same_target_among_changed": 22
+          },
+          "top10": {
+            "new_slots": 1202,
+            "positives_in": 43,
+            "positives_out": 36
+          }
+        },
+        "history_vs_r02": {
+          "delta_ndcg": 3.957588340313012e-05,
+          "ci95": [
+            -0.0002493034400215396,
+            0.00034600991276642813
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 956,
+          "degraded_feeds": 1087,
+          "neutral_feeds": 2768,
+          "top1": {
+            "changed": 7,
+            "fixed": 1,
+            "spoiled": 0,
+            "same_target_among_changed": 6
+          },
+          "top10": {
+            "new_slots": 1264,
+            "positives_in": 46,
+            "positives_out": 35
+          }
+        },
+        "signal_vs_reverse": {
+          "delta_ndcg": -5.6329987639893495e-05,
+          "ci95": [
+            -0.0002213614017919979,
+            0.00010695003728879274
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 595,
+          "degraded_feeds": 619,
+          "neutral_feeds": 3597,
+          "top1": {
+            "changed": 12,
+            "fixed": 1,
+            "spoiled": 0,
+            "same_target_among_changed": 11
+          },
+          "top10": {
+            "new_slots": 306,
+            "positives_in": 11,
+            "positives_out": 11
+          }
+        },
+        "signal_vs_history": {
+          "delta_ndcg": 4.522336202878629e-05,
+          "ci95": [
+            -0.0002591122995643225,
+            0.0003274785166163009
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 745,
+          "degraded_feeds": 750,
+          "neutral_feeds": 3316,
+          "top1": {
+            "changed": 33,
+            "fixed": 0,
+            "spoiled": 2,
+            "same_target_among_changed": 31
+          },
+          "top10": {
+            "new_slots": 518,
+            "positives_in": 15,
+            "positives_out": 19
+          }
+        }
+      },
+      "oracle_signal_or_r02_delta": 0.001706664026652599
+    }
+  },
+  "matched_choices": {
+    "pairing": "Each covered positive vs the nearest covered negative within five r02 ranks in the same feed; at least one of the two raw log-lifts must differ by >1e-7. Equal distances favor the lower item_id. Scores are log(next-state probability) minus log(state prior). Ties within 1e-7 count as half a correct choice. Negative candidates can repeat across positive anchors. Cluster intervals use the same 5,000 draws by user as the NDCG evaluation, with each pair weighted equally.",
+    "waves": {
+      "early": {
+        "pairs": 2858,
+        "feeds_with_pairs": 1938,
+        "user_clusters": 1935,
+        "mean_distance": 1.2515745276417074,
+        "signal_accuracy": 0.5489853044086774,
+        "reverse_accuracy": 0.5530090972708187,
+        "r02_accuracy": 0.549335199440168,
+        "signal_ties": 4,
+        "reverse_ties": 9,
+        "differences": {
+          "signal_minus_reverse": {
+            "difference": -0.004023792862141357,
+            "ci95": [
+              -0.015670184769510234,
+              0.007595095093528884
+            ]
+          },
+          "signal_minus_half": {
+            "difference": 0.0489853044086774,
+            "ci95": [
+              0.029544711430315885,
+              0.06853646326270221
+            ]
+          },
+          "signal_minus_r02": {
+            "difference": -0.0003498950314905528,
+            "ci95": [
+              -0.026232208813269695,
+              0.025356754589644113
+            ]
+          }
+        }
+      },
+      "late": {
+        "pairs": 6781,
+        "feeds_with_pairs": 4500,
+        "user_clusters": 4499,
+        "mean_distance": 1.2655950449786166,
+        "signal_accuracy": 0.5530895148208229,
+        "reverse_accuracy": 0.5530895148208229,
+        "r02_accuracy": 0.555227842501106,
+        "signal_ties": 13,
+        "reverse_ties": 29,
+        "differences": {
+          "signal_minus_reverse": {
+            "difference": 0.0,
+            "ci95": [
+              -0.007629233440901231,
+              0.007083614297093407
+            ]
+          },
+          "signal_minus_half": {
+            "difference": 0.053089514820822886,
+            "ci95": [
+              0.04073676967298734,
+              0.0654879844847814
+            ]
+          },
+          "signal_minus_r02": {
+            "difference": -0.0021383276802831442,
+            "ci95": [
+              -0.0184457717585862,
+              0.013710027891729756
+            ]
+          }
+        }
+      }
+    }
+  },
+  "sha256": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "sid": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108",
+    "predictions": "417a7c014438d60c103a2ea2fe20fbc29e0d58515784f03936f43fe9c57a077a",
+    "features": "cdd29597ce4eb8db4c735dadaa1d9c989760ee3e67bbe0388a9690eb8d83a7f2",
+    "per_feed": "64c1c847278d1c0c46850e4efbabb901c80d83aaf1c35261b5c7addbe8e82143",
+    "evaluator": "2147ff39a8baeda20451fcbe939411939de9872267cce8ac7a6ce7dd757970ed",
+    "matches": "7f9abf4bd8f88615076bd270fb6b78a1c75f2ba7dd427e5e1fc328c5338ebc04"
+  }
+}

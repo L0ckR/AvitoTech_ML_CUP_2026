@@ -1,0 +1,71 @@
+{
+  "teacher_total_variation_mean": 0.031703535467386246,
+  "arms": {
+    "hard": {
+      "menus": 4818,
+      "nll": 4.117038249969482,
+      "mrr": 0.12699587861050116,
+      "top1_correct": 193,
+      "ndcg_next": 0.28613049588301587,
+      "mean_rank": 38.249273557492735,
+      "kl_from_true_at_T": 0.02010846510529518,
+      "kl_from_sham_at_T": 0.020351966843008995,
+      "source_largest_teacher_difference_quartile": {
+        "n": 1205,
+        "mrr": 0.1420826599566543,
+        "nll": 4.0158233642578125,
+        "top1": 60
+      }
+    },
+    "real": {
+      "menus": 4818,
+      "nll": 4.115240097045898,
+      "mrr": 0.12607577104021944,
+      "top1_correct": 180,
+      "ndcg_next": 0.2856950239116106,
+      "mean_rank": 38.179742631797424,
+      "kl_from_true_at_T": 0.01153554767370224,
+      "kl_from_sham_at_T": 0.011498650535941124,
+      "source_largest_teacher_difference_quartile": {
+        "n": 1205,
+        "mrr": 0.13684356041205215,
+        "nll": 4.014190673828125,
+        "top1": 49
+      }
+    },
+    "sham": {
+      "menus": 4818,
+      "nll": 4.11510705947876,
+      "mrr": 0.126192196293676,
+      "top1_correct": 179,
+      "ndcg_next": 0.28579920619138527,
+      "mean_rank": 38.165006226650064,
+      "kl_from_true_at_T": 0.011437601409852505,
+      "kl_from_sham_at_T": 0.011364915408194065,
+      "source_largest_teacher_difference_quartile": {
+        "n": 1205,
+        "mrr": 0.13712372998820702,
+        "nll": 4.014514923095703,
+        "top1": 50
+      }
+    }
+  },
+  "contrasts": {
+    "real_minus_hard": {
+      "top1_helped": 68,
+      "top1_hurt": 81,
+      "mrr_delta": -0.0009201075702816874
+    },
+    "real_minus_sham": {
+      "top1_helped": 7,
+      "top1_hurt": 6,
+      "mrr_delta": -0.0001164252534565461
+    }
+  },
+  "held_specific_contrast_direction": {
+    "centered_logit_cosine": 0.06162159050815229,
+    "teacher_contrast_rms": 0.17733449082648525,
+    "student_contrast_rms": 0.011921084836216633,
+    "r2_for_undosed_student": 0.0037658365190395005
+  }
+}

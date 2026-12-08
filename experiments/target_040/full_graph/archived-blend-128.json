@@ -1,0 +1,86 @@
+{
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "old": 0.3786964730277443,
+        "new": 0.3834260558657214,
+        "half": 0.3815853938232794,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "half_minus_old": {
+          "delta": 0.00288892079553506,
+          "ci95": [
+            -0.0009701486151548622,
+            0.006827727943241669
+          ],
+          "better": 957,
+          "worse": 705
+        },
+        "half_minus_new": {
+          "delta": -0.0018406620424420556,
+          "ci95": [
+            -0.005360015825923897,
+            0.0015744902597578123
+          ],
+          "better": 756,
+          "worse": 765
+        },
+        "half_minus_issued_swa512": {
+          "delta": -0.009220367515039716,
+          "ci95": [
+            -0.013783352896772986,
+            -0.004756948313922224
+          ],
+          "better": 751,
+          "worse": 870
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "old": 0.37923958770993094,
+        "new": 0.38600860582794677,
+        "half": 0.3843642894609231,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "half_minus_old": {
+          "delta": 0.005124701750992165,
+          "ci95": [
+            0.0023159044161989747,
+            0.007882457504770849
+          ],
+          "better": 2184,
+          "worse": 1681
+        },
+        "half_minus_new": {
+          "delta": -0.001644316367023644,
+          "ci95": [
+            -0.003889626421483206,
+            0.0004574570713103028
+          ],
+          "better": 1788,
+          "worse": 1682
+        },
+        "half_minus_issued_swa512": {
+          "delta": -0.006864498051256321,
+          "ci95": [
+            -0.009563049705147358,
+            -0.004302489680300512
+          ],
+          "better": 1671,
+          "worse": 2075
+        }
+      }
+    }
+  },
+  "tree_val_sha": "bf152b6edaa29a91e99755b43956ea4506cd912655b9f13355b48b0502fcf04c",
+  "archive_val_sha": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+  "archive_test_sha": "d3839fb9d655535c729795747b31629105a008d184b42ee70ab695d791a191d5",
+  "tree_step": 128,
+  "weight": 0.5,
+  "historical_selection": "Checkpoint by tune NDCG; equal-weight rank ensemble of all requested seeds; late reused"
+}

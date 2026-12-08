@@ -1,0 +1,17 @@
+{
+  "selection": "Largest excess of positives below rank 10 on 7533 clean OOF feeds among segments with at least 100 deep positives and 1000 deep exposures. Held waves characterize the selected error and have been reused in other work.",
+  "selected_error": "official history_256_max >= 0.85 and history_32_max < 0.85 with positive below rank 10",
+  "mechanism": "Return to a past interest across separated bouts of exposure to distinct similar items. A single burst may give the same nearest-neighbor cosine and count.",
+  "source": "Official user history before current feed, up to 256 events; exclude the candidate's ID, deduplicate historical IDs; isolated matches at cosine >= 0.85 or 0.80. A new bout needs at least eight events between matches.",
+  "control": "Permute the order of distinct available old items within the same feed. Preserve positions 1-32, missing positions, similarity multiset, count, identities and strongest match. Every candidate is evaluated on the same permuted history.",
+  "target_region_for_diagnostics": "Use the original archived full and first-32 cosines so diagnostic denominators can be reconciled with the error audit. Conditioning on observed positives is confined to diagnostics.",
+  "models": {
+    "fit": "Strictly OOF three-seed r02 on 7533 randomized feeds, excluding identifiable users shared with later waves. No held labels in model fitting.",
+    "anchor": "Monotone logit of the within-feed r02 rank percentile. Equal weight per feed, uniform positive target distribution over all candidates. Fit the anchor slope and a small additive regularized residual on fit.",
+    "common": "Old and recent maximum similarity, thresholded counts, amount of available history, old-only membership and interaction with depth. Inputs available at inference.",
+    "signal": "Common model plus chronology of late matches: number of separate bouts at two similarity thresholds, span, recency and separation of bouts, size of the most recent bout. Share across candidates and add interactions with old-only membership. Continuous inputs are bounded; L2 coefficient 0.002 in average feed loss.",
+    "control": "Same dimensions, objective, penalty and candidates with the old-history timeline shuffled, separate model fit on the same labels.",
+    "dose": "For candidates in the target region add 0.15 logit per extra observed old bout at cosine >=0.85 (cap two extra bouts) to the base-only calibrated r02 anchor. Same rule for permuted history."
+  },
+  "evaluation": "Score full candidate sets across all ranks. No restriction to the deep positions or to feed lengths. Primary NDCG contrasts vs archive r02, shuffled chronology, and order-free support model must improve on both historical waves. Report paired 95% intervals by user. Compare actual deltas and oracle limits with Public gap 0.0187292688."
+}

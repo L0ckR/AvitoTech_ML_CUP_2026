@@ -1,0 +1,154 @@
+{
+  "training_rows": 8950301,
+  "held_source_rows": 685276,
+  "source_ndcg": {
+    "direct": 0.37477601816453965,
+    "future": 0.37486248419820484,
+    "future_observed": 0.39084310198332745,
+    "sham": 0.3747550251945747,
+    "sham_observed": 0.3747444326182964
+  },
+  "weights": {
+    "future_vs_direct": {
+      "base": 1.0011556594226234,
+      "expert": -0.003668433892443058,
+      "scale": 0.08662202113057525
+    },
+    "sham_vs_direct": {
+      "base": 0.9989103138839356,
+      "expert": -0.008494526588333629,
+      "scale": 0.0030230331426925904
+    },
+    "full_future": {
+      "base": 0.988278068148509,
+      "expert": 0.013361276696121336,
+      "scale": 0.6193260498013912
+    },
+    "full_direct": {
+      "base": 0.9857698483306647,
+      "expert": 0.01644683578979578,
+      "scale": 0.6051854057667091
+    },
+    "full_sham": {
+      "base": 0.9858602085186396,
+      "expert": 0.016344695382476907,
+      "scale": 0.6046738751247277
+    }
+  },
+  "waves": {
+    "early": {
+      "future_vs_direct": {
+        "ndcg": 0.38112854059160006,
+        "delta": -0.0003426002653091845,
+        "public_mix": -0.00036710488553922137,
+        "first_fixed": 0,
+        "first_lost": 1
+      },
+      "sham_vs_direct": {
+        "ndcg": 0.38145501148175226,
+        "delta": -1.6129375157073956e-05,
+        "public_mix": -8.87136172078433e-06,
+        "first_fixed": 1,
+        "first_lost": 2
+      },
+      "full_future": {
+        "ndcg": 0.3813402944382856,
+        "delta": -0.0001308464186236924,
+        "public_mix": -0.000108636432542351,
+        "first_fixed": 2,
+        "first_lost": 1
+      },
+      "full_direct": {
+        "ndcg": 0.3811028028140302,
+        "delta": -0.0003683380428791608,
+        "public_mix": -0.0004008372076449496,
+        "first_fixed": 2,
+        "first_lost": 3
+      },
+      "full_sham": {
+        "ndcg": 0.3810917326673913,
+        "delta": -0.0003794081895179079,
+        "public_mix": -0.00040991285040661244,
+        "first_fixed": 2,
+        "first_lost": 3
+      },
+      "true_vs_sham_residual": {
+        "ndcg": 0.38112854059160006,
+        "delta": -0.00032647089015211053,
+        "public_mix": -0.00035823352381843704,
+        "first_fixed": 2,
+        "first_lost": 2
+      }
+    },
+    "late": {
+      "future_vs_direct": {
+        "ndcg": 0.38098947433723773,
+        "delta": -0.00013203379593901724,
+        "public_mix": -0.0001437451797417174,
+        "first_fixed": 3,
+        "first_lost": 4
+      },
+      "sham_vs_direct": {
+        "ndcg": 0.38106358845876925,
+        "delta": -5.791967440749303e-05,
+        "public_mix": -5.211746712818196e-05,
+        "first_fixed": 2,
+        "first_lost": 3
+      },
+      "full_future": {
+        "ndcg": 0.38105083268230555,
+        "delta": -7.067545087116593e-05,
+        "public_mix": -5.7824172754689e-05,
+        "first_fixed": 7,
+        "first_lost": 8
+      },
+      "full_direct": {
+        "ndcg": 0.38093057476542075,
+        "delta": -0.0001909333677559814,
+        "public_mix": -0.0001890203918469475,
+        "first_fixed": 7,
+        "first_lost": 8
+      },
+      "full_sham": {
+        "ndcg": 0.3809316197616178,
+        "delta": -0.00018988837155886493,
+        "public_mix": -0.00018811251689528213,
+        "first_fixed": 7,
+        "first_lost": 8
+      },
+      "true_vs_sham_residual": {
+        "ndcg": 0.38098947433723773,
+        "delta": -7.411412153152419e-05,
+        "public_mix": -9.16277126135354e-05,
+        "first_fixed": 6,
+        "first_lost": 6
+      }
+    }
+  },
+  "difficult_topics": {
+    "early": {
+      "neither_incumbent_nor_history_correct": 541,
+      "recovered_on_those": {
+        "future_vs_direct": 0,
+        "sham_vs_direct": 0
+      },
+      "incumbent_correct_in_eligible_sample": 674,
+      "lost_on_incumbent_correct": {
+        "future_vs_direct": 0,
+        "sham_vs_direct": 0
+      }
+    },
+    "late": {
+      "neither_incumbent_nor_history_correct": 1316,
+      "recovered_on_those": {
+        "future_vs_direct": 1,
+        "sham_vs_direct": 2
+      },
+      "incumbent_correct_in_eligible_sample": 1523,
+      "lost_on_incumbent_correct": {
+        "future_vs_direct": 2,
+        "sham_vs_direct": 5
+      }
+    }
+  }
+}

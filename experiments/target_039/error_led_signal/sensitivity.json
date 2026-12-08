@@ -1,0 +1,125 @@
+{
+  "strata": "same feed and same band of five positions, rank > 10, with observed number of positives fixed",
+  "nuisance": "empirical monotone CTR by exact rank and feed-size class, 5-fold by user on fit, trained only on fit for the two held waves",
+  "size_class_lower_edges": [
+    11,
+    21,
+    51,
+    120,
+    250
+  ],
+  "selected_group": "semantic_neighbor_only_beyond_32_085",
+  "multiplicity": "single fit-selected group; p values are descriptive for historical wave reuse",
+  "test": "conditional score at log odds ratio zero, user-cluster SE; conditional OR from exact set likelihood and cluster sandwich",
+  "excess_interval": "5000 paired user-cluster bootstrap draws, rank nuisance fixed",
+  "waves": {
+    "fit": {
+      "exchangeable_positions": {
+        "observed": 1562,
+        "expected": 1403.7,
+        "excess": 158.30000000000007,
+        "excess_95ci_user_bootstrap": [
+          103.69588846123072,
+          214.2676221130874
+        ],
+        "two_sided_cluster_score_p": 2.376720887043067e-08,
+        "conditional_odds_ratio": 1.2253928823920868,
+        "or_95ci_cluster_sandwich": [
+          1.142772081619142,
+          1.313987049884571
+        ],
+        "informative_blocks": 3776,
+        "feeds": 7533
+      },
+      "adjusted_for_exact_position": {
+        "observed": 1562,
+        "expected": 1405.6757803407995,
+        "excess": 156.32421965920065,
+        "excess_95ci_user_bootstrap": [
+          101.81026830203808,
+          211.8155450785118
+        ],
+        "two_sided_cluster_score_p": 3.4104971490772174e-08,
+        "conditional_odds_ratio": 1.222592932067787,
+        "or_95ci_cluster_sandwich": [
+          1.140149804795134,
+          1.310997441963942
+        ],
+        "informative_blocks": 3776,
+        "feeds": 7533
+      }
+    },
+    "early": {
+      "exchangeable_positions": {
+        "observed": 417,
+        "expected": 399.1,
+        "excess": 17.90000000000002,
+        "excess_95ci_user_bootstrap": [
+          -11.395880434782583,
+          48.27649842843325
+        ],
+        "two_sided_cluster_score_p": 0.24829806672069055,
+        "conditional_odds_ratio": 1.0874542628957713,
+        "or_95ci_cluster_sandwich": [
+          0.944240980217746,
+          1.2523887425617584
+        ],
+        "informative_blocks": 1047,
+        "feeds": 2069
+      },
+      "adjusted_for_exact_position": {
+        "observed": 417,
+        "expected": 399.4831964003829,
+        "excess": 17.516803599617162,
+        "excess_95ci_user_bootstrap": [
+          -11.77980027191751,
+          48.055498966395476
+        ],
+        "two_sided_cluster_score_p": 0.2581837967810706,
+        "conditional_odds_ratio": 1.0857235062725976,
+        "or_95ci_cluster_sandwich": [
+          0.9424824294164765,
+          1.2507347567240024
+        ],
+        "informative_blocks": 1047,
+        "feeds": 2069
+      }
+    },
+    "late": {
+      "exchangeable_positions": {
+        "observed": 970,
+        "expected": 884.1666666666666,
+        "excess": 85.83333333333337,
+        "excess_95ci_user_bootstrap": [
+          40.274619629604715,
+          130.73840741318367
+        ],
+        "two_sided_cluster_score_p": 0.0002094943787262065,
+        "conditional_odds_ratio": 1.1919638253800549,
+        "or_95ci_cluster_sandwich": [
+          1.088910870943714,
+          1.3047695628048277
+        ],
+        "informative_blocks": 2375,
+        "feeds": 4811
+      },
+      "adjusted_for_exact_position": {
+        "observed": 970,
+        "expected": 885.6855284802691,
+        "excess": 84.3144715197309,
+        "excess_95ci_user_bootstrap": [
+          38.71954100441315,
+          129.11457274135398
+        ],
+        "two_sided_cluster_score_p": 0.00027151512009903977,
+        "conditional_odds_ratio": 1.1886964823964414,
+        "or_95ci_cluster_sandwich": [
+          1.0856411709090719,
+          1.3015343974828117
+        ],
+        "informative_blocks": 2375,
+        "feeds": 4811
+      }
+    }
+  }
+}

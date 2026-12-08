@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-18T02:06:35Z",
+  "known_baseline": "full r02 rank ensemble, public 0.37060255264364106",
+  "known_leader_reported_by_user": "0.3982555809",
+  "variants": ["average of the three raw logits", "average of the three within-feed softmax probability distributions, temperature 1"],
+  "weights": "all seeds equal; same checkpoints as r02; ascending item ID for exact ties",
+  "selection": "calculate both on 2069 tune and 4811 late feeds; user paired bootstrap intervals and sign flip from joint_analysis; Holm for these two max-split p-values. Report as exploratory; data reused. Generate a new test candidate only upon positive replication and adjusted p <= 0.05; if both qualify use highest tune NDCG."
+}

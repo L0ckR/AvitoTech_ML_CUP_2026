@@ -1,0 +1,440 @@
+{
+  "split_timestamp": 1790075008,
+  "fit_timestamp_minmax": [
+    1790024448,
+    1790110848
+  ],
+  "fit_groups": 7533,
+  "early_half_groups": 3777,
+  "late_half_groups": 3756,
+  "coef": {
+    "all": {
+      "base": 0.9688960172835085,
+      "expert_standardized": 0.0867793924470305,
+      "scale": 0.35135163588708607,
+      "logit_bonus": 0.25491621098221634
+    },
+    "first_half": {
+      "base": 0.9815168033864972,
+      "expert_standardized": 0.09302263806853595,
+      "scale": 0.3527561074904857,
+      "logit_bonus": 0.2686682651179038
+    },
+    "second_half": {
+      "base": 0.9565805970848529,
+      "expert_standardized": 0.08038118050883698,
+      "scale": 0.3500431197770891,
+      "logit_bonus": 0.24005528221609
+    }
+  },
+  "foreign_coef": {
+    "base": 0.9995339634982613,
+    "expert_standardized": 0.008059767691907563,
+    "scale": 0.13220647234185123,
+    "logit_bonus": 0.06099191247093151
+  },
+  "waves": {
+    "early": {
+      "ndcg_baseline": 0.38147114085690925,
+      "ndcg_actual": 0.38202014324596756,
+      "delta": {
+        "raw": 0.0005490023890582738,
+        "public_mix": 0.0005981452220149748
+      },
+      "supported_rows": 29807,
+      "supported_positives": 760,
+      "deep_positives": 1105,
+      "deep_covered": 217,
+      "deep_to_top30": 56,
+      "top30_to_deep": 61,
+      "deep_to_top10": 2,
+      "deep_advanced": 217,
+      "deep_worsened": 589,
+      "deep_contribution": {
+        "raw": 0.000579634493221932,
+        "public_mix": 0.0006265724695168146
+      },
+      "shallow_contribution": {
+        "raw": -3.063210416365784e-05,
+        "public_mix": -2.8427247501840207e-05
+      },
+      "feeds_with_all_positives_deep": 506,
+      "such_feeds_with_any_covered_positive": 109,
+      "such_feeds_repaired": 36,
+      "first_fixed": 42,
+      "first_damaged": 39,
+      "improved": 430,
+      "harmed": 831,
+      "wrong_buyer_flag": {
+        "raw": -0.00032805189813908464,
+        "public_mix": -0.00038500182680754105
+      },
+      "actual_minus_wrong_buyer": {
+        "raw": 0.0008770542871973588,
+        "public_mix": 0.0009831470488225159
+      },
+      "alternatives": {
+        "independent_fit": {
+          "raw": 0.0005522365650985725,
+          "public_mix": 0.0006017595175401478
+        },
+        "early_fit_first_half": {
+          "raw": 0.000886265142657027,
+          "public_mix": 0.0009248529845483532
+        },
+        "early_fit_second_half": {
+          "raw": 0.0009193067704710207,
+          "public_mix": 0.0009678683523722508
+        },
+        "0.5": {
+          "raw": -2.0550327289978815e-05,
+          "public_mix": 7.755063732945306e-05
+        },
+        "1.5": {
+          "raw": -0.0006683253950803215,
+          "public_mix": -0.0005213584933179054
+        },
+        "2.0": {
+          "raw": -0.0013599591255101687,
+          "public_mix": -0.0013356854869977077
+        }
+      },
+      "short_only_no_refit": {
+        "raw": 0.0016132078618254922,
+        "public_mix": 0.001659780452815617
+      },
+      "conditional": {
+        "eligible_candidates": 12716,
+        "eligible_positives": 167,
+        "covered_positives_actual": 760,
+        "covered_positives_expected": 760.4686147186146,
+        "excess": -0.46861471861461723,
+        "actual_minus_placebo_mean_raw_and_public": [
+          -0.0006529522947688794,
+          -0.0006576274249582331
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.0012880512924004289,
+            -0.0012612294547556596
+          ],
+          [
+            0.00014393638384731103,
+            0.00015752606771076084
+          ]
+        ],
+        "actual_minus_placebo_on_short": -0.0007649577933365642
+      },
+      "same_category_and_degree": {
+        "eligible_candidates": 30280,
+        "eligible_positives": 509,
+        "covered_positives_actual": 760,
+        "covered_positives_expected": 699.3515586881299,
+        "excess": 60.6484413118701,
+        "actual_minus_placebo_mean_raw_and_public": [
+          -0.0003820352041489586,
+          -0.00027141106927593877
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.0021282936652275986,
+            -0.0019113521417751511
+          ],
+          [
+            0.0008203470152102694,
+            0.0008863868784283976
+          ]
+        ],
+        "actual_minus_placebo_on_short": 0.00039722053451241664
+      },
+      "by_length": [
+        {
+          "lo": 1,
+          "hi": 50,
+          "feeds": 844,
+          "delta": 0.003954652921939507
+        },
+        {
+          "lo": 51,
+          "hi": 119,
+          "feeds": 586,
+          "delta": -0.0023539486816211035
+        },
+        {
+          "lo": 120,
+          "hi": 10000,
+          "feeds": 639,
+          "delta": -0.0012870535144372593
+        }
+      ]
+    },
+    "late": {
+      "ndcg_baseline": 0.3811215081331767,
+      "ndcg_actual": 0.38240310926928,
+      "delta": {
+        "raw": 0.0012816011361032403,
+        "public_mix": 0.0013428395410965317
+      },
+      "supported_rows": 65346,
+      "supported_positives": 1794,
+      "deep_positives": 2608,
+      "deep_covered": 466,
+      "deep_to_top30": 143,
+      "top30_to_deep": 96,
+      "deep_to_top10": 2,
+      "deep_advanced": 466,
+      "deep_worsened": 1413,
+      "deep_contribution": {
+        "raw": 0.0004957611396029245,
+        "public_mix": 0.0005218076637391437
+      },
+      "shallow_contribution": {
+        "raw": 0.000785839996500316,
+        "public_mix": 0.0008210318773573884
+      },
+      "feeds_with_all_positives_deep": 1117,
+      "such_feeds_with_any_covered_positive": 237,
+      "such_feeds_repaired": 71,
+      "first_fixed": 76,
+      "first_damaged": 82,
+      "improved": 1032,
+      "harmed": 1788,
+      "wrong_buyer_flag": {
+        "raw": 2.5584547242095302e-05,
+        "public_mix": 1.843812365355076e-05
+      },
+      "actual_minus_wrong_buyer": {
+        "raw": 0.0012560165888611452,
+        "public_mix": 0.0013244014174429801
+      },
+      "alternatives": {
+        "independent_fit": {
+          "raw": 0.0012816011361032403,
+          "public_mix": 0.0013428395410965317
+        },
+        "early_fit_first_half": {
+          "raw": 0.0013260531975284773,
+          "public_mix": 0.0013702205936428318
+        },
+        "early_fit_second_half": {
+          "raw": 0.0012276887104057243,
+          "public_mix": 0.0013461022388929784
+        },
+        "0.5": {
+          "raw": 0.0011586997780564639,
+          "public_mix": 0.0013187003102668906
+        },
+        "1.5": {
+          "raw": 0.0018397445459930736,
+          "public_mix": 0.001888085796196704
+        },
+        "2.0": {
+          "raw": 0.0003816172134247235,
+          "public_mix": 0.0005104400392387539
+        }
+      },
+      "short_only_no_refit": {
+        "raw": 0.0013520224435920006,
+        "public_mix": 0.001411552127658199
+      },
+      "conditional": {
+        "eligible_candidates": 28713,
+        "eligible_positives": 391,
+        "covered_positives_actual": 1794,
+        "covered_positives_expected": 1766.6044372294373,
+        "excess": 27.39556277056272,
+        "actual_minus_placebo_mean_raw_and_public": [
+          0.00014807451887606429,
+          0.00016502910489079198
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.0001751585738786258,
+            -0.0001424602312900265
+          ],
+          [
+            0.00044268062020517306,
+            0.0004342746641891067
+          ]
+        ],
+        "actual_minus_placebo_on_short": 0.0001436710554710248
+      },
+      "same_category_and_degree": {
+        "eligible_candidates": 68426,
+        "eligible_positives": 1083,
+        "covered_positives_actual": 1794,
+        "covered_positives_expected": 1663.514345012581,
+        "excess": 130.4856549874189,
+        "actual_minus_placebo_mean_raw_and_public": [
+          0.0005652270042313861,
+          0.0005757208204672239
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.0006345056070809191,
+            -0.0006297500777901732
+          ],
+          [
+            0.0014879687420892027,
+            0.0014954302000095402
+          ]
+        ],
+        "actual_minus_placebo_on_short": 0.0007502142958227623
+      },
+      "by_length": [
+        {
+          "lo": 1,
+          "hi": 50,
+          "feeds": 2015,
+          "delta": 0.0032280793926159385
+        },
+        {
+          "lo": 51,
+          "hi": 119,
+          "feeds": 1309,
+          "delta": 0.00017661839715186903
+        },
+        {
+          "lo": 120,
+          "hi": 10000,
+          "feeds": 1487,
+          "delta": -0.0003833156638871706
+        }
+      ]
+    },
+    "pooled": {
+      "ndcg_baseline": 0.3812266520438457,
+      "ndcg_actual": 0.3822879411439553,
+      "delta": {
+        "raw": 0.0010612891001096302,
+        "public_mix": 0.001088558961658865
+      },
+      "supported_rows": 95153,
+      "supported_positives": 2554,
+      "deep_positives": 3713,
+      "deep_covered": 683,
+      "deep_to_top30": 199,
+      "top30_to_deep": 157,
+      "deep_to_top10": 4,
+      "deep_advanced": 683,
+      "deep_worsened": 2002,
+      "deep_contribution": {
+        "raw": 0.0005209841001607336,
+        "public_mix": 0.000556830992293178
+      },
+      "shallow_contribution": {
+        "raw": 0.0005403049999488968,
+        "public_mix": 0.0005317279693656872
+      },
+      "feeds_with_all_positives_deep": 1623,
+      "such_feeds_with_any_covered_positive": 346,
+      "such_feeds_repaired": 107,
+      "first_fixed": 118,
+      "first_damaged": 121,
+      "improved": 1462,
+      "harmed": 2619,
+      "wrong_buyer_flag": {
+        "raw": -8.07633896029135e-05,
+        "public_mix": -9.895182764108838e-05
+      },
+      "actual_minus_wrong_buyer": {
+        "raw": 0.0011420524897125441,
+        "public_mix": 0.0011875107892999536
+      },
+      "alternatives": {
+        "independent_fit": {
+          "raw": 0.001062261703340354,
+          "public_mix": 0.0010895256594640012
+        },
+        "early_fit_first_half": {
+          "raw": 0.0011937971676550718,
+          "public_mix": 0.0012095049390787687
+        },
+        "early_fit_second_half": {
+          "raw": 0.0011349500136433838,
+          "public_mix": 0.0011892194544387547
+        },
+        "0.5": {
+          "raw": 0.0008040677332945757,
+          "public_mix": 0.0009024827764003635
+        },
+        "1.5": {
+          "raw": 0.0010855008384231817,
+          "public_mix": 0.0011344361660972505
+        },
+        "2.0": {
+          "raw": -0.00014212136873462095,
+          "public_mix": -4.340458637455599e-05
+        }
+      },
+      "short_only_no_refit": {
+        "raw": 0.0014305678840462294,
+        "public_mix": 0.0014595838020874112
+      },
+      "conditional": {
+        "eligible_candidates": 41429,
+        "eligible_positives": 558,
+        "covered_positives_actual": 2554,
+        "covered_positives_expected": 2527.073051948052,
+        "excess": 26.926948051947875,
+        "actual_minus_placebo_mean_raw_and_public": [
+          -0.00015422322055944816,
+          -0.00013810815237864276
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.00047328185478695913,
+            -0.00042555344052132635
+          ],
+          [
+            3.7347750880899186e-05,
+            2.477881887867162e-05
+          ]
+        ],
+        "actual_minus_placebo_on_short": -0.00016470499266272372
+      },
+      "same_category_and_degree": {
+        "eligible_candidates": 98706,
+        "eligible_positives": 1592,
+        "covered_positives_actual": 2554,
+        "covered_positives_expected": 2362.8659037007105,
+        "excess": 191.13409629928947,
+        "actual_minus_placebo_mean_raw_and_public": [
+          0.0001888969255836338,
+          0.00022743882362193834
+        ],
+        "permutation_range_raw_and_public": [
+          [
+            -0.0006589886840645474,
+            -0.0006552288823988969
+          ],
+          [
+            0.0008937665897610246,
+            0.0009147026560027967
+          ]
+        ],
+        "actual_minus_placebo_on_short": 0.0005622150420174394
+      },
+      "by_length": [
+        {
+          "lo": 1,
+          "hi": 50,
+          "feeds": 2859,
+          "delta": 0.0034425697944169492
+        },
+        {
+          "lo": 51,
+          "hi": 119,
+          "feeds": 1895,
+          "delta": -0.0006059210794502215
+        },
+        {
+          "lo": 120,
+          "hi": 10000,
+          "feeds": 2126,
+          "delta": -0.0006549471250826114
+        }
+      ]
+    }
+  }
+}

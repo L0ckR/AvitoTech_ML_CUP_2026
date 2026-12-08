@@ -1,0 +1,318 @@
+{
+  "checkpoint_sha256": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+  "initial_weights_sha256": "5ebe9c0d32090a7ee8e58f7465199f6c58971a9fae631df0de8849f66314cf1d",
+  "history_limit": 128,
+  "features": [
+    "f4",
+    "f5"
+  ],
+  "loc_spread_bounds": [
+    [
+      0.08097120374441147,
+      0.037299275398254395
+    ],
+    [
+      0.09833443909883499,
+      0.04767214506864548
+    ]
+  ],
+  "attack_witness": {
+    "first_order_ListNet_change": {
+      "adversarial": 0.026650624349713326,
+      "random": 3.3889824408106506e-05
+    },
+    "finite_shift_check_first_four_batches": [
+      {
+        "feeds": 64,
+        "random": {
+          "loss_change": 0.00020074844360351562,
+          "teacher_kl": 0.0003028235223609954
+        },
+        "adversarial": {
+          "loss_change": 0.02670574188232422,
+          "teacher_kl": 0.00038013648008927703
+        }
+      },
+      {
+        "feeds": 64,
+        "random": {
+          "loss_change": 0.004189968109130859,
+          "teacher_kl": 0.00021117812138982117
+        },
+        "adversarial": {
+          "loss_change": 0.029352188110351562,
+          "teacher_kl": 0.0003362761635798961
+        }
+      },
+      {
+        "feeds": 64,
+        "random": {
+          "loss_change": 0.0018706321716308594,
+          "teacher_kl": 0.0002736153837759048
+        },
+        "adversarial": {
+          "loss_change": 0.027524948120117188,
+          "teacher_kl": 0.000386848725611344
+        }
+      },
+      {
+        "feeds": 64,
+        "random": {
+          "loss_change": -0.0005564689636230469,
+          "teacher_kl": 0.00024701497750356793
+        },
+        "adversarial": {
+          "loss_change": 0.03752756118774414,
+          "teacher_kl": 0.00040634803008288145
+        }
+      }
+    ]
+  },
+  "fit_and_stress": {
+    "warm_initial": {
+      "early": {
+        "feeds": 256,
+        "shift_mean_kl": 8.464553776121875e-05,
+        "shift_p90_kl": 0.00013948661217000335
+      },
+      "late": {
+        "feeds": 256,
+        "shift_mean_kl": 8.88003376910973e-05,
+        "shift_p90_kl": 0.00017448372091166675
+      }
+    },
+    "random": {
+      "steps": 118,
+      "feeds": 7533,
+      "shifted": 3766,
+      "mean_train_listnet_and_kl": [
+        3.7755917610913876,
+        0.006374064158882165
+      ],
+      "final_sha256": "baa84ec193e575962336c4430cdb73425414f1260c597c96aab67be78c93e8b4",
+      "stress": {
+        "early": {
+          "feeds": 256,
+          "shift_mean_kl": 8.344306795038392e-05,
+          "shift_p90_kl": 0.0001376540312776342
+        },
+        "late": {
+          "feeds": 256,
+          "shift_mean_kl": 8.749338052638223e-05,
+          "shift_p90_kl": 0.00017322545318165794
+        }
+      }
+    },
+    "adversarial": {
+      "steps": 118,
+      "feeds": 7533,
+      "shifted": 3766,
+      "mean_train_listnet_and_kl": [
+        3.7886838245151306,
+        0.006395200093483389
+      ],
+      "final_sha256": "5cda98244e4f90961ce727a55f2482836da93a2d63b6efd4dca8a18e47fa3f8e",
+      "stress": {
+        "early": {
+          "feeds": 256,
+          "shift_mean_kl": 7.971430795095102e-05,
+          "shift_p90_kl": 0.00013206643052399158
+        },
+        "late": {
+          "feeds": 256,
+          "shift_mean_kl": 8.370682365210769e-05,
+          "shift_p90_kl": 0.00016587640129728243
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "sid": 0.37880390188504537,
+        "random": 0.3774677109384429,
+        "blend_random": 0.37863243184613316,
+        "preserve_sid_random": 0.3787407285278001,
+        "adversarial": 0.3778029177835411,
+        "blend_adversarial": 0.3788642647672579,
+        "preserve_sid_adversarial": 0.3789608313174692
+      },
+      "comparisons": {
+        "adversarial_vs_random": {
+          "delta_ndcg": 0.00033520684509815514,
+          "ci95": [
+            -0.00016459849084369708,
+            0.0009147430263443633
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 261,
+          "degraded_feeds": 273
+        },
+        "adversarial_vs_r02": {
+          "delta_ndcg": -0.0008935552442032142,
+          "ci95": [
+            -0.004869322711001185,
+            0.0028898089134409112
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 783,
+          "degraded_feeds": 823
+        },
+        "random_vs_r02": {
+          "delta_ndcg": -0.0012287620893013684,
+          "ci95": [
+            -0.005129153521305479,
+            0.002491558003211749
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 781,
+          "degraded_feeds": 816
+        },
+        "preserve_sid_adversarial_vs_preserve_sid_random": {
+          "delta_ndcg": 0.0002201027896690466,
+          "ci95": [
+            -8.967796306235437e-05,
+            0.0006692548755874276
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 92,
+          "degraded_feeds": 96
+        },
+        "preserve_sid_adversarial_vs_sid": {
+          "delta_ndcg": 0.00015692943242387062,
+          "ci95": [
+            -0.0004268257433479526,
+            0.0006656923676748981
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 316,
+          "degraded_feeds": 328
+        },
+        "preserve_sid_random_vs_sid": {
+          "delta_ndcg": -6.317335724517599e-05,
+          "ci95": [
+            -0.0007587385948844075,
+            0.0005349153782940085
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 315,
+          "degraded_feeds": 328
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "sid": 0.37992989190798493,
+        "random": 0.37824784854891164,
+        "blend_random": 0.37956360976540826,
+        "preserve_sid_random": 0.38023946085211496,
+        "adversarial": 0.37835958394767033,
+        "blend_adversarial": 0.3796258619503896,
+        "preserve_sid_adversarial": 0.38037654819329314
+      },
+      "comparisons": {
+        "adversarial_vs_random": {
+          "delta_ndcg": 0.00011173539875865743,
+          "ci95": [
+            -0.0002337357132526392,
+            0.00047305098163100357
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 651,
+          "degraded_feeds": 607
+        },
+        "adversarial_vs_r02": {
+          "delta_ndcg": -0.0008800037622606221,
+          "ci95": [
+            -0.0034176687245786887,
+            0.0015561291099746425
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1814,
+          "degraded_feeds": 1885
+        },
+        "random_vs_r02": {
+          "delta_ndcg": -0.0009917391610192795,
+          "ci95": [
+            -0.003493620034183781,
+            0.0014262750451478734
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1803,
+          "degraded_feeds": 1900
+        },
+        "preserve_sid_adversarial_vs_preserve_sid_random": {
+          "delta_ndcg": 0.00013708734117816643,
+          "ci95": [
+            -3.717899845274049e-05,
+            0.00037034142367785565
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 230,
+          "degraded_feeds": 213
+        },
+        "preserve_sid_adversarial_vs_sid": {
+          "delta_ndcg": 0.00044665628530817994,
+          "ci95": [
+            -5.0018218685123796e-05,
+            0.00094715646689812
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 773,
+          "degraded_feeds": 725
+        },
+        "preserve_sid_random_vs_sid": {
+          "delta_ndcg": 0.0003095689441300135,
+          "ci95": [
+            -0.00013713923584962202,
+            0.0007365493683888702
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 778,
+          "degraded_feeds": 720
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 503.8124224350031
+}

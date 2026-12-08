@@ -1,0 +1,112 @@
+{
+  "canonical_order": "feed_id,item_id ascending; verified against sorted official template and archived witness keys",
+  "rows": 2904806,
+  "feeds": 28595,
+  "columns": [
+    "basket_organic",
+    "basket_choice",
+    "audience_content",
+    "audience_id"
+  ],
+  "test_keys_equal": true,
+  "roundtrip_equal": true,
+  "output": "/tmp/avito-cross-source-stack/history-test.parquet",
+  "sha256": "c36fc50d39706d360483b570b85d09e65635fc0cd05ee2b8c31526109a15737e",
+  "basket": {
+    "validation": {
+      "organic": {
+        "model_sha256": "4169c7fa3a192e5706fac7ce20db7d5191eb59fc03cb77abd829c16d517ffdf7",
+        "validation_reference_sha256": "02df7dc46ef07fb5d572103797fb10e178fc6fe1307c05f6bf180661b4c767e2",
+        "comparison": {
+          "rows": 1389971,
+          "max_absolute": 0.0,
+          "rmse": 0.0,
+          "bitwise_equal_rows": 1389971,
+          "correlation": 1.0
+        }
+      },
+      "choice": {
+        "model_sha256": "9bb4aa41741f1701faf373ffb8ae7f030932e92690cdedaab81a32fab3cd535b",
+        "validation_reference_sha256": "705f14dba11c0786767c340e21248a66808d333032fbb2b1c13bf3293c83abb6",
+        "comparison": {
+          "rows": 1389971,
+          "max_absolute": 0.0,
+          "rmse": 0.0,
+          "bitwise_equal_rows": 1389971,
+          "correlation": 0.9999999999999999
+        }
+      }
+    },
+    "test_split_codes_sha256": "ab1ff789ae1bfd55ab920cdf4d9307e3c59aa7139db3ca1d5a5cdfa5ad88e365",
+    "test_inputs_sha256": "28150e2869094d1d6edd0bc9a5640e4dd4cd380e62151f08d2586d6cf919387f",
+    "source_buyer_overlap": {
+      "choice_fit_buyers": 1740117,
+      "organic_fit_buyers": 1711163,
+      "latest_source_fit_time": 1789642496,
+      "expert_inputs": "source-global SID coefficient matrix and released prior history; no per-user parameter or ID lookup",
+      "val": {
+        "known_buyers": 13740,
+        "earliest_official_time": 1790024448,
+        "seen_in_choice_fit": 0,
+        "seen_in_organic_fit": 0
+      },
+      "test": {
+        "known_buyers": 27308,
+        "earliest_official_time": 1790370048,
+        "seen_in_choice_fit": 5811,
+        "seen_in_organic_fit": 5790
+      }
+    }
+  },
+  "audience": {
+    "source_pairs": 350966,
+    "source_pair_sha256": "fa873e8f0e86150e801862b0ad05b19258f9c29e9a5e9bb77fa36d9f488d1915",
+    "source_roster_sha256": "bcefc67f88d38d3e2b6b58e31d901efdcc8767c410a41bac2d4e52ab709151c5",
+    "source_last_timestamp": 1789851648,
+    "real_weight_sha256": "12b5eeb5e5a9cced185391e78f2fbc0befb644fd19b958deee413c0ab4b2ad12",
+    "memory_items": 240254,
+    "validation_reference_sha256": "7e3db36e0194ff8d66158adee5f963499ea92e8d2084a53cfb19e6cc8ffc09b4",
+    "validation": {
+      "real_content": {
+        "rows": 1389971,
+        "max_absolute": 0.0,
+        "rmse": 0.0,
+        "bitwise_equal_rows": 1389971,
+        "correlation": 1.0
+      },
+      "real_id": {
+        "rows": 1389971,
+        "max_absolute": 0.0,
+        "rmse": 0.0,
+        "bitwise_equal_rows": 1389971,
+        "correlation": 1.0
+      }
+    }
+  },
+  "test_statistics": {
+    "basket_organic": {
+      "min": -4.369957447052002,
+      "max": 8.605013847351074,
+      "mean": 2.863944267109805,
+      "nonzero": 2904277
+    },
+    "basket_choice": {
+      "min": -6.953315258026123,
+      "max": 6.969719886779785,
+      "mean": 0.6890060595620153,
+      "nonzero": 2904302
+    },
+    "audience_content": {
+      "min": -1.799406886100769,
+      "max": 1.3696377277374268,
+      "mean": 0.08539661614861727,
+      "nonzero": 2897335
+    },
+    "audience_id": {
+      "min": -0.21705591678619385,
+      "max": 0.21101053059101105,
+      "mean": 6.869207221337546e-05,
+      "nonzero": 75002
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "source": {
+    "shards": 512,
+    "source_feeds": 3151208,
+    "all_positive_candidate_rows": 5446872,
+    "known_non_valtest_positive_candidate_rows": 5179557,
+    "unique_buyer_item_pairs": 5179462,
+    "unique_positive_listings": 3499491,
+    "source_last_timestamp": 1789851648,
+    "excluded_known_valtest_buyer_ids": 40956,
+    "supported_distinct_items": {
+      "1": 3499491,
+      "2": 762809,
+      "5": 99478
+    },
+    "positive_buyer_item_digest": "28caa0e5ca31c480feccb583c5a84601702b9f1a129aaaf521cd54990d07e6cf"
+  },
+  "coverage": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "positives": 3125,
+      "incumbent": 0.3836177174603258,
+      "thresholds": {
+        "1": {
+          "rows": 35872,
+          "fraction_rows": 0.17735061750368328,
+          "feeds": 2007,
+          "fraction_feeds": 0.9700338327694539,
+          "positives": 699,
+          "fraction_positives": 0.22368,
+          "supported_positive_rank_gt30": 227,
+          "oracle_ndcg": 0.5500171423375606,
+          "oracle_delta": 0.16639942487723478
+        },
+        "2": {
+          "rows": 17029,
+          "fraction_rows": 0.08419111467078007,
+          "feeds": 1851,
+          "fraction_feeds": 0.8946350894151764,
+          "positives": 354,
+          "fraction_positives": 0.11328,
+          "supported_positive_rank_gt30": 120,
+          "oracle_ndcg": 0.46786746179347444,
+          "oracle_delta": 0.08424974433314866
+        },
+        "5": {
+          "rows": 5807,
+          "fraction_rows": 0.02870971888503258,
+          "feeds": 1419,
+          "fraction_feeds": 0.6858385693571774,
+          "positives": 133,
+          "fraction_positives": 0.04256,
+          "supported_positive_rank_gt30": 41,
+          "oracle_ndcg": 0.413896847651191,
+          "oracle_delta": 0.03027913019086525
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "positives": 7361,
+      "incumbent": 0.3829634213681394,
+      "thresholds": {
+        "1": {
+          "rows": 80233,
+          "fraction_rows": 0.17444080148887692,
+          "feeds": 4633,
+          "fraction_feeds": 0.9630014549989607,
+          "positives": 1507,
+          "fraction_positives": 0.20472761853009103,
+          "supported_positive_rank_gt30": 433,
+          "oracle_ndcg": 0.5446574833480944,
+          "oracle_delta": 0.16169406197995498
+        },
+        "2": {
+          "rows": 38303,
+          "fraction_rows": 0.08327752943836642,
+          "feeds": 4254,
+          "fraction_feeds": 0.8842236541259614,
+          "positives": 787,
+          "fraction_positives": 0.10691482135579405,
+          "supported_positive_rank_gt30": 211,
+          "oracle_ndcg": 0.46877521488255447,
+          "oracle_delta": 0.08581179351441502
+        },
+        "5": {
+          "rows": 12975,
+          "fraction_rows": 0.028209955994642825,
+          "feeds": 3277,
+          "fraction_feeds": 0.681147370609021,
+          "positives": 290,
+          "fraction_positives": 0.039396821084091836,
+          "supported_positive_rank_gt30": 68,
+          "oracle_ndcg": 0.414865279995512,
+          "oracle_delta": 0.0319018586273726
+        }
+      }
+    },
+    "public": {
+      "feeds": 8580,
+      "candidates": 888896,
+      "cutoff": 1790497920,
+      "thresholds": {
+        "1": {
+          "rows": 139836,
+          "fraction_rows": 0.15731424148606812,
+          "feeds": 8244,
+          "fraction_feeds": 0.9608391608391609
+        },
+        "2": {
+          "rows": 66444,
+          "fraction_rows": 0.07474890200878392,
+          "feeds": 7582,
+          "fraction_feeds": 0.8836829836829837
+        },
+        "5": {
+          "rows": 22814,
+          "fraction_rows": 0.025665544675642596,
+          "feeds": 5784,
+          "fraction_feeds": 0.6741258741258741
+        }
+      }
+    }
+  },
+  "interpretation": "The oracle only applies to exact previously chosen IDs. Uncovered ID order is kept; graph propagation may score additional IDs."
+}

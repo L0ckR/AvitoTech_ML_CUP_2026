@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Two extra Transformer blocks can learn additional interactions between candidates and historical events. Grow from the same production checkpoint so the deeper model starts from the original ranker outputs.",
+  "anchor": "Use the completed density pilot's weighted production warm.pt and learned absolute-position offsets for both arms if its preregistered suggested_pilot_gain is true. In that case use its frozen weights for both continuation arms. Otherwise use archived r02 seed666/pretrained.pt and absolute-position offsets with uniform feed weights. Choose this branch before either depth arm trains.",
+  "arms": {
+    "control": "Continue the unchanged two-layer pre-norm HistoryRanker.",
+    "depth4": "Copy the same warm checkpoint and append encoder layers 2 and 3 before the original terminal LayerNorm. Independently initialize inner matrices and zero the two residual output projections and their biases in each block."
+  },
+  "production": "One pass on both arms over the 128 official shards already specified for the density pilot (index mod 8 is 4 or 7), 787794 complete feeds and 61686908 original candidates with the same labels and prepared numeric inputs. Seed666, epoch shuffle index 3, matched feed order, batch size 32 on both arms, ListNet, AdamW lr1e-4, decay0.01, inherited absolute-position offsets with lr0.005. Check on the largest evaluated batch that both branches fit the selected GPU before doing training. Source checkpoint and input audit are fixed before assessment.",
+  "controlled_budget": "Both arms receive the same examples and gradient updates. Added layers increase arithmetic and consume dropout independently. Report actual elapsed time, matched source feed hash and AMP skip counts. Require one paired seed666 initially and use a second seed only for a follow-up replication.",
+  "randomized": "Continue both arms without production positions or density weights on the first 7543 randomized feeds. Eight ListNet epochs, batch32, lr1e-4, cosine horizon20. Select earliest best full NDCG by the same 2069 tune feeds, including epoch 0. Score 4811 late feeds only for the frozen epoch.",
+  "deployment": "Primary is deep vs shallow matched continuation, both as standalone rankers and exact 25%-member ensembles with the same three archived r02 tuned seeds. Include archived r02 and reported 51–119 SID policy on validation as fixed checks. Report paired 95% user-cluster bootstraps and raw outcomes on both slices. Late has been evaluated in previous experiments and Public NDCG requires ODS."
+}

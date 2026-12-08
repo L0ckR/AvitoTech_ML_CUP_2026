@@ -1,0 +1,574 @@
+{
+  "device": "cuda",
+  "dry_run": false,
+  "card": {
+    "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "total_mib": 16375.5,
+    "free_before_mib": 15085.0,
+    "process_fraction": 0.8290739214069799
+  },
+  "shard": 0,
+  "shard_setup_seconds": 6.265583496016916,
+  "max_slots": 14000,
+  "normalization": "joint",
+  "effective_batch": 128,
+  "strata": {
+    "short": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            744,
+            768,
+            768,
+            744,
+            768,
+            248
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            744,
+            768,
+            768,
+            744,
+            768,
+            248
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.7919326340197586,
+          "feeds_per_second": 323.2598190840723,
+          "last_loss": 3.182438373565674,
+          "phase_ms_per_step": {
+            "convert": 52.94057559967041,
+            "dense": 71.1985285282135,
+            "forward_loss": 82.12438344955444,
+            "backward": 147.68332815170288,
+            "adamw": 1.2753919959068298,
+            "muon": 36.25724697113037
+          },
+          "unassigned_wall_ms_per_step": 4.486862313700879,
+          "peak_gpu_allocated_mib": 302.52197265625,
+          "peak_gpu_reserved_mib": 336.0
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            2048,
+            2048
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            2048,
+            2048
+          ],
+          "history_widths": [
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.249342555005569,
+          "feeds_per_second": 1026.6999950902175,
+          "last_loss": 3.180455207824707,
+          "phase_ms_per_step": {
+            "convert": 13.71939206123352,
+            "dense": 16.453120231628418,
+            "forward_loss": 21.389008045196533,
+            "backward": 33.93068790435791,
+            "adamw": 1.2978880405426025,
+            "muon": 34.512383460998535
+          },
+          "unassigned_wall_ms_per_step": 3.36879775882698,
+          "peak_gpu_allocated_mib": 478.310546875,
+          "peak_gpu_reserved_mib": 638.0
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            4096
+          ],
+          "history_widths": [
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 3094,
+          "length_min": 17,
+          "length_max": 32,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            4096
+          ],
+          "history_widths": [
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.21314178098691627,
+          "feeds_per_second": 1201.0784502908634,
+          "last_loss": 3.1777665615081787,
+          "phase_ms_per_step": {
+            "convert": 13.716832160949707,
+            "dense": 14.789472103118896,
+            "forward_loss": 11.937760353088379,
+            "backward": 17.158191680908203,
+            "adamw": 1.6225279569625854,
+            "muon": 44.11430358886719
+          },
+          "unassigned_wall_ms_per_step": 3.231802649563187,
+          "peak_gpu_allocated_mib": 755.77880859375,
+          "peak_gpu_reserved_mib": 968.0
+        }
+      }
+    },
+    "medium": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            2256,
+            2304,
+            2304,
+            2304,
+            2304,
+            744
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            2256,
+            2304,
+            2304,
+            2304,
+            2304,
+            744
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.5578948950278573,
+          "feeds_per_second": 458.86779442069854,
+          "last_loss": 4.383703231811523,
+          "phase_ms_per_step": {
+            "convert": 35.341967821121216,
+            "dense": 54.24440097808838,
+            "forward_loss": 62.97171163558959,
+            "backward": 93.84203147888184,
+            "adamw": 1.238383948802948,
+            "muon": 28.016127586364746
+          },
+          "unassigned_wall_ms_per_step": 3.2928240650799134,
+          "peak_gpu_allocated_mib": 404.03125,
+          "peak_gpu_reserved_mib": 494.0
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            6144,
+            6144
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            6144,
+            6144
+          ],
+          "history_widths": [
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.20749229396460578,
+          "feeds_per_second": 1233.7807593166265,
+          "last_loss": 4.389003753662109,
+          "phase_ms_per_step": {
+            "convert": 10.6037118434906,
+            "dense": 12.46399998664856,
+            "forward_loss": 22.118080139160156,
+            "backward": 33.51750326156616,
+            "adamw": 1.3699679970741272,
+            "muon": 21.593135833740234
+          },
+          "unassigned_wall_ms_per_step": 2.079747920623043,
+          "peak_gpu_allocated_mib": 747.14697265625,
+          "peak_gpu_reserved_mib": 856.0
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            12288
+          ],
+          "history_widths": [
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 10212,
+          "length_min": 65,
+          "length_max": 96,
+          "microbatch_feeds": [
+            128
+          ],
+          "padded_slots": [
+            12288
+          ],
+          "history_widths": [
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.1682873209938407,
+          "feeds_per_second": 1521.207887131138,
+          "last_loss": 4.380039691925049,
+          "phase_ms_per_step": {
+            "convert": 10.640896081924438,
+            "dense": 8.78982400894165,
+            "forward_loss": 13.62443208694458,
+            "backward": 20.885391235351562,
+            "adamw": 1.635807991027832,
+            "muon": 25.825679779052734
+          },
+          "unassigned_wall_ms_per_step": 2.7416293136775516,
+          "peak_gpu_allocated_mib": 1285.96728515625,
+          "peak_gpu_reserved_mib": 1454.0
+        }
+      }
+    },
+    "long": {
+      "24": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            4584,
+            4608,
+            4584,
+            4608,
+            4608,
+            1456
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            8
+          ],
+          "padded_slots": [
+            4584,
+            4608,
+            4584,
+            4608,
+            4608,
+            1456
+          ],
+          "history_widths": [
+            256,
+            256,
+            256,
+            256,
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.5934347319998778,
+          "feeds_per_second": 431.3869515814802,
+          "last_loss": 5.18770694732666,
+          "phase_ms_per_step": {
+            "convert": 35.505120038986206,
+            "dense": 54.407552003860474,
+            "forward_loss": 55.92124795913696,
+            "backward": 123.04681730270386,
+            "adamw": 1.1713760495185852,
+            "muon": 22.183839797973633
+          },
+          "unassigned_wall_ms_per_step": 4.481412847759215,
+          "peak_gpu_allocated_mib": 555.95166015625,
+          "peak_gpu_reserved_mib": 710.0
+        }
+      },
+      "64": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            12288,
+            12288
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            64,
+            64
+          ],
+          "padded_slots": [
+            12288,
+            12288
+          ],
+          "history_widths": [
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.37493515398819,
+          "feeds_per_second": 682.784735645417,
+          "last_loss": 5.191697120666504,
+          "phase_ms_per_step": {
+            "convert": 13.782863855361938,
+            "dense": 15.694016218185427,
+            "forward_loss": 26.143264293670654,
+            "backward": 61.71792030334473,
+            "adamw": 2.173551917076111,
+            "muon": 58.640706062316895
+          },
+          "unassigned_wall_ms_per_step": 9.31525434413924,
+          "peak_gpu_allocated_mib": 1132.14892578125,
+          "peak_gpu_reserved_mib": 1252.0
+        }
+      },
+      "128": {
+        "plan": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            72,
+            56
+          ],
+          "padded_slots": [
+            13824,
+            10752
+          ],
+          "history_widths": [
+            256,
+            256
+          ]
+        },
+        "profile": {
+          "feeds": 128,
+          "candidate_rows": 22533,
+          "length_min": 161,
+          "length_max": 192,
+          "microbatch_feeds": [
+            72,
+            56
+          ],
+          "padded_slots": [
+            13824,
+            10752
+          ],
+          "history_widths": [
+            256,
+            256
+          ],
+          "warmup_steps": 1,
+          "timed_steps": 2,
+          "seconds": 0.26095748296938837,
+          "feeds_per_second": 981.0027177110308,
+          "last_loss": 5.1860551834106445,
+          "phase_ms_per_step": {
+            "convert": 12.534784078598022,
+            "dense": 17.078688621520996,
+            "forward_loss": 29.636735439300537,
+            "backward": 40.8287353515625,
+            "adamw": 1.1482239961624146,
+            "muon": 26.560336112976074
+          },
+          "unassigned_wall_ms_per_step": 2.6912378845736495,
+          "peak_gpu_allocated_mib": 1245.00927734375,
+          "peak_gpu_reserved_mib": 1432.0
+        }
+      }
+    }
+  },
+  "fastest_cap_per_band": {
+    "short": 128,
+    "medium": 128,
+    "long": 128
+  }
+}

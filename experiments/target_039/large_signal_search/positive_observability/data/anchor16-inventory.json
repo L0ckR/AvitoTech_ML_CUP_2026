@@ -1,0 +1,221 @@
+{
+  "source_rows": 246745836,
+  "source_feeds": 3151208,
+  "shards": 512,
+  "cut": 1789603200,
+  "native": "row order and offsets in /tmp/avito-sequential-transducer/train/NNN",
+  "alignment_rule": "unique eight with at least 16 shared, differing older tail permitted, item in untracked tail is ambiguous",
+  "status_codes": {
+    "0": "original target zero",
+    "1": "unique new exact item",
+    "2": "absent from complete observed increment",
+    "3": "ambiguous or repeated item",
+    "4": "no trusted snapshot alignment",
+    "5": "anonymous or official buyer"
+  },
+  "menu_codes": {
+    "0": "no subsequent snapshot",
+    "1": "anchor16 qualified",
+    "2": "anonymous user",
+    "3": "excluded official user",
+    "4": "ambiguous repeated timestamp",
+    "5": "older prefix shorter than 8 or fewer than three IDs",
+    "6": "no matching anchor",
+    "7": "multiple matching anchors",
+    "8": "fewer than 16 shared events",
+    "9": "different events in shared suffix",
+    "10": "new suffix extends beyond older snapshot"
+  },
+  "context_columns": [
+    "next_shard",
+    "next_local",
+    "next_timestamp",
+    "gap_seconds",
+    "added_count",
+    "overlap_count",
+    "menu_status",
+    "split"
+  ],
+  "diagnostic_columns": [
+    "uid",
+    "feed",
+    "size",
+    "pos",
+    "category",
+    "previous_event_type",
+    "previous_event_source",
+    "vector_present",
+    "original_positives",
+    "status",
+    "split",
+    "gap",
+    "added",
+    "candidate_slot"
+  ],
+  "notes": {
+    "flags": {
+      "1": "unusable raw item ID",
+      "2": "duplicate in prior menu",
+      "4": "already in prior complete history",
+      "8": "repeated in new segment",
+      "16": "category changed at single new ID",
+      "32": "item present in nonmatching later tail (anchor16 sensitivity)"
+    },
+    "split": {
+      "0": "outside disjoint temporal comparison",
+      "1": "both old and next strictly before cut",
+      "2": "both at/after cut, buyer has no occurrence before cut"
+    },
+    "original_target": "status > 0 exactly equals raw target, including ambiguous and excluded"
+  },
+  "rows_by_status": [
+    241298964,
+    637916,
+    9625,
+    89097,
+    4442919,
+    267315
+  ],
+  "feeds_by_menu_code": [
+    2442573,
+    386681,
+    123904,
+    20374,
+    719,
+    20954,
+    109066,
+    0,
+    1457,
+    42323,
+    3157
+  ],
+  "mixed_by_split_and_cumulative_gap": [
+    [
+      [
+        28,
+        94,
+        37
+      ],
+      [
+        128,
+        483,
+        158
+      ],
+      [
+        492,
+        1713,
+        592
+      ],
+      [
+        813,
+        2571,
+        973
+      ]
+    ],
+    [
+      [
+        216,
+        815,
+        275
+      ],
+      [
+        956,
+        3667,
+        1197
+      ],
+      [
+        2341,
+        7883,
+        2878
+      ],
+      [
+        2399,
+        8022,
+        2942
+      ]
+    ],
+    [
+      [
+        39,
+        125,
+        53
+      ],
+      [
+        135,
+        398,
+        173
+      ],
+      [
+        180,
+        551,
+        224
+      ],
+      [
+        180,
+        551,
+        224
+      ]
+    ]
+  ],
+  "mixed_gap_limits": [
+    3600,
+    86400,
+    604800,
+    "all"
+  ],
+  "mixed_columns": [
+    "feeds",
+    "observed_positive_occurrences",
+    "absent_positive_occurrences"
+  ],
+  "strict_rows_by_soft_status": [
+    [
+      241298964,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      63360,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1222,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      10972,
+      0,
+      0
+    ],
+    [
+      0,
+      574556,
+      8403,
+      78125,
+      4442919,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      267315
+    ]
+  ]
+}

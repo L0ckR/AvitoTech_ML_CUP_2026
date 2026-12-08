@@ -1,0 +1,22 @@
+{
+  "title": "Pairwise advancement among two distinct historical listings",
+  "source": "62 verified raw production shards, past history only; official randomized labeled validation",
+  "seed": 20261119,
+  "production": {
+    "sample": "Earliest production feed with feed_id modulo 13 equal to zero for each known user. Exclude all known randomized users.",
+    "time": "Fit before Sep 15 UTC, held at or after Sep 17 UTC. Disjoint users.",
+    "pair": "First observed entries for two distinct ID, both type 1, same category/source, one to four events apart, cosine at least .85. Both titles are entered before either has another known type. In the next eight events after the newer entry, exactly one title has a known code above 1.",
+    "context": "16–32 older events strictly before the older entry, no current user embedding or entry/order features. Up to 24 eligible pairs per user using a fixed hash.",
+    "matching": "Exact 50:50 winner entry side by date, category, source, entry gap and pair cosine bin. Fit and held handled independently.",
+    "arms": "96 equal LightGBM updates. True labels with paired context, true labels with per-listing inputs only, and paired inputs with labels shuffled within fit matching cells.",
+    "primary": "Held pair log-loss and accuracy versus independent true label and paired label-shuffle controls."
+  },
+  "randomized": {
+    "fit": "OOF r02, official first 7,543 feeds with any known held users excluded.",
+    "held": "Chronological 2,069 early and 4,811 late official feeds. Exact row keys, outcomes and ranks verified.",
+    "policy": "At most one swap of r02 first with any-depth same-category candidate of cosine at least .85, maximizing forecast of y difference times actual rank-discount difference. Preserve exact rank slots of others and all incumbent SID on 51–119.",
+    "readout": "48 equal LightGBM updates, weighted squared difference of binary labels. Common inputs: original f1–f5, rank, pair similarity and independent history summaries. Each pretext readout adds one score.",
+    "primary": "SID-preserving policy versus same-slate same-arm common and paired-shuffle controls. Report deterministic oracle opportunity independently."
+  },
+  "test_predictions": false
+}

@@ -1,0 +1,126 @@
+{
+  "parent": "20% FDX-prior LambdaMART with 111 features",
+  "parent_source": "fdx-refine-20pct/prior-tree",
+  "workdir": ".cache/target040/e125_density_tree",
+  "train_percent": 20,
+  "target": "add six fixed within-slate features from E125 CandDensity",
+  "feature_names": [
+    "e125_density_share_0",
+    "e125_density_share_1",
+    "e125_density_share_2",
+    "e125_density_share_3",
+    "e125_density_soft",
+    "e125_density_category_share"
+  ],
+  "training_feeds_sha256": "178752725e8a42e5e2321f67bed4c03c4874348444c8ce8414426bf139a5974e",
+  "early_validation_weight_grid": {
+    "0.0": 0.3894995611631483,
+    "0.5": 0.3890767688751233,
+    "1.0": 0.3895443243653202
+  },
+  "selected_weight": 1.0,
+  "promotion_rule": "Positive temporal early and late deltas, followed by positive pooled 5-fold OOF delta",
+  "result": "stopped_before_test_due_to_nonpositive_oof",
+  "hashes": {
+    "density_val": "ef8728666937b0a55079be01036f4a67ba0ee4e473c759b3f9c552e9b989a84e",
+    "density_generator": "8fb9736893479582150e864fe4bc5a1ec1d6b09e9f05ae94286f223cc3ca7a0e",
+    "early_decision": "eda7ad85c152b225c705f44fe4b54250b8fceecc4bf035178021dbb49ec93d3c",
+    "base_tree_code": "47d365bca201d776e360e04ab2833707e39df1a965c71b4f4ac13de72ee37229",
+    "density_tree_code": "35085f1501c5380a5b6878524b5ac586298252c41cda647b68541c15609f657d",
+    "temporal_scores": "d1a60cc893e56310ac9a79b252694825cdc237a028e64c0661c07b554fb501c6",
+    "temporal_parent_scores": "672c18e8328818dd4f95245afb11c90f842e6be857579c2f59d709ba7d03dfd1",
+    "organizer_scorer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+    "oof_scores": "a91d00b7bfbd431e14b7bc75aad28399a535bf9dbbe53770af105c316c377d25",
+    "oof_parent_scores": "cc163c004ea5a648123716e8ca034f5bd1eb19b4f596a73290ea605add354456"
+  },
+  "temporal": {
+    "early": {
+      "feeds": 2069,
+      "baseline": 0.3894995611631483,
+      "refined": 0.3895443243653202,
+      "delta": 4.476320217190306e-05,
+      "ci95": [
+        -0.0009070564252573394,
+        0.0010100514401350017
+      ],
+      "better": 311,
+      "worse": 324
+    },
+    "late": {
+      "feeds": 4811,
+      "baseline": 0.3945165882811203,
+      "refined": 0.3948151891443166,
+      "delta": 0.00029860086319631406,
+      "ci95": [
+        -0.0004400182597062341,
+        0.001037411061053972
+      ],
+      "better": 789,
+      "worse": 784
+    },
+    "held": {
+      "feeds": 6880,
+      "baseline": 0.3930078340504395,
+      "refined": 0.39323009914028406,
+      "delta": 0.0002222650898446417,
+      "ci95": [
+        -0.00033564681498894275,
+        0.0007984032895996877
+      ],
+      "better": 1100,
+      "worse": 1108
+    }
+  },
+  "oof": {
+    "early": {
+      "feeds": 2069,
+      "baseline": 0.3919012693245954,
+      "refined": 0.3914183463975365,
+      "delta": -0.00048292292705895195,
+      "ci95": [
+        -0.001150860333872151,
+        5.016630623916324e-05
+      ],
+      "better": 194,
+      "worse": 206
+    },
+    "late": {
+      "feeds": 4811,
+      "baseline": 0.3947175492699178,
+      "refined": 0.3947517265167782,
+      "delta": 3.417724686043311e-05,
+      "ci95": [
+        -0.00040369099285666337,
+        0.00047327676628195376
+      ],
+      "better": 496,
+      "worse": 492
+    },
+    "all": {
+      "feeds": 14423,
+      "baseline": 0.39275233620545114,
+      "refined": 0.392673619954513,
+      "delta": -7.871625093807296e-05,
+      "ci95": [
+        -0.0003226943751922449,
+        0.0001521418237448483
+      ],
+      "better": 1468,
+      "worse": 1436
+    }
+  },
+  "pipeline": "../e125_density_tree.py",
+  "generator": "../e125_density.py",
+  "base_feature_count": 111,
+  "candidate_feature_count": 117,
+  "parent_compatibility": {
+    "replay": ".cache/target040/e125_density_tree/prior-tree-compat",
+    "exact_temporal_and_oof_waves": true,
+    "identical_files_sha256": {
+      "temporal.parquet": "672c18e8328818dd4f95245afb11c90f842e6be857579c2f59d709ba7d03dfd1",
+      "oof.parquet": "cc163c004ea5a648123716e8ca034f5bd1eb19b4f596a73290ea605add354456",
+      "test.parquet": "6f72dc185d38ad8dcbf5eecfa629108b96ec0d92e7da22f7b6f11656158c5fd3",
+      "submission-lambdamart.parquet": "e7ce1866055f82b3fa5e04cb4450dab2ad51b751dded1b5cc6912acfb8d7e191"
+    }
+  }
+}

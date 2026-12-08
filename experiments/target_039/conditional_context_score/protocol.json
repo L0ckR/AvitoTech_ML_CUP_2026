@@ -1,0 +1,12 @@
+{
+  "checkpoint": "r02 seed 666 frozen before randomized adaptation",
+  "donor_bank": "Earliest known-user snapshot across the 16 local production shards, removing all known randomized users",
+  "donor_match": "Three highest user-vector cosine donors in common history-size bucket and most common known category of first 32 events; unsupported feeds use their own context",
+  "intervention": "Replace user embedding and all history tokens and codes while keeping all candidate IDs, vectors, numeric features and attention among candidates fixed",
+  "features": "Factual score and rank in all arms; normalized factual-minus-mean and standard deviation of centered donor scores in the intervention arm",
+  "placebo": "Derange the paired intervention features inside feed, category and r02 rank buckets",
+  "readout": "64 LightGBM ListNet boosting steps with exact archived/OOF r02 anchor. Fit on 7533 earlier randomized feeds excluding known users occurring on either holdout",
+  "primary": "All 4811 late randomized feeds; ranks restricted to original category slots, with 51–119-candidate SID feeds preserved; compare with factual and matched placebo readouts",
+  "secondary": "2069 early feeds, full order, and symmetric fixed score deltas",
+  "test_predictions": false
+}

@@ -1,0 +1,151 @@
+{
+  "status": "COMPLETE",
+  "kernel_version": 1,
+  "private": true,
+  "kaggle_url": "https://www.kaggle.com/code/locker222/avito-short-din-paired-20261119",
+  "kaggle_receipt": {
+    "inputs": {
+      "production.npz": "01ed992b53cc6da413e9ddd49af9901a6f84ff5e471568fb2677e42c617083f6",
+      "randomized.npz": "268deb2da16238a6390d0ad588e277ff8fe6c9dada49f97ea25d2757a1f5ac60"
+    },
+    "sources": {
+      "encoder.py": "091e244efd73b037f0af37163efb3853f72ca4d580b7da18b8b93af9b3042ab0",
+      "vendor/LICENSE": "fa211b89c5c080d50acb5044d71c6dcc70d4570b1536f3259d373db5278096c1",
+      "vendor/torch_easyrec_din.py": "f924b433125519d21cba191887bd27d7ef9bd0aa332e7c9a22a760c22ac0f649"
+    },
+    "seeds": [
+      42,
+      666
+    ],
+    "kernel": "locker222/avito-short-din-paired-20261119",
+    "dataset": "locker222/avito-short-din-input-20261119/1",
+    "torch_version": "2.11.0+cu130",
+    "device": "Tesla T4",
+    "outputs": {
+      "seed-42.json": "87811471dceb675b4f4161c98d0e806ab98129f51a9f49bfb9d13cedb5e27219",
+      "seed-42.npz": "111181faf1170a573352e3d02a204f61b42e85f8a6177cea882fa68ab7999b26",
+      "seed-666.json": "747fbe118fcea5057933c3b3eee0ba67e4f40273373cc0b19d564f7c12431341",
+      "seed-666.npz": "f2a0e3d54cf220efd14d9ab14f0021fb77be8127e9f0ec35011f7b81b062ed96"
+    }
+  },
+  "training": {
+    "42": {
+      "seed": 42,
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "device": "cuda",
+      "device_model": "Tesla T4",
+      "architecture": "Alibaba TorchEasyRec v1.5.0 DINEncoder, 16d joint hidden layer",
+      "epochs": 4,
+      "batch_size": 256,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "p_fit_before_matching": 55823,
+      "p_fit": 54546,
+      "p_held": 10326,
+      "p_fit_positives": 9201,
+      "p_held_positives": 1826,
+      "excluded_unmatchable": 1277,
+      "shuffle_changed": 12068,
+      "shuffle_changed_fraction": 0.22124445422212444,
+      "same_user_donors": 0,
+      "same_stratum_fraction": 1.0,
+      "train_rows_sha256": "116917d4f430b200c70a1060dfd15b9c4880be78b6a7631ea61b98d77e33a078",
+      "donor_rows_sha256": "ced3da83e641a2b19829e620a1710f5b5c9dcdfc0e690191c1b1443b3f297cf6",
+      "r_candidates": 142124,
+      "r_supported": 136862,
+      "arms": {
+        "real": {
+          "initial_parameters_sha256": "99d7684b68e2007ce96805da40c5124b599af1dacd47d93f09dbe93f0f96dc6b",
+          "final_parameters_sha256": "d04e78f61d78532c3729e545bf653c0c48393e4f28ff876d987d20429f471432",
+          "example_order_sha256": "21afb401c7b02820eb7a5fb62909f008a27043f19225dffd17007e9e246ed242",
+          "train_log_loss_by_epoch": [
+            0.39583186524905584,
+            0.33376251523943096,
+            0.32336933792120415,
+            0.31697407635298647
+          ],
+          "updates": 856,
+          "held_true_log_loss": 0.3381145834605328,
+          "vector_sha256": "aa31da302fd72d8ac12ac39ac59b8d4a96521fcc20b1a2631858d10473d71580",
+          "checkpoint": "seed-42-real.pt"
+        },
+        "shuffled": {
+          "initial_parameters_sha256": "99d7684b68e2007ce96805da40c5124b599af1dacd47d93f09dbe93f0f96dc6b",
+          "final_parameters_sha256": "2cad11d548e89e6e149fca2d4282e2dad3dc0d9ac9273cdd9291e0113d153c73",
+          "example_order_sha256": "21afb401c7b02820eb7a5fb62909f008a27043f19225dffd17007e9e246ed242",
+          "train_log_loss_by_epoch": [
+            0.4127280113917611,
+            0.3746926690889341,
+            0.37162032676548234,
+            0.36951280226781064
+          ],
+          "updates": 856,
+          "held_true_log_loss": 0.3681963729214671,
+          "vector_sha256": "92860800a5d9959ea981a4f16d17628f82235097f990932feecc66872afd4e8a",
+          "checkpoint": "seed-42-shuffled.pt"
+        }
+      }
+    },
+    "666": {
+      "seed": 666,
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "device": "cuda",
+      "device_model": "Tesla T4",
+      "architecture": "Alibaba TorchEasyRec v1.5.0 DINEncoder, 16d joint hidden layer",
+      "epochs": 4,
+      "batch_size": 256,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "p_fit_before_matching": 55823,
+      "p_fit": 54546,
+      "p_held": 10326,
+      "p_fit_positives": 9201,
+      "p_held_positives": 1826,
+      "excluded_unmatchable": 1277,
+      "shuffle_changed": 12052,
+      "shuffle_changed_fraction": 0.2209511238220951,
+      "same_user_donors": 0,
+      "same_stratum_fraction": 1.0,
+      "train_rows_sha256": "116917d4f430b200c70a1060dfd15b9c4880be78b6a7631ea61b98d77e33a078",
+      "donor_rows_sha256": "06dae0985ef6a58998119ba266fd852ab2ceeaac185da44e8fb0250803c2eab0",
+      "r_candidates": 142124,
+      "r_supported": 136862,
+      "arms": {
+        "real": {
+          "initial_parameters_sha256": "f9daa2114dba872f449b5c8527e2fe68dea66a72be76dc94a098d94e2ee51904",
+          "final_parameters_sha256": "6ae0ccddc7284587bdb5dfdfa9b2bd4f40ee41b33ec810cceb13478269fe87a6",
+          "example_order_sha256": "510830b1f5050e397866c81e7fcad7af86bd1779a04b6fc9f48e9668ef9b0d6d",
+          "train_log_loss_by_epoch": [
+            0.41782237125545413,
+            0.3384753522256444,
+            0.32575812588228287,
+            0.31922941187254794
+          ],
+          "updates": 856,
+          "held_true_log_loss": 0.33973474999850783,
+          "vector_sha256": "0adab5b9b1748c8a56c21575b401b39a2717dad781e8e31b3c98a5475c64862c",
+          "checkpoint": "seed-666-real.pt"
+        },
+        "shuffled": {
+          "initial_parameters_sha256": "f9daa2114dba872f449b5c8527e2fe68dea66a72be76dc94a098d94e2ee51904",
+          "final_parameters_sha256": "5f1edc11273f83b543d12ca45cc44f854cd94029c4a4504466e0d00cd5c80606",
+          "example_order_sha256": "510830b1f5050e397866c81e7fcad7af86bd1779a04b6fc9f48e9668ef9b0d6d",
+          "train_log_loss_by_epoch": [
+            0.4301196538815862,
+            0.37728104489788433,
+            0.372266570303047,
+            0.36962033048940346
+          ],
+          "updates": 856,
+          "held_true_log_loss": 0.37140499683369255,
+          "vector_sha256": "da2d31c115f4f0b97bb5344ed3d8e609f5f605949af8780cf659bee4cd2561c3",
+          "checkpoint": "seed-666-shuffled.pt"
+        }
+      }
+    }
+  }
+}

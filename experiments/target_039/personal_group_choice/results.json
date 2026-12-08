@@ -1,0 +1,1301 @@
+{
+  "metric": "Feed macro-averages. NDCG@k divides DCG@k by the ideal DCG@k for that complete feed.",
+  "moves": "Checked original r02 rank by (feed_id,item_id), all group queues and every slot outside the first five groups.",
+  "intervals": "5000 paired percentile user-cluster bootstrap samples of fixed predictions per wave; pointwise descriptive intervals.",
+  "primary_contrasts": [
+    "signal_vs_r02",
+    "swap_vs_r02",
+    "signal_vs_swap"
+  ],
+  "diagnostic_contrasts": [
+    "no_history_vs_r02",
+    "own_on_swap_vs_r02",
+    "signal_fixed_vs_r02",
+    "swap_fixed_vs_r02",
+    "signal_vs_no_history",
+    "signal_vs_own_on_swap",
+    "signal_fixed_vs_swap_fixed"
+  ],
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "user_clusters": 2066,
+      "candidates": 202266,
+      "positives": 3125,
+      "movable_group_candidates": 99133,
+      "scores": {
+        "r02": {
+          "full_ndcg": 0.3786964730277443,
+          "ndcg_at_5": 0.2046652855757459,
+          "ndcg_at_10": 0.25352344452728054
+        },
+        "signal": {
+          "full_ndcg": 0.37855136766416747,
+          "ndcg_at_5": 0.2044973953980985,
+          "ndcg_at_10": 0.25319503707689994
+        },
+        "swap": {
+          "full_ndcg": 0.3786638805759746,
+          "ndcg_at_5": 0.20465810178051616,
+          "ndcg_at_10": 0.2531899858397749
+        },
+        "no_history": {
+          "full_ndcg": 0.3786956500917035,
+          "ndcg_at_5": 0.2046792829070695,
+          "ndcg_at_10": 0.25328388703831956
+        },
+        "own_on_swap": {
+          "full_ndcg": 0.3788009981916593,
+          "ndcg_at_5": 0.20459846762688785,
+          "ndcg_at_10": 0.2535194809966754
+        },
+        "signal_fixed": {
+          "full_ndcg": 0.3779007355508459,
+          "ndcg_at_5": 0.20484023105468888,
+          "ndcg_at_10": 0.25178723036018047
+        },
+        "swap_fixed": {
+          "full_ndcg": 0.3773484734917298,
+          "ndcg_at_5": 0.20312844067599772,
+          "ndcg_at_10": 0.2524531098931407
+        }
+      },
+      "contrasts": {
+        "signal_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.00014510536357681785,
+              "paired_user_ci95": [
+                -0.0006436030781197903,
+                0.0002255498829769096
+              ],
+              "improved_feeds": 284,
+              "degraded_feeds": 229,
+              "unchanged_metric_feeds": 1556
+            },
+            "ndcg_at_5": {
+              "delta": -0.0001678901776473848,
+              "paired_user_ci95": [
+                -0.0014222615172830326,
+                0.0010710967514609149
+              ],
+              "improved_feeds": 15,
+              "degraded_feeds": 12,
+              "unchanged_metric_feeds": 2042
+            },
+            "ndcg_at_10": {
+              "delta": -0.000328407450380622,
+              "paired_user_ci95": [
+                -0.0013078629953305746,
+                0.0005822448254628683
+              ],
+              "improved_feeds": 50,
+              "degraded_feeds": 55,
+              "unchanged_metric_feeds": 1964
+            }
+          },
+          "movement": {
+            "moved_candidates": 47485,
+            "changed_feeds": 1535,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 380,
+              "changed_membership_feeds": 189,
+              "entries": 190,
+              "positives_entered": 6,
+              "positives_exited": 6
+            },
+            "top10": {
+              "changed_order_feeds": 985,
+              "changed_membership_feeds": 361,
+              "entries": 379,
+              "positives_entered": 8,
+              "positives_exited": 8
+            }
+          }
+        },
+        "swap_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -3.259245176972716e-05,
+              "paired_user_ci95": [
+                -0.000130097696152388,
+                6.128953712824561e-05
+              ],
+              "improved_feeds": 192,
+              "degraded_feeds": 156,
+              "unchanged_metric_feeds": 1721
+            },
+            "ndcg_at_5": {
+              "delta": -7.183795229755758e-06,
+              "paired_user_ci95": [
+                -0.0005611984631062016,
+                0.0005537434264733013
+              ],
+              "improved_feeds": 1,
+              "degraded_feeds": 2,
+              "unchanged_metric_feeds": 2066
+            },
+            "ndcg_at_10": {
+              "delta": -0.0003334586875056941,
+              "paired_user_ci95": [
+                -0.0009969689524073854,
+                0.00029135195761783
+              ],
+              "improved_feeds": 18,
+              "degraded_feeds": 25,
+              "unchanged_metric_feeds": 2026
+            }
+          },
+          "movement": {
+            "moved_candidates": 34613,
+            "changed_feeds": 1263,
+            "top1": {
+              "changed_order_feeds": 0,
+              "changed_membership_feeds": 0,
+              "entries": 0,
+              "positives_entered": 0,
+              "positives_exited": 0
+            },
+            "top5": {
+              "changed_order_feeds": 137,
+              "changed_membership_feeds": 70,
+              "entries": 70,
+              "positives_entered": 1,
+              "positives_exited": 1
+            },
+            "top10": {
+              "changed_order_feeds": 566,
+              "changed_membership_feeds": 164,
+              "entries": 167,
+              "positives_entered": 4,
+              "positives_exited": 7
+            }
+          }
+        },
+        "signal_vs_swap": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.00011251291180709064,
+              "paired_user_ci95": [
+                -0.0006004318427438647,
+                0.0002476934535294626
+              ],
+              "improved_feeds": 220,
+              "degraded_feeds": 189,
+              "unchanged_metric_feeds": 1660
+            },
+            "ndcg_at_5": {
+              "delta": -0.00016070638241762907,
+              "paired_user_ci95": [
+                -0.0012868561762991797,
+                0.0009399185243418376
+              ],
+              "improved_feeds": 14,
+              "degraded_feeds": 10,
+              "unchanged_metric_feeds": 2045
+            },
+            "ndcg_at_10": {
+              "delta": 5.051237125072138e-06,
+              "paired_user_ci95": [
+                -0.000750259051776278,
+                0.0006738839685725292
+              ],
+              "improved_feeds": 43,
+              "degraded_feeds": 44,
+              "unchanged_metric_feeds": 1982
+            }
+          },
+          "movement": {
+            "moved_candidates": 37595,
+            "changed_feeds": 1512,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 310,
+              "changed_membership_feeds": 136,
+              "entries": 136,
+              "positives_entered": 5,
+              "positives_exited": 5
+            },
+            "top10": {
+              "changed_order_feeds": 874,
+              "changed_membership_feeds": 255,
+              "entries": 260,
+              "positives_entered": 5,
+              "positives_exited": 2
+            }
+          }
+        },
+        "no_history_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -8.229360408357288e-07,
+              "paired_user_ci95": [
+                -0.00010762097165499926,
+                0.0001054525568542981
+              ],
+              "improved_feeds": 197,
+              "degraded_feeds": 152,
+              "unchanged_metric_feeds": 1720
+            },
+            "ndcg_at_5": {
+              "delta": 1.3997331323579876e-05,
+              "paired_user_ci95": [
+                -0.0005394918669164986,
+                0.0005740990634389845
+              ],
+              "improved_feeds": 2,
+              "degraded_feeds": 2,
+              "unchanged_metric_feeds": 2065
+            },
+            "ndcg_at_10": {
+              "delta": -0.00023955748896104572,
+              "paired_user_ci95": [
+                -0.0008783020023630981,
+                0.0003409952613035252
+              ],
+              "improved_feeds": 19,
+              "degraded_feeds": 23,
+              "unchanged_metric_feeds": 2027
+            }
+          },
+          "movement": {
+            "moved_candidates": 35282,
+            "changed_feeds": 1278,
+            "top1": {
+              "changed_order_feeds": 0,
+              "changed_membership_feeds": 0,
+              "entries": 0,
+              "positives_entered": 0,
+              "positives_exited": 0
+            },
+            "top5": {
+              "changed_order_feeds": 144,
+              "changed_membership_feeds": 74,
+              "entries": 74,
+              "positives_entered": 1,
+              "positives_exited": 1
+            },
+            "top10": {
+              "changed_order_feeds": 579,
+              "changed_membership_feeds": 167,
+              "entries": 173,
+              "positives_entered": 3,
+              "positives_exited": 5
+            }
+          }
+        },
+        "own_on_swap_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 0.00010452516391505067,
+              "paired_user_ci95": [
+                -0.00028244221471433614,
+                0.0005922335381850155
+              ],
+              "improved_feeds": 257,
+              "degraded_feeds": 220,
+              "unchanged_metric_feeds": 1592
+            },
+            "ndcg_at_5": {
+              "delta": -6.681794885804645e-05,
+              "paired_user_ci95": [
+                -0.0013083465374190085,
+                0.001211110757956964
+              ],
+              "improved_feeds": 13,
+              "degraded_feeds": 11,
+              "unchanged_metric_feeds": 2045
+            },
+            "ndcg_at_10": {
+              "delta": -3.963530605181066e-06,
+              "paired_user_ci95": [
+                -0.000865439065462482,
+                0.0008898531651458763
+              ],
+              "improved_feeds": 47,
+              "degraded_feeds": 56,
+              "unchanged_metric_feeds": 1966
+            }
+          },
+          "movement": {
+            "moved_candidates": 44737,
+            "changed_feeds": 1503,
+            "top1": {
+              "changed_order_feeds": 10,
+              "changed_membership_feeds": 10,
+              "entries": 10,
+              "positives_entered": 1,
+              "positives_exited": 0
+            },
+            "top5": {
+              "changed_order_feeds": 408,
+              "changed_membership_feeds": 227,
+              "entries": 230,
+              "positives_entered": 6,
+              "positives_exited": 8
+            },
+            "top10": {
+              "changed_order_feeds": 927,
+              "changed_membership_feeds": 350,
+              "entries": 371,
+              "positives_entered": 8,
+              "positives_exited": 9
+            }
+          }
+        },
+        "signal_fixed_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.0007957374768984245,
+              "paired_user_ci95": [
+                -0.0026193299875043726,
+                0.0010151175659486296
+              ],
+              "improved_feeds": 512,
+              "degraded_feeds": 414,
+              "unchanged_metric_feeds": 1143
+            },
+            "ndcg_at_5": {
+              "delta": 0.00017494547894297756,
+              "paired_user_ci95": [
+                -0.0028440374149142993,
+                0.0031174522152523625
+              ],
+              "improved_feeds": 104,
+              "degraded_feeds": 82,
+              "unchanged_metric_feeds": 1883
+            },
+            "ndcg_at_10": {
+              "delta": -0.001736214167100106,
+              "paired_user_ci95": [
+                -0.004608916186721314,
+                0.001238067081176168
+              ],
+              "improved_feeds": 201,
+              "degraded_feeds": 178,
+              "unchanged_metric_feeds": 1690
+            }
+          },
+          "movement": {
+            "moved_candidates": 72219,
+            "changed_feeds": 1903,
+            "top1": {
+              "changed_order_feeds": 180,
+              "changed_membership_feeds": 180,
+              "entries": 180,
+              "positives_entered": 8,
+              "positives_exited": 12
+            },
+            "top5": {
+              "changed_order_feeds": 1202,
+              "changed_membership_feeds": 816,
+              "entries": 950,
+              "positives_entered": 36,
+              "positives_exited": 30
+            },
+            "top10": {
+              "changed_order_feeds": 1616,
+              "changed_membership_feeds": 1082,
+              "entries": 1604,
+              "positives_entered": 51,
+              "positives_exited": 58
+            }
+          }
+        },
+        "swap_fixed_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.0013479995360145235,
+              "paired_user_ci95": [
+                -0.003288395705112121,
+                0.0004463185462782791
+              ],
+              "improved_feeds": 538,
+              "degraded_feeds": 390,
+              "unchanged_metric_feeds": 1141
+            },
+            "ndcg_at_5": {
+              "delta": -0.001536844899748178,
+              "paired_user_ci95": [
+                -0.004744222361558185,
+                0.0016041763245913463
+              ],
+              "improved_feeds": 102,
+              "degraded_feeds": 93,
+              "unchanged_metric_feeds": 1874
+            },
+            "ndcg_at_10": {
+              "delta": -0.0010703346341399322,
+              "paired_user_ci95": [
+                -0.00400588529216579,
+                0.0016855819572819258
+              ],
+              "improved_feeds": 206,
+              "degraded_feeds": 180,
+              "unchanged_metric_feeds": 1683
+            }
+          },
+          "movement": {
+            "moved_candidates": 72129,
+            "changed_feeds": 1903,
+            "top1": {
+              "changed_order_feeds": 231,
+              "changed_membership_feeds": 231,
+              "entries": 231,
+              "positives_entered": 7,
+              "positives_exited": 14
+            },
+            "top5": {
+              "changed_order_feeds": 1239,
+              "changed_membership_feeds": 841,
+              "entries": 1022,
+              "positives_entered": 33,
+              "positives_exited": 37
+            },
+            "top10": {
+              "changed_order_feeds": 1617,
+              "changed_membership_feeds": 1083,
+              "entries": 1671,
+              "positives_entered": 54,
+              "positives_exited": 46
+            }
+          }
+        },
+        "signal_vs_no_history": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.00014428242753598215,
+              "paired_user_ci95": [
+                -0.0006220964032192672,
+                0.0002123007678724685
+              ],
+              "improved_feeds": 217,
+              "degraded_feeds": 189,
+              "unchanged_metric_feeds": 1663
+            },
+            "ndcg_at_5": {
+              "delta": -0.00018188750897096462,
+              "paired_user_ci95": [
+                -0.0013132965845907142,
+                0.0009157688571212553
+              ],
+              "improved_feeds": 13,
+              "degraded_feeds": 10,
+              "unchanged_metric_feeds": 2046
+            },
+            "ndcg_at_10": {
+              "delta": -8.884996141957624e-05,
+              "paired_user_ci95": [
+                -0.0008391808972202324,
+                0.0005740120728649868
+              ],
+              "improved_feeds": 41,
+              "degraded_feeds": 45,
+              "unchanged_metric_feeds": 1983
+            }
+          },
+          "movement": {
+            "moved_candidates": 37217,
+            "changed_feeds": 1508,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 309,
+              "changed_membership_feeds": 134,
+              "entries": 134,
+              "positives_entered": 5,
+              "positives_exited": 5
+            },
+            "top10": {
+              "changed_order_feeds": 862,
+              "changed_membership_feeds": 250,
+              "entries": 254,
+              "positives_entered": 5,
+              "positives_exited": 3
+            }
+          }
+        },
+        "signal_vs_own_on_swap": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.0002496305274918685,
+              "paired_user_ci95": [
+                -0.0009001208623061864,
+                0.0002581635080829788
+              ],
+              "improved_feeds": 249,
+              "degraded_feeds": 210,
+              "unchanged_metric_feeds": 1610
+            },
+            "ndcg_at_5": {
+              "delta": -0.00010107222878933836,
+              "paired_user_ci95": [
+                -0.0016334342368625682,
+                0.0014065251831807159
+              ],
+              "improved_feeds": 19,
+              "degraded_feeds": 17,
+              "unchanged_metric_feeds": 2033
+            },
+            "ndcg_at_10": {
+              "delta": -0.0003244439197754409,
+              "paired_user_ci95": [
+                -0.0014214256085795262,
+                0.0006895373342655814
+              ],
+              "improved_feeds": 54,
+              "degraded_feeds": 54,
+              "unchanged_metric_feeds": 1961
+            }
+          },
+          "movement": {
+            "moved_candidates": 41591,
+            "changed_feeds": 1526,
+            "top1": {
+              "changed_order_feeds": 14,
+              "changed_membership_feeds": 14,
+              "entries": 14,
+              "positives_entered": 0,
+              "positives_exited": 2
+            },
+            "top5": {
+              "changed_order_feeds": 419,
+              "changed_membership_feeds": 196,
+              "entries": 198,
+              "positives_entered": 11,
+              "positives_exited": 9
+            },
+            "top10": {
+              "changed_order_feeds": 979,
+              "changed_membership_feeds": 336,
+              "entries": 347,
+              "positives_entered": 9,
+              "positives_exited": 8
+            }
+          }
+        },
+        "signal_fixed_vs_swap_fixed": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 0.0005522620591160988,
+              "paired_user_ci95": [
+                -0.0008093131472477711,
+                0.0019751576760949252
+              ],
+              "improved_feeds": 357,
+              "degraded_feeds": 373,
+              "unchanged_metric_feeds": 1339
+            },
+            "ndcg_at_5": {
+              "delta": 0.0017117903786911552,
+              "paired_user_ci95": [
+                -0.0007271269566118231,
+                0.004078305316386252
+              ],
+              "improved_feeds": 74,
+              "degraded_feeds": 57,
+              "unchanged_metric_feeds": 1938
+            },
+            "ndcg_at_10": {
+              "delta": -0.000665879532960174,
+              "paired_user_ci95": [
+                -0.002858483143177052,
+                0.0015420864551947467
+              ],
+              "improved_feeds": 130,
+              "degraded_feeds": 133,
+              "unchanged_metric_feeds": 1806
+            }
+          },
+          "movement": {
+            "moved_candidates": 58703,
+            "changed_feeds": 1851,
+            "top1": {
+              "changed_order_feeds": 151,
+              "changed_membership_feeds": 151,
+              "entries": 151,
+              "positives_entered": 8,
+              "positives_exited": 5
+            },
+            "top5": {
+              "changed_order_feeds": 1001,
+              "changed_membership_feeds": 547,
+              "entries": 592,
+              "positives_entered": 29,
+              "positives_exited": 19
+            },
+            "top10": {
+              "changed_order_feeds": 1450,
+              "changed_membership_feeds": 727,
+              "entries": 890,
+              "positives_entered": 24,
+              "positives_exited": 39
+            }
+          }
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "user_clusters": 4809,
+      "candidates": 459944,
+      "positives": 7361,
+      "movable_group_candidates": 230673,
+      "scores": {
+        "r02": {
+          "full_ndcg": 0.37923958770993094,
+          "ndcg_at_5": 0.20423982026434587,
+          "ndcg_at_10": 0.2538725877767151
+        },
+        "signal": {
+          "full_ndcg": 0.3793042354289721,
+          "ndcg_at_5": 0.20430079905373824,
+          "ndcg_at_10": 0.25419750216506753
+        },
+        "swap": {
+          "full_ndcg": 0.37922514472616026,
+          "ndcg_at_5": 0.20402591481378005,
+          "ndcg_at_10": 0.2536694997597254
+        },
+        "no_history": {
+          "full_ndcg": 0.3792270537076218,
+          "ndcg_at_5": 0.20402591481378005,
+          "ndcg_at_10": 0.253592539416185
+        },
+        "own_on_swap": {
+          "full_ndcg": 0.3790717331674509,
+          "ndcg_at_5": 0.20335962830616813,
+          "ndcg_at_10": 0.2534927987266154
+        },
+        "signal_fixed": {
+          "full_ndcg": 0.3780037714706281,
+          "ndcg_at_5": 0.20350080023909173,
+          "ndcg_at_10": 0.2532773184074309
+        },
+        "swap_fixed": {
+          "full_ndcg": 0.37753891654497407,
+          "ndcg_at_5": 0.20192899082159055,
+          "ndcg_at_10": 0.25239682219385096
+        }
+      },
+      "contrasts": {
+        "signal_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 6.464771904112305e-05,
+              "paired_user_ci95": [
+                -0.00014314368420222372,
+                0.00027410801663565104
+              ],
+              "improved_feeds": 679,
+              "degraded_feeds": 543,
+              "unchanged_metric_feeds": 3589
+            },
+            "ndcg_at_5": {
+              "delta": 6.097878939238383e-05,
+              "paired_user_ci95": [
+                -0.0005424233265501641,
+                0.0006677408739510316
+              ],
+              "improved_feeds": 33,
+              "degraded_feeds": 32,
+              "unchanged_metric_feeds": 4746
+            },
+            "ndcg_at_10": {
+              "delta": 0.00032491438835238463,
+              "paired_user_ci95": [
+                -0.0004378859137378797,
+                0.0010747978439958254
+              ],
+              "improved_feeds": 136,
+              "degraded_feeds": 118,
+              "unchanged_metric_feeds": 4557
+            }
+          },
+          "movement": {
+            "moved_candidates": 112002,
+            "changed_feeds": 3495,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 755,
+              "changed_membership_feeds": 368,
+              "entries": 369,
+              "positives_entered": 13,
+              "positives_exited": 10
+            },
+            "top10": {
+              "changed_order_feeds": 2169,
+              "changed_membership_feeds": 848,
+              "entries": 884,
+              "positives_entered": 39,
+              "positives_exited": 32
+            }
+          }
+        },
+        "swap_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -1.4442983770713567e-05,
+              "paired_user_ci95": [
+                -0.00010681989196735739,
+                7.597074253353598e-05
+              ],
+              "improved_feeds": 463,
+              "degraded_feeds": 391,
+              "unchanged_metric_feeds": 3957
+            },
+            "ndcg_at_5": {
+              "delta": -0.000213905450565806,
+              "paired_user_ci95": [
+                -0.0004136831131714861,
+                -5.1912721456058354e-05
+              ],
+              "improved_feeds": 4,
+              "degraded_feeds": 12,
+              "unchanged_metric_feeds": 4795
+            },
+            "ndcg_at_10": {
+              "delta": -0.00020308801698975073,
+              "paired_user_ci95": [
+                -0.0006724593895306003,
+                0.0002755625480664718
+              ],
+              "improved_feeds": 57,
+              "degraded_feeds": 63,
+              "unchanged_metric_feeds": 4691
+            }
+          },
+          "movement": {
+            "moved_candidates": 81841,
+            "changed_feeds": 2890,
+            "top1": {
+              "changed_order_feeds": 0,
+              "changed_membership_feeds": 0,
+              "entries": 0,
+              "positives_entered": 0,
+              "positives_exited": 0
+            },
+            "top5": {
+              "changed_order_feeds": 260,
+              "changed_membership_feeds": 135,
+              "entries": 135,
+              "positives_entered": 0,
+              "positives_exited": 4
+            },
+            "top10": {
+              "changed_order_feeds": 1231,
+              "changed_membership_feeds": 410,
+              "entries": 413,
+              "positives_entered": 14,
+              "positives_exited": 19
+            }
+          }
+        },
+        "signal_vs_swap": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 7.90907028118366e-05,
+              "paired_user_ci95": [
+                -0.00010768206866352131,
+                0.00027168519569291643
+              ],
+              "improved_feeds": 533,
+              "degraded_feeds": 452,
+              "unchanged_metric_feeds": 3826
+            },
+            "ndcg_at_5": {
+              "delta": 0.00027488423995818985,
+              "paired_user_ci95": [
+                -0.0003117586042523813,
+                0.0008744247983266997
+              ],
+              "improved_feeds": 31,
+              "degraded_feeds": 23,
+              "unchanged_metric_feeds": 4757
+            },
+            "ndcg_at_10": {
+              "delta": 0.0005280024053421351,
+              "paired_user_ci95": [
+                -7.436361657445705e-05,
+                0.0011375279700655359
+              ],
+              "improved_feeds": 106,
+              "degraded_feeds": 86,
+              "unchanged_metric_feeds": 4619
+            }
+          },
+          "movement": {
+            "moved_candidates": 88620,
+            "changed_feeds": 3395,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 622,
+              "changed_membership_feeds": 273,
+              "entries": 274,
+              "positives_entered": 14,
+              "positives_exited": 7
+            },
+            "top10": {
+              "changed_order_feeds": 1875,
+              "changed_membership_feeds": 561,
+              "entries": 565,
+              "positives_entered": 27,
+              "positives_exited": 15
+            }
+          }
+        },
+        "no_history_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -1.253400230923375e-05,
+              "paired_user_ci95": [
+                -0.00010874953258521849,
+                7.979081288410751e-05
+              ],
+              "improved_feeds": 470,
+              "degraded_feeds": 399,
+              "unchanged_metric_feeds": 3942
+            },
+            "ndcg_at_5": {
+              "delta": -0.000213905450565806,
+              "paired_user_ci95": [
+                -0.00041242357556011897,
+                -5.0697266118455444e-05
+              ],
+              "improved_feeds": 4,
+              "degraded_feeds": 12,
+              "unchanged_metric_feeds": 4795
+            },
+            "ndcg_at_10": {
+              "delta": -0.0002800483605300952,
+              "paired_user_ci95": [
+                -0.0007683962755366405,
+                0.00020298923229219247
+              ],
+              "improved_feeds": 58,
+              "degraded_feeds": 66,
+              "unchanged_metric_feeds": 4687
+            }
+          },
+          "movement": {
+            "moved_candidates": 83370,
+            "changed_feeds": 2933,
+            "top1": {
+              "changed_order_feeds": 0,
+              "changed_membership_feeds": 0,
+              "entries": 0,
+              "positives_entered": 0,
+              "positives_exited": 0
+            },
+            "top5": {
+              "changed_order_feeds": 281,
+              "changed_membership_feeds": 146,
+              "entries": 146,
+              "positives_entered": 0,
+              "positives_exited": 4
+            },
+            "top10": {
+              "changed_order_feeds": 1284,
+              "changed_membership_feeds": 428,
+              "entries": 432,
+              "positives_entered": 13,
+              "positives_exited": 20
+            }
+          }
+        },
+        "own_on_swap_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.00016785454248007548,
+              "paired_user_ci95": [
+                -0.00048546673623883833,
+                0.00014782431450439338
+              ],
+              "improved_feeds": 602,
+              "degraded_feeds": 555,
+              "unchanged_metric_feeds": 3654
+            },
+            "ndcg_at_5": {
+              "delta": -0.0008801919581777256,
+              "paired_user_ci95": [
+                -0.0017320102617258183,
+                -3.800208939468061e-05
+              ],
+              "improved_feeds": 33,
+              "degraded_feeds": 51,
+              "unchanged_metric_feeds": 4727
+            },
+            "ndcg_at_10": {
+              "delta": -0.00037978905009974657,
+              "paired_user_ci95": [
+                -0.0011537574842003454,
+                0.0003775874497642761
+              ],
+              "improved_feeds": 118,
+              "degraded_feeds": 141,
+              "unchanged_metric_feeds": 4552
+            }
+          },
+          "movement": {
+            "moved_candidates": 105692,
+            "changed_feeds": 3351,
+            "top1": {
+              "changed_order_feeds": 11,
+              "changed_membership_feeds": 11,
+              "entries": 11,
+              "positives_entered": 1,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 840,
+              "changed_membership_feeds": 418,
+              "entries": 423,
+              "positives_entered": 12,
+              "positives_exited": 25
+            },
+            "top10": {
+              "changed_order_feeds": 2045,
+              "changed_membership_feeds": 809,
+              "entries": 855,
+              "positives_entered": 31,
+              "positives_exited": 36
+            }
+          }
+        },
+        "signal_fixed_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.0012358162393028699,
+              "paired_user_ci95": [
+                -0.0025917119388861095,
+                0.00010961684397103253
+              ],
+              "improved_feeds": 1205,
+              "degraded_feeds": 987,
+              "unchanged_metric_feeds": 2619
+            },
+            "ndcg_at_5": {
+              "delta": -0.000739020025254092,
+              "paired_user_ci95": [
+                -0.0029356044020242577,
+                0.0014721067333503272
+              ],
+              "improved_feeds": 237,
+              "degraded_feeds": 220,
+              "unchanged_metric_feeds": 4354
+            },
+            "ndcg_at_10": {
+              "delta": -0.000595269369284254,
+              "paired_user_ci95": [
+                -0.0026323474139509644,
+                0.0013945440012998736
+              ],
+              "improved_feeds": 493,
+              "degraded_feeds": 418,
+              "unchanged_metric_feeds": 3900
+            }
+          },
+          "movement": {
+            "moved_candidates": 168789,
+            "changed_feeds": 4362,
+            "top1": {
+              "changed_order_feeds": 380,
+              "changed_membership_feeds": 380,
+              "entries": 380,
+              "positives_entered": 20,
+              "positives_exited": 35
+            },
+            "top5": {
+              "changed_order_feeds": 2703,
+              "changed_membership_feeds": 1813,
+              "entries": 2142,
+              "positives_entered": 96,
+              "positives_exited": 90
+            },
+            "top10": {
+              "changed_order_feeds": 3723,
+              "changed_membership_feeds": 2417,
+              "entries": 3574,
+              "positives_entered": 123,
+              "positives_exited": 113
+            }
+          }
+        },
+        "swap_fixed_vs_r02": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": -0.001700671164956945,
+              "paired_user_ci95": [
+                -0.003212350465470051,
+                -0.00021585786983239542
+              ],
+              "improved_feeds": 1221,
+              "degraded_feeds": 1004,
+              "unchanged_metric_feeds": 2586
+            },
+            "ndcg_at_5": {
+              "delta": -0.002310829442755319,
+              "paired_user_ci95": [
+                -0.004728021131000701,
+                0.00013588100579595494
+              ],
+              "improved_feeds": 252,
+              "degraded_feeds": 263,
+              "unchanged_metric_feeds": 4296
+            },
+            "ndcg_at_10": {
+              "delta": -0.001475765582864176,
+              "paired_user_ci95": [
+                -0.003598235848108319,
+                0.0006339180481033099
+              ],
+              "improved_feeds": 492,
+              "degraded_feeds": 460,
+              "unchanged_metric_feeds": 3859
+            }
+          },
+          "movement": {
+            "moved_candidates": 169121,
+            "changed_feeds": 4338,
+            "top1": {
+              "changed_order_feeds": 493,
+              "changed_membership_feeds": 493,
+              "entries": 493,
+              "positives_entered": 27,
+              "positives_exited": 38
+            },
+            "top5": {
+              "changed_order_feeds": 2754,
+              "changed_membership_feeds": 1892,
+              "entries": 2353,
+              "positives_entered": 103,
+              "positives_exited": 117
+            },
+            "top10": {
+              "changed_order_feeds": 3714,
+              "changed_membership_feeds": 2400,
+              "entries": 3686,
+              "positives_entered": 121,
+              "positives_exited": 125
+            }
+          }
+        },
+        "signal_vs_no_history": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 7.718172135035679e-05,
+              "paired_user_ci95": [
+                -0.00010669819027661867,
+                0.0002688988783444284
+              ],
+              "improved_feeds": 526,
+              "degraded_feeds": 445,
+              "unchanged_metric_feeds": 3840
+            },
+            "ndcg_at_5": {
+              "delta": 0.00027488423995818985,
+              "paired_user_ci95": [
+                -0.00031181209734793377,
+                0.0008750594749313602
+              ],
+              "improved_feeds": 31,
+              "degraded_feeds": 23,
+              "unchanged_metric_feeds": 4757
+            },
+            "ndcg_at_10": {
+              "delta": 0.0006049627488824797,
+              "paired_user_ci95": [
+                1.4967708432980213e-05,
+                0.0012045013407037388
+              ],
+              "improved_feeds": 105,
+              "degraded_feeds": 84,
+              "unchanged_metric_feeds": 4622
+            }
+          },
+          "movement": {
+            "moved_candidates": 87624,
+            "changed_feeds": 3390,
+            "top1": {
+              "changed_order_feeds": 4,
+              "changed_membership_feeds": 4,
+              "entries": 4,
+              "positives_entered": 0,
+              "positives_exited": 1
+            },
+            "top5": {
+              "changed_order_feeds": 606,
+              "changed_membership_feeds": 266,
+              "entries": 267,
+              "positives_entered": 14,
+              "positives_exited": 7
+            },
+            "top10": {
+              "changed_order_feeds": 1862,
+              "changed_membership_feeds": 551,
+              "entries": 553,
+              "positives_entered": 28,
+              "positives_exited": 14
+            }
+          }
+        },
+        "signal_vs_own_on_swap": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 0.00023250226152119851,
+              "paired_user_ci95": [
+                -8.619023869147548e-05,
+                0.0005554336914928947
+              ],
+              "improved_feeds": 618,
+              "degraded_feeds": 545,
+              "unchanged_metric_feeds": 3648
+            },
+            "ndcg_at_5": {
+              "delta": 0.0009411707475701094,
+              "paired_user_ci95": [
+                6.639914475067144e-05,
+                0.0018101484194038842
+              ],
+              "improved_feeds": 56,
+              "degraded_feeds": 34,
+              "unchanged_metric_feeds": 4721
+            },
+            "ndcg_at_10": {
+              "delta": 0.000704703438452131,
+              "paired_user_ci95": [
+                -3.849494171606801e-05,
+                0.0014391205702216382
+              ],
+              "improved_feeds": 169,
+              "degraded_feeds": 121,
+              "unchanged_metric_feeds": 4521
+            }
+          },
+          "movement": {
+            "moved_candidates": 99179,
+            "changed_feeds": 3501,
+            "top1": {
+              "changed_order_feeds": 13,
+              "changed_membership_feeds": 13,
+              "entries": 13,
+              "positives_entered": 1,
+              "positives_exited": 2
+            },
+            "top5": {
+              "changed_order_feeds": 914,
+              "changed_membership_feeds": 417,
+              "entries": 419,
+              "positives_entered": 27,
+              "positives_exited": 11
+            },
+            "top10": {
+              "changed_order_feeds": 2255,
+              "changed_membership_feeds": 777,
+              "entries": 795,
+              "positives_entered": 33,
+              "positives_exited": 21
+            }
+          }
+        },
+        "signal_fixed_vs_swap_fixed": {
+          "metrics": {
+            "full_ndcg": {
+              "delta": 0.000464854925654075,
+              "paired_user_ci95": [
+                -0.0007281453586787307,
+                0.0016531363751256065
+              ],
+              "improved_feeds": 901,
+              "degraded_feeds": 848,
+              "unchanged_metric_feeds": 3062
+            },
+            "ndcg_at_5": {
+              "delta": 0.001571809417501227,
+              "paired_user_ci95": [
+                -0.00023746169600583777,
+                0.0033929344806489167
+              ],
+              "improved_feeds": 188,
+              "degraded_feeds": 154,
+              "unchanged_metric_feeds": 4469
+            },
+            "ndcg_at_10": {
+              "delta": 0.0008804962135799221,
+              "paired_user_ci95": [
+                -0.0007607047090546647,
+                0.002466554631943488
+              ],
+              "improved_feeds": 363,
+              "degraded_feeds": 309,
+              "unchanged_metric_feeds": 4139
+            }
+          },
+          "movement": {
+            "moved_candidates": 135249,
+            "changed_feeds": 4227,
+            "top1": {
+              "changed_order_feeds": 309,
+              "changed_membership_feeds": 309,
+              "entries": 309,
+              "positives_entered": 22,
+              "positives_exited": 26
+            },
+            "top5": {
+              "changed_order_feeds": 2197,
+              "changed_membership_feeds": 1194,
+              "entries": 1297,
+              "positives_entered": 62,
+              "positives_exited": 42
+            },
+            "top10": {
+              "changed_order_feeds": 3253,
+              "changed_membership_feeds": 1563,
+              "entries": 1903,
+              "positives_entered": 69,
+              "positives_exited": 55
+            }
+          }
+        }
+      }
+    }
+  },
+  "sha256": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "sid": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108",
+    "predictions": "ab7eeb81087c95d908229a6f2481502d259787c32b81142f99c6150cc1acf0d6",
+    "groups": "064c3033a668f1660f829e3b403def4069cd92f1da3f0f932ddb124322c92106",
+    "per_feed": "53d78fe93c7c6d4b283734ec8292ac28db1754ef43f20fbeef84449d08f881b4",
+    "evaluator": "723dd3171e7ea84773a0bb8c3f45591bfb884eec76cc4f0b04721cc48f3176df"
+  }
+}

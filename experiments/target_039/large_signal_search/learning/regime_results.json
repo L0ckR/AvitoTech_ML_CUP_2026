@@ -1,0 +1,132 @@
+{
+  "raw_feeds": 394951,
+  "first_holdout_day_utc": 20711,
+  "buyer": {
+    "all": {
+      "real": {
+        "train": 5037,
+        "held": 5428,
+        "alpha": 0.08630806307236777,
+        "auc_base": 0.7579394480308916,
+        "auc_aug": 0.7575721545953722,
+        "logloss_delta": 0.0001846071548147199,
+        "weak_fraction": 0.40935887988209285,
+        "mean_observed_minus_expected": 0.02205917915411333
+      },
+      "same_domain_other_buyer": {
+        "train": 5037,
+        "held": 5428,
+        "alpha": 0.024318542100009343,
+        "auc_base": 0.7579394480308916,
+        "auc_aug": 0.758036517937508,
+        "logloss_delta": -9.05919085703033e-05,
+        "weak_fraction": 0.40935887988209285,
+        "mean_observed_minus_expected": 0.02205917915411333
+      },
+      "same_domain_permutation_actual_reassigned": 6613,
+      "held_by_prior": [
+        {
+          "central80_prior": false,
+          "n": 3269,
+          "current_pass": 0.39583970633221166,
+          "base_p": 0.37058945217575595,
+          "resid": 0.02525025415645572
+        },
+        {
+          "central80_prior": true,
+          "n": 2159,
+          "current_pass": 0.4298286243631311,
+          "base_p": 0.4126011377438288,
+          "resid": 0.01722748661930218
+        }
+      ]
+    },
+    "long_donor_to_short": {
+      "real": {
+        "train": 650,
+        "held": 667,
+        "alpha": -0.024176420709539213,
+        "auc_base": 0.697319434102755,
+        "auc_aug": 0.6979616530156366,
+        "logloss_delta": -0.00028860304140265747,
+        "weak_fraction": 0.5922038980509745,
+        "mean_observed_minus_expected": 0.0025645150595478994
+      },
+      "same_domain_other_buyer": {
+        "train": 650,
+        "held": 667,
+        "alpha": 0.04486059847092649,
+        "auc_base": 0.697319434102755,
+        "auc_aug": 0.697300819061802,
+        "logloss_delta": -0.00022319512643209638,
+        "weak_fraction": 0.5922038980509745,
+        "mean_observed_minus_expected": 0.0025645150595478994
+      },
+      "same_domain_permutation_actual_reassigned": 805,
+      "held_by_prior": [
+        {
+          "central80_prior": false,
+          "n": 487,
+          "current_pass": 0.6057494866529775,
+          "base_p": 0.5853407291358511,
+          "resid": 0.020408757517126327
+        },
+        {
+          "central80_prior": true,
+          "n": 180,
+          "current_pass": 0.5555555555555556,
+          "base_p": 0.6012696298117893,
+          "resid": -0.04571407425623375
+        }
+      ]
+    },
+    "eligible_known_feeds": 378901,
+    "cross_day_unique_buyers": 10465
+  },
+  "time": {
+    "128s_lag0": {
+      "true": {
+        "train": 278380,
+        "held": 116436,
+        "alpha": -0.02751151082928706,
+        "auc_base": 0.7653070780002253,
+        "auc_aug": 0.7653052467885773,
+        "logloss_delta": 5.836810242243473e-06,
+        "weak_fraction": 0.42972963688206395,
+        "mean_observed_minus_expected": 0.013063138061965416
+      },
+      "control": {
+        "train": 278380,
+        "held": 116436,
+        "alpha": -0.00010625164373525723,
+        "auc_base": 0.7653070780002253,
+        "auc_aug": 0.7653070721309573,
+        "logloss_delta": 2.3320782527314066e-08,
+        "weak_fraction": 0.42972963688206395,
+        "mean_observed_minus_expected": 0.013063138061965416
+      }
+    },
+    "600s_lag1": {
+      "true": {
+        "train": 276780,
+        "held": 115083,
+        "alpha": 0.26075228992824123,
+        "auc_base": 0.7652987737849238,
+        "auc_aug": 0.7653166861708505,
+        "logloss_delta": -6.0863483192896695e-05,
+        "weak_fraction": 0.4298375954745705,
+        "mean_observed_minus_expected": 0.013241188342424945
+      },
+      "control": {
+        "train": 276780,
+        "held": 115083,
+        "alpha": 0.11699211040931354,
+        "auc_base": 0.7652987737849238,
+        "auc_aug": 0.7653157176964623,
+        "logloss_delta": -3.6087964303543885e-05,
+        "weak_fraction": 0.4298375954745705,
+        "mean_observed_minus_expected": 0.013241188342424945
+      }
+    }
+  }
+}

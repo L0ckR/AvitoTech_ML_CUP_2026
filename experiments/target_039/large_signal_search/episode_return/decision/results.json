@@ -1,0 +1,363 @@
+{
+  "protocol_sha256": "af57e60f5d729ab6a7b72775b518df7b87b05b444a274fd321d2983f11dab2e8",
+  "program_sha256": "e949933aae3b16fcdff5418dad345fe3beaf90a582a4a236504f70b538228f7e",
+  "rank_input_sha256": "c0bd686d12632c68b15a87fd769d22ee816defebfcde58128df1309e7ebf35d3",
+  "folds": [
+    {
+      "fold": 1,
+      "fit_feeds": 3772,
+      "calibration_feeds": 1876,
+      "calibration_eligible_feeds": 1804,
+      "max_fit_timestamp": 1790075008,
+      "min_hold_timestamp": 1790075136,
+      "choice_weights": {
+        "base": 0.9415694883015238,
+        "expert": 0.10676175286525467,
+        "scale": 0.8719924991431726
+      }
+    },
+    {
+      "fold": 2,
+      "fit_feeds": 5650,
+      "calibration_feeds": 1880,
+      "calibration_eligible_feeds": 1799,
+      "max_fit_timestamp": 1790091008,
+      "min_hold_timestamp": 1790091136,
+      "choice_weights": {
+        "base": 0.9393526275732798,
+        "expert": 0.10513287409869028,
+        "scale": 0.8707794232950273
+      }
+    }
+  ],
+  "frozen_gates": {
+    "real": {
+      "slope": 0.6221890130655741,
+      "intercept": -0.01402744082439622,
+      "accept_rule": "slope * predicted winner value + intercept > 0",
+      "raw_threshold": 0.02254530460973896,
+      "forward_winners": 3603,
+      "mean_actual_winner_gain": -0.02130636950498215,
+      "mean_predicted_winner_gain": -0.011698902628836333,
+      "forward_accepted": 80
+    },
+    "rotate": {
+      "slope": 0.640761500889164,
+      "intercept": -0.015092424406467613,
+      "accept_rule": "slope * predicted winner value + intercept > 0",
+      "raw_threshold": 0.023553887656365662,
+      "forward_winners": 3603,
+      "mean_actual_winner_gain": -0.02227750688992803,
+      "mean_predicted_winner_gain": -0.01121334923132852,
+      "forward_accepted": 83
+    },
+    "nohistory": {
+      "slope": 0.6059552803210849,
+      "intercept": -0.015457655019014202,
+      "accept_rule": "slope * predicted winner value + intercept > 0",
+      "raw_threshold": 0.025509564023971316,
+      "forward_winners": 3603,
+      "mean_actual_winner_gain": -0.022390656310763167,
+      "mean_predicted_winner_gain": -0.01144144051038765,
+      "forward_accepted": 77
+    }
+  },
+  "fit": {
+    "all_feeds": 7533,
+    "eligible_feeds": 7255,
+    "actions": 53311
+  },
+  "waves": {
+    "early": {
+      "total_feeds": 2069,
+      "eligible_feeds": 1999,
+      "source_actions": 15018,
+      "comparisons": {
+        "real_vs_keep": {
+          "ndcg": 0.3814662782363021,
+          "delta_full_ndcg": -4.862620607171453e-06,
+          "delta_public_weights": -1.830241252269454e-05,
+          "helped": 1,
+          "hurt": 5,
+          "top1_fixed": 1,
+          "top1_lost": 0,
+          "actions_taken": 11
+        },
+        "real_forced_vs_keep": {
+          "ndcg": 0.3538683219343173,
+          "delta_full_ndcg": -0.027602818922592004,
+          "delta_public_weights": -0.025866642513328902,
+          "helped": 162,
+          "hurt": 777,
+          "top1_fixed": 70,
+          "top1_lost": 176,
+          "actions_taken": 1999
+        },
+        "rotate_vs_keep": {
+          "ndcg": 0.3813846846882448,
+          "delta_full_ndcg": -8.645616866443486e-05,
+          "delta_public_weights": -0.00011890064764767014,
+          "helped": 2,
+          "hurt": 5,
+          "top1_fixed": 1,
+          "top1_lost": 1,
+          "actions_taken": 12
+        },
+        "rotate_forced_vs_keep": {
+          "ndcg": 0.3513490036685592,
+          "delta_full_ndcg": -0.03012213718835006,
+          "delta_public_weights": -0.02858985358844962,
+          "helped": 155,
+          "hurt": 767,
+          "top1_fixed": 60,
+          "top1_lost": 176,
+          "actions_taken": 1999
+        },
+        "nohistory_vs_keep": {
+          "ndcg": 0.3815597638501877,
+          "delta_full_ndcg": 8.862299327840887e-05,
+          "delta_public_weights": 9.924242109071e-05,
+          "helped": 3,
+          "hurt": 3,
+          "top1_fixed": 2,
+          "top1_lost": 1,
+          "actions_taken": 9
+        },
+        "nohistory_forced_vs_keep": {
+          "ndcg": 0.3514948284077549,
+          "delta_full_ndcg": -0.029976312449154354,
+          "delta_public_weights": -0.028648213233020223,
+          "helped": 156,
+          "hurt": 794,
+          "top1_fixed": 66,
+          "top1_lost": 180,
+          "actions_taken": 1999
+        },
+        "oracle_vs_keep": {
+          "ndcg": 0.5156469444900914,
+          "delta_full_ndcg": 0.13417580363318213,
+          "delta_public_weights": 0.13205954155954783,
+          "helped": 720,
+          "hurt": 0,
+          "top1_fixed": 373,
+          "top1_lost": 0,
+          "actions_taken": 720
+        },
+        "real_vs_nohistory": {
+          "ndcg": 0.3814662782363021,
+          "delta_full_ndcg": -9.348561388558033e-05,
+          "delta_public_weights": -0.00011754483361340449,
+          "helped": 2,
+          "hurt": 5,
+          "top1_fixed": 1,
+          "top1_lost": 1,
+          "actions_taken": 11
+        },
+        "real_vs_rotate": {
+          "ndcg": 0.3814662782363021,
+          "delta_full_ndcg": 8.159354805726341e-05,
+          "delta_public_weights": 0.00010059823512497563,
+          "helped": 1,
+          "hurt": 2,
+          "top1_fixed": 1,
+          "top1_lost": 0,
+          "actions_taken": 11
+        }
+      }
+    },
+    "late": {
+      "total_feeds": 4811,
+      "eligible_feeds": 4630,
+      "source_actions": 33580,
+      "comparisons": {
+        "real_vs_keep": {
+          "ndcg": 0.38103376762729885,
+          "delta_full_ndcg": -8.774050587787787e-05,
+          "delta_public_weights": -9.137301760497651e-05,
+          "helped": 3,
+          "hurt": 14,
+          "top1_fixed": 3,
+          "top1_lost": 3,
+          "actions_taken": 29
+        },
+        "real_forced_vs_keep": {
+          "ndcg": 0.36141633035698983,
+          "delta_full_ndcg": -0.019705177776186873,
+          "delta_public_weights": -0.018871348199421826,
+          "helped": 449,
+          "hurt": 1823,
+          "top1_fixed": 202,
+          "top1_lost": 378,
+          "actions_taken": 4630
+        },
+        "rotate_vs_keep": {
+          "ndcg": 0.3810035343955049,
+          "delta_full_ndcg": -0.0001179737376718366,
+          "delta_public_weights": -0.00011811472166459869,
+          "helped": 2,
+          "hurt": 10,
+          "top1_fixed": 2,
+          "top1_lost": 2,
+          "actions_taken": 25
+        },
+        "rotate_forced_vs_keep": {
+          "ndcg": 0.3588902039923466,
+          "delta_full_ndcg": -0.022231304140830157,
+          "delta_public_weights": -0.021120952159287158,
+          "helped": 430,
+          "hurt": 1812,
+          "top1_fixed": 193,
+          "top1_lost": 378,
+          "actions_taken": 4630
+        },
+        "nohistory_vs_keep": {
+          "ndcg": 0.38145802482365626,
+          "delta_full_ndcg": 0.00033651669047954434,
+          "delta_public_weights": 0.00027552512505298136,
+          "helped": 7,
+          "hurt": 9,
+          "top1_fixed": 7,
+          "top1_lost": 3,
+          "actions_taken": 27
+        },
+        "nohistory_forced_vs_keep": {
+          "ndcg": 0.3599141547668731,
+          "delta_full_ndcg": -0.021207353366303618,
+          "delta_public_weights": -0.020215993043855515,
+          "helped": 421,
+          "hurt": 1834,
+          "top1_fixed": 201,
+          "top1_lost": 375,
+          "actions_taken": 4630
+        },
+        "oracle_vs_keep": {
+          "ndcg": 0.5234129107611535,
+          "delta_full_ndcg": 0.14229140262797668,
+          "delta_public_weights": 0.13938636714812888,
+          "helped": 1764,
+          "hurt": 0,
+          "top1_fixed": 941,
+          "top1_lost": 0,
+          "actions_taken": 1764
+        },
+        "real_vs_nohistory": {
+          "ndcg": 0.38103376762729885,
+          "delta_full_ndcg": -0.00042425719635742217,
+          "delta_public_weights": -0.00036689814265795776,
+          "helped": 5,
+          "hurt": 15,
+          "top1_fixed": 2,
+          "top1_lost": 6,
+          "actions_taken": 29
+        },
+        "real_vs_rotate": {
+          "ndcg": 0.38103376762729885,
+          "delta_full_ndcg": 3.0233231793958746e-05,
+          "delta_public_weights": 2.6741704059622174e-05,
+          "helped": 3,
+          "hurt": 7,
+          "top1_fixed": 2,
+          "top1_lost": 2,
+          "actions_taken": 29
+        }
+      }
+    },
+    "pooled": {
+      "total_feeds": 6880,
+      "eligible_feeds": 6629,
+      "source_actions": 48598,
+      "comparisons": {
+        "real_vs_keep": {
+          "ndcg": 0.38116383513457036,
+          "delta_full_ndcg": -6.281690927539363e-05,
+          "delta_public_weights": -6.154919155516674e-05,
+          "helped": 4,
+          "hurt": 19,
+          "top1_fixed": 4,
+          "top1_lost": 3,
+          "actions_taken": 40
+        },
+        "real_forced_vs_keep": {
+          "ndcg": 0.3591464423589507,
+          "delta_full_ndcg": -0.02208020968489505,
+          "delta_public_weights": -0.02095843581265799,
+          "helped": 611,
+          "hurt": 2600,
+          "top1_fixed": 272,
+          "top1_lost": 554,
+          "actions_taken": 6629
+        },
+        "rotate_vs_keep": {
+          "ndcg": 0.38111815648208613,
+          "delta_full_ndcg": -0.00010849556175958164,
+          "delta_public_weights": -0.00010154531462281657,
+          "helped": 4,
+          "hurt": 15,
+          "top1_fixed": 3,
+          "top1_lost": 3,
+          "actions_taken": 37
+        },
+        "rotate_forced_vs_keep": {
+          "ndcg": 0.3566223633717192,
+          "delta_full_ndcg": -0.024604288672126474,
+          "delta_public_weights": -0.023425839720136194,
+          "helped": 585,
+          "hurt": 2579,
+          "top1_fixed": 253,
+          "top1_lost": 554,
+          "actions_taken": 6629
+        },
+        "nohistory_vs_keep": {
+          "ndcg": 0.38148862046986176,
+          "delta_full_ndcg": 0.0002619684260160052,
+          "delta_public_weights": 0.00023219540343690686,
+          "helped": 10,
+          "hurt": 12,
+          "top1_fixed": 9,
+          "top1_lost": 4,
+          "actions_taken": 36
+        },
+        "nohistory_forced_vs_keep": {
+          "ndcg": 0.35738223816265574,
+          "delta_full_ndcg": -0.023844413881189977,
+          "delta_public_weights": -0.02286206042228254,
+          "helped": 577,
+          "hurt": 2628,
+          "top1_fixed": 267,
+          "top1_lost": 555,
+          "actions_taken": 6629
+        },
+        "oracle_vs_keep": {
+          "ndcg": 0.5210774770089983,
+          "delta_full_ndcg": 0.13985082496515255,
+          "delta_public_weights": 0.1370310780149145,
+          "helped": 2484,
+          "hurt": 0,
+          "top1_fixed": 1314,
+          "top1_lost": 0,
+          "actions_taken": 2484
+        },
+        "real_vs_nohistory": {
+          "ndcg": 0.38116383513457036,
+          "delta_full_ndcg": -0.0003247853352913988,
+          "delta_public_weights": -0.0002937445949920736,
+          "helped": 7,
+          "hurt": 20,
+          "top1_fixed": 3,
+          "top1_lost": 7,
+          "actions_taken": 40
+        },
+        "real_vs_rotate": {
+          "ndcg": 0.38116383513457036,
+          "delta_full_ndcg": 4.567865248418801e-05,
+          "delta_public_weights": 3.9996123067649815e-05,
+          "helped": 4,
+          "hurt": 9,
+          "top1_fixed": 3,
+          "top1_lost": 2,
+          "actions_taken": 40
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "public_reference": 0.3727161009,
+  "full_refit_public": 0.3712707312,
+  "full_refit_public_delta_over_sid": 3.1786099999986384e-05,
+  "original_r02_by_seed": {
+    "42": {
+      "production_feeds": 3151208,
+      "production_candidates": 246745836,
+      "shards": 512,
+      "native_fit_feeds": 7543,
+      "native_best_epoch": 4
+    },
+    "666": {
+      "production_feeds": 3151208,
+      "production_candidates": 246745836,
+      "shards": 512,
+      "native_fit_feeds": 7543,
+      "native_best_epoch": 5
+    },
+    "2026": {
+      "production_feeds": 3151208,
+      "production_candidates": 246745836,
+      "shards": 512,
+      "native_fit_feeds": 7543,
+      "native_best_epoch": 3
+    }
+  },
+  "official_randomized_refit": {
+    "source": "All labeled randomized impressions in the original official validation archive",
+    "seeds": [
+      666,
+      42,
+      2026
+    ],
+    "start": "Original train-r02 production-only pretrained.pt for each seed",
+    "unique_feeds_per_seed": 14423,
+    "candidate_rows_in_unique_feeds": 1389971,
+    "feed_visits_per_seed": 15104,
+    "steps_per_seed": 472,
+    "batch_size": 32,
+    "passes": [
+      14423,
+      681
+    ],
+    "sampling": "Seed-specific uniform permutation of all feeds; append the first 681 of a fresh permutation",
+    "objective": "listnet",
+    "dtype": "float32",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "checkpoint": "After optimizer step 472",
+    "held_out_randomized_feeds": 0
+  },
+  "base_order": [
+    {
+      "source": "all_randomized_refit",
+      "test_feeds": 11332,
+      "test_rows": 277519,
+      "random_impressions_for_backbone": 14423,
+      "inferred_public_feed_count": 3370,
+      "inferred_public_fraction": 0.3927738927738928
+    },
+    {
+      "source": "sid_with_native_r02",
+      "test_feeds": 7704,
+      "test_rows": 624449,
+      "random_impressions_for_backbone": 7543,
+      "inferred_public_feed_count": 2256,
+      "inferred_public_fraction": 0.2629370629370629
+    },
+    {
+      "source": "selected_long_with_native_r02",
+      "test_feeds": 9559,
+      "test_rows": 2002838,
+      "random_impressions_for_backbone": 7543,
+      "inferred_public_feed_count": 2954,
+      "inferred_public_fraction": 0.3442890442890443
+    }
+  ],
+  "raw_score_distribution": "For all lengths, the base maps that length-specific order onto the three original r02 logits.",
+  "joint_replay": "One complete pass over official production shards 4+8*k for k=0..63 (393910 feeds, 30867220 candidate occurrences, 6186 batches). Eight complete sweeps of 7543 first chronological randomized fit feeds (944 batches), timestamp <=1790110848. Batch64 in both. Preserve literal production labels and original position offsets. No density or NDCG loss modifications.",
+  "choice_head": {
+    "clean_calibration": 7533,
+    "production_fit": 667555
+  },
+  "exact_covisit_ref_sha256": "442ca90aec0cf03ea906cec5a29a2ce6e98f97021ad0d3e9e19bd1c9134938ac",
+  "observed_gap_to_point39": 0.0172838991,
+  "long_only_delta_needed_if_other_scores_untouched": 0.05020171099458361
+}

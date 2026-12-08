@@ -1,0 +1,89 @@
+{
+  "pairs": 1967,
+  "training": {
+    "mask": {
+      "feeds": 1967,
+      "rows": 338855,
+      "positives": 2653,
+      "weights": {
+        "choice_release": {
+          "base": 1.0184283136824213,
+          "expert": -0.02858672804508093,
+          "scale": 0.36591405167194313
+        },
+        "public_predecessor": {
+          "base": 1.0101066496288023,
+          "expert": -0.024883476458350918,
+          "scale": 0.36591405167194313
+        }
+      }
+    },
+    "control": {
+      "feeds": 1967,
+      "rows": 338855,
+      "positives": 2653,
+      "weights": {
+        "choice_release": {
+          "base": 1.006617103259221,
+          "expert": -0.009564574666025828,
+          "scale": 0.4071692166065654
+        },
+        "public_predecessor": {
+          "base": 0.9992802978065972,
+          "expert": -0.007280614048023902,
+          "scale": 0.4071692166065654
+        }
+      }
+    }
+  },
+  "waves": {
+    "early": {
+      "ndcg": {
+        "public_predecessor": 0.37999996367008193,
+        "choice_release": 0.38147114085690925,
+        "mask": 0.3330947194675028,
+        "choice_release+mask": 0.3817450283201478,
+        "public_predecessor+mask": 0.38066948182636995,
+        "control": 0.34423033899328304,
+        "choice_release+control": 0.3813654637724774,
+        "public_predecessor+control": 0.3802357824830607
+      },
+      "choice_release": {
+        "vs_base": 0.0002738874632384931,
+        "vs_control": 0.0003795645476704221,
+        "top1_fixed": 7,
+        "top1_lost": 4
+      },
+      "public_predecessor": {
+        "vs_base": 0.0006695181562880913,
+        "vs_control": 0.0004336993433092851,
+        "top1_fixed": 9,
+        "top1_lost": 5
+      }
+    },
+    "late": {
+      "ndcg": {
+        "public_predecessor": 0.38059048279388674,
+        "choice_release": 0.3811215081331767,
+        "mask": 0.33188895789117306,
+        "choice_release+mask": 0.38075052070530757,
+        "public_predecessor+mask": 0.38020838726073053,
+        "control": 0.3460110180177673,
+        "choice_release+control": 0.38100222700895664,
+        "public_predecessor+control": 0.3803012354115808
+      },
+      "choice_release": {
+        "vs_base": -0.00037098742786916163,
+        "vs_control": -0.0002517063036490616,
+        "top1_fixed": 8,
+        "top1_lost": 10
+      },
+      "public_predecessor": {
+        "vs_base": -0.00038209553315623205,
+        "vs_control": -9.284815085027627e-05,
+        "top1_fixed": 11,
+        "top1_lost": 13
+      }
+    }
+  }
+}

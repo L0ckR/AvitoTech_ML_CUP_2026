@@ -1,0 +1,42 @@
+{
+  "production_shards": 16,
+  "selected_single_user_snapshots": 41741,
+  "randomized_users_excluded": 13740,
+  "fit_users": 28347,
+  "held_users": 12900,
+  "cutoff": 1789603200,
+  "fit_timestamp_max": 1789603072,
+  "held_timestamp_min": 1789603200,
+  "fit_item_occurrences": 1757648,
+  "forward_distinct_edges": 88601,
+  "forward_distinct_triples": 452075,
+  "procedure": "head(96), remove missing or invalid ID/vector/category, then collapse consecutive identical IDs; 4+ remaining listings; earliest snapshot per user; early hash buckets 0,1 vs late 2,3,4.",
+  "codebook_sha256": "a4aea6cc15f01ffd8d5b12da16634e3ccd524c09b0d9b87718c562644e2024d0",
+  "witness": {
+    "latest_item_support": 12900,
+    "latest_item_switches": 7401,
+    "next_state_logloss": {
+      "forward": 3.0267095376135305,
+      "reverse": 3.030001144586492,
+      "production_marginal": 5.060537470516783
+    },
+    "forward_reduction_vs_reverse_nats": {
+      "mean": 0.0032916069729614626,
+      "paired_user_ci95": [
+        -0.011599544377679856,
+        0.018675960110529313
+      ]
+    },
+    "conditional_destination_logloss": {
+      "forward": 4.237944433414007,
+      "reverse": 4.243649952477047
+    },
+    "conditional_forward_reduction_vs_reverse_nats": {
+      "mean": 0.005705519063040109,
+      "paired_user_ci95": [
+        -0.021369632177277362,
+        0.03311252352809149
+      ]
+    }
+  }
+}

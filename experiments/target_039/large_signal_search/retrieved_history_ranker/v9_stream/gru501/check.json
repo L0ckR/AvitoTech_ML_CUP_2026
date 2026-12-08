@@ -1,0 +1,284 @@
+{
+  "original_pinned_files": {
+    "lab/nn/train.py": "0e982b0ab92e795fb8a0b821d686df478ced50b7",
+    "lab/nn/logs/v23_gru_pre2s_s501.json": "9d8271be6e6af7751b7df4bcef11860f7fcc66b3",
+    "lab/nn/run_final10.sh": "03951c499493c935b1a7b77589770dd2705d6f94"
+  },
+  "original_cfg": {
+    "d": 128,
+    "heads": 4,
+    "hist_layers": 1,
+    "blocks": 2,
+    "drop": 0.1,
+    "use_hist": true,
+    "use_set": true,
+    "use_pos_tower": false,
+    "n_dense": 104,
+    "aux_pos": true,
+    "ff": 2,
+    "sim_bias": 1,
+    "pos_mode": "both",
+    "domain": true,
+    "intent": false,
+    "xt_names": [
+      "seq_cv_invd20",
+      "seq_cv_pop",
+      "seq_cv_norm",
+      "it_hist_all_luo",
+      "it_hist_et1_luo",
+      "it_hist_et2_luo",
+      "it_hist_et3_luo",
+      "it_hist_et4_luo",
+      "ctx_nd_hcent",
+      "ctx_nd_knn_f1",
+      "ctx_nd_knn_h",
+      "ctx_nd_knn_h_dev",
+      "ctx_nd_knn_u",
+      "ctx_nd_knn_u_dev",
+      "ctx_nd_max",
+      "ctx_nd_top5h",
+      "ctx_nd_top5u",
+      "ctx_nd_ucent",
+      "ctx_hn_top1w",
+      "ctx_hn_rrw",
+      "ctx_hn_bestrk",
+      "ctx_hn_margin",
+      "ctx_hn_soft05",
+      "ctx_hn_e1_rrw",
+      "ctx_hs_mutual",
+      "ctx_hs_k128",
+      "ctx_hs_e1",
+      "ctx_hs_t10",
+      "pre2_fe_z",
+      "pre2_new_z",
+      "pre2_fe_s",
+      "pre2_new_s",
+      "pre2_hmax32",
+      "has:pre2_fe"
+    ],
+    "id_buckets": 0,
+    "id_dim": 32,
+    "id_drop": 0.5,
+    "arch": "gru",
+    "id_hist_only": false,
+    "xt_rel": [
+      0,
+      3,
+      30,
+      31,
+      32
+    ],
+    "xt_drop": 0.0,
+    "xt_idcols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "xt_relonly": [
+      30,
+      31,
+      32
+    ],
+    "attn_gate": true,
+    "split_kv": true,
+    "retr_m": 16
+  },
+  "original_log": {
+    "best_step": 87500,
+    "val_ndcg": 0.39487001268324273,
+    "train_minutes": 198.47563004493713
+  },
+  "original_last_update": 98350,
+  "learned_params": 1083264,
+  "module_state_parity": true,
+  "initial_score_parity": true,
+  "shape_vs_existing_v9": {
+    "missing": [
+      "cross.0.attn.g.bias",
+      "cross.0.attn.g.weight",
+      "cross.0.attn.k.bias",
+      "cross.0.attn.k.weight",
+      "cross.0.attn.v.bias",
+      "cross.0.attn.v.weight",
+      "cross.1.attn.g.bias",
+      "cross.1.attn.g.weight",
+      "cross.1.attn.k.bias",
+      "cross.1.attn.k.weight",
+      "cross.1.attn.v.bias",
+      "cross.1.attn.v.weight",
+      "gru.bias_hh_l0",
+      "gru.bias_hh_l0_reverse",
+      "gru.bias_ih_l0",
+      "gru.bias_ih_l0_reverse",
+      "gru.weight_hh_l0",
+      "gru.weight_hh_l0_reverse",
+      "gru.weight_ih_l0",
+      "gru.weight_ih_l0_reverse",
+      "gru_ln.bias",
+      "gru_ln.weight",
+      "hist_enc.0.attn.g.bias",
+      "hist_enc.0.attn.g.weight",
+      "hist_enc.0.attn.k.bias",
+      "hist_enc.0.attn.k.weight",
+      "hist_enc.0.attn.v.bias",
+      "hist_enc.0.attn.v.weight",
+      "retr.Z.bias",
+      "retr.Z.weight",
+      "retr.a",
+      "retr.beta.weight",
+      "retr.e_rec.weight",
+      "retr.e_src.weight",
+      "retr.e_type.weight",
+      "retr.sink",
+      "retr.t1.bias",
+      "retr.t1.weight",
+      "retr.t2.weight",
+      "retr.v_ln.bias",
+      "retr.v_ln.weight",
+      "retr.wk.weight",
+      "sets.0.attn.g.bias",
+      "sets.0.attn.g.weight",
+      "sets.0.attn.k.bias",
+      "sets.0.attn.k.weight",
+      "sets.0.attn.v.bias",
+      "sets.0.attn.v.weight",
+      "sets.1.attn.g.bias",
+      "sets.1.attn.g.weight",
+      "sets.1.attn.k.bias",
+      "sets.1.attn.k.weight",
+      "sets.1.attn.v.bias",
+      "sets.1.attn.v.weight"
+    ],
+    "unused": [
+      "cross.0.attn.kv.bias",
+      "cross.0.attn.kv.weight",
+      "cross.1.attn.kv.bias",
+      "cross.1.attn.kv.weight",
+      "hist_enc.0.attn.kv.bias",
+      "hist_enc.0.attn.kv.weight",
+      "sets.0.attn.kv.bias",
+      "sets.0.attn.kv.weight",
+      "sets.1.attn.kv.bias",
+      "sets.1.attn.kv.weight"
+    ],
+    "shape_mismatch": {
+      "c_mlp.0.weight": [
+        [
+          256,
+          95
+        ],
+        [
+          256,
+          104
+        ]
+      ],
+      "f_mean": [
+        [
+          95
+        ],
+        [
+          104
+        ]
+      ],
+      "f_std": [
+        [
+          95
+        ],
+        [
+          104
+        ]
+      ],
+      "wide.weight": [
+        [
+          1,
+          95
+        ],
+        [
+          1,
+          104
+        ]
+      ]
+    }
+  },
+  "compared_v9_source_sha256": "84b63c843da489e7afbd4b20d1d24d1d3194b8f138286f45e25bf900e8e8e097",
+  "snapshot_guard": true,
+  "source_shard": 264,
+  "feeds": [
+    779800,
+    949105,
+    172768,
+    21689,
+    2721953,
+    2931924
+  ],
+  "feed_timestamps": [
+    1788642816,
+    1788646272,
+    1788642176,
+    1788644352,
+    1788642944,
+    1788645248
+  ],
+  "candidates": [
+    28,
+    25,
+    57,
+    96,
+    178,
+    127
+  ],
+  "history_lengths": [
+    176,
+    138,
+    102,
+    187,
+    256,
+    256
+  ],
+  "positives": 19,
+  "pre2_cutoff_msk_epoch": 1788901200,
+  "real_candidates": 511,
+  "dense_width": 104,
+  "source_lr": 4e-06,
+  "optimizer_groups": [
+    16,
+    99,
+    46
+  ],
+  "click_loss": 0.0473773330450058,
+  "position_loss": 4.2120041847229,
+  "preclip_gradient_norm": 0.2271013706922531,
+  "gru_gradient_norm": {
+    "gru.weight_ih_l0": 0.0034173987805843353,
+    "gru.weight_hh_l0": 0.0006222383817657828,
+    "gru.weight_ih_l0_reverse": 0.0032304159831255674,
+    "gru.weight_hh_l0_reverse": 0.0007112981402315199
+  },
+  "other_gradient_norm": {
+    "retr.": 0.03486209735274315,
+    "head.": 0.012726791203022003,
+    "aux_head.": 0.1854950487613678
+  },
+  "gru_max_weight_change": {
+    "gru.weight_ih_l0": 4.0084123611450195e-06,
+    "gru.weight_hh_l0": 4.0084123611450195e-06,
+    "gru.weight_ih_l0_reverse": 4.0084123611450195e-06,
+    "gru.weight_hh_l0_reverse": 4.0084123611450195e-06
+  },
+  "score_max_change_after_step": 0.0003933906555175781,
+  "labels_position_erasure_inference_bit_exact": true,
+  "checkpoint_roundtrip_bit_exact": true,
+  "unavailable_trajectory_rejected": true,
+  "no_trajectory_control": {
+    "dense": 95,
+    "later_real_candidates": 56
+  },
+  "device": "cpu",
+  "threads": 1,
+  "protocol_sha256": "3c12045d919cda8c188f3574ed3794b5d5c754038a16dace35f9d78891c286e9"
+}

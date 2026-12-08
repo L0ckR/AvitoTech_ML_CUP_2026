@@ -1,0 +1,8 @@
+{
+  "question": "Does a candidate's current scalar f5 differ from the level predicted by its own production trajectory, and is that innovation useful for top-swap ranking?",
+  "production": "62 official CRC-checked production shards. Collapse exact item/category UTC-day observations to daily median f4, f5 and timestamp; retain daily row count. Use only earlier days of the same item for each forecast.",
+  "fit": "Item IDs modulo 23 equal to 3, item IDs modulo 5 different from 4, current day-median timestamp before 1789603200. Inputs include the past two observed daily f4/f5 values and counts, both elapsed gaps, current f4 and category. Forecast current f5 in 90 LightGBM regression rounds.",
+  "witness": "Disjoint item IDs modulo 5 equal to 4 in the same modulo-23 sample from 1789603200 onward, all in production. Compare forecast and latest f5 by MAE.",
+  "randomized": "Read all 14,423 official validation feeds and all 1,389,971 candidate keys. Forecast a row only if two previous production days are present and both current numeric fields are finite. Use source times strictly before the query. The outputs are the two preceding f5 medians and gaps, number of days, forecast and current-minus-forecast. Missing join rows are unsupported.",
+  "data_exclusions": "The generator reads no interaction labels and no test data. Randomized IDs merely restrict production extraction outside the independently fixed witness sample."
+}

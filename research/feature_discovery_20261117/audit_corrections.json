@@ -1,0 +1,21 @@
+{
+  "status": "superseded_invalid_incremental_significance_interpretation",
+  "reason": "Rank-transformed feature contrasted by raw-score linear interpolation can reject the NN score itself; structural constants also inherited float32 rounding. These p/q values cannot establish incremental signal beyond NN.",
+  "auditor_negative_control": {
+    "feature": "NN score transformed to within-feed percentile, same as other features",
+    "late_primary_effect": -0.0012933875,
+    "late_primary_ci95": [
+      -0.0021035241,
+      -0.0004825445
+    ],
+    "late_primary_p_signflip": 0.0016,
+    "user_clusters": 4437,
+    "anonymous_user_id_0_fixed": true
+  },
+  "corrections": [
+    "Use within-feed NN midrank for matching and interpolation as an exploratory residual statistic",
+    "Use float64 and difference-form interpolation; zero tiny numerical residues",
+    "Give missing user ID 0 a separate cluster per feed",
+    "Require direct paired NDCG measurement for any ranking-rule improvement claims"
+  ]
+}

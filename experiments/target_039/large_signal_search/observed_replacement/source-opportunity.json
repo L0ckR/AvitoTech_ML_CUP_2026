@@ -1,0 +1,178 @@
+{
+  "training_pairs": 82052,
+  "held_pairs": 125459,
+  "training_bank": {
+    "end": 6,
+    "all_fresh_new_entries": 2481535,
+    "exact_new_items": 1887373,
+    "replacement_entries": 340773,
+    "conditional_replacement_selections": 10973,
+    "with_and_without_replacement": 76002,
+    "different_B_outcomes_with_and_without": 7424,
+    "permuted_between_buyers": 904447,
+    "replacement_indicators_changed": 168450,
+    "changed_item_contrasts": 5737,
+    "old_and_new_bank_days": 6,
+    "exact_category_age_and_frequency_placebo": 0.9978239595458873,
+    "matched_quality": 4,
+    "permuted_items_with_changed_structural_stats": 517755
+  },
+  "held_bank": {
+    "end": 10,
+    "all_fresh_new_entries": 4416341,
+    "exact_new_items": 3100938,
+    "replacement_entries": 614068,
+    "conditional_replacement_selections": 19292,
+    "with_and_without_replacement": 164674,
+    "different_B_outcomes_with_and_without": 16467,
+    "permuted_between_buyers": 1938170,
+    "replacement_indicators_changed": 374886,
+    "changed_item_contrasts": 12009,
+    "old_and_new_bank_days": 9,
+    "exact_category_age_and_frequency_placebo": 0.9979303036694058,
+    "matched_quality": 4,
+    "permuted_items_with_changed_structural_stats": 899027
+  },
+  "features": [
+    "first_seen_age",
+    "exposures",
+    "last_three_days",
+    "fresh_offers",
+    "fresh_selection",
+    "fresh_verified_selection"
+  ],
+  "additional": [
+    "number_replacing_older_ID",
+    "fraction_replacing",
+    "fraction_high_cosine",
+    "fraction_five_anchors"
+  ],
+  "ordinary_coefficients": [
+    -0.5211585046192267,
+    -0.01861424248431428,
+    -0.15427430657885954,
+    -0.042420962284791836,
+    -0.057816116198246094,
+    -0.4349026380704449,
+    -0.18977173759737492,
+    -0.06667180607706297
+  ],
+  "conditional_coefficients": {
+    "real": [
+      0.2987283187644215,
+      -0.9778966646470866,
+      -0.2788384652065548,
+      -0.32681922284734927
+    ],
+    "shuffled": [
+      0.2871288042446102,
+      -0.9984890780473504,
+      -0.27281173001337267,
+      -0.24253955721677412
+    ]
+  },
+  "held": {
+    "all": {
+      "pairs": 125459,
+      "scores": {
+        "common": {
+          "accuracy": 0.6690871121242796,
+          "mean_logloss": 0.6111715753796623
+        },
+        "real": {
+          "accuracy": 0.6690950828557537,
+          "mean_logloss": 0.609016856101081
+        },
+        "shuffled": {
+          "accuracy": 0.6697407121051498,
+          "mean_logloss": 0.6090264972548785
+        }
+      }
+    },
+    "nonzero_conditional": {
+      "pairs": 22068,
+      "scores": {
+        "common": {
+          "accuracy": 0.6676182707993474,
+          "mean_logloss": 0.6173304301749043
+        },
+        "real": {
+          "accuracy": 0.6676635852818561,
+          "mean_logloss": 0.6050806147873964
+        },
+        "shuffled": {
+          "accuracy": 0.6688870763095885,
+          "mean_logloss": 0.6105745700354512
+        }
+      }
+    },
+    "affected_by_permutation": {
+      "pairs": 30491,
+      "scores": {
+        "common": {
+          "accuracy": 0.6787904627595028,
+          "mean_logloss": 0.6066894390835689
+        },
+        "real": {
+          "accuracy": 0.678659276507822,
+          "mean_logloss": 0.5987503953816012
+        },
+        "shuffled": {
+          "accuracy": 0.6813485946672788,
+          "mean_logloss": 0.5987636719782933
+        }
+      }
+    },
+    "both_replacement_and_simple_entry": {
+      "pairs": 15564,
+      "scores": {
+        "common": {
+          "accuracy": 0.6549087638139296,
+          "mean_logloss": 0.623464767768639
+        },
+        "real": {
+          "accuracy": 0.6536879979439733,
+          "mean_logloss": 0.6135533708992292
+        },
+        "shuffled": {
+          "accuracy": 0.6555512721665382,
+          "mean_logloss": 0.6155874184410132
+        }
+      }
+    },
+    "one_entry": {
+      "pairs": 79262,
+      "scores": {
+        "common": {
+          "accuracy": 0.7198152961065832,
+          "mean_logloss": 0.5790078685561119
+        },
+        "real": {
+          "accuracy": 0.7198279124927456,
+          "mean_logloss": 0.5755972944352024
+        },
+        "shuffled": {
+          "accuracy": 0.7208498397718958,
+          "mean_logloss": 0.5756125548312845
+        }
+      }
+    },
+    "both_entries": {
+      "pairs": 22915,
+      "scores": {
+        "common": {
+          "accuracy": 0.521885228016583,
+          "mean_logloss": 0.721958470801713
+        },
+        "real": {
+          "accuracy": 0.5199214488326424,
+          "mean_logloss": 0.7177070456944828
+        },
+        "shuffled": {
+          "accuracy": 0.522321623390792,
+          "mean_logloss": 0.7178756214435734
+        }
+      }
+    }
+  }
+}

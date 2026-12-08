@@ -1,0 +1,65 @@
+{
+  "source_shards": 128,
+  "source_snapshots": 787716,
+  "source_known_eligible_snapshots": 754870,
+  "unique_earliest_known_snapshots": 709894,
+  "uid_zero_snapshots_excluded": 31044,
+  "snapshots_from_official_val_buyers_excluded": 1802,
+  "source_distinct_events": 93070288,
+  "source_positive_item_occurrences": 133278352,
+  "unique_original_targets_before_matching": 3085866,
+  "matched_passes": {
+    "same_type_same_source": {
+      "pairs": 1489408,
+      "median_choice_cosine": 0.7810420989990234
+    },
+    "same_type": {
+      "pairs": 29021,
+      "median_choice_cosine": 0.7964431047439575
+    },
+    "same_entity": {
+      "pairs": 11724,
+      "median_choice_cosine": 0.8008426427841187
+    }
+  },
+  "pairs": 1530153,
+  "zero_vector_targets_excluded": 0,
+  "paired_target_actions": 3060306,
+  "users_represented": 667143,
+  "train_pairs": 1300506,
+  "held_pairs": 229647,
+  "train_users": 570858,
+  "held_users": 96285,
+  "target_depth_quantiles": [
+    0.0,
+    5.0,
+    13.0,
+    22.0,
+    31.0
+  ],
+  "cosines_quantiles": [
+    0.4921038389205933,
+    0.6756173372268677,
+    0.7814781069755554,
+    0.8671984672546387,
+    0.9476710796356201
+  ],
+  "unselected_available_median_cosine": 0.6734303832054138,
+  "same_target_type": 0.9924536958068899,
+  "same_target_source": 0.9777695433071072,
+  "min_context_distinct_events": 3,
+  "context_vectors_missing": 1401930,
+  "seed": 961214,
+  "cut_time_of_snapshot_utc": "2026-09-18T00:00:00+00:00",
+  "train_max_snapshot": 1789689472,
+  "held_min_snapshot": 1789689600,
+  "timestamps": "Only the enclosing snapshot is dated. Action order is provided; individual action timestamps and elapsed times are not.",
+  "published_buyer_embedding_used": false,
+  "known_validation_user_overlap": 0,
+  "cross_partition_buyer_overlap": 0,
+  "context_rule": "First eligible singleton item from each of 8 nonoverlapping four-event bands in deduplicated history; next 3\u201316 older distinct items only.",
+  "negative_rule": "Different buyers and target items in each pair; both target IDs rejected against the entire other buyer history by a no-false-negative Bloom filter. Neither target vector index appears in either submitted context.",
+  "item_table": "/tmp/avito-f2-entity/refined.npz",
+  "candidate_vector_source": "/tmp/avito-ml-cup-2026/neural-raw/train",
+  "file": "/tmp/avito-organic-hard-choice/train.npz"
+}

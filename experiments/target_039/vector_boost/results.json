@@ -1,0 +1,213 @@
+{
+  "training_shards": [
+    "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+  ],
+  "training_feeds": 16384,
+  "training_rows": 1269267,
+  "common_features": [
+    "category_id",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "embedding_dot",
+    "embedding_cosine",
+    "embedding_missing",
+    "history_item_id_count",
+    "history_item_id_recency",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "history_cosine_max",
+    "history_cosine_mean",
+    "feed_size",
+    "feed_category_count",
+    "f1_feed_rank",
+    "f1_feed_diff",
+    "f2_feed_rank",
+    "f2_feed_diff",
+    "f3_feed_rank",
+    "f3_feed_diff",
+    "f4_feed_rank",
+    "f4_feed_diff",
+    "f5_feed_rank",
+    "f5_feed_diff",
+    "embedding_dot_feed_rank",
+    "embedding_dot_feed_diff",
+    "embedding_cosine_feed_rank",
+    "embedding_cosine_feed_diff"
+  ],
+  "extra_features": 384,
+  "seed": 20261119,
+  "parameters": {
+    "objective": "lambdarank",
+    "metric": "None",
+    "lambdarank_truncation_level": 64,
+    "lambdarank_position_bias_regularization": 1.0,
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "max_bin": 63,
+    "force_col_wise": true,
+    "seed": 20261119,
+    "num_threads": 7,
+    "verbosity": -1,
+    "deterministic": true
+  },
+  "selected_rounds": 96,
+  "rounds_tested": [
+    32,
+    64,
+    96
+  ],
+  "archive_sha256": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+  "splits": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "sid_incumbent": 0.37880390188504537,
+        "control": 0.34998901009873945,
+        "vectors": 0.3442940210221966,
+        "control_blend": 0.3724825129308096,
+        "vector_blend": 0.3728641392439517,
+        "vector_preserve_sid": 0.37501314364542876
+      },
+      "comparisons": {
+        "vectors_vs_control": {
+          "delta_ndcg": -0.0056949890765427905,
+          "ci95": [
+            -0.013029741913828972,
+            0.0015605546156842174
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 917,
+          "degraded_feeds": 987
+        },
+        "vector_blend_vs_control_blend": {
+          "delta_ndcg": 0.0003816263131421479,
+          "ci95": [
+            -0.003884017809983515,
+            0.004775037841165897
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 773,
+          "degraded_feeds": 776
+        },
+        "vector_blend_vs_r02": {
+          "delta_ndcg": -0.005832333783792564,
+          "ci95": [
+            -0.009728919708626212,
+            -0.0019304706138280618
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 779,
+          "degraded_feeds": 787
+        },
+        "vector_preserve_sid_vs_sid_incumbent": {
+          "delta_ndcg": -0.0037907582396165696,
+          "ci95": [
+            -0.007006525819822377,
+            -0.0006876131837492149
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 524,
+          "degraded_feeds": 534
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "sid_incumbent": 0.37992989190798493,
+        "control": 0.3493977297457393,
+        "vectors": 0.3507956277055615,
+        "control_blend": 0.37676339562761835,
+        "vector_blend": 0.3758844781934819,
+        "vector_preserve_sid": 0.37809651809166883
+      },
+      "comparisons": {
+        "vectors_vs_control": {
+          "delta_ndcg": 0.0013978979598222032,
+          "ci95": [
+            -0.003464685126574977,
+            0.006190079930146402
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 2178,
+          "degraded_feeds": 2174
+        },
+        "vector_blend_vs_control_blend": {
+          "delta_ndcg": -0.0008789174341364375,
+          "ci95": [
+            -0.003672160763358879,
+            0.0019071379237230357
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1804,
+          "degraded_feeds": 1777
+        },
+        "vector_blend_vs_r02": {
+          "delta_ndcg": -0.00335510951644905,
+          "ci95": [
+            -0.005961882290373,
+            -0.0006662311269593276
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1774,
+          "degraded_feeds": 1857
+        },
+        "vector_preserve_sid_vs_sid_incumbent": {
+          "delta_ndcg": -0.0018333738163161266,
+          "ci95": [
+            -0.00395739053595227,
+            0.00027844278940478113
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1208,
+          "degraded_feeds": 1258
+        }
+      }
+    }
+  }
+}

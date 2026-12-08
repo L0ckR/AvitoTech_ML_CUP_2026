@@ -1,0 +1,173 @@
+{
+  "fitted_slates": 7533,
+  "factor_columns": 13,
+  "configuration": {
+    "rounds": 100,
+    "params": {
+      "objective": "lambdarank",
+      "lambdarank_norm": true,
+      "learning_rate": 0.035,
+      "num_leaves": 15,
+      "min_data_in_leaf": 180,
+      "lambda_l2": 6.0,
+      "max_bin": 63,
+      "deterministic": true,
+      "force_col_wise": true,
+      "num_threads": 4,
+      "verbosity": -1,
+      "seed": 666
+    },
+    "truncation_level": 300
+  },
+  "shuffle_identical_feature_fraction": 0.0,
+  "early": {
+    "feeds": 2069,
+    "candidates": 202266,
+    "ndcg": {
+      "incumbent": {
+        "mean": 0.37999996367008193,
+        "higher": 0,
+        "lower": 0,
+        "top1_changed": 0
+      },
+      "residual_raw": {
+        "mean": 0.37046938972744187,
+        "higher": 793,
+        "lower": 728,
+        "top1_changed": 500
+      },
+      "residual_real": {
+        "mean": 0.3709852235656445,
+        "higher": 761,
+        "lower": 672,
+        "top1_changed": 353
+      },
+      "residual_donor": {
+        "mean": 0.3726229162796335,
+        "higher": 771,
+        "lower": 687,
+        "top1_changed": 436
+      },
+      "direct_raw": {
+        "mean": 0.3331702537049181,
+        "higher": 683,
+        "lower": 1254,
+        "top1_changed": 1765
+      },
+      "direct_real": {
+        "mean": 0.3259794028246998,
+        "higher": 690,
+        "lower": 1259,
+        "top1_changed": 1860
+      },
+      "direct_donor": {
+        "mean": 0.3239550958285021,
+        "higher": 682,
+        "lower": 1285,
+        "top1_changed": 1841
+      }
+    },
+    "comparisons": {
+      "residual_real_minus_incumbent": {
+        "delta": -0.00901474010443738,
+        "improved": 761,
+        "degraded": 672
+      },
+      "residual_real_minus_residual_raw": {
+        "delta": 0.0005158338382026858,
+        "improved": 721,
+        "degraded": 722
+      },
+      "residual_real_minus_residual_donor": {
+        "delta": -0.001637692713988971,
+        "improved": 716,
+        "degraded": 734
+      },
+      "direct_real_minus_direct_raw": {
+        "delta": -0.007190850880218356,
+        "improved": 864,
+        "degraded": 1091
+      },
+      "direct_real_minus_direct_donor": {
+        "delta": 0.0020243069961975784,
+        "improved": 951,
+        "degraded": 951
+      }
+    }
+  },
+  "late": {
+    "feeds": 4811,
+    "candidates": 459944,
+    "ndcg": {
+      "incumbent": {
+        "mean": 0.38059048279388674,
+        "higher": 0,
+        "lower": 0,
+        "top1_changed": 0
+      },
+      "residual_raw": {
+        "mean": 0.37582005031638355,
+        "higher": 1963,
+        "lower": 1586,
+        "top1_changed": 1204
+      },
+      "residual_real": {
+        "mean": 0.37727805152984273,
+        "higher": 1839,
+        "lower": 1489,
+        "top1_changed": 898
+      },
+      "residual_donor": {
+        "mean": 0.37901175921956126,
+        "higher": 1870,
+        "lower": 1514,
+        "top1_changed": 1038
+      },
+      "direct_raw": {
+        "mean": 0.3378223560149841,
+        "higher": 1646,
+        "lower": 2887,
+        "top1_changed": 4176
+      },
+      "direct_real": {
+        "mean": 0.3330164260794039,
+        "higher": 1586,
+        "lower": 2972,
+        "top1_changed": 4298
+      },
+      "direct_donor": {
+        "mean": 0.3308491537370549,
+        "higher": 1630,
+        "lower": 2916,
+        "top1_changed": 4289
+      }
+    },
+    "comparisons": {
+      "residual_real_minus_incumbent": {
+        "delta": -0.0033124312640440343,
+        "improved": 1839,
+        "degraded": 1489
+      },
+      "residual_real_minus_residual_raw": {
+        "delta": 0.0014580012134591375,
+        "improved": 1653,
+        "degraded": 1646
+      },
+      "residual_real_minus_residual_donor": {
+        "delta": -0.0017337076897185478,
+        "improved": 1648,
+        "degraded": 1675
+      },
+      "direct_real_minus_direct_raw": {
+        "delta": -0.00480592993558018,
+        "improved": 2074,
+        "degraded": 2419
+      },
+      "direct_real_minus_direct_donor": {
+        "delta": 0.002167272342348952,
+        "improved": 2236,
+        "degraded": 2185
+      }
+    }
+  }
+}

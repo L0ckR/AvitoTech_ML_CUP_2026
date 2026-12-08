@@ -1,0 +1,147 @@
+{
+  "aux_fit_users": 17588,
+  "aux_heldout_users": 3499,
+  "aux_parts": 4,
+  "models": {
+    "masked_true": {
+      "pretrain": {
+        "pretrain_steps": 367,
+        "masked_targets": 160841,
+        "loss": 2.69850442360317
+      },
+      "heldout": {
+        "queries": 32345,
+        "recall_at_1_same_category": 0.250703354459731,
+        "mean_visible_cosine_recall_at_1": 0.28257845107435464,
+        "negative_options_per_query": 43.34215489256454
+      },
+      "adapt_losses": [
+        3.976528270071071,
+        3.9225760359639565
+      ]
+    },
+    "matched_shuffle": {
+      "pretrain": {
+        "pretrain_steps": 367,
+        "masked_targets": 160841,
+        "loss": 3.4722269078947474
+      },
+      "heldout": {
+        "queries": 32345,
+        "recall_at_1_same_category": 0.02782501159375483,
+        "mean_visible_cosine_recall_at_1": 0.28257845107435464,
+        "negative_options_per_query": 43.34215489256454
+      },
+      "adapt_losses": [
+        3.9794709743467895,
+        3.938718169876234
+      ]
+    },
+    "random_init": {
+      "heldout": {
+        "queries": 32345,
+        "recall_at_1_same_category": 0.05401143917143299,
+        "mean_visible_cosine_recall_at_1": 0.28257845107435464,
+        "negative_options_per_query": 43.34215489256454
+      },
+      "adapt_losses": [
+        3.978575804972228,
+        3.9313410158800886
+      ]
+    }
+  },
+  "rank_metrics": {
+    "early": {
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "masked_true": 0.3383752206108115,
+        "matched_shuffle": 0.33949541612485884,
+        "random_init": 0.34149891324942794
+      },
+      "true_vs": {
+        "r02": {
+          "delta_ndcg": -0.0403212524169328,
+          "ci95": [
+            -0.048577777056935896,
+            -0.031568598987756866
+          ],
+          "p_signflip_two_sided": 5e-05,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 711,
+          "degraded_feeds": 1198
+        },
+        "matched_shuffle": {
+          "delta_ndcg": -0.001120195514047371,
+          "ci95": [
+            -0.006332313746942939,
+            0.004210573048817498
+          ],
+          "p_signflip_two_sided": 0.68565,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 940,
+          "degraded_feeds": 870
+        },
+        "random_init": {
+          "delta_ndcg": -0.0031236926386164817,
+          "ci95": [
+            -0.008915551006110637,
+            0.0028217570243120214
+          ],
+          "p_signflip_two_sided": 0.2864,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 974,
+          "degraded_feeds": 883
+        }
+      }
+    },
+    "late": {
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "masked_true": 0.34233950788268536,
+        "matched_shuffle": 0.3436309404242617,
+        "random_init": 0.3441712721914588
+      },
+      "true_vs": {
+        "r02": {
+          "delta_ndcg": -0.03690007982724561,
+          "ci95": [
+            -0.042456758628525645,
+            -0.03134234835160674
+          ],
+          "p_signflip_two_sided": 5e-05,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 1682,
+          "degraded_feeds": 2757
+        },
+        "matched_shuffle": {
+          "delta_ndcg": -0.0012914325415763124,
+          "ci95": [
+            -0.005160274450005385,
+            0.0024725235774068336
+          ],
+          "p_signflip_two_sided": 0.50275,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 2144,
+          "degraded_feeds": 2031
+        },
+        "random_init": {
+          "delta_ndcg": -0.0018317643087734411,
+          "ci95": [
+            -0.006047482966124519,
+            0.002389816957727618
+          ],
+          "p_signflip_two_sided": 0.37215,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 2202,
+          "degraded_feeds": 2040
+        }
+      }
+    }
+  }
+}

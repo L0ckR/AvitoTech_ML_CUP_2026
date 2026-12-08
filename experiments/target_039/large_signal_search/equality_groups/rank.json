@@ -1,0 +1,507 @@
+{
+  "known_group_count": 337,
+  "usable_dictionary_ids": 7571433,
+  "history_known_fraction": 0.26474021579888174,
+  "history_placebo_actually_changed": 0.5296109656360787,
+  "confidence_threshold": 0.6,
+  "early": {
+    "feeds": 2069,
+    "coverage": {
+      "unknown": {
+        "candidates": 82578,
+        "positives": 1446,
+        "share_of_candidates": 0.40826436474741185
+      },
+      "direct_id": {
+        "candidates": 50590,
+        "positives": 891,
+        "share_of_candidates": 0.250116183639366
+      },
+      "slate_consensus": {
+        "candidates": 69098,
+        "positives": 788,
+        "share_of_candidates": 0.3416194516132222
+      }
+    },
+    "scores": {
+      "current": {
+        "ndcg": 0.37999996367008193,
+        "top1_changed": 0
+      },
+      "residual_scalar": {
+        "ndcg": 0.37988151923664143,
+        "top1_changed": 0
+      },
+      "residual_real": {
+        "ndcg": 0.3797749498012377,
+        "top1_changed": 1
+      },
+      "residual_placebo": {
+        "ndcg": 0.3798359521902726,
+        "top1_changed": 2
+      },
+      "direct_scalar": {
+        "ndcg": 0.3018655812497336,
+        "top1_changed": 1981
+      },
+      "direct_real": {
+        "ndcg": 0.3087480957390748,
+        "top1_changed": 1970
+      },
+      "direct_placebo": {
+        "ndcg": 0.3054980917986499,
+        "top1_changed": 1974
+      }
+    },
+    "contrasts": {
+      "all": {
+        "residual_real_minus_current": {
+          "delta": -0.00022501386884418118,
+          "improved": 613,
+          "degraded": 661,
+          "feeds": 2069
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.00010656943540376324,
+          "improved": 571,
+          "degraded": 581,
+          "feeds": 2069
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -6.100238903485995e-05,
+          "improved": 581,
+          "degraded": 555,
+          "feeds": 2069
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.006882514489341155,
+          "improved": 1047,
+          "degraded": 795,
+          "feeds": 2069
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0032500039404249454,
+          "improved": 796,
+          "degraded": 847,
+          "feeds": 2069
+        }
+      },
+      "120plus": {
+        "residual_real_minus_current": {
+          "delta": -0.00029110444521714655,
+          "improved": 263,
+          "degraded": 306,
+          "feeds": 639
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -4.70260534243488e-05,
+          "improved": 261,
+          "degraded": 276,
+          "feeds": 639
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -6.159201759680615e-05,
+          "improved": 267,
+          "degraded": 262,
+          "feeds": 639
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": -0.001566744554443851,
+          "improved": 355,
+          "degraded": 261,
+          "feeds": 639
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": -0.0012457670438586381,
+          "improved": 299,
+          "degraded": 294,
+          "feeds": 639
+        }
+      },
+      "under120": {
+        "residual_real_minus_current": {
+          "delta": -0.00019548108681458344,
+          "improved": 350,
+          "degraded": 355,
+          "feeds": 1430
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.0001331765830155435,
+          "improved": 310,
+          "degraded": 305,
+          "feeds": 1430
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -6.073891165647978e-05,
+          "improved": 314,
+          "degraded": 293,
+          "feeds": 1430
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.010658092481633895,
+          "improved": 692,
+          "degraded": 534,
+          "feeds": 1430
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.005258953352283132,
+          "improved": 497,
+          "degraded": 553,
+          "feeds": 1430
+        }
+      },
+      "no_known_history": {
+        "residual_real_minus_current": {
+          "delta": -0.0017713201595648592,
+          "improved": 13,
+          "degraded": 20,
+          "feeds": 55
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.00043847591669846087,
+          "improved": 12,
+          "degraded": 12,
+          "feeds": 55
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -0.00030445965765946663,
+          "improved": 8,
+          "degraded": 12,
+          "feeds": 55
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.012484569085026044,
+          "improved": 19,
+          "degraded": 7,
+          "feeds": 55
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.012826612670324745,
+          "improved": 13,
+          "degraded": 5,
+          "feeds": 55
+        }
+      },
+      "some_known_history": {
+        "residual_real_minus_current": {
+          "delta": -0.00018278604064674467,
+          "improved": 600,
+          "degraded": 641,
+          "feeds": 2014
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -9.750545503076998e-05,
+          "improved": 559,
+          "degraded": 569,
+          "feeds": 2014
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -5.4353853893671584e-05,
+          "improved": 573,
+          "degraded": 543,
+          "feeds": 2014
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.006729528887174982,
+          "improved": 1028,
+          "degraded": 788,
+          "feeds": 2014
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0029884778827563795,
+          "improved": 783,
+          "degraded": 842,
+          "feeds": 2014
+        }
+      }
+    },
+    "direct_pair_check": {
+      "all": {
+        "real": {
+          "feeds": 2069,
+          "pairs": 354967,
+          "prob_positive_over_negative": 0.50178062915802
+        },
+        "placebo": {
+          "feeds": 2069,
+          "pairs": 354967,
+          "prob_positive_over_negative": 0.5053173899650574
+        }
+      },
+      "known_id": {
+        "real": {
+          "feeds": 740,
+          "pairs": 27397,
+          "prob_positive_over_negative": 0.5137737393379211
+        },
+        "placebo": {
+          "feeds": 740,
+          "pairs": 27397,
+          "prob_positive_over_negative": 0.5104513168334961
+        }
+      },
+      "new_from_consensus": {
+        "real": {
+          "feeds": 646,
+          "pairs": 41740,
+          "prob_positive_over_negative": 0.507908284664154
+        },
+        "placebo": {
+          "feeds": 646,
+          "pairs": 41740,
+          "prob_positive_over_negative": 0.5159185528755188
+        }
+      }
+    }
+  },
+  "late": {
+    "feeds": 4811,
+    "coverage": {
+      "unknown": {
+        "candidates": 190208,
+        "positives": 3342,
+        "share_of_candidates": 0.4135459969039709
+      },
+      "direct_id": {
+        "candidates": 112493,
+        "positives": 2035,
+        "share_of_candidates": 0.2445797749291218
+      },
+      "slate_consensus": {
+        "candidates": 157243,
+        "positives": 1984,
+        "share_of_candidates": 0.34187422816690727
+      }
+    },
+    "scores": {
+      "current": {
+        "ndcg": 0.38059048279388674,
+        "top1_changed": 0
+      },
+      "residual_scalar": {
+        "ndcg": 0.3805922342756605,
+        "top1_changed": 0
+      },
+      "residual_real": {
+        "ndcg": 0.38042685655872893,
+        "top1_changed": 11
+      },
+      "residual_placebo": {
+        "ndcg": 0.3803894913676753,
+        "top1_changed": 4
+      },
+      "direct_scalar": {
+        "ndcg": 0.30744377245584326,
+        "top1_changed": 4547
+      },
+      "direct_real": {
+        "ndcg": 0.31077275313397845,
+        "top1_changed": 4542
+      },
+      "direct_placebo": {
+        "ndcg": 0.31016261747552903,
+        "top1_changed": 4558
+      }
+    },
+    "contrasts": {
+      "all": {
+        "residual_real_minus_current": {
+          "delta": -0.00016362623515774698,
+          "improved": 1362,
+          "degraded": 1440,
+          "feeds": 4811
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.0001653777169315687,
+          "improved": 1297,
+          "degraded": 1280,
+          "feeds": 4811
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": 3.736519105369395e-05,
+          "improved": 1247,
+          "degraded": 1247,
+          "feeds": 4811
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.0033289806781352533,
+          "improved": 2483,
+          "degraded": 1777,
+          "feeds": 4811
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0006101356584494389,
+          "improved": 1810,
+          "degraded": 1922,
+          "feeds": 4811
+        }
+      },
+      "120plus": {
+        "residual_real_minus_current": {
+          "delta": -0.0006780387909948647,
+          "improved": 637,
+          "degraded": 678,
+          "feeds": 1487
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.0005677495723095177,
+          "improved": 629,
+          "degraded": 619,
+          "feeds": 1487
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -0.00020023977033448132,
+          "improved": 612,
+          "degraded": 605,
+          "feeds": 1487
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.002552388434323817,
+          "improved": 838,
+          "degraded": 589,
+          "feeds": 1487
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.00025831366123025006,
+          "improved": 641,
+          "degraded": 700,
+          "feeds": 1487
+        }
+      },
+      "under120": {
+        "residual_real_minus_current": {
+          "delta": 6.649755260693249e-05,
+          "improved": 725,
+          "degraded": 762,
+          "feeds": 3324
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": 1.4624373606039668e-05,
+          "improved": 668,
+          "degraded": 661,
+          "feeds": 3324
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": 0.00014365838527277244,
+          "improved": 635,
+          "degraded": 642,
+          "feeds": 3324
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.0036763912276381425,
+          "improved": 1645,
+          "degraded": 1188,
+          "feeds": 3324
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0007675241391548937,
+          "improved": 1169,
+          "degraded": 1222,
+          "feeds": 3324
+        }
+      },
+      "no_known_history": {
+        "residual_real_minus_current": {
+          "delta": -0.00010009943468994843,
+          "improved": 41,
+          "degraded": 51,
+          "feeds": 156
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.001026887288649694,
+          "improved": 35,
+          "degraded": 43,
+          "feeds": 156
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": -0.00034119637073450044,
+          "improved": 26,
+          "degraded": 37,
+          "feeds": 156
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": -0.007110258137398868,
+          "improved": 62,
+          "degraded": 38,
+          "feeds": 156
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0037635458620452287,
+          "improved": 31,
+          "degraded": 24,
+          "feeds": 156
+        }
+      },
+      "some_known_history": {
+        "residual_real_minus_current": {
+          "delta": -0.00016575516767610926,
+          "improved": 1321,
+          "degraded": 1389,
+          "feeds": 4655
+        },
+        "residual_real_minus_residual_scalar": {
+          "delta": -0.00013650650464627813,
+          "improved": 1262,
+          "degraded": 1237,
+          "feeds": 4655
+        },
+        "residual_real_minus_residual_placebo": {
+          "delta": 5.005167948311574e-05,
+          "improved": 1221,
+          "degraded": 1210,
+          "feeds": 4655
+        },
+        "direct_real_minus_direct_scalar": {
+          "delta": 0.0036788241271628187,
+          "improved": 2421,
+          "degraded": 1739,
+          "feeds": 4655
+        },
+        "direct_real_minus_direct_placebo": {
+          "delta": 0.0005044574647306542,
+          "improved": 1779,
+          "degraded": 1898,
+          "feeds": 4655
+        }
+      }
+    },
+    "direct_pair_check": {
+      "all": {
+        "real": {
+          "feeds": 4811,
+          "pairs": 828756,
+          "prob_positive_over_negative": 0.5049470663070679
+        },
+        "placebo": {
+          "feeds": 4811,
+          "pairs": 828756,
+          "prob_positive_over_negative": 0.511148989200592
+        }
+      },
+      "known_id": {
+        "real": {
+          "feeds": 1669,
+          "pairs": 60966,
+          "prob_positive_over_negative": 0.5133044719696045
+        },
+        "placebo": {
+          "feeds": 1669,
+          "pairs": 60966,
+          "prob_positive_over_negative": 0.5187720060348511
+        }
+      },
+      "new_from_consensus": {
+        "real": {
+          "feeds": 1522,
+          "pairs": 110787,
+          "prob_positive_over_negative": 0.5161892175674438
+        },
+        "placebo": {
+          "feeds": 1522,
+          "pairs": 110787,
+          "prob_positive_over_negative": 0.5213377475738525
+        }
+      }
+    }
+  }
+}

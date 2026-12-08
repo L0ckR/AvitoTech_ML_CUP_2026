@@ -1,0 +1,219 @@
+{
+  "weights": [
+    0.6872598320473129,
+    0.06290250121920708,
+    0.05958421257175292,
+    0.19025345416172718
+  ],
+  "train_feeds": 7492,
+  "train_sha": "178752725e8a42e5e2321f67bed4c03c4874348444c8ce8414426bf139a5974e",
+  "source_ranks": {
+    "graph": {
+      "root": ".cache/target040/graph192-601",
+      "step": 544,
+      "weights_sha": "ddb9c74f1745083efe114c3f2a034c389107683bf246df847b3823bb219722e3",
+      "val_sha": "4a73db36a12729f9523bb6a8c8bc94cb23d71c6ed517705670f36b8a324b0da6"
+    },
+    "light": {
+      "root": ".cache/target040/light192-907",
+      "step": 512,
+      "weights_sha": "edb4292b638961df097bd4bde7d5532555782939ff9e485c05dc7c055f7ea41c",
+      "val_sha": "6332dacc7bd73a8efe3c9ec37e40c143707f0cd88c029b7c8c185aa01024f63f"
+    },
+    "gru": {
+      "root": ".cache/target040/gru128-1531",
+      "step": 256,
+      "weights_sha": "a6975d16ad98012fb1f16dc3b50f8f3ca4d3db6e144a15cefde05e8d70430153",
+      "val_sha": "b4d21b2790691945e37d4c8cea86ed0d4c5758c0251f59e6ea4a95f61af1bda7"
+    },
+    "r02": {
+      "weights": {
+        "42": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+        "666": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+        "2026": "cb9b1c3d4cbeb6010918bc3519e3a9bb36f52bd657c4127c3fa8c1dfa5f878dd"
+      }
+    }
+  },
+  "temporal_adapter_sha": "95ed198f4e92a22c785aa8970867ba70f0a5c966bbdf7e4767ab77b1612f830e",
+  "temporal_held_sha": "7e8eefc055c1fa919e6e6149b7743686e45ae758b5081769ab19e353e823a710",
+  "input_columns": 46,
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "graph": 0.3874048537598437,
+        "learned": 0.38807448169248887,
+        "fixed_prior": 0.3875507543328387,
+        "half_graph": 0.3874607259042362,
+        "half_learned": 0.38943568588026906,
+        "half_fixed_prior": 0.38898593303723245,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "learned_minus_graph": {
+          "delta": 0.0006696279326451357,
+          "ci95": [
+            -0.0019258968095037026,
+            0.003059862996704364
+          ],
+          "better": 719,
+          "worse": 686
+        },
+        "learned_minus_fixed_prior": {
+          "delta": 0.0005237273596501379,
+          "ci95": [
+            -0.0008228875678812458,
+            0.0019061575028098076
+          ],
+          "better": 529,
+          "worse": 483
+        },
+        "half_learned_minus_half_graph": {
+          "delta": 0.0019749599760329464,
+          "ci95": [
+            0.0005457594919544754,
+            0.0034028204812988384
+          ],
+          "better": 559,
+          "worse": 558
+        },
+        "half_learned_minus_half_fixed_prior": {
+          "delta": 0.00044975284303670906,
+          "ci95": [
+            -0.0003568505619135063,
+            0.0012261999390925497
+          ],
+          "better": 364,
+          "worse": 371
+        },
+        "half_learned_minus_issued_swa512": {
+          "delta": -0.001370075458049946,
+          "ci95": [
+            -0.005611802271753177,
+            0.0032206545407215026
+          ],
+          "better": 883,
+          "worse": 795
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "graph": 0.3922330321984358,
+        "learned": 0.3913841394364721,
+        "fixed_prior": 0.39150262814311526,
+        "half_graph": 0.3930374214503238,
+        "half_learned": 0.39283436827159085,
+        "half_fixed_prior": 0.39267078908120495,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "learned_minus_graph": {
+          "delta": -0.0008488927619637935,
+          "ci95": [
+            -0.0024365984434624914,
+            0.0007664334535808163
+          ],
+          "better": 1627,
+          "worse": 1531
+        },
+        "learned_minus_fixed_prior": {
+          "delta": -0.00011848870664323031,
+          "ci95": [
+            -0.0010368709641480113,
+            0.0008177704529641763
+          ],
+          "better": 1209,
+          "worse": 1144
+        },
+        "half_learned_minus_half_graph": {
+          "delta": -0.00020305317873292182,
+          "ci95": [
+            -0.0012676852274051658,
+            0.0008216507061637644
+          ],
+          "better": 1295,
+          "worse": 1236
+        },
+        "half_learned_minus_half_fixed_prior": {
+          "delta": 0.00016357919038592915,
+          "ci95": [
+            -0.0004660493854798617,
+            0.0008034838711118587
+          ],
+          "better": 873,
+          "worse": 820
+        },
+        "half_learned_minus_issued_swa512": {
+          "delta": 0.0016055807594113785,
+          "ci95": [
+            -0.0011802204696984993,
+            0.004569181471540207
+          ],
+          "better": 1892,
+          "worse": 1883
+        }
+      }
+    },
+    "both": {
+      "feeds": 6880,
+      "ndcg": {
+        "graph": 0.39078106981624877,
+        "learned": 0.3903888368387538,
+        "fixed_prior": 0.3903141939987167,
+        "half_graph": 0.391360359955432,
+        "half_learned": 0.3918122935815262,
+        "half_fixed_prior": 0.3915626543203068,
+        "issued_swa512": 0.39110157222820896
+      },
+      "paired": {
+        "learned_minus_graph": {
+          "delta": -0.00039223297749491624,
+          "ci95": [
+            -0.0017761728572037348,
+            0.0009640900856711359
+          ],
+          "better": 2346,
+          "worse": 2217
+        },
+        "learned_minus_fixed_prior": {
+          "delta": 7.464284003714452e-05,
+          "ci95": [
+            -0.0006306880911903471,
+            0.0008568234060762681
+          ],
+          "better": 1738,
+          "worse": 1627
+        },
+        "half_learned_minus_half_graph": {
+          "delta": 0.00045193362609419766,
+          "ci95": [
+            -0.0003800012787097666,
+            0.001281652747310242
+          ],
+          "better": 1854,
+          "worse": 1794
+        },
+        "half_learned_minus_half_fixed_prior": {
+          "delta": 0.0002496392612194268,
+          "ci95": [
+            -0.0002473820705269215,
+            0.0007470328887165225
+          ],
+          "better": 1237,
+          "worse": 1191
+        },
+        "half_learned_minus_issued_swa512": {
+          "delta": 0.0007107213533172671,
+          "ci95": [
+            -0.0017079830422392307,
+            0.0029822565980335315
+          ],
+          "better": 2775,
+          "worse": 2678
+        }
+      }
+    }
+  }
+}

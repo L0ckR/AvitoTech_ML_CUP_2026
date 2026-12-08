@@ -1,0 +1,10 @@
+{
+  "question": "Does transferring production-continuation updates into adapted r02 retain the broad corpus advantage without changing the random-feed adaptation?",
+  "weights": "For the same seed, R + alpha * (P_new - P_original). P_new is the wide or repeated stage-zero weight state from the completed version 1 coverage experiment. Form arithmetic in float64, cast to the archived dtype.",
+  "seeds": [666, 42],
+  "coefficients": [0.5, 1.0],
+  "primary": "0.5 transfer, replace both affected seeds in the exact r02 three-seed rank formula and preserve existing SID scores for widths 51-119. Compare to repeated transfer, no weight transfer, and incumbent SID.",
+  "secondary": "Test the full coefficient 1.0 and 25% rank blends, same seed pairs and fold definitions. Direct two-seed ranks and single-seed effects describe the mechanism.",
+  "evaluation": "All 662210 official held keys and binary targets, 2069 early and 4811 late feeds, paired 5000 draws by user. Unknown users form distinct feed clusters. No selection over coefficients after seeing results.",
+  "fit": "No gradient updates, calibration, or test predictions. Both endpoints and baseline are frozen archived checkpoints. Use the canonical default item priors rebuilt from the original eight verified shards."
+}

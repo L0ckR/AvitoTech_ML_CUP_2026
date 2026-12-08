@@ -1,0 +1,694 @@
+{
+  "old_recent_fixed_logit_bonus": 0.15259058406434478,
+  "source_weights": {
+    "scale": [
+      0.351351635887089,
+      0.32396169079370213
+    ],
+    "coef": [
+      0.9584201413049513,
+      0.06479896585428155,
+      0.04943350361268367
+    ]
+  },
+  "evaluations": {
+    "published_prior_val_above_current": {
+      "early": {
+        "feeds": 2069,
+        "rows": 202266,
+        "ndcg": {
+          "two_banks": 0.3836177174603258,
+          "new_only": 0.38356899520210586,
+          "new_history_control": 0.3836177174603258,
+          "all_new_bank": 0.3830015967262524
+        },
+        "coverage": {
+          "all": {
+            "candidates": 745,
+            "positives": 21,
+            "feeds": 457,
+            "feeds_with_positive": 21,
+            "positive_rank31plus": 2
+          },
+          "new": {
+            "candidates": 199,
+            "positives": 4,
+            "feeds": 169,
+            "feeds_with_positive": 4,
+            "positive_rank31plus": 0
+          },
+          "new_control": {
+            "candidates": 28,
+            "positives": 0,
+            "feeds": 25,
+            "feeds_with_positive": 0,
+            "positive_rank31plus": 0
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": -4.8722258219896256e-05,
+            "delta_public": -6.378990394021461e-05,
+            "known_buyer_delta": -5.117073718627683e-05,
+            "helped": 3,
+            "harmed": 24,
+            "top1": {
+              "entries": 4,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 14,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": 0.0,
+            "delta_public": 0.0,
+            "known_buyer_delta": 0.0,
+            "helped": 0,
+            "harmed": 0,
+            "top1": {
+              "entries": 0,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 1,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": -0.0006161207340733971,
+            "delta_public": -0.000609724350142887,
+            "known_buyer_delta": -0.0006465734701609974,
+            "helped": 12,
+            "harmed": 74,
+            "top1": {
+              "entries": 35,
+              "positive_in": 1,
+              "positive_out": 5
+            },
+            "top10": {
+              "entries": 81,
+              "positive_in": 2,
+              "positive_out": 2
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": -4.8722258219896256e-05,
+          "delta_public": -6.378990394021461e-05,
+          "known_buyer_delta": -5.117073718627683e-05,
+          "helped": 3,
+          "harmed": 24,
+          "top1": {
+            "entries": 4,
+            "positive_in": 0,
+            "positive_out": 0
+          },
+          "top10": {
+            "entries": 13,
+            "positive_in": 0,
+            "positive_out": 0
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.0010409447114793765,
+          "unrestricted": 0.0011091801173004623
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 1.6918662059495215e-05,
+          "bonus": 0.04652222990989685,
+          "gain_at_extreme_promotion": -0.0015585983279118865
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "rows": 459944,
+        "ndcg": {
+          "two_banks": 0.3829634213681394,
+          "new_only": 0.38307340733573186,
+          "new_history_control": 0.3829618294312719,
+          "all_new_bank": 0.38323875682609837
+        },
+        "coverage": {
+          "all": {
+            "candidates": 2486,
+            "positives": 94,
+            "feeds": 1325,
+            "feeds_with_positive": 91,
+            "positive_rank31plus": 15
+          },
+          "new": {
+            "candidates": 707,
+            "positives": 19,
+            "feeds": 562,
+            "feeds_with_positive": 19,
+            "positive_rank31plus": 6
+          },
+          "new_control": {
+            "candidates": 73,
+            "positives": 0,
+            "feeds": 69,
+            "feeds_with_positive": 0,
+            "positive_rank31plus": 0
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": 0.00010998596759245681,
+            "delta_public": 9.565477305666003e-05,
+            "known_buyer_delta": 0.00012012057143409341,
+            "helped": 16,
+            "harmed": 83,
+            "top1": {
+              "entries": 7,
+              "positive_in": 1,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 38,
+              "positive_in": 3,
+              "positive_out": 1
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": -1.59193686751194e-06,
+            "delta_public": -1.5856602947844206e-06,
+            "known_buyer_delta": -1.6685856796514035e-06,
+            "helped": 0,
+            "harmed": 5,
+            "top1": {
+              "entries": 0,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 1,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": 0.00027533545795892965,
+            "delta_public": 0.00021263580608527625,
+            "known_buyer_delta": 0.0002963741889859559,
+            "helped": 66,
+            "harmed": 235,
+            "top1": {
+              "entries": 101,
+              "positive_in": 9,
+              "positive_out": 10
+            },
+            "top10": {
+              "entries": 215,
+              "positive_in": 14,
+              "positive_out": 5
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": 0.00011157790445996876,
+          "delta_public": 9.724043335144445e-05,
+          "known_buyer_delta": 0.00012178915711374481,
+          "helped": 21,
+          "harmed": 83,
+          "top1": {
+            "entries": 7,
+            "positive_in": 1,
+            "positive_out": 0
+          },
+          "top10": {
+            "entries": 39,
+            "positive_in": 3,
+            "positive_out": 1
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.0018695202215113784,
+          "unrestricted": 0.00213973762245377
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 0.0004344840436073527,
+          "bonus": 0.35960063338279724,
+          "gain_at_extreme_promotion": -0.0017335865686713414
+        }
+      }
+    },
+    "train_standin_above_time_shift": {
+      "early": {
+        "feeds": 2069,
+        "rows": 202266,
+        "ndcg": {
+          "two_banks": 0.382307010280058,
+          "new_only": 0.3823667831376716,
+          "new_history_control": 0.38230616642608556,
+          "all_new_bank": 0.3821376203886965
+        },
+        "coverage": {
+          "all": {
+            "candidates": 997,
+            "positives": 31,
+            "feeds": 562,
+            "feeds_with_positive": 31,
+            "positive_rank31plus": 5
+          },
+          "new": {
+            "candidates": 220,
+            "positives": 7,
+            "feeds": 187,
+            "feeds_with_positive": 7,
+            "positive_rank31plus": 1
+          },
+          "new_control": {
+            "candidates": 28,
+            "positives": 0,
+            "feeds": 27,
+            "feeds_with_positive": 0,
+            "positive_rank31plus": 0
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": 5.977285761358295e-05,
+            "delta_public": 5.402318841861736e-05,
+            "known_buyer_delta": 6.277667127030616e-05,
+            "helped": 7,
+            "harmed": 22,
+            "top1": {
+              "entries": 7,
+              "positive_in": 1,
+              "positive_out": 1
+            },
+            "top10": {
+              "entries": 15,
+              "positive_in": 2,
+              "positive_out": 1
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": -8.438539724504803e-07,
+            "delta_public": -8.834294812992286e-07,
+            "known_buyer_delta": -8.86260847208144e-07,
+            "helped": 0,
+            "harmed": 3,
+            "top1": {
+              "entries": 0,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 1,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": -0.00016938989136155045,
+            "delta_public": -0.00022120458916026129,
+            "known_buyer_delta": -0.00017147343795244376,
+            "helped": 23,
+            "harmed": 88,
+            "top1": {
+              "entries": 56,
+              "positive_in": 4,
+              "positive_out": 5
+            },
+            "top10": {
+              "entries": 103,
+              "positive_in": 3,
+              "positive_out": 6
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": 6.061671158603344e-05,
+          "delta_public": 5.490661789991658e-05,
+          "known_buyer_delta": 6.36629321175143e-05,
+          "helped": 10,
+          "harmed": 22,
+          "top1": {
+            "entries": 7,
+            "positive_in": 1,
+            "positive_out": 1
+          },
+          "top10": {
+            "entries": 16,
+            "positive_in": 2,
+            "positive_out": 1
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.0016914958695452684,
+          "unrestricted": 0.0018582290010167874
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 0.0003445696140888521,
+          "bonus": 1.8712568134069443,
+          "gain_at_extreme_promotion": 0.00015559751324695226
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "rows": 459944,
+        "ndcg": {
+          "two_banks": 0.38202468578808174,
+          "new_only": 0.38195849617294475,
+          "new_history_control": 0.38202279085084967,
+          "all_new_bank": 0.3817230194062146
+        },
+        "coverage": {
+          "all": {
+            "candidates": 2059,
+            "positives": 74,
+            "feeds": 1234,
+            "feeds_with_positive": 72,
+            "positive_rank31plus": 9
+          },
+          "new": {
+            "candidates": 462,
+            "positives": 14,
+            "feeds": 410,
+            "feeds_with_positive": 14,
+            "positive_rank31plus": 2
+          },
+          "new_control": {
+            "candidates": 54,
+            "positives": 1,
+            "feeds": 52,
+            "feeds_with_positive": 1,
+            "positive_rank31plus": 1
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": -6.618961513706207e-05,
+            "delta_public": -6.101135839120697e-05,
+            "known_buyer_delta": -6.601997814564438e-05,
+            "helped": 11,
+            "harmed": 64,
+            "top1": {
+              "entries": 8,
+              "positive_in": 1,
+              "positive_out": 1
+            },
+            "top10": {
+              "entries": 32,
+              "positive_in": 2,
+              "positive_out": 2
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": -1.8949372320770387e-06,
+            "delta_public": -2.1448935628431037e-06,
+            "known_buyer_delta": -1.926750031388577e-06,
+            "helped": 1,
+            "harmed": 8,
+            "top1": {
+              "entries": 0,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 2,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": -0.00030166638186716443,
+            "delta_public": -0.0002695126744213503,
+            "known_buyer_delta": -0.000333599234407149,
+            "helped": 45,
+            "harmed": 189,
+            "top1": {
+              "entries": 110,
+              "positive_in": 5,
+              "positive_out": 12
+            },
+            "top10": {
+              "entries": 197,
+              "positive_in": 5,
+              "positive_out": 7
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": -6.429467790498504e-05,
+          "delta_public": -5.8866464828363885e-05,
+          "known_buyer_delta": -6.409322811425581e-05,
+          "helped": 18,
+          "harmed": 64,
+          "top1": {
+            "entries": 8,
+            "positive_in": 1,
+            "positive_out": 1
+          },
+          "top10": {
+            "entries": 34,
+            "positive_in": 2,
+            "positive_out": 2
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.0013893766503553506,
+          "unrestricted": 0.0015593160201539183
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 0.0003409140205961614,
+          "bonus": 0.6192585825920105,
+          "gain_at_extreme_promotion": -0.0014108735467119882
+        }
+      }
+    },
+    "published_prior_val_above_time_shift": {
+      "early": {
+        "feeds": 2069,
+        "rows": 202266,
+        "ndcg": {
+          "two_banks": 0.382307010280058,
+          "new_only": 0.38224046794967115,
+          "new_history_control": 0.38230682981473313,
+          "all_new_bank": 0.38206074928801903
+        },
+        "coverage": {
+          "all": {
+            "candidates": 745,
+            "positives": 21,
+            "feeds": 457,
+            "feeds_with_positive": 21,
+            "positive_rank31plus": 2
+          },
+          "new": {
+            "candidates": 289,
+            "positives": 7,
+            "feeds": 229,
+            "feeds_with_positive": 7,
+            "positive_rank31plus": 0
+          },
+          "new_control": {
+            "candidates": 34,
+            "positives": 0,
+            "feeds": 30,
+            "feeds_with_positive": 0,
+            "positive_rank31plus": 0
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": -6.654233038682029e-05,
+            "delta_public": -8.025472864398249e-05,
+            "known_buyer_delta": -6.977028419859561e-05,
+            "helped": 3,
+            "harmed": 33,
+            "top1": {
+              "entries": 2,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 25,
+              "positive_in": 1,
+              "positive_out": 1
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": -1.8046532479482624e-07,
+            "delta_public": -2.0385767335725335e-07,
+            "known_buyer_delta": -1.895343944164952e-07,
+            "helped": 0,
+            "harmed": 1,
+            "top1": {
+              "entries": 0,
+              "positive_in": 0,
+              "positive_out": 0
+            },
+            "top10": {
+              "entries": 3,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": -0.0002462609920389095,
+            "delta_public": -0.0002600929752921338,
+            "known_buyer_delta": -0.00025852049280680506,
+            "helped": 12,
+            "harmed": 71,
+            "top1": {
+              "entries": 25,
+              "positive_in": 1,
+              "positive_out": 2
+            },
+            "top10": {
+              "entries": 74,
+              "positive_in": 1,
+              "positive_out": 1
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": -6.636186506202547e-05,
+          "delta_public": -8.005087097062523e-05,
+          "known_buyer_delta": -6.958074980417912e-05,
+          "helped": 4,
+          "harmed": 33,
+          "top1": {
+            "entries": 2,
+            "positive_in": 0,
+            "positive_out": 0
+          },
+          "top10": {
+            "entries": 22,
+            "positive_in": 1,
+            "positive_out": 1
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.001199503669368396,
+          "unrestricted": 0.0013172145016827565
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 0.0,
+          "bonus": 0.0,
+          "gain_at_extreme_promotion": -0.0029758788589367424
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "rows": 459944,
+        "ndcg": {
+          "two_banks": 0.38202468578808174,
+          "new_only": 0.38221455581556796,
+          "new_history_control": 0.3819864644644192,
+          "all_new_bank": 0.3827024475088112
+        },
+        "coverage": {
+          "all": {
+            "candidates": 2486,
+            "positives": 94,
+            "feeds": 1325,
+            "feeds_with_positive": 91,
+            "positive_rank31plus": 15
+          },
+          "new": {
+            "candidates": 1011,
+            "positives": 31,
+            "feeds": 743,
+            "feeds_with_positive": 30,
+            "positive_rank31plus": 7
+          },
+          "new_control": {
+            "candidates": 85,
+            "positives": 0,
+            "feeds": 79,
+            "feeds_with_positive": 0,
+            "positive_rank31plus": 0
+          }
+        },
+        "deltas": {
+          "new_only": {
+            "delta_ndcg": 0.00018987002748621344,
+            "delta_public": 0.00016257297294257027,
+            "known_buyer_delta": 0.00021121655078475883,
+            "helped": 27,
+            "harmed": 122,
+            "top1": {
+              "entries": 19,
+              "positive_in": 3,
+              "positive_out": 1
+            },
+            "top10": {
+              "entries": 72,
+              "positive_in": 5,
+              "positive_out": 2
+            }
+          },
+          "new_history_control": {
+            "delta_ndcg": -3.822132366257412e-05,
+            "delta_public": -3.679461825979599e-05,
+            "known_buyer_delta": -4.006160961669805e-05,
+            "helped": 0,
+            "harmed": 7,
+            "top1": {
+              "entries": 2,
+              "positive_in": 0,
+              "positive_out": 1
+            },
+            "top10": {
+              "entries": 2,
+              "positive_in": 0,
+              "positive_out": 0
+            }
+          },
+          "all_new_bank": {
+            "delta_ndcg": 0.0006777617207293655,
+            "delta_public": 0.0006391368864466758,
+            "known_buyer_delta": 0.0007304526481590236,
+            "helped": 72,
+            "harmed": 224,
+            "top1": {
+              "entries": 114,
+              "positive_in": 12,
+              "positive_out": 7
+            },
+            "top10": {
+              "entries": 231,
+              "positive_in": 14,
+              "positive_out": 9
+            }
+          }
+        },
+        "personal_minus_control": {
+          "delta_ndcg": 0.00022809135114878757,
+          "delta_public": 0.0001993675912023663,
+          "known_buyer_delta": 0.00025127816040145694,
+          "helped": 34,
+          "harmed": 122,
+          "top1": {
+            "entries": 21,
+            "positive_in": 4,
+            "positive_out": 1
+          },
+          "top10": {
+            "entries": 74,
+            "positive_in": 5,
+            "positive_out": 2
+          }
+        },
+        "strict_label_informed_bound": {
+          "arbitrary_promotions": 0.0027431745126832003,
+          "unrestricted": 0.0030879776226159558
+        },
+        "posthoc_maximum_single_common_bonus": {
+          "delta": 0.0007077390216804758,
+          "bonus": 0.6386793255805969,
+          "gain_at_extreme_promotion": -0.00212275323559985
+        }
+      }
+    }
+  }
+}

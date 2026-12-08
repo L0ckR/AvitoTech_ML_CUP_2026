@@ -1,0 +1,47 @@
+{
+  "source_sha256": {
+    "masked_roster": "fb54502ec0ea3e52035ac7386ae996a96833f02b61288dff2e4a2173e3f37184",
+    "r02_archive": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "codebook": "a4aea6cc15f01ffd8d5b12da16634e3ccd524c09b0d9b87718c562644e2024d0"
+  },
+  "output_sha256": "064c3033a668f1660f829e3b403def4069cd92f1da3f0f932ddb124322c92106",
+  "shards": 64,
+  "key_fields": [
+    "feed_id",
+    "item_id"
+  ],
+  "rank_definition": "1 = best, same original r02; grouped OOF on wave 0; archive checked by key on waves 1 and 2.",
+  "definition": "Valid groups are category*64+first code, as in intent_switch. Missing or zero vectors yield 3456+category. A category outside the codebook range gets one separate unknown group 3510.",
+  "blind_source_fields": [
+    "feed_id",
+    "item_id",
+    "category_id",
+    "item_id__embedding_idx"
+  ],
+  "waves": [
+    {
+      "wave": 0,
+      "candidates": 726714,
+      "feeds": 7533,
+      "missing_sid": 126,
+      "unknown_category": 0,
+      "groups": 1241
+    },
+    {
+      "wave": 1,
+      "candidates": 202266,
+      "feeds": 2069,
+      "missing_sid": 25,
+      "unknown_category": 0,
+      "groups": 1033
+    },
+    {
+      "wave": 2,
+      "candidates": 459944,
+      "feeds": 4811,
+      "missing_sid": 63,
+      "unknown_category": 0,
+      "groups": 1160
+    }
+  ]
+}

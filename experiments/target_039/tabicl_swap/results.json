@@ -1,0 +1,218 @@
+{
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "tabicl_version": "2.2.0",
+  "seed": 846,
+  "fit_feeds": 3120,
+  "point_context_rows": 15600,
+  "pair_context_rows": 12480,
+  "single_candidate_features": [
+    "embedding_cosine",
+    "history_cosine_max",
+    "history_cosine_mean",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "feed_category_count",
+    "f1_feed_rank",
+    "f2_feed_rank",
+    "f3_feed_rank",
+    "f4_feed_rank",
+    "f5_feed_rank",
+    "f1_feed_diff",
+    "f2_feed_diff",
+    "f3_feed_diff",
+    "f4_feed_diff",
+    "f5_feed_diff",
+    "r02_seed666_rank",
+    "r02_seed42_rank",
+    "r02_seed2026_rank",
+    "item_norm",
+    "r02_mean_rank",
+    "gap_from_first",
+    "feed_size",
+    "shortlist_position"
+  ],
+  "score_artifact_sha256": {
+    "fit-666": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+    "fit-42": "13a2dddb170f6b08d299b09f56be4ca75f9562338284fb6b5aee02bace8db2d1",
+    "fit-2026": "8c412960e8494468b5fc6d2255f22cd71c33c11b05e6ecdd916f9e79217cd08d",
+    "holdout-666": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+    "holdout-42": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+    "holdout-2026": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325"
+  },
+  "evaluation": {
+    "early": {
+      "short_feeds": 844,
+      "ndcg": {
+        "r02": 0.5016207589254611,
+        "point": 0.4892828254249751,
+        "pair": 0.4912957961713222,
+        "oracle": 0.6696634897924001
+      },
+      "comparisons": {
+        "pair_vs_r02": {
+          "delta_ndcg": -0.010324962754138906,
+          "ci95": [
+            -0.01693816906442078,
+            -0.0038506404547867727
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 18,
+          "degraded_feeds": 41,
+          "whole_slice_delta_ndcg": -0.004211826275733802
+        },
+        "point_vs_r02": {
+          "delta_ndcg": -0.012337933500485948,
+          "ci95": [
+            -0.020425113903357967,
+            -0.004392852494544851
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 29,
+          "degraded_feeds": 56,
+          "whole_slice_delta_ndcg": -0.005032970456457293
+        },
+        "pair_vs_point": {
+          "delta_ndcg": 0.002012970746347042,
+          "ci95": [
+            -0.005730256924785592,
+            0.009632238311356858
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 42,
+          "degraded_feeds": 37,
+          "whole_slice_delta_ndcg": 0.0008211441807234914
+        },
+        "oracle_vs_r02": {
+          "delta_ndcg": 0.1680427308669391,
+          "ci95": [
+            0.15255811366953487,
+            0.18388567041689424
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 302,
+          "degraded_feeds": 0,
+          "whole_slice_delta_ndcg": 0.06854908886017236
+        }
+      },
+      "swap_counts": {
+        "point": {
+          "swapped": 324,
+          "improved": 29,
+          "degraded": 56,
+          "keep_only_true_improvements_whole_slice": 0.00499415763511123
+        },
+        "pair": {
+          "swapped": 256,
+          "improved": 18,
+          "degraded": 41,
+          "keep_only_true_improvements_whole_slice": 0.0029346194026434462
+        },
+        "oracle": {
+          "swapped": 302,
+          "improved": 302,
+          "degraded": 0,
+          "keep_only_true_improvements_whole_slice": 0.06854908804262012
+        }
+      }
+    },
+    "late": {
+      "short_feeds": 2015,
+      "ndcg": {
+        "r02": 0.4865571063439169,
+        "point": 0.48362829239974503,
+        "pair": 0.48324138958390395,
+        "oracle": 0.659157600176649
+      },
+      "comparisons": {
+        "pair_vs_r02": {
+          "delta_ndcg": -0.003315716760012974,
+          "ci95": [
+            -0.007597718196224069,
+            0.0008125681519526295
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 59,
+          "degraded_feeds": 72,
+          "whole_slice_delta_ndcg": -0.001388727763755174
+        },
+        "point_vs_r02": {
+          "delta_ndcg": -0.0029288139441718676,
+          "ci95": [
+            -0.008406916973104289,
+            0.0025880820190226548
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 92,
+          "degraded_feeds": 107,
+          "whole_slice_delta_ndcg": -0.001226680544066995
+        },
+        "pair_vs_point": {
+          "delta_ndcg": -0.000386902815841107,
+          "ci95": [
+            -0.005472808965477636,
+            0.004667490963593355
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 98,
+          "degraded_feeds": 96,
+          "whole_slice_delta_ndcg": -0.0001620472196881793
+        },
+        "oracle_vs_r02": {
+          "delta_ndcg": 0.17260049383273204,
+          "ci95": [
+            0.1621795495393931,
+            0.18258949679367797
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 750,
+          "degraded_feeds": 0,
+          "whole_slice_delta_ndcg": 0.07229058305403348
+        }
+      },
+      "swap_counts": {
+        "point": {
+          "swapped": 840,
+          "improved": 92,
+          "degraded": 107,
+          "keep_only_true_improvements_whole_slice": 0.0073946244229499275
+        },
+        "pair": {
+          "swapped": 630,
+          "improved": 59,
+          "degraded": 72,
+          "keep_only_true_improvements_whole_slice": 0.0043015735507680435
+        },
+        "oracle": {
+          "swapped": 750,
+          "improved": 750,
+          "degraded": 0,
+          "keep_only_true_improvements_whole_slice": 0.07229058205387592
+        }
+      }
+    }
+  }
+}

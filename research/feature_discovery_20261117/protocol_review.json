@@ -1,0 +1,124 @@
+{
+  "reviewed_at_utc": "2026-11-17T17:16:13.207810+00:00",
+  "status": "protocols_accepted_execution_waits_on_main",
+  "scope": "Independent experimental-protocol review; H1 implementation also statically reviewed with synthetic invariants. H2 runtime implementation checks remain necessary.",
+  "selection": {
+    "recorded_at_utc": "2026-11-17T17:02:49.870327+00:00",
+    "source": "User selected both hypotheses; persisted in experiments/neural_fulltrain_20261117/plan.json and root coordination.",
+    "training_authorized": true,
+    "selected": [
+      "H1 near-tie learned reranker",
+      "H2 missing/recovered history representation"
+    ],
+    "sequence": "Only after the main full-train 3-seed campaign completes.",
+    "scope": "Exactly these two learned hypotheses; no authorization inferred for a wider feature/hyperparameter search.",
+    "state_at_review": "prepared_not_trained",
+    "reviewed_at_utc": "2026-11-17T17:16:13.207810+00:00"
+  },
+  "dependency_status_observed": {
+    "state": "running",
+    "stages": [
+      {
+        "id": "locker222/avito-full-archive-20261117",
+        "status": "COMPLETE"
+      },
+      {
+        "id": "locker222/avito-neural-full-prep-20261117",
+        "status": "RUNNING"
+      }
+    ]
+  },
+  "protocols": {
+    "h1": {
+      "path": "experiments/neural_hypotheses_20261117/h1/protocol.json",
+      "sha256": "f634c6ffb5c3b5d9e2e5f0c2c02dd2162d89ec489e5bd11356d208b0decbb8cd"
+    },
+    "h2": {
+      "path": "experiments/neural_hypotheses_20261117/h2/protocol.json",
+      "sha256": "819124b99c7ead0a4a292f446df417325c3cdb6796f2c615311a9af0464914d9"
+    }
+  },
+  "shared_rules": {
+    "fit_feeds": 7543,
+    "tuning_feeds": 2069,
+    "late_feeds": 4811,
+    "fit_end": 1790110848,
+    "tune_end": 1790233728,
+    "epoch_and_deployment_selection": "Tune only; never select seed/variant/checkpoint using late. Report raw learned candidate and selected deployment separately.",
+    "uncertainty": "5000 paired user-cluster bootstrap and19999 two-sided sign-flip replicates per split. user_id<=0 receives a distinct feed cluster.",
+    "multiplicity": "Exactly H1 and H2 primary contrasts. p_replication=max(p_tune,p_late), then Holm across2; positive primary deltas required on both slices. Seed metrics and main-reference comparisons are descriptive, not additional selection targets.",
+    "limitations": [
+      "Tune metrics and uncertainty follow checkpoint/model selection and are selection-biased.",
+      "Late has been reused in prior research.",
+      "Holm does not repair adaptive validation reuse or make these tests pristine confirmatory inference."
+    ]
+  },
+  "H1": {
+    "primary_baseline": "Exact main equal-rank ensemble of production seeds666,42,2026.",
+    "oof": "Three user-group folds; unknown users are separate feed groups. Each NN fold starts that seed production-only pretrained.pt and trains only otherfolds for fixedmain selectedepoch; epoch0 allowed. CatBoost genuinelyOOF fixed240trees/nofold earlystop. LightGBM fits only production labels; its checkpoint selection may use tune labels but excludes all7543 meta-training labels, as verified against the released source run.",
+    "preprocessing_limitation": "Fixed pretrained normalizer saw earlyfit feature values without labels; transparently shared unsupervised transform, not fullynested preprocessing.",
+    "meta_features": "Six frozen antisymmetric NN/CB/LGB rank and robustraw-score differences; OOF-only weighted scaler; mirroredlabelpairs; totalweight1 perinformativefeed; fixedC0.1 logisticregression, nosearch.",
+    "gate": "Top30 disjointpairs with preordinal 3seed meanrank gap<=withinfeedq25. Operational gate differs from earlier singleNNrawscore screen and is explicitly declared before mainresults.",
+    "resolved_findings": [
+      {
+        "issue": "Positional CB/LGB score attachment after unspecified Polars joinorder could misaligncandidate scores.",
+        "resolution": "join_scores nowmaintainsleftorder, and validation/testtree scores are joinedbyexactfeed/itemkeys."
+      }
+    ],
+    "checks_run": [
+      "Confirmed released CatBoost tree_count240 and categoricalfeatureindex0; paramsdepth6,learning_rate0.08,seed666.",
+      "H1 synthetic tests pass: ensembleorder/ties, disjointgate, zero-decisionbaselineparity, mirroredpairantisymmetry, feedweights, groupedOOFisolation.",
+      "Released LightGBM hash matches production-run lightgbm_binned model; source adaptation split excludes7543 meta rows from both model fit and checkpoint-selection labels."
+    ],
+    "required_runtime_checks": [
+      "All requested main seed artifacts complete and requiredhashes recorded.",
+      "OOF initializes production-only checkpoint and noheldrowlabels enter basefit/checkpointselection.",
+      "All OOFkeys coveredexactlyonce perseed; foldusergroups disjoint.",
+      "No-swapvalidation/testscores bit-exact mainensembleafterkeyalignment.",
+      "Reportgatecoverage and preordinalties; reportcandidateevenifdeployment choosesbaseline."
+    ]
+  },
+  "H2": {
+    "primary_baseline": "Equal-rank ensemble of matched control fine-tuning seeds666/42 from the SAMEmain productionseed666/pretrained.pt. Treatment ismatched2seedensemble. Main3seedensemble issecondaryabsolute reference only.",
+    "treatment": "Onlymissinghistoryvectors may befilledfromall512pasttrain; add zero-initialized3-state known/missing/recovered offset beforeinput_norm. Numericfeatures andnormalizerfixed. Recovery+status testedjointly, noisolatedattribution.",
+    "pairing": "Botharms20epochs FP32/TF32disabled, sameoptimizer/scheduler/batchorder/initialweights/RNG afterconstruction. Selectepoch0..20 independentlybytune withsamebudget; selectedupdatecounts maydiffer andmustbereported.",
+    "lookup": "PositiveitemIDs only, candidate/history trainmetadata only, everytrainmaxtimestamp<val/testmin. Neveruseval/testvectors tofillval. Excludeconflictingtrainindices andzeroreplacementvectors. No production-row training, so globalpastmapcreates nofuture-rowfeatureissue here.",
+    "required_runtime_checks": [
+      "Zero-status wrapper before recovery exactlymatchesbaseforward; knownreferenceweight0 staysfixedzero andpaddinghasnooffset.",
+      "Statusparametercreation consumesnoadditionalRNG; pairedtrain RNG/feed-order hashes identical.",
+      "Recordoptimizerupdatecounts, finiteness,selectedepochs andallseedmetrics.",
+      "Mappedoriginalvectors neveroverwritten; recoverycountandtrainingtimestampaudit recorded.",
+      "Emit all6880feeds includingunchangedones with pairedcontrol/candidate metrics andmissing-userclusters."
+    ],
+    "limitation": "Twofine-tuningseeds shareoneproductioncheckpoint; this doesnotmeasure independentproduction-pretrainingseedvariation.",
+    "static_implementation_review": {
+      "status": "no_protocol_blocker_found",
+      "checks": [
+        "HistoryOverlay clones recoveredvectors and leavesbase/numericfeatures unchanged.",
+        "Lookup scans onlypast timestamps/IDs/indices; conflictingindices andzerovectors excluded.",
+        "Status offset touchesonlyhistorytokens beforeLayerNorm; padding separatelymasked.",
+        "Embedding initialized via explicitzero_weight, preservingRNGsequence.",
+        "Runtimeguards exactmainseeds and epoch0pretrainedcheckpoint.",
+        "Pairedarms checktrainingRNG/feed-order hashes and equaloptimizerstepbudgets."
+      ],
+      "synthetic_checks": "Agent execution pending; requiredchecks alreadylisted."
+    }
+  },
+  "reviewed_H1_sources": {
+    "experiments/neural_hypotheses_20261117/h1/run.py": "1b3cddac6cfd27383eb92b9debf63af729e8c9c8b39272e8aea075caafee32c4",
+    "experiments/neural_hypotheses_20261117/h1/h1_features.py": "5fb2a49b4a7758c0c9f900a3c5918b718bd47767e976550b1a101c5b2b9c9779",
+    "experiments/neural_hypotheses_20261117/h1/tests.py": "6229741f5065ee93a34d2d84db096b98923ecf4c02966d5b6629b14a1a88dbe9"
+  },
+  "joint_analysis_review": {
+    "path": "experiments/neural_hypotheses_20261117/joint_analysis.py",
+    "sha256": "64647f0be55c3b90d9a903d561c09c1bf58f7f0fbf4b51a70d4fcc030a26a7b9",
+    "checks": [
+      "Exact feed/user/split metadata match required across hypotheses.",
+      "H1 primary main3seed and H2 primarymatchedcontrol2 estimands handled separately.",
+      "Bootstrap preservesmacrofeedweight withinresampleduserclusters; signflip denominator allfeeds.",
+      "Holm applied to two max(tune,late) p values; bothprimaryeffects mustbepositive.",
+      "NumPy boolean JSONserialization corrected to explicit bool."
+    ],
+    "status": "static_review_passed"
+  }
+}

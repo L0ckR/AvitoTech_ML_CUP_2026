@@ -1,0 +1,389 @@
+{
+  "coverage": {
+    "val_fit": {
+      "train16": {
+        "feeds": 7543,
+        "anonymous": 338,
+        "known_repeat_feeds": 123,
+        "all_feed_share": 0.016306509346413894,
+        "known_only_share": 0.01707147814018043
+      },
+      "train64": {
+        "feeds": 7543,
+        "anonymous": 338,
+        "known_repeat_feeds": 438,
+        "all_feed_share": 0.05806708206283972,
+        "known_only_share": 0.0607911172796669
+      }
+    },
+    "val_tune": {
+      "train16": {
+        "feeds": 2069,
+        "anonymous": 99,
+        "known_repeat_feeds": 23,
+        "all_feed_share": 0.011116481391976801,
+        "known_only_share": 0.011675126903553299
+      },
+      "train64": {
+        "feeds": 2069,
+        "anonymous": 99,
+        "known_repeat_feeds": 106,
+        "all_feed_share": 0.05123247945867569,
+        "known_only_share": 0.05380710659898477
+      },
+      "val_fit": {
+        "feeds": 2069,
+        "anonymous": 99,
+        "known_repeat_feeds": 5,
+        "all_feed_share": 0.002416626389560174,
+        "known_only_share": 0.0025380710659898475
+      }
+    },
+    "val_late": {
+      "train16": {
+        "feeds": 4811,
+        "anonymous": 221,
+        "known_repeat_feeds": 70,
+        "all_feed_share": 0.01454998960715028,
+        "known_only_share": 0.015250544662309368
+      },
+      "train64": {
+        "feeds": 4811,
+        "anonymous": 221,
+        "known_repeat_feeds": 267,
+        "all_feed_share": 0.055497817501558924,
+        "known_only_share": 0.05816993464052288
+      },
+      "val_fit": {
+        "feeds": 4811,
+        "anonymous": 221,
+        "known_repeat_feeds": 5,
+        "all_feed_share": 0.0010392849719393059,
+        "known_only_share": 0.0010893246187363835
+      }
+    },
+    "test": {
+      "train16": {
+        "feeds": 28595,
+        "anonymous": 1179,
+        "known_repeat_feeds": 435,
+        "all_feed_share": 0.015212449728973596,
+        "known_only_share": 0.0158666472133061
+      },
+      "train64": {
+        "feeds": 28595,
+        "anonymous": 1179,
+        "known_repeat_feeds": 1571,
+        "all_feed_share": 0.05493967476831614,
+        "known_only_share": 0.05730230522322731
+      },
+      "val_fit": {
+        "feeds": 28595,
+        "anonymous": 1179,
+        "known_repeat_feeds": 40,
+        "all_feed_share": 0.001398845952089526,
+        "known_only_share": 0.0014590020426028597
+      }
+    }
+  },
+  "bounds": {
+    "train16": [
+      98458,
+      1788642048,
+      1789851648
+    ],
+    "train64": [
+      393796,
+      1788642048,
+      1789851648
+    ],
+    "val_fit": [
+      7543,
+      1790024448,
+      1790110848
+    ],
+    "val_tune": [
+      2069,
+      1790197248,
+      1790233728
+    ],
+    "val_late": [
+      4811,
+      1790233856,
+      1790283648
+    ],
+    "test": [
+      28595,
+      1790370048,
+      1790715520
+    ]
+  },
+  "banks": {
+    "production32": {
+      "eligible": 95926,
+      "total": 98458,
+      "max_time": 1789851648,
+      "max_cosine_q10_q50_q90": [
+        0.7131929159164428,
+        0.7889601290225983,
+        0.8691214859485626
+      ]
+    },
+    "randomized32": {
+      "eligible": 7424,
+      "total": 7543,
+      "max_time": 1790110848,
+      "max_cosine_q10_q50_q90": [
+        0.6637247145175934,
+        0.7422593235969543,
+        0.8250056207180023
+      ]
+    }
+  },
+  "results": {
+    "tune": {
+      "base": 0.3786964730277443,
+      "usable_feeds": {
+        "production32": 2054,
+        "randomized32": 2054,
+        "own_history_top4": 2044
+      },
+      "zero_user_vectors": 15,
+      "unknown_users": 99,
+      "production32": {
+        "delta_ndcg": -0.0021904806667407857,
+        "ci95": [
+          -0.004329335057365133,
+          -0.0001852079227997316
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 474,
+        "degraded_feeds": 428,
+        "ndcg": 0.37650599236100346,
+        "p_one_sided_gain": 0.9811009449527524,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 1970,
+            "eligible_feeds": 1956,
+            "delta": -0.0018021874596965924
+          },
+          "anonymous": {
+            "feeds": 99,
+            "eligible_feeds": 98,
+            "delta": -0.009917123271559579
+          }
+        },
+        "holm_p_three": 1
+      },
+      "randomized32": {
+        "delta_ndcg": -0.0017734948274087208,
+        "ci95": [
+          -0.003721547971812201,
+          3.153196063819671e-05
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 453,
+        "degraded_feeds": 471,
+        "ndcg": 0.3769229782003356,
+        "p_one_sided_gain": 0.9701014949252538,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 1970,
+            "eligible_feeds": 1956,
+            "delta": -0.0014910013609082686
+          },
+          "anonymous": {
+            "feeds": 99,
+            "eligible_feeds": 98,
+            "delta": -0.007394829463831866
+          }
+        },
+        "holm_p_three": 1
+      },
+      "own_history_top4": {
+        "delta_ndcg": -0.0011966191079699968,
+        "ci95": [
+          -0.0025910340436422164,
+          0.00012109261677427968
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 398,
+        "degraded_feeds": 384,
+        "ndcg": 0.37749985391977425,
+        "p_one_sided_gain": 0.9553022348882556,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 1970,
+            "eligible_feeds": 1963,
+            "delta": -0.0010807570684957346
+          },
+          "anonymous": {
+            "feeds": 99,
+            "eligible_feeds": 81,
+            "delta": -0.0035021566611447095
+          }
+        },
+        "holm_p_three": 1
+      },
+      "production32_shuffled": {
+        "delta_ndcg": -0.0017327812364063943,
+        "ci95": [
+          -0.0037143598110106887,
+          0.00020572201590483374
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 456,
+        "degraded_feeds": 497,
+        "ndcg": 0.3769636917913379
+      },
+      "randomized32_shuffled": {
+        "delta_ndcg": -0.0030187018894507504,
+        "ci95": [
+          -0.0049907636624184236,
+          -0.001138217200575501
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 436,
+        "degraded_feeds": 506,
+        "ndcg": 0.37567777113829354
+      }
+    },
+    "late": {
+      "base": 0.37923958770993094,
+      "usable_feeds": {
+        "production32": 4736,
+        "randomized32": 4736,
+        "own_history_top4": 4742
+      },
+      "zero_user_vectors": 75,
+      "unknown_users": 221,
+      "production32": {
+        "delta_ndcg": -0.002089022602983445,
+        "ci95": [
+          -0.00336152936601296,
+          -0.000863607975611987
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 1076,
+        "degraded_feeds": 1012,
+        "ndcg": 0.37715056510694756,
+        "p_one_sided_gain": 0.99970001499925,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 4590,
+            "eligible_feeds": 4519,
+            "delta": -0.001910594990478245
+          },
+          "anonymous": {
+            "feeds": 221,
+            "eligible_feeds": 217,
+            "delta": -0.005794826862706837
+          }
+        },
+        "holm_p_three": 1
+      },
+      "randomized32": {
+        "delta_ndcg": -0.0007213344941646668,
+        "ci95": [
+          -0.001922201480754796,
+          0.0005078707167603101
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 1002,
+        "degraded_feeds": 1005,
+        "ndcg": 0.37851825321576626,
+        "p_one_sided_gain": 0.8766561671916404,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 4590,
+            "eligible_feeds": 4519,
+            "delta": -0.0009338170843610333
+          },
+          "anonymous": {
+            "feeds": 221,
+            "eligible_feeds": 217,
+            "delta": 0.0036917654560675596
+          }
+        },
+        "holm_p_three": 1
+      },
+      "own_history_top4": {
+        "delta_ndcg": 0.00015702333940673124,
+        "ci95": [
+          -0.0006192817479315301,
+          0.0009001017162121424
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 957,
+        "degraded_feeds": 788,
+        "ndcg": 0.37939661104933764,
+        "p_one_sided_gain": 0.3481825908704565,
+        "descriptive_user_groups": {
+          "known": {
+            "feeds": 4590,
+            "eligible_feeds": 4551,
+            "delta": 0.00027636175847011314
+          },
+          "anonymous": {
+            "feeds": 221,
+            "eligible_feeds": 191,
+            "delta": -0.0023215438257558137
+          }
+        },
+        "holm_p_three": 1
+      },
+      "production32_shuffled": {
+        "delta_ndcg": -0.0015127048045485334,
+        "ci95": [
+          -0.002873524137276877,
+          -0.00010702943684763639
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 1076,
+        "degraded_feeds": 1125,
+        "ndcg": 0.3777268829053824
+      },
+      "randomized32_shuffled": {
+        "delta_ndcg": -0.001328162319706942,
+        "ci95": [
+          -0.0025209408758410895,
+          -0.0001122513044765952
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 1080,
+        "degraded_feeds": 1056,
+        "ndcg": 0.37791142539022404
+      }
+    }
+  }
+}

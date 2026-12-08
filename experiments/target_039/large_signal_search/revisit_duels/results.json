@@ -1,0 +1,604 @@
+{
+  "weights": {
+    "opportunity": {
+      "scale": [
+        1.2115299765303025,
+        0.01556508162562268,
+        0.26387881718731465,
+        0.1919543357604052
+      ],
+      "coef": [
+        0.9998864660377998,
+        0.04379211186995905,
+        0.0014269669376402855,
+        -0.06739907520857864,
+        0.016183226336375634
+      ]
+    },
+    "true": {
+      "scale": [
+        1.2115299765303025,
+        0.01556508162562268,
+        0.26387881718731465,
+        0.1919543357604052,
+        0.018222684528963876,
+        0.01082406720580244,
+        0.006665570300414899,
+        0.007588311332033314
+      ],
+      "coef": [
+        0.9997974156577684,
+        0.04772882335308771,
+        0.0014349858115879524,
+        -0.0724206490027309,
+        0.01543136572779078,
+        -0.006814818440745142,
+        0.02016895383696958,
+        0.004006380151864884,
+        0.004289336413605182
+      ]
+    },
+    "shuffled": {
+      "scale": [
+        1.2115299765303025,
+        0.01556508162562268,
+        0.26387881718731465,
+        0.1919543357604052,
+        0.023793151179647577,
+        0.013802980258083537,
+        0.008310750317672186,
+        0.007706114364391133
+      ],
+      "coef": [
+        0.9998375003501935,
+        0.041839181453248886,
+        -0.0013237663647969683,
+        -0.06838685920545118,
+        0.015979930831714218,
+        0.005292237615406816,
+        0.013922337677876715,
+        -0.005821825793448006,
+        0.0014647418979454186
+      ]
+    },
+    "personal": {
+      "scale": [
+        0.006665570300414899,
+        0.007588311332033314
+      ],
+      "coef": [
+        0.9999208837955085,
+        0.003941986078751459,
+        0.006423881177320434
+      ]
+    },
+    "personal_shuffled": {
+      "scale": [
+        0.008310750317672186,
+        0.007706114364391133
+      ],
+      "coef": [
+        1.0000500416350078,
+        -0.004404471158612145,
+        0.0031396292691484623
+      ]
+    },
+    "excess_over_shuffled": {
+      "scale": [
+        0.025075649592412843,
+        0.01656866600893635,
+        0.010278795295695732,
+        0.010507979020761364
+      ],
+      "coef": [
+        0.9998107877117179,
+        -0.0093842564272402,
+        0.0035953528418625246,
+        0.007298718394064099,
+        0.0022705712118050348
+      ]
+    }
+  },
+  "waves": {
+    "full": {
+      "early": {
+        "base": 0.3836177174603258,
+        "feeds": 2069,
+        "scores": {
+          "opportunity": {
+            "ndcg": 0.38134154531127734,
+            "delta": -0.002276172149048211,
+            "weighted": -0.002293975838220042,
+            "first_fixed": 13,
+            "first_lost": 24,
+            "segments": [
+              -0.005955165773066013,
+              0.0002148148010814496,
+              0.00029871402606140173
+            ]
+          },
+          "true": {
+            "ndcg": 0.38142196195029543,
+            "delta": -0.002195755510030582,
+            "weighted": -0.0021955614815690346,
+            "first_fixed": 15,
+            "first_lost": 26,
+            "segments": [
+              -0.005581373955539382,
+              -6.088163483866904e-05,
+              0.00031821299880661024
+            ]
+          },
+          "shuffled": {
+            "ndcg": 0.38148950689425765,
+            "delta": -0.002128210566067992,
+            "weighted": -0.002160820143987072,
+            "first_fixed": 14,
+            "first_lost": 25,
+            "segments": [
+              -0.0054975641460533785,
+              0.0001276811345437382,
+              0.00025329473119209005
+            ]
+          },
+          "personal": {
+            "ndcg": 0.3835564922202583,
+            "delta": -6.122524006737448e-05,
+            "weighted": -7.769857538465072e-05,
+            "first_fixed": 0,
+            "first_lost": 1,
+            "segments": [
+              -0.00043728702183476595,
+              0.00018883182743540213,
+              0.00020616553028481857
+            ]
+          },
+          "personal_shuffled": {
+            "ndcg": 0.38372658786925823,
+            "delta": 0.00010887040893253831,
+            "weighted": 0.00010335386247765312,
+            "first_fixed": 0,
+            "first_lost": 0,
+            "segments": [
+              0.00032158351057252893,
+              -0.000134767681559966,
+              5.134625125562982e-05
+            ]
+          },
+          "excess_over_shuffled": {
+            "ndcg": 0.3834875465724513,
+            "delta": -0.0001301708878742004,
+            "weighted": -0.0001204797822550731,
+            "first_fixed": 2,
+            "first_lost": 2,
+            "segments": [
+              -0.0002938158354864178,
+              -3.166349010963674e-05,
+              -4.363375049979522e-06
+            ]
+          }
+        },
+        "paired": {
+          "true_vs_shuffled": {
+            "delta": -6.754494396259024e-05,
+            "first_fixed": 5,
+            "first_lost": 5,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "true_vs_opportunity": {
+            "delta": 8.041663901762928e-05,
+            "first_fixed": 3,
+            "first_lost": 3,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "personal_vs_personal_shuffled": {
+            "delta": -0.0001700956489999128,
+            "first_fixed": 0,
+            "first_lost": 1,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          }
+        },
+        "opportunity": {
+          "own_return_after_anchor": {
+            "evidence_candidates": 12,
+            "positive_candidates": 1,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "either_direction": {
+            "evidence_candidates": 38,
+            "positive_candidates": 2,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "own_return_with_any_rival": {
+            "evidence_candidates": 1623,
+            "positive_candidates": 34,
+            "reached_deep_positives": 12,
+            "feeds_with_deep_positive": 12,
+            "perfect_deep_to_first_or_skip": 0.0030129296897169933
+          }
+        }
+      },
+      "late": {
+        "base": 0.3829634213681394,
+        "feeds": 4811,
+        "scores": {
+          "opportunity": {
+            "ndcg": 0.3824358514669641,
+            "delta": -0.0005275699011783739,
+            "weighted": -0.0005034920210685044,
+            "first_fixed": 34,
+            "first_lost": 33,
+            "segments": [
+              -0.001729366456471743,
+              8.934299417893892e-05,
+              0.0005578914834170639
+            ]
+          },
+          "true": {
+            "ndcg": 0.3821428871330053,
+            "delta": -0.0008205342351378358,
+            "weighted": -0.0007534589444140893,
+            "first_fixed": 35,
+            "first_lost": 37,
+            "segments": [
+              -0.0019636796485204664,
+              -0.0008816411158676493,
+              0.0007823083437736144
+            ]
+          },
+          "shuffled": {
+            "ndcg": 0.38236195579011617,
+            "delta": -0.000601465578026328,
+            "weighted": -0.000572162551573788,
+            "first_fixed": 34,
+            "first_lost": 38,
+            "segments": [
+              -0.0013321115934862102,
+              -0.0007213110509183109,
+              0.0004941157569886477
+            ]
+          },
+          "personal": {
+            "ndcg": 0.38307780470888414,
+            "delta": 0.00011438334074086543,
+            "weighted": 0.00013018828859959455,
+            "first_fixed": 1,
+            "first_lost": 2,
+            "segments": [
+              0.0,
+              0.00018171943744888178,
+              0.00021010592379537148
+            ]
+          },
+          "personal_shuffled": {
+            "ndcg": 0.38281433819110905,
+            "delta": -0.00014908317703421652,
+            "weighted": -0.00013366710020444,
+            "first_fixed": 0,
+            "first_lost": 1,
+            "segments": [
+              -1.8226036111736222e-05,
+              -0.0005095062029125797,
+              -9.12581192595853e-06
+            ]
+          },
+          "excess_over_shuffled": {
+            "ndcg": 0.38265609027853675,
+            "delta": -0.00030733108960621095,
+            "weighted": -0.0002345113562844531,
+            "first_fixed": 8,
+            "first_lost": 12,
+            "segments": [
+              -0.000182714164763402,
+              -0.0010621289888982138,
+              0.0001882488341429294
+            ]
+          }
+        },
+        "paired": {
+          "true_vs_shuffled": {
+            "delta": -0.00021906865711150784,
+            "first_fixed": 14,
+            "first_lost": 12,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "true_vs_opportunity": {
+            "delta": -0.0002929643339594617,
+            "first_fixed": 7,
+            "first_lost": 10,
+            "deep_to_top10": 1,
+            "top10_to_deep": 0
+          },
+          "personal_vs_personal_shuffled": {
+            "delta": 0.0002634665177750819,
+            "first_fixed": 2,
+            "first_lost": 2,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          }
+        },
+        "opportunity": {
+          "own_return_after_anchor": {
+            "evidence_candidates": 40,
+            "positive_candidates": 2,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "either_direction": {
+            "evidence_candidates": 76,
+            "positive_candidates": 3,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "own_return_with_any_rival": {
+            "evidence_candidates": 3701,
+            "positive_candidates": 88,
+            "reached_deep_positives": 24,
+            "feeds_with_deep_positive": 24,
+            "perfect_deep_to_first_or_skip": 0.002545182087762722
+          }
+        }
+      }
+    },
+    "lag": {
+      "early": {
+        "base": 0.382307010280058,
+        "feeds": 2069,
+        "scores": {
+          "opportunity": {
+            "ndcg": 0.38085430840213275,
+            "delta": -0.0014527018779254943,
+            "weighted": -0.0015114970633368678,
+            "first_fixed": 11,
+            "first_lost": 18,
+            "segments": [
+              -0.004112044931944202,
+              -0.00011147919941349618,
+              0.0008298161940365689
+            ]
+          },
+          "true": {
+            "ndcg": 0.3800675454111338,
+            "delta": -0.002239464868924295,
+            "weighted": -0.0021394411064751162,
+            "first_fixed": 12,
+            "first_lost": 21,
+            "segments": [
+              -0.005456399813111946,
+              -0.0014940683757001534,
+              0.0013259353624763815
+            ]
+          },
+          "shuffled": {
+            "ndcg": 0.3811708167665145,
+            "delta": -0.0011361935135430787,
+            "weighted": -0.0012963327422458554,
+            "first_fixed": 15,
+            "first_lost": 23,
+            "segments": [
+              -0.0037083027831879725,
+              0.0011226188488156492,
+              0.00018962210341791675
+            ]
+          },
+          "personal": {
+            "ndcg": 0.38227677968262735,
+            "delta": -3.0230597430674614e-05,
+            "weighted": -2.096300706395521e-05,
+            "first_fixed": 1,
+            "first_lost": 1,
+            "segments": [
+              -0.00043728702183476595,
+              -2.7170761559391482e-05,
+              0.000504609087039562
+            ]
+          },
+          "personal_shuffled": {
+            "ndcg": 0.38244102267992064,
+            "delta": 0.0001340123998625499,
+            "weighted": 0.00012516431207406297,
+            "first_fixed": 0,
+            "first_lost": 0,
+            "segments": [
+              0.00034569695734064344,
+              -7.091610172885338e-05,
+              4.234782305668341e-05
+            ]
+          },
+          "excess_over_shuffled": {
+            "ndcg": 0.3817995544858199,
+            "delta": -0.0005074557942381865,
+            "weighted": -0.0003944572528780743,
+            "first_fixed": 3,
+            "first_lost": 3,
+            "segments": [
+              -0.001243735626538565,
+              -0.0008215216220739219,
+              0.0007530492974257583
+            ]
+          }
+        },
+        "paired": {
+          "true_vs_shuffled": {
+            "delta": -0.0011032713553812156,
+            "first_fixed": 8,
+            "first_lost": 9,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "true_vs_opportunity": {
+            "delta": -0.0007867629909988,
+            "first_fixed": 3,
+            "first_lost": 5,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "personal_vs_personal_shuffled": {
+            "delta": -0.00016424299729322445,
+            "first_fixed": 1,
+            "first_lost": 1,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          }
+        },
+        "opportunity": {
+          "own_return_after_anchor": {
+            "evidence_candidates": 5,
+            "positive_candidates": 1,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "either_direction": {
+            "evidence_candidates": 26,
+            "positive_candidates": 1,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "own_return_with_any_rival": {
+            "evidence_candidates": 1223,
+            "positive_candidates": 30,
+            "reached_deep_positives": 6,
+            "feeds_with_deep_positive": 6,
+            "perfect_deep_to_first_or_skip": 0.001691231571361472
+          }
+        }
+      },
+      "late": {
+        "base": 0.38202468578808174,
+        "feeds": 4811,
+        "scores": {
+          "opportunity": {
+            "ndcg": 0.38176598271152257,
+            "delta": -0.00025870307656269644,
+            "weighted": -0.00027773061559208394,
+            "first_fixed": 24,
+            "first_lost": 28,
+            "segments": [
+              -0.0009066707526160367,
+              -0.0006683487697454433,
+              0.000979952659566218
+            ]
+          },
+          "true": {
+            "ndcg": 0.38117470633948963,
+            "delta": -0.0008499794485956125,
+            "weighted": -0.0008739277531516256,
+            "first_fixed": 28,
+            "first_lost": 35,
+            "segments": [
+              -0.0013034434118535207,
+              -0.0013591952250283069,
+              0.00021275985020403893
+            ]
+          },
+          "shuffled": {
+            "ndcg": 0.3820085523815028,
+            "delta": -1.6133406582035485e-05,
+            "weighted": -4.378845235079377e-05,
+            "first_fixed": 30,
+            "first_lost": 29,
+            "segments": [
+              -0.000631463953830705,
+              -1.1742738505481886e-06,
+              0.0008045186095313146
+            ]
+          },
+          "personal": {
+            "ndcg": 0.3820230090483723,
+            "delta": -1.6767397130608916e-06,
+            "weighted": -3.0689529825823916e-06,
+            "first_fixed": 0,
+            "first_lost": 1,
+            "segments": [
+              0.0,
+              0.00013350153125310082,
+              -0.00012294572909875246
+            ]
+          },
+          "personal_shuffled": {
+            "ndcg": 0.38199573528264597,
+            "delta": -2.8950505439545905e-05,
+            "weighted": -2.4457631168848648e-05,
+            "first_fixed": 1,
+            "first_lost": 0,
+            "segments": [
+              -3.3617779767263425e-06,
+              -0.00012430200973278214,
+              2.0312327971526596e-05
+            ]
+          },
+          "excess_over_shuffled": {
+            "ndcg": 0.3818901831630898,
+            "delta": -0.00013450262499553283,
+            "weighted": -0.0001347804991655926,
+            "first_fixed": 6,
+            "first_lost": 6,
+            "segments": [
+              9.675482828288286e-05,
+              -0.0004196669568041412,
+              -0.00019684536744243197
+            ]
+          }
+        },
+        "paired": {
+          "true_vs_shuffled": {
+            "delta": -0.000833846042013577,
+            "first_fixed": 6,
+            "first_lost": 14,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "true_vs_opportunity": {
+            "delta": -0.0005912763720329159,
+            "first_fixed": 4,
+            "first_lost": 7,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          },
+          "personal_vs_personal_shuffled": {
+            "delta": 2.727376572648502e-05,
+            "first_fixed": 0,
+            "first_lost": 2,
+            "deep_to_top10": 0,
+            "top10_to_deep": 0
+          }
+        },
+        "opportunity": {
+          "own_return_after_anchor": {
+            "evidence_candidates": 28,
+            "positive_candidates": 1,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "either_direction": {
+            "evidence_candidates": 54,
+            "positive_candidates": 2,
+            "reached_deep_positives": 0,
+            "feeds_with_deep_positive": 0,
+            "perfect_deep_to_first_or_skip": 0.0
+          },
+          "own_return_with_any_rival": {
+            "evidence_candidates": 2831,
+            "positive_candidates": 75,
+            "reached_deep_positives": 22,
+            "feeds_with_deep_positive": 22,
+            "perfect_deep_to_first_or_skip": 0.002294899815703322
+          }
+        }
+      }
+    }
+  }
+}

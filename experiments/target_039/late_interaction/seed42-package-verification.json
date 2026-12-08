@@ -1,0 +1,78 @@
+{
+  "state": "verified",
+  "package": {
+    "state": "verified",
+    "new_script_sha256": "7f97ce4dfce8d0e24cfbd9dc55985064d57e806481b2efe89731096319ed57ce",
+    "source_v1_sha256": "2d232ad94f9217364f23f8bc712195b9cd39a9ea21bc2d68dfc7096d24205697",
+    "unchanged_resume_sha256": "e46db8bc4f4799c9a475cea3d85b9490c1634db0edb04511dad59e54a3a28845",
+    "modified_bundle_payloads": [
+      "build.json",
+      "kaggle_interaction.py",
+      "protocol.json",
+      "train_interaction.py",
+      "train_joint.py"
+    ],
+    "pinned_inputs": [
+      "locker222/avito-full-archive-20261117/1",
+      "locker222/avito-neural-full-prep-20261117/1",
+      "locker222/avito-neural-full-seeds-r02-20261117/1",
+      "locker222/avito-sid-next-item-20261118/1"
+    ],
+    "matched_production_feeds": 393910,
+    "matched_production_candidates": 30867220,
+    "matched_production_steps": 12335,
+    "matched_randomized_steps": 1888
+  },
+  "flat_cpu_smoke": {
+    "state": "verified",
+    "seed": 42,
+    "passed_flat_import": true,
+    "production_file": "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "seed42_normalization_sha256": "45de79df8de3d2507e21ed792bd8283a13fbdabee7c86e85d970e01597a87977",
+    "same_normalization_as_seed666": true,
+    "source_checkpoint_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+    "normalized_real_features_exact": true,
+    "warm_parity": {
+      "max_abs_logit_delta": 0.0,
+      "added_parameters": 79709
+    },
+    "steps": {
+      "broad": {
+        "production": {
+          "feeds": 32,
+          "steps": 1,
+          "amp_skipped": 0,
+          "loss": 3.31329607963562,
+          "time_s": 3.812889317981899
+        },
+        "randomized": {
+          "feeds": 32,
+          "steps": 1,
+          "amp_skipped": 0,
+          "loss": 4.364713191986084,
+          "time_s": 3.02884204001748
+        },
+        "randomized_feed_order_sha256": "e88c49c1aa5833b098be8f9a8a73cd87aa886624c007512799181750d81a58c3"
+      },
+      "conditional": {
+        "production": {
+          "feeds": 32,
+          "steps": 1,
+          "amp_skipped": 0,
+          "loss": 3.0213100910186768,
+          "time_s": 1.9704196759848855
+        },
+        "randomized": {
+          "feeds": 32,
+          "steps": 1,
+          "amp_skipped": 0,
+          "loss": 4.364070892333984,
+          "time_s": 3.3292744369828142
+        },
+        "randomized_feed_order_sha256": "e88c49c1aa5833b098be8f9a8a73cd87aa886624c007512799181750d81a58c3"
+      }
+    },
+    "legacy_default_666_order_preserved": true,
+    "no_position_randomized": true
+  }
+}

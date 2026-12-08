@@ -1,0 +1,344 @@
+{
+  "trees": 50,
+  "tree_parameters": {
+    "objective": "lambdarank",
+    "lambdarank_truncation_level": 300,
+    "label_gain": [
+      0,
+      1
+    ],
+    "metric": "None",
+    "num_leaves": 7,
+    "min_data_in_leaf": 600,
+    "learning_rate": 0.045,
+    "max_bin": 63,
+    "lambda_l2": 8.0,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "seed": 71103
+  },
+  "names": [
+    "r02",
+    "graph",
+    "frequency",
+    "position",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f1_rank",
+    "f2_rank",
+    "f3_rank",
+    "f4_rank",
+    "f5_rank",
+    "f1_z",
+    "f2_z",
+    "f3_z",
+    "f4_z",
+    "f5_z",
+    "cos_user",
+    "max_history",
+    "centrality",
+    "ctx_nd_hcent",
+    "ctx_nd_knn_f1",
+    "ctx_nd_knn_h",
+    "ctx_nd_knn_h_dev",
+    "ctx_nd_knn_u",
+    "ctx_nd_knn_u_dev",
+    "ctx_nd_max",
+    "ctx_nd_top5h",
+    "ctx_nd_top5u",
+    "ctx_nd_ucent",
+    "ctx_hn_top1w",
+    "ctx_hn_rrw",
+    "ctx_hn_bestrk",
+    "ctx_hn_margin",
+    "ctx_hn_soft05",
+    "ctx_hn_e1_rrw",
+    "ctx_hs_mutual",
+    "ctx_hs_k128",
+    "ctx_hs_e1",
+    "ctx_hs_t10",
+    "population_history_buyers",
+    "population_shown_buyers",
+    "population_history_to_shown",
+    "population_history_rank",
+    "population_shown_rank",
+    "population_history_to_shown_rank",
+    "population_covisits_degree_1_4",
+    "population_covisits_degree_5_32",
+    "population_covisits_degree_33plus",
+    "population_any_covisit",
+    "log_size",
+    "log_history",
+    "anonymous",
+    "candidate_missing",
+    "same_category_slate",
+    "history_category_8",
+    "history_category_32",
+    "history_category_256",
+    "seq_cv_invd20",
+    "seq_cv_pop",
+    "seq_cv_norm",
+    "enc_start",
+    "enc_fe",
+    "enc_new",
+    "enc_fe_noid",
+    "enc_fe_z",
+    "enc_new_z",
+    "enc_hmax32",
+    "enc_hmax8",
+    "enc_idmax32",
+    "enc_history_available",
+    "enc_id_available"
+  ],
+  "base": [
+    "r02",
+    "graph"
+  ],
+  "base_coef": [
+    0.1953791693598532,
+    0.7343114308013089
+  ],
+  "lightgbm_version": "4.6.0",
+  "oof": [
+    {
+      "arm": "neural",
+      "weight": 0.0,
+      "ndcg": 0.3888215822001973
+    },
+    {
+      "arm": "slate",
+      "weight": 0.25,
+      "ndcg": 0.3896883657509436
+    },
+    {
+      "arm": "slate",
+      "weight": 0.5,
+      "ndcg": 0.38967943509619
+    },
+    {
+      "arm": "slate",
+      "weight": 1.0,
+      "ndcg": 0.3896105898904051
+    },
+    {
+      "arm": "sequence",
+      "weight": 0.25,
+      "ndcg": 0.389498799605552
+    },
+    {
+      "arm": "sequence",
+      "weight": 0.5,
+      "ndcg": 0.38992534381851496
+    },
+    {
+      "arm": "sequence",
+      "weight": 1.0,
+      "ndcg": 0.3900207239085912
+    },
+    {
+      "arm": "encoder_prior",
+      "weight": 0.25,
+      "ndcg": 0.389533891163861
+    },
+    {
+      "arm": "encoder_prior",
+      "weight": 0.5,
+      "ndcg": 0.3902656998082672
+    },
+    {
+      "arm": "encoder_prior",
+      "weight": 1.0,
+      "ndcg": 0.39020535218391594
+    },
+    {
+      "arm": "encoder_history",
+      "weight": 0.25,
+      "ndcg": 0.38927251376323957
+    },
+    {
+      "arm": "encoder_history",
+      "weight": 0.5,
+      "ndcg": 0.39002588843916863
+    },
+    {
+      "arm": "encoder_history",
+      "weight": 1.0,
+      "ndcg": 0.3901678989932995
+    }
+  ],
+  "selected": {
+    "arm": "encoder_prior",
+    "weight": 0.5,
+    "ndcg": 0.3902656998082672
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "neural": 0.38780291175883075,
+        "slate": 0.38647041964167184,
+        "sequence": 0.3861660309793684,
+        "encoder_prior": 0.3861660309793684,
+        "encoder_history": 0.3863931689475161,
+        "selected": 0.3876737860184123,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "selected_minus_issued_swa512": {
+          "delta": -0.0031319753199067564,
+          "ci95": [
+            -0.006940255054919474,
+            0.0008621549392893314
+          ],
+          "better": 836,
+          "worse": 806
+        },
+        "selected_minus_neural": {
+          "delta": -0.00012912574041845252,
+          "ci95": [
+            -0.0016571291552867715,
+            0.0014065348868296777
+          ],
+          "better": 549,
+          "worse": 534
+        },
+        "sequence_minus_slate": {
+          "delta": -0.0003043886623033984,
+          "ci95": [
+            -0.001898956359186745,
+            0.0011993995222896428
+          ],
+          "better": 512,
+          "worse": 546
+        },
+        "slate_minus_neural": {
+          "delta": -0.001332492117158944,
+          "ci95": [
+            -0.004139485494520234,
+            0.0016284987548716282
+          ],
+          "better": 659,
+          "worse": 745
+        },
+        "encoder_prior_minus_sequence": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "worse": 0
+        },
+        "encoder_history_minus_encoder_prior": {
+          "delta": 0.00022713796814765488,
+          "ci95": [
+            -0.0012913486178849731,
+            0.0017405122646834302
+          ],
+          "better": 520,
+          "worse": 495
+        },
+        "encoder_history_minus_sequence": {
+          "delta": 0.00022713796814765488,
+          "ci95": [
+            -0.0012913486178849731,
+            0.0017405122646834302
+          ],
+          "better": 520,
+          "worse": 495
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "neural": 0.3912789763186583,
+        "slate": 0.3929701693576394,
+        "sequence": 0.3921635577216636,
+        "encoder_prior": 0.3921635577216636,
+        "encoder_history": 0.3917701065369845,
+        "selected": 0.3918916544531738,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "selected_minus_issued_swa512": {
+          "delta": 0.0006628669409943643,
+          "ci95": [
+            -0.0019772478214008923,
+            0.0033758937759779247
+          ],
+          "better": 1818,
+          "worse": 1883
+        },
+        "selected_minus_neural": {
+          "delta": 0.0006126781345154701,
+          "ci95": [
+            -0.0006119689270088085,
+            0.0018465494452592636
+          ],
+          "better": 1285,
+          "worse": 1173
+        },
+        "sequence_minus_slate": {
+          "delta": -0.0008066116359757977,
+          "ci95": [
+            -0.0019056877892745356,
+            0.00029126151518161017
+          ],
+          "better": 1172,
+          "worse": 1217
+        },
+        "slate_minus_neural": {
+          "delta": 0.0016911930389810806,
+          "ci95": [
+            -0.00024208410857878214,
+            0.0036301078817334268
+          ],
+          "better": 1575,
+          "worse": 1654
+        },
+        "encoder_prior_minus_sequence": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "better": 0,
+          "worse": 0
+        },
+        "encoder_history_minus_encoder_prior": {
+          "delta": -0.0003934511846791352,
+          "ci95": [
+            -0.0014468284153648077,
+            0.0006935708007146847
+          ],
+          "better": 1183,
+          "worse": 1164
+        },
+        "encoder_history_minus_sequence": {
+          "delta": -0.0003934511846791352,
+          "ci95": [
+            -0.0014468284153648077,
+            0.0006935708007146847
+          ],
+          "better": 1183,
+          "worse": 1164
+        }
+      }
+    }
+  },
+  "fit_feeds": 7533,
+  "fit_rows": 726714,
+  "selection": "4 folds by known buyer or anonymous feed",
+  "graph_sha": "3ad590c211a8a18051c4d0022328c2e43331cae8354fbf2d27291fedcf970de5",
+  "val_sha": "7a60bfed7f291b4a49272e7dc5a4adb4b8bb2b0ef080e24234d67ff9d42cd2ae",
+  "r02_val_sha": "c78c7599f6c12265d65d7423b071f03ddab86f857206ea6f6cb13c882acb8c12",
+  "items_sha": "371f3514250240a86279d9eb9705b0b56d225cd58bdfdee0a09b56011fa188d6",
+  "model_sha": "5831c5a57a40e88db9a409f544a59525e6e9f220667eca6dcc33784fcc3d948f",
+  "encoder_sha": "9ce37e1c4c99bcf6fbc381a551ff4efc3eb8faa335f1ff1599f6d8cb0182b21b",
+  "encoder_val_sha": "883ae92c3cca6f4ad1428deec9132d78fbd3cc2a8dc9275cac7dcded5bdae6f4"
+}

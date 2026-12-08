@@ -1,0 +1,173 @@
+{
+  "fit": {
+    "feeds": 7543,
+    "known_user_positives": 11004,
+    "discordant_pairs_before_matching": 1765,
+    "pairs": 912,
+    "categories": 40,
+    "auxiliary_weight": 0.15,
+    "median_hours_actual_control": [
+      2.9155555555555557,
+      3.0933333333333333
+    ],
+    "median_log_length_gap_actual_control": [
+      0.8228792815097954,
+      0.8426087940927587
+    ],
+    "median_anchor_gap_actual_control": [
+      0.857488534979215,
+      0.864987515901133
+    ],
+    "iterations_listnet": 58,
+    "iterations_crossover": 59,
+    "iterations_rewired": 61
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "listnet": 0.37809338314945645,
+        "crossover": 0.37864037774921827,
+        "rewired": 0.37849732395177155
+      },
+      "delta": {
+        "crossover_minus_rewired": {
+          "delta_ndcg": 0.00014305379744667326,
+          "ci95": [
+            -2.8589108672655337e-05,
+            0.0003099148434778208
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 302,
+          "degraded_feeds": 231
+        },
+        "crossover_minus_listnet": {
+          "delta_ndcg": 0.0005469945997618293,
+          "ci95": [
+            1.7376857712560008e-05,
+            0.0011980688128568006
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 415,
+          "degraded_feeds": 373
+        },
+        "crossover_minus_r02": {
+          "delta_ndcg": -5.6095278526030586e-05,
+          "ci95": [
+            -0.0014456321098776548,
+            0.0014014087538280096
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 659,
+          "degraded_feeds": 734
+        }
+      },
+      "exact_pair_evaluation": {
+        "pairs": 131,
+        "discordant_pairs_before_matching": 158,
+        "known_user_positives": 2952,
+        "scores": {
+          "r02": {
+            "accuracy": 0.7404580152671756,
+            "logloss": 0.5795838576108105
+          },
+          "listnet": {
+            "accuracy": 0.7099236641221374,
+            "logloss": 0.560170876393129
+          },
+          "crossover": {
+            "accuracy": 0.7099236641221374,
+            "logloss": 0.5607811816652036
+          },
+          "rewired": {
+            "accuracy": 0.7099236641221374,
+            "logloss": 0.5606956935768903
+          }
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "listnet": 0.37772124740882446,
+        "crossover": 0.3780882222541338,
+        "rewired": 0.37788934420630194
+      },
+      "delta": {
+        "crossover_minus_rewired": {
+          "delta_ndcg": 0.00019887804783183958,
+          "ci95": [
+            2.0656086287265636e-05,
+            0.00041851882099985447
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 662,
+          "degraded_feeds": 637
+        },
+        "crossover_minus_listnet": {
+          "delta_ndcg": 0.0003669748453093892,
+          "ci95": [
+            4.883077536043436e-05,
+            0.0007224361589635919
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 918,
+          "degraded_feeds": 868
+        },
+        "crossover_minus_r02": {
+          "delta_ndcg": -0.0011513654557971842,
+          "ci95": [
+            -0.002121531270961924,
+            -0.0001778270528347731
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1580,
+          "degraded_feeds": 1586
+        }
+      },
+      "exact_pair_evaluation": {
+        "pairs": 468,
+        "discordant_pairs_before_matching": 660,
+        "known_user_positives": 7002,
+        "scores": {
+          "r02": {
+            "accuracy": 0.7414529914529915,
+            "logloss": 0.5038829847395594
+          },
+          "listnet": {
+            "accuracy": 0.7478632478632479,
+            "logloss": 0.4988678902787236
+          },
+          "crossover": {
+            "accuracy": 0.7478632478632479,
+            "logloss": 0.4990466954951698
+          },
+          "rewired": {
+            "accuracy": 0.7457264957264957,
+            "logloss": 0.4989028406762152
+          }
+        }
+      }
+    }
+  }
+}

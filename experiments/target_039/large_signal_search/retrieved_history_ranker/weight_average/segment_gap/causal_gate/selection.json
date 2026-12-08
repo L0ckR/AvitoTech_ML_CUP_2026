@@ -1,0 +1,104 @@
+{
+  "grid": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "rule": "1 <= sum(other_buyer_history_type_1..10) <= 10",
+  "alpha": 1.0,
+  "full_ndcg": [
+    0.3744081237623924,
+    0.3739180925855967,
+    0.37470218568290986
+  ],
+  "tie": "smallest alpha",
+  "required": "positive full NDCG delta versus exact issued SWA512 on both external waves",
+  "replacement": "Within the candidate mask, (1-alpha)*issued-scale SWA512+alpha*issued-scale SWA384 with float64 arithmetic and one final float32 cast. Each endpoint uses one half parent and one half standardized equal-z pool of two train-only means.",
+  "schedule": {
+    "inner_fit": {
+      "feeds": 3769,
+      "rows": 349000,
+      "unix": [
+        1790024448,
+        1790075008
+      ],
+      "utc": [
+        "2026-09-21T21:00:48+00:00",
+        "2026-09-22T11:03:28+00:00"
+      ]
+    },
+    "calibration": {
+      "feeds": 2524,
+      "rows": 261151,
+      "unix": [
+        1790085376,
+        1790110848
+      ],
+      "utc": [
+        "2026-09-22T13:56:16+00:00",
+        "2026-09-22T21:00:48+00:00"
+      ]
+    },
+    "early": {
+      "feeds": 2069,
+      "rows": 202266,
+      "unix": [
+        1790197248,
+        1790233728
+      ],
+      "utc": [
+        "2026-09-23T21:00:48+00:00",
+        "2026-09-24T07:08:48+00:00"
+      ]
+    },
+    "late": {
+      "feeds": 4811,
+      "rows": 459944,
+      "unix": [
+        1790233856,
+        1790283648
+      ],
+      "utc": [
+        "2026-09-24T07:10:56+00:00",
+        "2026-09-24T21:00:48+00:00"
+      ]
+    }
+  },
+  "nested_parent": "3,769 strictly earlier feeds; calibration and external buyer purge; only calibration targets used for selection",
+  "calibration_coverage": {
+    "feeds": 2524,
+    "candidates": 261151,
+    "passing_candidates": 89097,
+    "passing_candidate_share": 0.3411704339634924,
+    "feeds_with_passing_candidate": 2504,
+    "feed_coverage": 0.9920760697305864,
+    "positives": 3802,
+    "passing_positives": 1399,
+    "positive_coverage": 0.3679642293529721,
+    "feeds_with_passing_positive": 1125
+  },
+  "donor_proof": {
+    "predicate": "1 <= sum(other_buyer_history_type_1..10) <= 10",
+    "native_keys_sha256": "de63e02d1f239030b97ad007ecfaa65267e5036398ece8d1798ac6fb4530c981",
+    "ten_channels_sha256": "8ad17f46929ced86b2d2f53de4957db5f4a4b142a687e4bdef0cc693d6d9a5ae",
+    "ordered_mask_sha256": "a43b955bc57750d70c53dc3eb7aca686945602643f1ad21cd2b2cb53e11bd8eb",
+    "build_sha256": "7c420de9ec54de1556d4940dce2cb27552cd2a08214f2d2480c0dcf353f62811",
+    "replay_sha256": "5fd519c3b5cdb499896d38a02bf8c6e87e91c342fbaf51d5b73378287becce58",
+    "source_donors": 2455381,
+    "source_events": 448680730,
+    "query_feeds": 14423,
+    "selected_candidates": 462088,
+    "total_candidates": 1389971,
+    "latest_train_snapshot": 1789851648,
+    "earliest_query_snapshot": 1790024448
+  },
+  "provenance": {
+    "val": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+    "previous_inner_sha256": "455302dc5a352d8b6828d87cdb95e6e57ded30f1988ca5e2a6ac94411e568c57",
+    "raw512": "2d1ec5e4aca081a7c8e3ee1303ac184246b456fbc96905a694443521aa243872",
+    "raw384": "d0e1d9ee64a81359e45b2cfb95503f251f3fa02705f9f1ab6d07378df3630a62",
+    "surrogate": "ab50be8ae3f5e537286bca8889ffa8376bf7420e85072cb8c1c2f1dae678542c",
+    "inner_swa512": "bf4ff4834029a302d991a3bc3521fc3f4df4356523fb066fafe2e984dc62bf40",
+    "inner_swa384": "69b28b083bf15554d77712df7e82e31f04d5bc33b71f97da8c3ecfc653d1fbc3"
+  }
+}

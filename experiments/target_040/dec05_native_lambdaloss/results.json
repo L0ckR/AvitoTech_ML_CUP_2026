@@ -1,0 +1,420 @@
+{
+  "protocol": {
+    "model_sha256": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+    "source_fidx": {
+      "random": "9ea609b1d99ad13ec37cfb8561bf9872a3e4398a756fa2a7c6fc666ba3346a42",
+      "ordered": "d7a76052b9dbd8ec4e12ca19510f63e46a58ed326447bdf264686b3f51707510"
+    },
+    "columns": 28,
+    "history": 256,
+    "lr": 5e-05,
+    "wd": 0.02,
+    "seed": 12295,
+    "trainable": "all FDX parameters supervised by click head",
+    "train_domain": "copy random domain to validation row, use that row on every input",
+    "loss": "sum per-slate listwise click CE / 64",
+    "batch_padded_candidates": 8192,
+    "batch_feeds": 64,
+    "source_overlap_eval_known_buyers": 0,
+    "gpu_execution": {
+      "allocator_limit": 1825361100,
+      "storage": "CPU with complete dataclass batches transferred to CUDA",
+      "training_micro_feeds": 4,
+      "eval_max_feeds": 16,
+      "eval_max_candidates": 2048,
+      "loss_accumulation": "sum all per-feed CE / 64 before one optimizer update",
+      "dropout": "logical step seed shared by all arms; each CUDA microbatch draws its own masks"
+    },
+    "source_checkpoint": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/distilled/average-early/selected.pt",
+    "source_selection": {
+      "chosen": "mean_epoch_1_2",
+      "device": "cuda",
+      "feeds": 2052,
+      "early_fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99",
+      "rule": "highest NDCG among final early, final SWA, fixed mean(epoch 1,2), all re-scored on identical early buyer-disjoint feeds, hardware and inference batches",
+      "hashes": {
+        "final_early": {
+          "weights": "cc0a100683046bbc12d648e6a3bf05f75099313aafd2dbd5de99944c2de1aab0",
+          "val": "2ed3d392e128294432a9ce9cc2b4813584155b0b38269041bfb2adf913c6066f"
+        },
+        "final_swa": {
+          "weights": "1f8ad14d199c769dffcb63067d6e72ddaf17518101a88c8835217fb0a86cb7fd",
+          "val": "dc6bc103b0398ee6a34e16bd637c149e36fde07bd33da9dcb337477f44c447a4"
+        },
+        "mean_epoch_1_2": {
+          "weights": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+          "val": "99008c106403e75c65945df60b76938182c97e2c0d756454a3b76efadf8760ee"
+        }
+      },
+      "mean_source_sha256": [
+        "028684c82ac2a9f872b63520362c731434f2b714323e45e7524738e4c2e9fbc9",
+        "0ff338865c455e94a4f8ac3c5ed7740ffe7631fd2b46586d0a78e2c673942304"
+      ],
+      "ranker_config_sha256": "5fc67b3da617bf72b3253891e5e53e03914c1e2f0bf9e69f60de865c81cfe286",
+      "matched_early": {
+        "final_early": 0.38452156319284864,
+        "final_swa": 0.3846927908624755,
+        "mean_epoch_1_2": 0.3850278506293258
+      },
+      "leave_validation_fold_out_choices": [
+        "mean_epoch_1_2",
+        "final_swa",
+        "mean_epoch_1_2",
+        "mean_epoch_1_2",
+        "final_swa"
+      ],
+      "archived_early": {
+        "final_early": 0.38455676275538775,
+        "final_swa": 0.3847255812264769,
+        "mean_epoch_1_2": 0.38459135687527024
+      },
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/distilled/average-early/selected.pt"
+    },
+    "split": "forward",
+    "train_val_feeds": 7492,
+    "vfit_sha256": "804a3db91233f70a09c510290f823b271dacccbbaea2f0845d11171d20656275",
+    "steps": 255,
+    "common_prefix_steps": 50,
+    "val_slots_each": 11892,
+    "additional_slots": 4400,
+    "device": "cuda",
+    "ordered_flat_fidx_sha256": "54f6628749cc2533c66bc830497f0a047abfe20b223096c4cfff413e1112ac9f",
+    "batch_sizes_sha256": "cce0939ea2ab7902e7704fe4fd417e8c7c13533ab15b184fe88d94ba5d469eb4"
+  },
+  "source_checkpoint_sha256": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+  "key_order_sha256": "0543d82a215f66510fbab334a7ba24aca139ef4203faa851960306c70e7e3c15",
+  "source_val_scores": {
+    "ce": "18deda690fd082824505f3c7c94030cf45ab0bd85baf648eb6cc429839f1e898",
+    "hybrid": "79c92d56c99f7c1f62ac483fa5d4f2b3969471e5be7a0efd95ab671431bd9e85"
+  },
+  "objective": {
+    "ce": 0.7,
+    "pair": 0.30000000000000004,
+    "pair_scale": 12.0,
+    "normalization": "sum all logistic losses * absolute full-list NDCG swap change per source feed, divided by its count of positive-negative pairs, then by 64 logical feeds",
+    "pairs": "all real click/nonclick pairs",
+    "tie_order": "unclicked first, then original index",
+    "temperature": 1.0
+  },
+  "selection": {
+    "forward": "ce",
+    "folds": [
+      "hybrid",
+      "ce",
+      "ce",
+      "ce",
+      "hybrid"
+    ],
+    "clean_early_feeds": 2052,
+    "criterion": "highest NDCG on buyer-disjoint early only; CE wins ties"
+  },
+  "official": {
+    "ce": {
+      "clean_early": 0.3840754874664405,
+      "early": 0.3837742805697215,
+      "late": 0.3875040552370704
+    },
+    "hybrid": {
+      "clean_early": 0.3840548288110294,
+      "early": 0.3837525261869976,
+      "late": 0.387466051631877
+    },
+    "selected": {
+      "clean_early": 0.3840754874664405,
+      "early": 0.3837742805697215,
+      "late": 0.3875040552370704
+    },
+    "strict": {
+      "clean_early": 0.3863470079363439,
+      "early": 0.3860253895675715,
+      "late": 0.3877965496463071
+    },
+    "strict_plus_increment": {
+      "clean_early": 0.38635590392313635,
+      "early": 0.3860328508138938,
+      "late": 0.38791173723951206
+    }
+  },
+  "paired": {
+    "hybrid_vs_ce": {
+      "clean_early": {
+        "delta_ndcg": -2.0658655411160817e-05,
+        "cluster_bootstrap_ci95": [
+          -0.00037567096455066654,
+          0.0004759428600413202
+        ],
+        "better_feeds": 138,
+        "worse_feeds": 150
+      },
+      "early": {
+        "delta_ndcg": -2.1754382723993375e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0003798072735919351,
+          0.00045010422001208494
+        ],
+        "better_feeds": 139,
+        "worse_feeds": 152
+      },
+      "late": {
+        "delta_ndcg": -3.800360519389855e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0004298911839183013,
+          0.0003356739106784378
+        ],
+        "better_feeds": 383,
+        "worse_feeds": 383
+      }
+    },
+    "selected_vs_ce": {
+      "clean_early": {
+        "delta_ndcg": 0.0,
+        "cluster_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "better_feeds": 0,
+        "worse_feeds": 0
+      },
+      "early": {
+        "delta_ndcg": 0.0,
+        "cluster_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "better_feeds": 0,
+        "worse_feeds": 0
+      },
+      "late": {
+        "delta_ndcg": 0.0,
+        "cluster_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "better_feeds": 0,
+        "worse_feeds": 0
+      }
+    },
+    "strict_plus_increment_vs_strict": {
+      "clean_early": {
+        "delta_ndcg": 8.89598679249178e-06,
+        "cluster_bootstrap_ci95": [
+          -1.0364110307569227e-05,
+          2.8594309028170394e-05
+        ],
+        "better_feeds": 28,
+        "worse_feeds": 22
+      },
+      "early": {
+        "delta_ndcg": 7.461246322334084e-06,
+        "cluster_bootstrap_ci95": [
+          -1.2345616277166244e-05,
+          2.758313401978117e-05
+        ],
+        "better_feeds": 28,
+        "worse_feeds": 24
+      },
+      "late": {
+        "delta_ndcg": 0.0001151875932049325,
+        "cluster_bootstrap_ci95": [
+          -1.7790030769025454e-05,
+          0.00031362557895315895
+        ],
+        "better_feeds": 65,
+        "worse_feeds": 61
+      }
+    }
+  },
+  "oof": {
+    "official": {
+      "ce": {
+        "all": 0.3854205671387817,
+        "early": 0.3842006192538387,
+        "late": 0.3870222645295476
+      },
+      "hybrid": {
+        "all": 0.38537683175759163,
+        "early": 0.3842563904340072,
+        "late": 0.3868728073724442
+      },
+      "selected": {
+        "all": 0.3854416753781513,
+        "early": 0.38415250723832384,
+        "late": 0.3869261216745432
+      },
+      "strict": {
+        "all": 0.38595891473824556,
+        "early": 0.38480463589143066,
+        "late": 0.3871872977708378
+      },
+      "strict_plus_increment": {
+        "all": 0.385978077989555,
+        "early": 0.3850487004088989,
+        "late": 0.38714491146545155
+      }
+    },
+    "paired": {
+      "hybrid_vs_ce": {
+        "all": {
+          "delta_ndcg": -4.373538119014461e-05,
+          "cluster_bootstrap_ci95": [
+            -0.00026216365877768555,
+            0.00015920884570802386
+          ],
+          "better_feeds": 1396,
+          "worse_feeds": 1483
+        },
+        "early": {
+          "delta_ndcg": 5.57711801687082e-05,
+          "cluster_bootstrap_ci95": [
+            -0.00036755800364757723,
+            0.0006009762818434841
+          ],
+          "better_feeds": 206,
+          "worse_feeds": 226
+        },
+        "late": {
+          "delta_ndcg": -0.00014945715710323009,
+          "cluster_bootstrap_ci95": [
+            -0.00047217808986215745,
+            0.0001769550079342827
+          ],
+          "better_feeds": 475,
+          "worse_feeds": 478
+        }
+      },
+      "selected_vs_ce": {
+        "all": {
+          "delta_ndcg": 2.110823936955474e-05,
+          "cluster_bootstrap_ci95": [
+            -8.3996669623767e-05,
+            0.0001283025963848715
+          ],
+          "better_feeds": 497,
+          "worse_feeds": 587
+        },
+        "early": {
+          "delta_ndcg": -4.81120155149373e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0001848845156406347,
+            7.93230010272599e-05
+          ],
+          "better_feeds": 83,
+          "worse_feeds": 85
+        },
+        "late": {
+          "delta_ndcg": -9.614285500403113e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0002814915319364272,
+            5.8024024074456e-05
+          ],
+          "better_feeds": 167,
+          "worse_feeds": 180
+        }
+      },
+      "strict_plus_increment_vs_strict": {
+        "all": {
+          "delta_ndcg": 1.9163251309464357e-05,
+          "cluster_bootstrap_ci95": [
+            -3.7532998130719975e-05,
+            9.541686985936777e-05
+          ],
+          "better_feeds": 281,
+          "worse_feeds": 268
+        },
+        "early": {
+          "delta_ndcg": 0.00024406451746821674,
+          "cluster_bootstrap_ci95": [
+            -1.8824804014501557e-05,
+            0.0006782918928975192
+          ],
+          "better_feeds": 38,
+          "worse_feeds": 34
+        },
+        "late": {
+          "delta_ndcg": -4.2386305386366006e-05,
+          "cluster_bootstrap_ci95": [
+            -9.935441815233556e-05,
+            1.133168432956152e-05
+          ],
+          "better_feeds": 96,
+          "worse_feeds": 106
+        }
+      }
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "held_feeds": 2885,
+      "fit_feeds": 11460,
+      "known_held_buyers_in_fit": 0,
+      "updates": 332,
+      "ce_reused": true,
+      "max_cuda_bytes": 429916160,
+      "flat_roster_sha256": "bcb6946a98f2922c891eb5963d7a6372d23090983e040e2001fd6e5f83e6a37b",
+      "batch_lengths_sha256": "41a895db2246ee9ea44d32f9c2b5685c19710ca3a36e78abbb428b139e9f4aaa"
+    },
+    {
+      "fold": 1,
+      "held_feeds": 2885,
+      "fit_feeds": 11459,
+      "known_held_buyers_in_fit": 0,
+      "updates": 330,
+      "ce_reused": true,
+      "max_cuda_bytes": 429916160,
+      "flat_roster_sha256": "2d5ed7c59729715c9ff0cd2db1120363bdf2c0d93efa490e358eba284c9e9fd1",
+      "batch_lengths_sha256": "15c868a08fdc0c8380770e03e01cbda26464a06c5ef70b32702fbf1e9ddb9d81"
+    },
+    {
+      "fold": 2,
+      "held_feeds": 2885,
+      "fit_feeds": 11463,
+      "known_held_buyers_in_fit": 0,
+      "updates": 330,
+      "ce_reused": false,
+      "max_cuda_bytes": 429916160,
+      "flat_roster_sha256": "6a4f0899d5e696adda59aa14dc6a820578eeb83e9a7982e5cc588874e0fa49ee",
+      "batch_lengths_sha256": "52ba0e3fd117c6a7485d63d5fa6dc40b9b423b75554878c45cca5bef9f64dbc6"
+    },
+    {
+      "fold": 3,
+      "held_feeds": 2884,
+      "fit_feeds": 11471,
+      "known_held_buyers_in_fit": 0,
+      "updates": 329,
+      "ce_reused": true,
+      "max_cuda_bytes": 432013312,
+      "flat_roster_sha256": "42fb45b0db9a2435118bdff8ed15144eacaa10a48c490b8ee710647f0c22aa2e",
+      "batch_lengths_sha256": "f7c232ced0ba3aafce69e1db76a672f62b6f0dc9817e6d7d66136a4f23310075"
+    },
+    {
+      "fold": 4,
+      "held_feeds": 2884,
+      "fit_feeds": 11463,
+      "known_held_buyers_in_fit": 0,
+      "updates": 330,
+      "ce_reused": true,
+      "max_cuda_bytes": 432013312,
+      "flat_roster_sha256": "26c3e1d6081e0116fd58aac5abf4c9ec45aec6e7fd13de27e8a84c6716697856",
+      "batch_lengths_sha256": "ae408212786b912e320552c830ea8cca4e6b55bbd70b1a2fdf249fe37bd576c2"
+    }
+  ],
+  "test_key_order_sha256": "4283f988eef1774cd025c78507b6660285fbf5d8060280fc7cb6be0ee3264139",
+  "files": {
+    "ce": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_native_lambdaloss/submission-ce.parquet",
+      "rows": 2904806,
+      "sha256": "ea22ab5d8c0d026bb9c70c44db60dd15cd0d9fe9b619652003ea333f7a69cacc"
+    },
+    "hybrid": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_native_lambdaloss/submission-hybrid.parquet",
+      "rows": 2904806,
+      "sha256": "154b73a41be73a76c36e1182521dd810a12feebe80de5acb122efdc10f210b1f"
+    }
+  },
+  "selected_test_file": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_native_lambdaloss/submission-ce.parquet",
+    "rows": 2904806,
+    "sha256": "ea22ab5d8c0d026bb9c70c44db60dd15cd0d9fe9b619652003ea333f7a69cacc"
+  }
+}

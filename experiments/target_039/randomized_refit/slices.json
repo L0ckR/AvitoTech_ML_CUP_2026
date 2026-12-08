@@ -1,0 +1,212 @@
+{
+  "scope": "Descriptive slices on the single fixed suffix. No model selection.",
+  "intervals": "Pointwise paired user-cluster bootstrap, equal feed weights, seeds held fixed.",
+  "training_feeds": {
+    "control": 7543,
+    "expanded": 12027
+  },
+  "seeds": [
+    666,
+    42
+  ],
+  "per_feed_sha256": "1273da31edf300ff171bd85a7bba2fb3d7a147d55ffd9d25b4c213fe217d24bb",
+  "sid_policy_sha256": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108",
+  "suffix": {
+    "after_timestamp": 1790254208,
+    "feeds": 2396,
+    "candidates": 243348,
+    "sid_active_feeds": 641
+  },
+  "expanded_vs_matched_control": {
+    "baseline_ndcg": 0.3711096478629452,
+    "candidate_ndcg": 0.3707914547415754,
+    "delta_ndcg": -0.0003181931213698247,
+    "ci95": [
+      -0.0025282116419910266,
+      0.0018389550788956747
+    ],
+    "samples": 5000,
+    "seed": 666,
+    "user_clusters": 2396,
+    "feeds": 2396,
+    "improved_feeds": 789,
+    "degraded_feeds": 785
+  },
+  "expanded_vs_current_sid": {
+    "baseline_ndcg": 0.3725180567249081,
+    "candidate_ndcg": 0.3707914547415754,
+    "delta_ndcg": -0.0017266019833327363,
+    "ci95": [
+      -0.0043740108392696705,
+      0.0009260731728322612
+    ],
+    "samples": 5000,
+    "seed": 666,
+    "user_clusters": 2396,
+    "feeds": 2396,
+    "improved_feeds": 835,
+    "degraded_feeds": 866
+  },
+  "slate_sizes": [
+    {
+      "min_slate_size": 5,
+      "max_slate_size": 50,
+      "feeds": 947,
+      "candidates": 22359,
+      "equal_rank_ensemble": {
+        "baseline_ndcg": 0.47913317458608967,
+        "candidate_ndcg": 0.47799762020751985,
+        "delta_ndcg": -0.001135554378569817,
+        "ci95": [
+          -0.0053072583994064745,
+          0.003066524519640435
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 947,
+        "feeds": 947,
+        "improved_feeds": 192,
+        "degraded_feeds": 191
+      },
+      "per_seed": {
+        "666": {
+          "baseline_ndcg": 0.4802342938152342,
+          "candidate_ndcg": 0.4783745288919255,
+          "delta_ndcg": -0.0018597649233086657,
+          "ci95": [
+            -0.005805400658715833,
+            0.0019375004226529105
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 947,
+          "feeds": 947,
+          "improved_feeds": 174,
+          "degraded_feeds": 177
+        },
+        "42": {
+          "baseline_ndcg": 0.48348784587072147,
+          "candidate_ndcg": 0.4808888434381992,
+          "delta_ndcg": -0.0025990024325222997,
+          "ci95": [
+            -0.006383725821360578,
+            0.00121828316120982
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 947,
+          "feeds": 947,
+          "improved_feeds": 207,
+          "degraded_feeds": 188
+        }
+      }
+    },
+    {
+      "min_slate_size": 51,
+      "max_slate_size": 119,
+      "feeds": 641,
+      "candidates": 51611,
+      "equal_rank_ensemble": {
+        "baseline_ndcg": 0.332901723856265,
+        "candidate_ndcg": 0.3345138345910077,
+        "delta_ndcg": 0.0016121107347427013,
+        "ci95": [
+          -0.00271509302278399,
+          0.006042269485616187
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 641,
+        "feeds": 641,
+        "improved_feeds": 242,
+        "degraded_feeds": 235
+      },
+      "per_seed": {
+        "666": {
+          "baseline_ndcg": 0.3304804862698421,
+          "candidate_ndcg": 0.3355925326195953,
+          "delta_ndcg": 0.005112046349753266,
+          "ci95": [
+            0.0013701110168254584,
+            0.009062820487295445
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 641,
+          "feeds": 641,
+          "improved_feeds": 231,
+          "degraded_feeds": 214
+        },
+        "42": {
+          "baseline_ndcg": 0.3296186901757794,
+          "candidate_ndcg": 0.33016171688529794,
+          "delta_ndcg": 0.0005430267095185588,
+          "ci95": [
+            -0.002669894705351598,
+            0.0037693110194415005
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 641,
+          "feeds": 641,
+          "improved_feeds": 244,
+          "degraded_feeds": 238
+        }
+      }
+    },
+    {
+      "min_slate_size": 120,
+      "max_slate_size": null,
+      "feeds": 808,
+      "candidates": 169378,
+      "equal_rank_ensemble": {
+        "baseline_ndcg": 0.2748138551419851,
+        "candidate_ndcg": 0.2739222911527938,
+        "delta_ndcg": -0.0008915639891912808,
+        "ci95": [
+          -0.003526764566647385,
+          0.0016649990804427925
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 808,
+        "feeds": 808,
+        "improved_feeds": 355,
+        "degraded_feeds": 359
+      },
+      "per_seed": {
+        "666": {
+          "baseline_ndcg": 0.2745350688915038,
+          "candidate_ndcg": 0.2735741284823495,
+          "delta_ndcg": -0.0009609404091543452,
+          "ci95": [
+            -0.0031708961366695466,
+            0.0012244847213424496
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 808,
+          "feeds": 808,
+          "improved_feeds": 379,
+          "degraded_feeds": 340
+        },
+        "42": {
+          "baseline_ndcg": 0.27224634890733745,
+          "candidate_ndcg": 0.2744192588245474,
+          "delta_ndcg": 0.0021729099172099657,
+          "ci95": [
+            -0.0008036364114755207,
+            0.005601435488770549
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 808,
+          "feeds": 808,
+          "improved_feeds": 373,
+          "degraded_feeds": 349
+        }
+      }
+    }
+  ],
+  "assessor_report_verified": true
+}

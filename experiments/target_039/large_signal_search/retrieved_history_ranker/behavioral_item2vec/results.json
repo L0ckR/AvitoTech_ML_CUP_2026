@@ -1,0 +1,170 @@
+{
+  "reference_sha": "2570ff35f58fd69cf5db296898d8483c30dafb5fdcf54faa2aa30174d26b3894",
+  "validation_data_sha": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+  "validation_inputs_sha": "1b22de4248e54a3ea661291db3ef6fb67546cc08ccea0172f3579e672c8e0b34",
+  "reference_forecasts": {
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/42-val.parquet": "ee37d1c2be0c31c49d2d28869df74c1ffffd6f66c6bb91fa6686b5539c0c543f",
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/666-val.parquet": "a7cdd55637952416fb8281764e76eeeff697e71bd4def7334cff616c533418f8"
+  },
+  "checked_validation_rows": 1389971,
+  "evaluated_external_rows": 662210,
+  "weight": 0.1,
+  "scoring": "Within-feed float64 standardized fullFT200 + 0.10 * raw residual; pessimistic ties",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "issued_full_ndcg": 0.3906701305476351,
+      "coverage": {
+        "candidates": 13659,
+        "all_candidates": 202266,
+        "candidate_fraction": 0.06752988638723266,
+        "positives": 291,
+        "all_positives": 3125,
+        "positive_fraction": 0.09312,
+        "feeds_with_support": 1258,
+        "feeds_with_supported_positive": 249,
+        "nonzero_scores": {
+          "real": 13659,
+          "sham": 13659
+        }
+      },
+      "zero_check": {
+        "ndcg": 0.3906701305476351,
+        "all_candidate_ranks_equal": true,
+        "delta": 0.0,
+        "top1_helped": 0,
+        "top1_hurt": 0,
+        "top1_changed": 0,
+        "feeds_helped": 0,
+        "feeds_hurt": 0
+      },
+      "arms": {
+        "real": {
+          "ndcg": 0.39062530426194747,
+          "vs_issued": {
+            "delta": -4.482628568777912e-05,
+            "top1_helped": 0,
+            "top1_hurt": 0,
+            "top1_changed": 4,
+            "feeds_helped": 10,
+            "feeds_hurt": 13
+          }
+        },
+        "sham": {
+          "ndcg": 0.3904679661049592,
+          "vs_issued": {
+            "delta": -0.00020216444267594786,
+            "top1_helped": 0,
+            "top1_hurt": 1,
+            "top1_changed": 2,
+            "feeds_helped": 10,
+            "feeds_hurt": 13
+          }
+        }
+      },
+      "real_vs_sham": {
+        "delta": 0.00015733815698816875,
+        "top1_helped": 1,
+        "top1_hurt": 0,
+        "top1_changed": 6,
+        "feeds_helped": 15,
+        "feeds_hurt": 14
+      },
+      "supported_auc": {
+        "feeds_with_pairs": 233,
+        "distinct_supported_positive_rows_with_pairs": 275,
+        "observed_positive_negative_pairs": 4392,
+        "by_arm": {
+          "real": {
+            "mean_per_feed": 0.48760977919736026,
+            "pooled_pairs": 0.46880692167577415
+          },
+          "sham": {
+            "mean_per_feed": 0.5059898987307884,
+            "pooled_pairs": 0.49863387978142076
+          }
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "issued_full_ndcg": 0.39059215521221996,
+      "coverage": {
+        "candidates": 30834,
+        "all_candidates": 459944,
+        "candidate_fraction": 0.06703859600299167,
+        "positives": 695,
+        "all_positives": 7361,
+        "positive_fraction": 0.09441651949463388,
+        "feeds_with_support": 2843,
+        "feeds_with_supported_positive": 619,
+        "nonzero_scores": {
+          "real": 30834,
+          "sham": 30834
+        }
+      },
+      "zero_check": {
+        "ndcg": 0.39059215521221996,
+        "all_candidate_ranks_equal": true,
+        "delta": 0.0,
+        "top1_helped": 0,
+        "top1_hurt": 0,
+        "top1_changed": 0,
+        "feeds_helped": 0,
+        "feeds_hurt": 0
+      },
+      "arms": {
+        "real": {
+          "ndcg": 0.39062724896991324,
+          "vs_issued": {
+            "delta": 3.509375769320265e-05,
+            "top1_helped": 0,
+            "top1_hurt": 0,
+            "top1_changed": 9,
+            "feeds_helped": 29,
+            "feeds_hurt": 29
+          }
+        },
+        "sham": {
+          "ndcg": 0.39060298310884095,
+          "vs_issued": {
+            "delta": 1.0827896620962345e-05,
+            "top1_helped": 0,
+            "top1_hurt": 0,
+            "top1_changed": 8,
+            "feeds_helped": 37,
+            "feeds_hurt": 24
+          }
+        }
+      },
+      "real_vs_sham": {
+        "delta": 2.4265861072240307e-05,
+        "top1_helped": 0,
+        "top1_hurt": 0,
+        "top1_changed": 9,
+        "feeds_helped": 34,
+        "feeds_hurt": 48
+      },
+      "supported_auc": {
+        "feeds_with_pairs": 572,
+        "distinct_supported_positive_rows_with_pairs": 645,
+        "observed_positive_negative_pairs": 9348,
+        "by_arm": {
+          "real": {
+            "mean_per_feed": 0.5080372696243316,
+            "pooled_pairs": 0.5159392383397519
+          },
+          "sham": {
+            "mean_per_feed": 0.4884897667124091,
+            "pooled_pairs": 0.49229781771501924
+          }
+        }
+      }
+    }
+  },
+  "improves_on_both_waves": false,
+  "prediction_sha256": "2e672ebc6f7663a4861940e1606517cee64aa6c8359209e20795c7eeba005eb5",
+  "predictions": "/tmp/avito-retrieved-history-ranker/behavioral-item2vec/val.parquet",
+  "fit_sha256": "a85f6dc57939135b588989f874a4524b29cbea84cd618b7997cce22ff89bae21",
+  "protocol_sha256": "f5056de832399f4e0c11b8a2330cf43287ff9bbad849b35e3713bd1981a9554c"
+}

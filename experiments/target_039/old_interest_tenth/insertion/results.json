@@ -1,0 +1,97 @@
+{
+  "policy": "Reuse archived production_id on every eligible feed. Stable insertion at rank 10 shifts original ranks 10..k-1 down by one. Compare to a literal swap with the original tenth and to r02 over every feed.",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "affected_feeds": 1600,
+      "candidates": 202266,
+      "challengers_from_rank_11": 166,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "swap": 0.37861002704831676,
+        "insert": 0.37885315710346684
+      },
+      "contrasts": {
+        "insert_vs_r02": {
+          "delta_ndcg": 0.00015668407572255722,
+          "ci95": [
+            -0.00013372061176898133,
+            0.00048310484426817077
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 62,
+          "degraded_feeds": 367
+        },
+        "insert_vs_swap": {
+          "delta_ndcg": 0.0002431300551501192,
+          "ci95": [
+            -3.316702015083757e-05,
+            0.0005433833041945198
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 52,
+          "degraded_feeds": 319
+        }
+      },
+      "insert_minus_swap_decomposition": {
+        "original_tenth": 0.0008244993316257002,
+        "ranks_11_to_before_challenger": -0.0005813692764755813
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "affected_feeds": 3603,
+      "candidates": 459944,
+      "challengers_from_rank_11": 356,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "swap": 0.3791440157170636,
+        "insert": 0.3792095165110179
+      },
+      "contrasts": {
+        "insert_vs_r02": {
+          "delta_ndcg": -3.0071198913025754e-05,
+          "ci95": [
+            -0.00023335431790223418,
+            0.00019095640220065523
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 121,
+          "degraded_feeds": 927
+        },
+        "insert_vs_swap": {
+          "delta_ndcg": 6.550079395436585e-05,
+          "ci95": [
+            -0.00012287446815341607,
+            0.0002721487593560407
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 115,
+          "degraded_feeds": 814
+        }
+      },
+      "insert_minus_swap_decomposition": {
+        "original_tenth": 0.0007717810769973325,
+        "ranks_11_to_before_challenger": -0.0007062802830429668
+      }
+    }
+  },
+  "sha256": {
+    "choices": "37f98fe1a7b3660110f5289e16a6f49513b56c6dad4dc2899130d92b90395bc6",
+    "previous_per_feed": "d9041470ac7ae0793f740dd220c776ecfd6230e28f6bfcdf229986a07f864476",
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "per_feed": "19ec5e2665e7ac6891acf2db00802f63105da3c00057bd00eb43aecf3b8a7d06"
+  }
+}

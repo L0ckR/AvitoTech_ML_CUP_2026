@@ -1,0 +1,75 @@
+{
+  "cached_dataset": "/tmp/avito-reversed-full/choices",
+  "cached_source_snapshots": "/tmp/avito-market-calendar/source.npz",
+  "source_files": 512,
+  "conditions": "Same two distinct item IDs of one category, same order, different known buyers. Both away from bottom four production positions, one observed positive and one observed negative in each slate; both observed slots at or above deepest observed positive. Weekends by Moscow date. Each known buyer contributes one source slate. No raw production shard reads. Counts are within these ready-made decisive comparisons, not all binary exposures.",
+  "profile_definition": "Most recent observed history category in {13,2,3,50,6,10}, pooled other, or missing (8 cohorts). This is comparable coarse observed profile, not the same personal buyer or embedding.",
+  "cartesian_definition": "Each weekend-day observation paired to each weekday observation in precisely the same defined cell, only within one exact item pair and order. Multiple comparisons can reuse source observations. Numeric lower/higher item ID is arbitrary.",
+  "count_matching_choices_after_visibility": 65280740,
+  "count_matching_choices_in_market_calendar_source": 64968405,
+  "strata": {
+    "any_same_order": {
+      "distinct_item_pairs": 97871,
+      "common_exact_contexts": 98680,
+      "weekend_weekday_observation_pairs": 113199,
+      "same_winner": 61392,
+      "different_winner": 51807,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 25640,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 26167
+    },
+    "same_exact_positions": {
+      "distinct_item_pairs": 60,
+      "common_exact_contexts": 60,
+      "weekend_weekday_observation_pairs": 60,
+      "same_winner": 36,
+      "different_winner": 24,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 8,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 16
+    },
+    "same_exact_positions_and_profile_cohort": {
+      "distinct_item_pairs": 34,
+      "common_exact_contexts": 34,
+      "weekend_weekday_observation_pairs": 34,
+      "same_winner": 21,
+      "different_winner": 13,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 6,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 7
+    },
+    "same_exact_positions_and_profile_hour": {
+      "distinct_item_pairs": 6,
+      "common_exact_contexts": 6,
+      "weekend_weekday_observation_pairs": 6,
+      "same_winner": 5,
+      "different_winner": 1,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 1,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 0
+    },
+    "same_exact_positions_profile_hour_length_bin": {
+      "distinct_item_pairs": 0,
+      "common_exact_contexts": 0,
+      "weekend_weekday_observation_pairs": 0,
+      "same_winner": 0,
+      "different_winner": 0,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 0,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 0
+    },
+    "same_exact_positions_profile_hour_exact_length": {
+      "distinct_item_pairs": 0,
+      "common_exact_contexts": 0,
+      "weekend_weekday_observation_pairs": 0,
+      "same_winner": 0,
+      "different_winner": 0,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 0,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 0
+    },
+    "same_5_position_bins_profile_hour_length_bin": {
+      "distinct_item_pairs": 5,
+      "common_exact_contexts": 5,
+      "weekend_weekday_observation_pairs": 5,
+      "same_winner": 3,
+      "different_winner": 2,
+      "weekend_choose_lower_numeric_id_and_weekday_higher": 0,
+      "weekend_choose_higher_numeric_id_and_weekday_lower": 2
+    }
+  }
+}

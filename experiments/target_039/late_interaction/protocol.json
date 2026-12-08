@@ -1,0 +1,49 @@
+{
+  "id": "late-interaction-039",
+  "state": "prepared",
+  "seed": 666,
+  "source_checkpoint": "locker222/avito-neural-full-seeds-r02-20261117/1/seed-666/pretrained.pt",
+  "architecture": {
+    "r02_history": 256,
+    "interaction_history": 64,
+    "head_count": 4,
+    "value_width_per_head": 8,
+    "candidate_chunk": 32,
+    "candidate_limit": null,
+    "initial_logit_delta": 0
+  },
+  "matched_production": {
+    "shards": 64,
+    "selector": "part number modulo 8 equals 4",
+    "feeds": 393910,
+    "candidates": 30867220,
+    "order": 2,
+    "batch_size": 32,
+    "steps": 12335,
+    "position_offsets": "r02 seed 666 production offsets, trainable in both arms",
+    "broad": "ListNet",
+    "conditional": "0.65 * ListNet + 0.35 * known-category ListNet with positives and negatives"
+  },
+  "matched_randomized": {
+    "fit_feeds": 7543,
+    "tuning_feeds": 2069,
+    "late_feeds": 4811,
+    "epochs": 8,
+    "steps": 1888,
+    "loss": "ListNet",
+    "selection": "Best tuning full-list NDCG of 25% rank blend in fixed r02 category slots, earliest epoch on ties, epoch zero allowed"
+  },
+  "evaluation": {
+    "primary": "Full-list NDCG of conditional versus broad, both as 25% rank blends in fixed r02 category slots on late feeds",
+    "deployment_controls": [
+      "r02 on all feeds",
+      "SID-next 51–119, preserving all its scores on the existing active feeds",
+      "unrestricted 25% rank blend",
+      "unblended model"
+    ],
+    "variance": "paired bootstrap by user cluster on late feeds",
+    "candidate_key_count": 2904806,
+    "test_feed_count": 28595,
+    "sid_active_test_feed_count": 7704
+  }
+}

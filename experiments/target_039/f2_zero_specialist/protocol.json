@@ -1,0 +1,17 @@
+{
+  "id": "f2_zero_specialist",
+  "feature_regime": "Official f2 == 0 exactly in the published float32 field, verified by candidate key",
+  "randomized_fit": "7533 early randomized feeds with OOF r02 ranks, known holdout users excluded",
+  "heads": {
+    "pooled": "All labeled candidate lists in the fit cohort",
+    "specialist": "Exact zero-f2 candidates per feed, only sublists containing both classes",
+    "placebo": "Same sublist size and positive count in each fit-feed quintile of OOF r02 rank, maximizing the number of different candidate keys"
+  },
+  "common_inputs": "Standard OOF residual inputs and published raw f1–f5 in all arms",
+  "optimizer": "Anchored ListNet, LightGBM, 32 fixed iterations, 15 leaves, no model or hyperparameter selection on holdout",
+  "held_slices": [2069, 4811],
+  "primary_policy": "Each head reorders only true zero-f2 candidates among positions already held by zero-f2 candidates in r02, retaining incumbent SID on sizes 51–119",
+  "primary_contrasts": ["specialist_vs_pooled", "specialist_vs_placebo", "specialist_vs_incumbent"],
+  "secondary": "Also fix categories within the zero-f2 positions; estimate within-slot ceilings using held labels as an oracle",
+  "seed": 20261119
+}

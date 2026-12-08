@@ -1,0 +1,127 @@
+{
+  "sources": {
+    "catboost.cbm": "82ce61138f205708c4975c33b2bbc9ac09d376cc098f5f8638c5a79925483086",
+    "lightgbm.txt": "4475ed6164dea61bed72ae044d0e55bb11cb0b7eb7b6290b35319a279ed33624",
+    "item_priors.parquet": "d4ac09a200bc22e39c31f4e90916e265a670bc9999ace4ba0f533e9e07bf1a21",
+    "production_scores": "4ecb0b0b0b97b603625f7744566492ce7ca62a32cda9e33091e50f8450886554",
+    "recurrence": "de73efb982f43066359646b4bcaafcfe7b7cc910cc54335e0960abe587ab1cc0",
+    "r02_archive": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "oof_folds": "6ba9554cd3783b0bb7abe7350aa61658a5e697e3b25d8873cbcae869eb21cc92",
+    "oof_scores": {
+      "catboost": "f779fc40ae1c4ce30a996aa50d399c53583c777ef7659f6b6e5fce8e757a2784",
+      "nn_seed-666": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+      "nn_seed-42": "13a2dddb170f6b08d299b09f56be4ca75f9562338284fb6b5aee02bace8db2d1",
+      "nn_seed-2026": "8c412960e8494468b5fc6d2255f22cd71c33c11b05e6ecdd916f9e79217cd08d"
+    }
+  },
+  "coverage": [
+    {
+      "wave": 0,
+      "candidates": 726714,
+      "feeds": 7533,
+      "old_only": 117544
+    },
+    {
+      "wave": 1,
+      "candidates": 202266,
+      "feeds": 2069,
+      "old_only": 32699
+    },
+    {
+      "wave": 2,
+      "candidates": 459944,
+      "feeds": 4811,
+      "old_only": 73909
+    }
+  ],
+  "candidates_sha256": "fb54502ec0ea3e52035ac7386ae996a96833f02b61288dff2e4a2173e3f37184",
+  "candidates_bytes": 156741514,
+  "held_target_sentinel": -1,
+  "metadata": [
+    "feed_id",
+    "item_id",
+    "timestamp",
+    "user_id",
+    "wave",
+    "target",
+    "r02",
+    "rank",
+    "feed_size",
+    "category_id"
+  ],
+  "score_features": [
+    "nn_666_rank",
+    "nn_666_robust",
+    "nn_42_rank",
+    "nn_42_robust",
+    "nn_2026_rank",
+    "nn_2026_robust",
+    "catboost_rank",
+    "catboost_robust",
+    "lightgbm_rank",
+    "lightgbm_robust",
+    "production_rank",
+    "production_robust"
+  ],
+  "observable_features": [
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f1_feed_rank",
+    "f2_feed_rank",
+    "f3_feed_rank",
+    "f4_feed_rank",
+    "f5_feed_rank",
+    "embedding_cosine",
+    "embedding_cosine_feed_rank",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "feed_category_count",
+    "item_log_views",
+    "item_engagement",
+    "item_log_history_users"
+  ],
+  "context": [
+    "history_32_max",
+    "history_256_max",
+    "same_category_32_max",
+    "same_category_256_max",
+    "slate_same_category_max",
+    "slate_same_category_mean",
+    "slate_cos_support_85",
+    "history_vector_count"
+  ],
+  "history_base": [
+    "raw_old_only",
+    "recent_max",
+    "old_max",
+    "recent_n85",
+    "old_n85",
+    "old_n80",
+    "history_length",
+    "old_valid"
+  ],
+  "chronology": {
+    "true": [
+      "true_episodes85",
+      "true_episodes80",
+      "true_span85",
+      "true_last85",
+      "true_gap85",
+      "true_latest_bout85"
+    ],
+    "control": [
+      "control_episodes85",
+      "control_episodes80",
+      "control_span85",
+      "control_last85",
+      "control_gap85",
+      "control_latest_bout85"
+    ]
+  },
+  "source_design": "Neural and CatBoost fit scores from user-group OOF predictions. Held neural scores from archived per-seed models, CatBoost from the saved classifier. LightGBM from the production-only positional booster. The auxiliary neural score is pre-adaptation for all candidates.",
+  "rank_conventions": "rank=1 is best. r02 is integer within-feed ordinal increasing with quality. model_rank is ordinal divided by feed_size; model_robust is median-centered, divided by q90-q10 with floor 1e-6, clipped to [-10,10].",
+  "missing_numeric_sentinel": -1.0
+}

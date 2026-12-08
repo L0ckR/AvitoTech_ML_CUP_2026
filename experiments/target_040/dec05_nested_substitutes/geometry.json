@@ -1,0 +1,82 @@
+{
+  "cosine_cuts": [
+    0.65,
+    0.85
+  ],
+  "rank_cuts": [
+    5,
+    15,
+    40
+  ],
+  "seed": 37817,
+  "eligible_source_roster": 630241,
+  "roster_sha256": "3478a56abb90207d696ff326569551cdef51b6c9ccf37545cff508f369bb17be",
+  "withheld_native_buyers": true,
+  "disjoint_eval_known_buyers": true,
+  "roles": {
+    "eligible_slates": 65536,
+    "sampled_slates": 65536,
+    "crossing_early_slates_removed": 135,
+    "timestamp_cut": 1789305472.0,
+    "seed": 512137,
+    "class_thresholds": [
+      0.25,
+      0.8
+    ],
+    "time_split": "early 65% / later 35%; crossing known buyers retained only in control",
+    "class_counts": {
+      "calibration": {
+        "low": 28852,
+        "mixed": 12576,
+        "high": 1001
+      },
+      "control": {
+        "low": 15436,
+        "mixed": 6925,
+        "high": 611
+      }
+    },
+    "role_feed_id_sha256": {
+      "calibration": "039c77a6c0a7357082e80cf2f00c98cc97553eaea79d8a93ed041f0cc7afac15",
+      "control": "1d4f4f0d88437b16030b799e7424f3add74cf8db2a20063d04abbb8e4377bd14"
+    }
+  },
+  "splits": {
+    "source": {
+      "feeds": 65401,
+      "rows": 5484607,
+      "source_fidx_sha256": "ba93f4fc6b46454e128e3c66de8a58a3c5b93abb859ca88793223dc85eba1281",
+      "feed_id_sha256": "ef16ad929ce7fcb01be5f518aef02b0067d1f02017f34cdfb7ed0238d86fe32d",
+      "pairs": 1328638,
+      "exposed_separate_feeds": 65085,
+      "close_pairs": 1160374,
+      "mean_cos": 0.928662121295929,
+      "mean_sham_cos": 0.7724137902259827,
+      "fraction_pairs_changed": 0.9077032269135762
+    },
+    "val": {
+      "feeds": 14423,
+      "rows": 1389971,
+      "source_fidx_sha256": "49a2750682e68d025b65490c6119bd2c8811e5dc3a25ad825b5bd70bad630a7f",
+      "feed_id_sha256": "ed79593fb63ca3e345e59f1f11680105f89f54663ee5b6353921c614e9468e26",
+      "pairs": 338546,
+      "exposed_separate_feeds": 14233,
+      "close_pairs": 266528,
+      "mean_cos": 0.903620183467865,
+      "mean_sham_cos": 0.7072876691818237,
+      "fraction_pairs_changed": 0.9210181186603889
+    },
+    "test": {
+      "feeds": 28595,
+      "rows": 2904806,
+      "source_fidx_sha256": "72d240a891080adbe8fcc06ec61717046e7d866f97d035dd6dc3c09a80ded380",
+      "feed_id_sha256": "b520746a02ae48d9f97889c19effa1738732b65d626bd9e771cfc181ad6278fd",
+      "pairs": 708560,
+      "exposed_separate_feeds": 28256,
+      "close_pairs": 559970,
+      "mean_cos": 0.9044197201728821,
+      "mean_sham_cos": 0.7078514695167542,
+      "fraction_pairs_changed": 0.9227771818900304
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "source": {
+    "early_buyers": 1777968,
+    "excluded_late_buyers": 25094,
+    "excluded_known_official": 40956,
+    "actual_early_source_late_uid_overlap": 0,
+    "actual_early_source_official_uid_overlap": 0,
+    "source_max_timestamp": 1789603072,
+    "stable_nonzero_item_profiles": 1232041,
+    "all_prior_term_appearances_having_row": 26590179,
+    "inverse_raw_id_conflicting_occurrences": 0,
+    "ambiguous_multiple_nonmissing_rows": 0,
+    "ambiguous_categories": 1087
+  },
+  "seed": 651915,
+  "cut": 1789603200,
+  "per_item_cap": 12,
+  "cutoff_policy": "strictly older shared snapshot, positive buyer, no known official or late source buyer",
+  "split": "uint64(raw_id)*11400714819323198485 >> 61 == 0 held for both focal and reference listing; uint64(uid)*15111065706836454659 >> 61 == 0 held for buyer",
+  "roles": "D-only: observed historical item with valid strictly previous context and no shown posting; E-only: observed display with no historical posting. Both buyer vectors valid, E previous context valid.",
+  "direct_filtered_edges": [
+    4311484,
+    25472296
+  ],
+  "intersecting_demands_shows_removed": [
+    0,
+    1
+  ],
+  "stages": {
+    "train": {
+      "rows": 2000000,
+      "distinct_items": 352122,
+      "available_items_both_roles": 352122,
+      "cap12_unique_pairs": 3234646,
+      "cap12_without_reusing_buyers_within_item": 1625382,
+      "realized_distinct_item_donor_D": 1700971,
+      "realized_distinct_item_donor_E": 1887984,
+      "unique_D_and_E_triplets": 2000000,
+      "distinct_buyers": 1146534,
+      "assigned_without_same_bin": 9,
+      "discarded_without_same_category_absent_reference": 0,
+      "unique_reference_items": 342038,
+      "max_per_id": 12,
+      "both_role_count": [
+        3297314,
+        19489009
+      ]
+    },
+    "hold": {
+      "rows": 118132,
+      "distinct_items": 18134,
+      "available_items_both_roles": 18134,
+      "cap12_unique_pairs": 118132,
+      "cap12_without_reusing_buyers_within_item": 46271,
+      "realized_distinct_item_donor_D": 52073,
+      "realized_distinct_item_donor_E": 87881,
+      "unique_D_and_E_triplets": 118132,
+      "distinct_buyers": 86144,
+      "assigned_without_same_bin": 164,
+      "discarded_without_same_category_absent_reference": 0,
+      "unique_reference_items": 17489,
+      "max_per_id": 12,
+      "both_role_count": [
+        67873,
+        400212
+      ]
+    }
+  },
+  "held_focal_or_reference_item_overlap": 0,
+  "held_buyer_overlap": 0,
+  "raw_replay": {
+    "train": {
+      "assignments_sampled": 128,
+      "raw_train_feeds": 256,
+      "raw_role_mismatches": 0,
+      "raw_reference_present_in_either_donor": 0,
+      "source_vector_mismatches": 0,
+      "mean_action_history_position": 46.9296875
+    },
+    "hold": {
+      "assignments_sampled": 128,
+      "raw_train_feeds": 256,
+      "raw_role_mismatches": 0,
+      "raw_reference_present_in_either_donor": 0,
+      "source_vector_mismatches": 0,
+      "mean_action_history_position": 44.203125
+    }
+  },
+  "stage_sha256": {
+    "train.npz": "1841b95093625e6841d50a6d70d4b8826a3af8ef4849d21ed2e087eb977013a6",
+    "hold.npz": "80ee560b33083948d4a54cc4227f32e5f48ee19e6af57bbb834aeee2a39622c4"
+  }
+}

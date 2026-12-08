@@ -1,0 +1,9 @@
+{
+  "scope": "One fixed from-scratch production-volume followup, with no new comparison checkpoints or model selection",
+  "branch": "The same induced ranker, exact same fresh initialization and unchanged LR, batch size and objective as the first matched run",
+  "production": "16384 complete feeds from the same four shards, 4096 per shard selected with the same deterministic hash. The 4096 previous feeds are a strict subset.",
+  "updates": "512 production steps, 64 randomized steps at batch32. Additional production examples and optimizer steps increase together.",
+  "randomized_fit": "Exact same 2048 early randomized feeds and same order and normalization",
+  "evaluation": "Recompute on 2069 early and 4811 late and verify the original pinned dense and induced 4096-score files. Compare against both fixed branches, archival r02, and incumbent SID. Fixed 25% rank combinations are secondary.",
+  "external": "No test inference, cloud launch or outbound submission"
+}

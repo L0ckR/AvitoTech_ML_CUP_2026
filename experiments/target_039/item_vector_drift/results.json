@@ -1,0 +1,277 @@
+{
+  "within_split": {
+    "production": {
+      "ids_with_two_indexed_appearances": 129853,
+      "ids_with_two_or_more_indices": 0,
+      "ids_with_two_or_more_byte_distinct_vectors": 0
+    },
+    "randomized": {
+      "ids_with_two_indexed_appearances": 111711,
+      "ids_with_two_or_more_indices": 0,
+      "ids_with_two_or_more_byte_distinct_vectors": 0
+    }
+  },
+  "coverage": {
+    "early": {
+      "rows": 202266,
+      "feeds": 2069,
+      "positives": 3125,
+      "cohorts": {
+        "present_prior_id": {
+          "candidates": 46578,
+          "feeds": 2023,
+          "positives": 800
+        },
+        "two_valid_indices": {
+          "candidates": 46567,
+          "feeds": 2023,
+          "positives": 799
+        },
+        "two_nonzero_vectors": {
+          "candidates": 46567,
+          "feeds": 2023,
+          "positives": 799
+        },
+        "bytes_changed": {
+          "candidates": 12129,
+          "feeds": 1787,
+          "positives": 223
+        },
+        "same_category_with_vectors": {
+          "candidates": 46538,
+          "feeds": 2023,
+          "positives": 799
+        },
+        "angular_nonzero": {
+          "candidates": 12129,
+          "feeds": 1787,
+          "positives": 223
+        },
+        "angular_ge_0.10": {
+          "candidates": 1388,
+          "feeds": 843,
+          "positives": 25
+        },
+        "angular_ge_0.20": {
+          "candidates": 458,
+          "feeds": 378,
+          "positives": 12
+        }
+      },
+      "l2_percentiles_given_bytes_change": [
+        0.005492592230439186,
+        0.0289011113345623,
+        0.11069088280200959
+      ],
+      "restricted_oracle_gain": {
+        "bytes_changed": 0.05574309232273992,
+        "angular_nonzero": 0.05574309232273992,
+        "angular_ge_0.10": 0.007444250524960557,
+        "angular_ge_0.20": 0.0035457639613477904
+      }
+    },
+    "late": {
+      "rows": 459944,
+      "feeds": 4811,
+      "positives": 7361,
+      "cohorts": {
+        "present_prior_id": {
+          "candidates": 103985,
+          "feeds": 4688,
+          "positives": 1818
+        },
+        "two_valid_indices": {
+          "candidates": 103954,
+          "feeds": 4688,
+          "positives": 1818
+        },
+        "two_nonzero_vectors": {
+          "candidates": 103954,
+          "feeds": 4688,
+          "positives": 1818
+        },
+        "bytes_changed": {
+          "candidates": 27811,
+          "feeds": 4081,
+          "positives": 514
+        },
+        "same_category_with_vectors": {
+          "candidates": 103878,
+          "feeds": 4688,
+          "positives": 1816
+        },
+        "angular_nonzero": {
+          "candidates": 27811,
+          "feeds": 4081,
+          "positives": 514
+        },
+        "angular_ge_0.10": {
+          "candidates": 3243,
+          "feeds": 1923,
+          "positives": 74
+        },
+        "angular_ge_0.20": {
+          "candidates": 1061,
+          "feeds": 876,
+          "positives": 26
+        }
+      },
+      "l2_percentiles_given_bytes_change": [
+        0.005446871742606163,
+        0.028359290212392807,
+        0.11102284491062164
+      ],
+      "restricted_oracle_gain": {
+        "bytes_changed": 0.05340597536785417,
+        "angular_nonzero": 0.05340597536785417,
+        "angular_ge_0.10": 0.007771492809288227,
+        "angular_ge_0.20": 0.0029592186128987196
+      }
+    }
+  },
+  "paired_fit": {
+    "coefficients": {
+      "control": {
+        "rank": 0.6708907331393644,
+        "features": [
+          0.12482773913517656,
+          0.593110095583382,
+          -0.0304235075561585,
+          -0.028129961470602247,
+          -0.8566871316730417,
+          0.10050796604219461,
+          1.3038289907147376,
+          0.1419320060807793
+        ]
+      },
+      "direction": {
+        "rank": 0.670908053362255,
+        "features": [
+          0.09268151430630168,
+          0.5698011173120974,
+          -0.03034465902258839,
+          -0.029169149096423853,
+          -0.858613336117074,
+          0.1253879948882381,
+          1.3327896404149957,
+          0.13939301680451383,
+          -0.9205131143408714,
+          -1.2410656178705248
+        ]
+      },
+      "placebo": {
+        "rank": 0.6709462600467702,
+        "features": [
+          0.09629970397261854,
+          0.6036784549691783,
+          -0.0303449901604621,
+          -0.02903663308094659,
+          -0.8520480637803801,
+          0.12284083947765785,
+          1.3103119139780053,
+          0.1402899011123423,
+          1.4534041223970406,
+          0.714807839245381
+        ]
+      }
+    },
+    "early": {
+      "matched_changed_rows": 12032,
+      "matched_changed_feeds": 1780,
+      "matched_changed_positives": 223,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "control": 0.37820077021338233,
+        "direction": 0.37806734995093944,
+        "placebo": 0.3778146557258473
+      },
+      "direction_vs": {
+        "r02": {
+          "delta_ndcg": -0.0006291230768048561,
+          "ci95": [
+            -0.0028930215012977043,
+            0.0016988015820983905
+          ],
+          "p_signflip_two_sided": 0.59725,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 197,
+          "degraded_feeds": 326
+        },
+        "control": {
+          "delta_ndcg": -0.00013342026244292105,
+          "ci95": [
+            -0.0006887704548945159,
+            0.00028394856875716117
+          ],
+          "p_signflip_two_sided": 0.6666,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 44,
+          "degraded_feeds": 52
+        },
+        "placebo": {
+          "delta_ndcg": 0.0002526942250920912,
+          "ci95": [
+            -0.00038519731290749895,
+            0.0009235023755457242
+          ],
+          "p_signflip_two_sided": 0.46135,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 58,
+          "degraded_feeds": 59
+        }
+      }
+    },
+    "late": {
+      "matched_changed_rows": 27495,
+      "matched_changed_feeds": 4058,
+      "matched_changed_positives": 509,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "control": 0.3783050452925153,
+        "direction": 0.3782695330738664,
+        "placebo": 0.3783171996270745
+      },
+      "direction_vs": {
+        "r02": {
+          "delta_ndcg": -0.0009700546360645669,
+          "ci95": [
+            -0.0024196252681683967,
+            0.00049984078324734
+          ],
+          "p_signflip_two_sided": 0.19265,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 468,
+          "degraded_feeds": 720
+        },
+        "control": {
+          "delta_ndcg": -3.551221864892848e-05,
+          "ci95": [
+            -0.00044673512584991374,
+            0.0003815856091220528
+          ],
+          "p_signflip_two_sided": 0.8741,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 100,
+          "degraded_feeds": 102
+        },
+        "placebo": {
+          "delta_ndcg": -4.7666553208137733e-05,
+          "ci95": [
+            -0.00043639270986205544,
+            0.0003302172685438579
+          ],
+          "p_signflip_two_sided": 0.80485,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 119,
+          "degraded_feeds": 134
+        }
+      }
+    }
+  }
+}

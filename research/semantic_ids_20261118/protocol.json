@@ -1,0 +1,6 @@
+{
+  "source": "Telegram posts 68,71; Spotify GLIDE, Pinterest PrefixMem, Meta SID prefix-ngram",
+  "codebook": "Residual k-means. L2-normalize supplied 128-D vectors. Fit 64 centroids at each of two successive residual levels. Select up to 65536 unique nonzero production candidate vector indices uniformly with seed 17540 across the 16 originally staged production shards. 15 Lloyd iterations per level; no target/val/test input. Two levels permit collision-free indexing c1*64+c2.",
+  "history_screen": "Compute a candidate's number of matching full prefixes (c1,c2) in the first 32 historical events, removing unknown vectors and repeated items. Direct score is a fixed .05 times centered within-feed average rank over valid candidates added to normalized current ensemble rank; ties preserve released ordering. Compare against original r02, coarse c1 only, and c2 in isolation. Separately report coverage, positive-history match rate, quantization occupancy, reconstructed energy and 95% paired user bootstrap. Test on both reused splits. Use two-sided sign flips, require replicated positive effect vs all three comparators. This is a proxy ranking recipe, not an ablation of end-to-end PrefixMem.",
+  "other_family": "Separate protocol in prior/ for pooled production outcome on prefixes; use Holm across both primary recipes."
+}

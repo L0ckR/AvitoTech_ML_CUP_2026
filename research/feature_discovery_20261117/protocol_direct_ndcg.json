@@ -1,0 +1,39 @@
+{
+  "created_at_utc": "2026-11-17T16:44:56.824875+00:00",
+  "status": "frozen_before_direct_ranking_metrics",
+  "purpose": "Direct paired NDCG evaluation of four fixed deterministic rules; NO model training, learned weights, or threshold selection on labels",
+  "baseline": "history-neural-production-r01 selected epoch 2, unique ordinal NN predictions",
+  "slices": {
+    "discovery": "2069 tune feeds; reused in earlier model selection",
+    "replication": "4811 late feeds; reused in earlier research, not untouched holdout"
+  },
+  "seeds": [
+    20261117
+  ],
+  "uncertainty": "User-cluster bootstrap 5000 replicates; unknown user IDs get distinct clusters per feed. Two-sided paired user-cluster sign-flip 19999 replicates. Holm correction across ALL FOUR recipes separately in each split. Recommend as statistically supported only if both deltas >0 and both Holm p <= .05; otherwise report as unconfirmed or rejected.",
+  "thresholds": "Quantiles computed from tune features and predictions only, without labels. Fixed thresholds then applied to late. No adjustment after inspecting metrics.",
+  "metric": "Official full-list macro feed NDCG, float32 submitted scores; negative target sorts first for exact score ties; deterministic outputs avoid score ties.",
+  "recipes": [
+    {
+      "id": "low_nn_margin_tree25",
+      "rule": "25% tree rank + 75% NN rank only when normalized NN top1-top2 gap is at or below the 1/3 tune quantile; normalized by NN score 90th-10th percentile width. Other feeds unchanged."
+    },
+    {
+      "id": "low_known_history_tree25",
+      "rule": "25% tree rank + 75% NN rank only when number of history events with known embeddings is at or below the 1/3 tune quantile. Other feeds unchanged."
+    },
+    {
+      "id": "high_category_turnover_tree25",
+      "rule": "25% tree rank + 75% NN rank only when category switch fraction among adjacent latest32 history events is at or above the 2/3 tune quantile. Other feeds unchanged."
+    },
+    {
+      "id": "near_tie_tree_swaps",
+      "rule": "Sort descending NN score with item_id ascending ties. Consider disjoint pairs ranks (1,2),(3,4),...,(29,30). Swap only if NN gap is at or below the 25th percentile of all adjacent NN gaps in that feed and tree prefers reversed order. No learned parameters."
+    }
+  ],
+  "limitations": [
+    "All validation slices were previously reused, so even corrected p values are exploratory evidence.",
+    "Rules use scores from preexisting models; this does not measure benefit of retraining or feature inclusion.",
+    "No external data or new learned ranker is used."
+  ]
+}

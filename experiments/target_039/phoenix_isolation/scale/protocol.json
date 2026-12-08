@@ -1,0 +1,19 @@
+{
+  "question": "Does whole-ranker adaptation with isolated candidates improve on standard attention when using all eligible pre-holdout randomized labels and two original production initializations?",
+  "seeds": [
+    666,
+    42
+  ],
+  "initialization": "Pinned original r02 production checkpoints, previously trained with standard attention on 3151208 feeds and 512 shards per seed. Continue from these without extra production; therefore a test of randomized adaptation, not all-source isolated training from scratch.",
+  "history_limit": 256,
+  "features": "Original r02, including slate-relative features. Attention connectivity isolation only.",
+  "step_plan": "1 pass, randomized paired size-bucketed batches, 32 feeds, AdamW LR .0001 weight decay .01, ListNet, clipping 1, FP32, matched seed/initial state/data/batches across arms",
+  "fit": "All 7543 randomized feeds at or before 1790110848 except earlier feeds sharing a known user with held feeds",
+  "heldout": [
+    2069,
+    4811
+  ],
+  "fixed_output": "Final step, each seed and equal ranks across both seeds per arm. Each compared candidate prediction (individual seed or equal two-seed ensemble) receives 25% total rank weight against 75% r02, preserving the exact incumbent SID on 51–119 candidates.",
+  "primary_metric": "Full NDCG of paired two-seed ensemble on late and early; 5000 user-cluster paired bootstrap intervals",
+  "checkpoint_selection": "None. No test scores, submission, or remote launch."
+}

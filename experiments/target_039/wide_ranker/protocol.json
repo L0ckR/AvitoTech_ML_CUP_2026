@@ -1,0 +1,24 @@
+{
+  "seeds": [666, 42],
+  "widths": {"narrow": 128, "wide": 256},
+  "wide_initialization": {"relative_antisymmetric_split": 0.05, "method": "Net2WiderNet applied to each original production checkpoint"},
+  "batch_size": 64,
+  "production": {
+    "unique_feeds": 65536, "full_updates": 1024, "source_shards": 62,
+    "adamw_learning_rate": 0.0001,
+    "position_offset": "Identical frozen archived offset for the two widths within each seed"
+  },
+  "randomized": {
+    "unique_eligible_feeds": 7533, "passes": 2, "full_updates": 236,
+    "optimizer": "Fresh AdamW with the paired production coverage cosine schedule",
+    "held_user_rule": "Exclude known users observed on a held feed"
+  },
+  "training": "ListNet, paired FP16 autocast with retry of both arms, FP32 predictions, clip gradient norm to 1.0",
+  "evaluation": {
+    "early_feeds": 2069, "late_feeds": 4811, "held_candidates": 662210,
+    "primary": "Wide minus narrow two-seed ensemble NDCG on late, after both phases",
+    "secondary": "Early and per-seed deltas, predictions before randomized training, top1 accuracy, and fixed 25% rank weight to each arm against the same incumbent",
+    "sid_preserved_candidate_counts": [51, 119],
+    "test_predictions": false
+  }
+}

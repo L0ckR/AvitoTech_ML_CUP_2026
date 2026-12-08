@@ -1,0 +1,14 @@
+{
+  "id": "historical_pair_retrieval",
+  "source": "Verified prior-feeds archive of 20374 matching-user feeds from all 512 production shards, no event after the first randomized feed",
+  "historical_pairs": "Different listing IDs in the same past category and feed, one positive and one negative, both before a further positive at least four positions from the end. Keep up to 512 pairs per user and category.",
+  "episodic_pair_score": "For two current listings, compare the strongest min cosine across class-preserving versus class-reversing mappings to an earlier positive and negative pair. Average signed differences across alternative current listings, weighted by joint similarity above 0.70.",
+  "baseline": "Current r02 and ordinary history features with maximum past winner and loser cosine and pair predictions with independently matched old winner and loser",
+  "donor": "Different user in the same category matched by closest centroid cosine, log number of source pairs and mean source time. Use the difference to the donor's own unpaired score to match feature capacity.",
+  "randomized_fit": "7533 OOF early feeds with known held users excluded; category-pair labels only where old own and donor profiles both exist",
+  "randomized_validation": [2069, 4811],
+  "policy": "Reorder only supported category slots and preserve incumbent SID on feeds of 51–119 candidates",
+  "primary": "Paired difference from own unpaired control on all held feeds",
+  "secondary": "Matched donor control, fixed 25% within-feed ranking vote and fixed-slot oracle",
+  "seed": 666
+}

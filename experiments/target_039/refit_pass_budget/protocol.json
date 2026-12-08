@@ -1,0 +1,22 @@
+{
+  "seeds": [666, 42],
+  "arms": {
+    "control": {"unique_feeds": 7543, "inclusive_fit_timestamp": 1790110848},
+    "expanded": {"unique_feeds": 12027, "inclusive_fit_timestamp": 1790254208}
+  },
+  "steps": [472, 752],
+  "batch_size": 32,
+  "loss": "ListNet",
+  "precision": "FP32",
+  "optimizer": "AdamW, fixed LR 0.0001, weight decay 0.01, norm clip 1, continuous optimizer across endpoints",
+  "primary": "Expanded at 752 steps versus control at 472, approximately two complete passes each, equal two-seed rank ensembles",
+  "secondary": [
+    "Expanded versus control at 752 steps, holding updates fixed",
+    "Expanded versus control at 472 steps, reproducing the original pilot",
+    "752 versus 472 steps within each arm",
+    "All comparisons with incumbent SID scores preserved on 51–119 feeds",
+    "Primary analysis repeated excluding known users shared by any expanded fit feed and suffix"
+  ],
+  "evaluation": {"feeds": 2396, "candidates": 243348, "strictly_after_timestamp": 1790254208},
+  "test_predictions": false
+}

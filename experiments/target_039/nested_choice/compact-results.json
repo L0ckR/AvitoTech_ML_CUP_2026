@@ -1,0 +1,170 @@
+{
+  "gradient_error": 4.193612908098654e-08,
+  "parameters": {
+    "listnet": {
+      "scale": 1.0,
+      "fit_loss": 3.8197075659565862,
+      "steps": 39
+    },
+    "nested": {
+      "scale": 0.9811380811647554,
+      "fit_loss": 3.8196482899432653,
+      "steps": 15
+    },
+    "placebo": {
+      "scale": 0.9913391909255033,
+      "fit_loss": 3.819693193701665,
+      "steps": 13
+    }
+  },
+  "slices": {
+    "early": {
+      "feeds": 2069,
+      "short_feeds": 844,
+      "rows": 202266,
+      "grouped_rows": 168486,
+      "grouped_positives": 2617,
+      "within_nest_pairs": 441162,
+      "changed_pairs_fraction": 0.6555732361354786,
+      "real_mean_cosine": 0.8142468280131903,
+      "placebo_mean_cosine": 0.7269930202636055,
+      "positive_positive_pairs_real": 365,
+      "positive_positive_pairs_placebo": 320,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "listnet": 0.3797686822594419,
+        "nested": 0.3796232276640402,
+        "placebo": 0.3797513369824273
+      },
+      "predictive_listnet": {
+        "listnet": 3.8456806607040046,
+        "nested": 3.845608056451154,
+        "placebo": 3.8457707907936443
+      },
+      "comparisons": {
+        "listnet": {
+          "all": {
+            "delta_ndcg": -0.00014545459540159404,
+            "ci95": [
+              -0.0006513224971464999,
+              0.0002530277052765064
+            ],
+            "p_signflip_two_sided": 0.5824,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 301,
+            "degraded_feeds": 294
+          },
+          "short_delta": -0.0005205639607823575,
+          "order_oracle": 0.0006583876785611129
+        },
+        "placebo": {
+          "all": {
+            "delta_ndcg": -0.00012810931838705135,
+            "ci95": [
+              -0.0006395055853699507,
+              0.0002726575303471808
+            ],
+            "p_signflip_two_sided": 0.63065,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 311,
+            "degraded_feeds": 274
+          },
+          "short_delta": -0.0006410593735404011,
+          "order_oracle": 0.0006805583080002524
+        },
+        "r02": {
+          "all": {
+            "delta_ndcg": 0.0009267546362959501,
+            "ci95": [
+              -0.00033463528176032445,
+              0.002213451684533813
+            ],
+            "p_signflip_two_sided": 0.1596,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 627,
+            "degraded_feeds": 646
+          },
+          "short_delta": 0.0012255204131639444,
+          "order_oracle": 0.005156259351634199
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "short_feeds": 2015,
+      "rows": 459944,
+      "grouped_rows": 382335,
+      "grouped_positives": 6092,
+      "within_nest_pairs": 1004708,
+      "changed_pairs_fraction": 0.6588043491243227,
+      "real_mean_cosine": 0.8157005054668339,
+      "placebo_mean_cosine": 0.7289141780178131,
+      "positive_positive_pairs_real": 718,
+      "positive_positive_pairs_placebo": 653,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "listnet": 0.3785848842552115,
+        "nested": 0.3783216060692999,
+        "placebo": 0.37860554213708986
+      },
+      "predictive_listnet": {
+        "listnet": 3.800939517149345,
+        "nested": 3.800587229858813,
+        "placebo": 3.800897340801813
+      },
+      "comparisons": {
+        "listnet": {
+          "all": {
+            "delta_ndcg": -0.00026327818591154585,
+            "ci95": [
+              -0.0006475462212904997,
+              7.566755784632421e-05
+            ],
+            "p_signflip_two_sided": 0.1514,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 734,
+            "degraded_feeds": 753
+          },
+          "short_delta": -0.0006925971415579738,
+          "order_oracle": 0.0007204327683572074
+        },
+        "placebo": {
+          "all": {
+            "delta_ndcg": -0.0002839360677899014,
+            "ci95": [
+              -0.0006207006246852079,
+              -1.2223937892008922e-06
+            ],
+            "p_signflip_two_sided": 0.0733,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 719,
+            "degraded_feeds": 708
+          },
+          "short_delta": -0.0007304864783384227,
+          "order_oracle": 0.0006160398529470347
+        },
+        "r02": {
+          "all": {
+            "delta_ndcg": -0.0009179816406310751,
+            "ci95": [
+              -0.001778006545396324,
+              -8.4252955555163e-05
+            ],
+            "p_signflip_two_sided": 0.03275,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1483,
+            "degraded_feeds": 1447
+          },
+          "short_delta": -0.001458925367123918,
+          "order_oracle": 0.0043421293722042
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "splits_from_raw_parquet": {
+    "fit": {
+      "rows": 492760,
+      "unknown_buyers": 0,
+      "known_buyers": 492760,
+      "min_timestamp": 1788642048,
+      "max_timestamp": 1789382784
+    },
+    "hold": {
+      "rows": 31528,
+      "unknown_buyers": 0,
+      "known_buyers": 31528,
+      "min_timestamp": 1789382912,
+      "max_timestamp": 1789618944
+    },
+    "source": {
+      "rows": 488540,
+      "unknown_buyers": 0,
+      "known_buyers": 488540,
+      "min_timestamp": 1789619072,
+      "max_timestamp": 1789851648
+    },
+    "val": {
+      "rows": 14423,
+      "unknown_buyers": 658,
+      "known_buyers": 13740,
+      "min_timestamp": 1790024448,
+      "max_timestamp": 1790283648
+    },
+    "buyer_intersection_of_positive_ids": {
+      "fit-hold": 0,
+      "fit-source": 0,
+      "fit-val": 0,
+      "hold-source": 0,
+      "hold-val": 0,
+      "source-val": 0
+    }
+  },
+  "eight_event_direction_from_repeat_buyers": {
+    "raw_pairs": 752,
+    "newest_first_only": 498,
+    "oldest_first_only": 4,
+    "both_signatures": 29
+  },
+  "donor_replay": {
+    "train": {
+      "reconstructed_all_rows": 1782044,
+      "sample": 192,
+      "available_rivals": [
+        1753844,
+        1778389,
+        1782035
+      ]
+    },
+    "hold": {
+      "reconstructed_all_rows": 113780,
+      "sample": 192,
+      "available_rivals": [
+        102801,
+        111942,
+        113777
+      ]
+    }
+  },
+  "sampled_chains_vs_raw": {
+    "organic": {
+      "raw_feeds": 1492,
+      "raw_hist_events": 280203,
+      "retained_events": 45745,
+      "empty_sequences": 0,
+      "sequences_longer_than_32": 1331
+    },
+    "source": {
+      "raw_feeds": 128,
+      "raw_hist_events": 21650,
+      "retained_events": 3790,
+      "empty_sequences": 0,
+      "sequences_longer_than_32": 105
+    },
+    "val": {
+      "raw_feeds": 128,
+      "raw_hist_events": 22853,
+      "retained_events": 3849,
+      "empty_sequences": 2,
+      "sequences_longer_than_32": 112
+    }
+  },
+  "raw_task_checks": {
+    "train": {
+      "truth_events": 192,
+      "truncated_prefix_target_seen_beyond_32": 8,
+      "target_repeats_in_newer_hidden_events": 14,
+      "visible_preceding_events": 4078,
+      "verified_rival_0": 187,
+      "donor_snapshot_later_0": 105,
+      "verified_rival_1": 192,
+      "donor_snapshot_later_1": 97,
+      "verified_rival_2": 192,
+      "donor_snapshot_later_2": 84
+    },
+    "hold": {
+      "truth_events": 192,
+      "truncated_prefix_target_seen_beyond_32": 3,
+      "target_repeats_in_newer_hidden_events": 8,
+      "visible_preceding_events": 3918,
+      "verified_rival_2": 192,
+      "donor_snapshot_later_2": 94,
+      "verified_rival_0": 165,
+      "donor_snapshot_later_0": 77,
+      "verified_rival_1": 187,
+      "donor_snapshot_later_1": 95
+    }
+  },
+  "actual_cpu_encoder_mask_test_untrained_weights": {
+    "examples": 384,
+    "ordered": {
+      "max_change_after_masking_future_target_and_outside_window": 0.0,
+      "rows_changed_if_visible_prefix_removed": 384
+    },
+    "shuffled": {
+      "max_change_after_masking_future_target_and_outside_window": 0.0,
+      "rows_changed_if_visible_prefix_removed": 384
+    }
+  },
+  "limits": [
+    "Individual action timestamps are absent. Direction is corroborated by later snapshots of the same known buyer.",
+    "Time separation is exact for feed timestamps. Histories may reach back across a snapshot cutoff.",
+    "The network reads at most 24 older actions among the latest 32 adjacent-distinct, indexable listings. Older actions outside the stored 32 may include the same ID.",
+    "Hard distractors are real observations from different buyers in the same split. They are synthetic choices and can come from a later donor snapshot within the split.",
+    "The independent codebook comparison checks lookup against the existing original RQ assignment, not that the initial codebook fit was correct.",
+    "The raw source check covers sampled historical inputs. It does not attest candidate scoring or optimizer behavior."
+  ]
+}

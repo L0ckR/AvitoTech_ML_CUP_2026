@@ -1,0 +1,11 @@
+{
+  "question": "Does unique production coverage improve held randomized NDCG relative to four repetitions at matched exposure and update counts?",
+  "source": "16 cached official production shards with matching numeric features. Production continuation and randomized adaptation exclude known held users.",
+  "starting_point": "r02 seed 666 after one complete production pass. Use the last linear layer's exact archived weights and two AdamW states. Cache the original H256 frozen representations. The archived position correction is held fixed in production and excluded from randomized training and ranking.",
+  "match": "Use exact quartets from plan.py. For each of two sampled schedules, visit four distinct feeds per quartet in wide and the same anchor four times in repeat. At every batch cell, match slate width, time stratum, history bin and positive count.",
+  "exposures": 8192,
+  "production_steps": 128,
+  "randomized": "Apply the same one-pass R training of 7,533 eligible fit feeds in each trial at 1e-4 AdamW. A third branch does only this adaptation.",
+  "statistical_unit": "Time splits of 2,069 and 4,811 held randomized feeds, grouped bootstrap by known user. Compare the two schedule ensembles before and after R, and a fixed 25% rank blend that preserves the incumbent SID policy within feed widths 51 to 119.",
+  "limits": "Both schedules use the same seed-666 encoder and a single 129-parameter trainable layer. The objective evaluates a local frozen-backbone implication of extra coverage, not full-new or repeated production for every model parameter."
+}

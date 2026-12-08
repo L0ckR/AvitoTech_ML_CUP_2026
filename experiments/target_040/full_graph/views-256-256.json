@@ -1,0 +1,155 @@
+{
+  "identity": {
+    "sources": {
+      "graph": {
+        "step": 256,
+        "model_sha": "a48f4e7b2cbe2f2c0f1dd000f7d6810e30db88e6d8424fc2f8efd2cf22473d47",
+        "val_sha": "b9b896a571dd3aa58bd4c386662a81de08c5a2f7ae936950d10448fc89f99ab5"
+      },
+      "light": {
+        "step": 256,
+        "model_sha": "8eb0aeb35e1422d1ab802cd37a4eed037f550fe404ec5dd75d154e17fd9d4aab",
+        "val_sha": "90dd109d0be9ab5220c256c85c050adb89b0571867020289653097f5c3b1799b"
+      }
+    },
+    "rule": "mean of within-feed z-scores, light weight .4 if M<50 else .2"
+  },
+  "model_sha": "6871b8bfaa5afbde2a4eb8012946c712a2e2fd1db00201949c67aca004e07970",
+  "validation_sha": "92619427aa334d628df3e4bf10378bf1b44c201caad0947ecade7d47690514d2",
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "graph": 0.3870609172004316,
+        "light": 0.3803441699953154,
+        "constant": 0.38700989647399386,
+        "conditional": 0.3865058768769748
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -5.102072643781262e-05,
+          "ci95": [
+            -0.0009516186036855874,
+            0.0007813974599782133
+          ],
+          "better": 4469,
+          "worse": 4076
+        },
+        "conditional_minus_constant": {
+          "delta": -0.000504019597019109,
+          "ci95": [
+            -0.0011629940719177603,
+            0.0002156629717810907
+          ],
+          "better": 993,
+          "worse": 1071
+        },
+        "conditional_minus_graph": {
+          "delta": -0.0005550403234569218,
+          "ci95": [
+            -0.0016673350959973833,
+            0.0005902604904746873
+          ],
+          "better": 4945,
+          "worse": 4609
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "graph": 0.38305941128080245,
+        "light": 0.37794507266387867,
+        "constant": 0.3830232214172144,
+        "conditional": 0.3839177360108932,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -3.6189863588161446e-05,
+          "ci95": [
+            -0.0020327097620818535,
+            0.0018557015088207021
+          ],
+          "better": 621,
+          "worse": 608
+        },
+        "conditional_minus_constant": {
+          "delta": 0.000894514593678846,
+          "ci95": [
+            -0.0007875485981389463,
+            0.002662668134754002
+          ],
+          "better": 145,
+          "worse": 155
+        },
+        "conditional_minus_graph": {
+          "delta": 0.0008583247300906848,
+          "ci95": [
+            -0.0018746209736686251,
+            0.003522704272442564
+          ],
+          "better": 681,
+          "worse": 686
+        },
+        "conditional_minus_issued_swa512": {
+          "delta": -0.006888025327425868,
+          "ci95": [
+            -0.011288791667458761,
+            -0.0023128213677869667
+          ],
+          "better": 783,
+          "worse": 884
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "graph": 0.3878611834870675,
+        "light": 0.38059914805020695,
+        "constant": 0.3872249043786939,
+        "conditional": 0.3865729222405422,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -0.0006362791083735849,
+          "ci95": [
+            -0.002198276985841055,
+            0.0009203971732329792
+          ],
+          "better": 1489,
+          "worse": 1330
+        },
+        "conditional_minus_constant": {
+          "delta": -0.0006519821381517285,
+          "ci95": [
+            -0.0018588107471205467,
+            0.0005469091768824836
+          ],
+          "better": 344,
+          "worse": 358
+        },
+        "conditional_minus_graph": {
+          "delta": -0.0012882612465253134,
+          "ci95": [
+            -0.003316452243850966,
+            0.0008048437679636087
+          ],
+          "better": 1655,
+          "worse": 1508
+        },
+        "conditional_minus_issued_swa512": {
+          "delta": -0.004655865271637262,
+          "ci95": [
+            -0.007522600229797086,
+            -0.0015972648294883365
+          ],
+          "better": 1748,
+          "worse": 2067
+        }
+      }
+    }
+  }
+}

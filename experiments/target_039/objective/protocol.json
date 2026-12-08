@@ -1,0 +1,10 @@
+{
+  "objective": "Reach 0.39 Public NDCG. This experiment isolates two ways to improve adaptation from production-trained r02 checkpoints.",
+  "seeds": [666, 42, 2026],
+  "checkpoint": "One independently production-trained r02 epoch-0 checkpoint per seed. Begin from the same weights and RNG for each loss comparison.",
+  "control": "Original ListNet on the first 7,543 randomized val feeds. At most 12 epochs, patience 6, cosine horizon 20, learning rate 0.0001, batch 64. Earliest best full NDCG on the next 2,069 feeds chooses each checkpoint.",
+  "ndcg": "Same schedule, same fit and validation data as the matched control. Average of two losses: listwise cross-entropy using binary labels divided by IDCG, and positive-negative logistic comparisons weighted by the absolute swap discount at current predicted ranks. Normalize swap weights inside each feed and average over feeds with both labels.",
+  "expanded": "Original ListNet on the first 9,612 randomized feeds, including the 2,069 tuning feeds, for the exact epoch count selected for each standard control seed. Score only the last 4,811 feeds for this comparison.",
+  "validation": "Equal within-feed ordinal ranks across the same three seeds. Compare the new objective with the control and archived r02. Compare expanded fitting with both references on the late slice only. Report paired 95% intervals by user. The late slice was used in earlier experiments.",
+  "export": "Score the single new condition with higher late NDCG if its late score exceeds archived r02. Keep this condition's three-seed ensemble as a candidate to be tested on ODS. No public result is inferred from validation."
+}

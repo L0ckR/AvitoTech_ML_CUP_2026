@@ -1,0 +1,2620 @@
+{
+  "features": {
+    "shared": [
+      "has_missing_support",
+      "log_support_events",
+      "first_support_recency",
+      "log_median_donors",
+      "any_observed_history",
+      "log_observed_events",
+      "first_observed_recency",
+      "observed_max",
+      "observed_top3_mean",
+      "observed_recency_mean",
+      "observed_recency_max",
+      "center_max",
+      "center_top3_mean",
+      "center_recency_mean",
+      "center_recency_max"
+    ],
+    "incremental": [
+      "max_minus_center",
+      "top3_minus_center",
+      "recency_mean_minus_center",
+      "recency_max_minus_center",
+      "positive_margin_over_known_minus_center",
+      "recency_margin_over_known_minus_center"
+    ]
+  },
+  "public": 0.3727161009,
+  "waves": {
+    "fit": {
+      "feeds": 5006,
+      "candidates": 465096,
+      "positives": 7678,
+      "supported_feeds": 3403,
+      "supported_candidate_rows": 128957,
+      "supported_positives": 2306,
+      "feeds_with_supported_positive": 1780,
+      "base_full_ndcg": 0.38552372846614097,
+      "mean_abs_base_gap": 0.11603900937657344,
+      "effects": {
+        "ordinary_vs_base": {
+          "delta": 4.297285008559576e-05,
+          "top1_helped": 9,
+          "top1_hurt": 9,
+          "top1_changed": 106,
+          "feeds_helped": 512,
+          "feeds_hurt": 644,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 325,
+          "deep_to_top30": 13,
+          "top30_to_deep": 19,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_base": {
+          "delta": 0.0001953187339162948,
+          "top1_helped": 9,
+          "top1_hurt": 9,
+          "top1_changed": 105,
+          "feeds_helped": 503,
+          "feeds_hurt": 639,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 322,
+          "deep_to_top30": 13,
+          "top30_to_deep": 18,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": 9.727187615198096e-05,
+          "top1_helped": 8,
+          "top1_hurt": 7,
+          "top1_changed": 100,
+          "feeds_helped": 507,
+          "feeds_hurt": 626,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 325,
+          "deep_to_top30": 10,
+          "top30_to_deep": 18,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_vs_base": {
+          "delta": -4.9128650618570414e-05,
+          "top1_helped": 7,
+          "top1_hurt": 9,
+          "top1_changed": 102,
+          "feeds_helped": 504,
+          "feeds_hurt": 646,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 329,
+          "deep_to_top30": 12,
+          "top30_to_deep": 17,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_base": {
+          "delta": 0.0002457711054142143,
+          "top1_helped": 8,
+          "top1_hurt": 8,
+          "top1_changed": 106,
+          "feeds_helped": 512,
+          "feeds_hurt": 652,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 321,
+          "deep_to_top30": 13,
+          "top30_to_deep": 18,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_unit_vs_base": {
+          "delta": -5.7220879906622605e-05,
+          "top1_helped": 4,
+          "top1_hurt": 8,
+          "top1_changed": 111,
+          "feeds_helped": 526,
+          "feeds_hurt": 628,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 356,
+          "deep_to_top30": 12,
+          "top30_to_deep": 20,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_unit_vs_base": {
+          "delta": 3.1036930920732874e-05,
+          "top1_helped": 7,
+          "top1_hurt": 9,
+          "top1_changed": 111,
+          "feeds_helped": 497,
+          "feeds_hurt": 665,
+          "deep_positives_before": 2552,
+          "deep_rise_any": 329,
+          "deep_to_top30": 13,
+          "top30_to_deep": 16,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_ordinary": {
+          "delta": 0.00015234588383069902,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 7,
+          "feeds_helped": 131,
+          "feeds_hurt": 125,
+          "deep_positives_before": 2558,
+          "deep_rise_any": 89,
+          "deep_to_top30": 3,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": 9.804685776431384e-05,
+          "top1_helped": 1,
+          "top1_hurt": 2,
+          "top1_changed": 19,
+          "feeds_helped": 198,
+          "feeds_hurt": 212,
+          "deep_positives_before": 2560,
+          "deep_rise_any": 123,
+          "deep_to_top30": 8,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": 0.0002444473845348652,
+          "top1_helped": 2,
+          "top1_hurt": 0,
+          "top1_changed": 9,
+          "feeds_helped": 174,
+          "feeds_hurt": 155,
+          "deep_positives_before": 2557,
+          "deep_rise_any": 114,
+          "deep_to_top30": 3,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_ordinary": {
+          "delta": 0.00020279825532861854,
+          "top1_helped": 1,
+          "top1_hurt": 1,
+          "top1_changed": 25,
+          "feeds_helped": 215,
+          "feeds_hurt": 201,
+          "deep_positives_before": 2558,
+          "deep_rise_any": 133,
+          "deep_to_top30": 3,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_unit": {
+          "delta": 0.00030299198532083687,
+          "top1_helped": 7,
+          "top1_hurt": 3,
+          "top1_changed": 86,
+          "feeds_helped": 394,
+          "feeds_hurt": 426,
+          "deep_positives_before": 2560,
+          "deep_rise_any": 228,
+          "deep_to_top30": 13,
+          "top30_to_deep": 10,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_real_weight_unit": {
+          "delta": 0.0002147341744934814,
+          "top1_helped": 2,
+          "top1_hurt": 0,
+          "top1_changed": 34,
+          "feeds_helped": 269,
+          "feeds_hurt": 241,
+          "deep_positives_before": 2555,
+          "deep_rise_any": 193,
+          "deep_to_top30": 2,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "observed_choice": {
+        "all": {
+          "pairs": 2235,
+          "feeds": 1716,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5378537708083162,
+              "pair_accuracy": 0.538255033557047,
+              "positive_wins": 1203,
+              "negative_wins": 1032,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.5261818778864233,
+              "pair_accuracy": 0.5225950782997763,
+              "positive_wins": 1168,
+              "negative_wins": 1067,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5101988289488288,
+              "pair_accuracy": 0.5020134228187919,
+              "positive_wins": 1122,
+              "negative_wins": 1113,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5366191678691677,
+              "pair_accuracy": 0.5293064876957494,
+              "positive_wins": 1175,
+              "negative_wins": 1044,
+              "ties": 16
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5147986272986274,
+              "pair_accuracy": 0.5073825503355704,
+              "positive_wins": 1134,
+              "negative_wins": 1101,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5000170284261193,
+              "pair_accuracy": 0.5073825503355704,
+              "positive_wins": 1134,
+              "negative_wins": 1101,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.4870686342277251,
+              "pair_accuracy": 0.4841163310961969,
+              "positive_wins": 1082,
+              "negative_wins": 1153,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5051343332593331,
+              "pair_accuracy": 0.5033557046979866,
+              "positive_wins": 282,
+              "negative_wins": 267,
+              "ties": 1686
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.4903318903318903,
+              "pair_accuracy": 0.4935123042505593,
+              "positive_wins": 1103,
+              "negative_wins": 1132,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5287466742012197,
+              "pair_accuracy": 0.5243847874720358,
+              "positive_wins": 1172,
+              "negative_wins": 1063,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5551510568556023,
+              "pair_accuracy": 0.553020134228188,
+              "positive_wins": 1236,
+              "negative_wins": 999,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5548548253093707,
+              "pair_accuracy": 0.5539149888143177,
+              "positive_wins": 1238,
+              "negative_wins": 997,
+              "ties": 0
+            }
+          }
+        },
+        "base_gap_at_most_0_25": {
+          "pairs": 1943,
+          "feeds": 1484,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5180946935663918,
+              "pair_accuracy": 0.5239320638188368,
+              "positive_wins": 1018,
+              "negative_wins": 925,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.5173727309677446,
+              "pair_accuracy": 0.5193000514668039,
+              "positive_wins": 1009,
+              "negative_wins": 934,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5075214262377337,
+              "pair_accuracy": 0.5023160061760165,
+              "positive_wins": 976,
+              "negative_wins": 967,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5212094714958597,
+              "pair_accuracy": 0.5172413793103449,
+              "positive_wins": 999,
+              "negative_wins": 932,
+              "ties": 12
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5070227204661167,
+              "pair_accuracy": 0.503345342254246,
+              "positive_wins": 978,
+              "negative_wins": 965,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.49732018879593004,
+              "pair_accuracy": 0.5079773546062789,
+              "positive_wins": 987,
+              "negative_wins": 956,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.48782207422706064,
+              "pair_accuracy": 0.4863612969634586,
+              "positive_wins": 945,
+              "negative_wins": 998,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5103257376421126,
+              "pair_accuracy": 0.5087493566649511,
+              "positive_wins": 237,
+              "negative_wins": 203,
+              "ties": 1503
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.4881312645126661,
+              "pair_accuracy": 0.49047864127637675,
+              "positive_wins": 953,
+              "negative_wins": 990,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5276375615998257,
+              "pair_accuracy": 0.5244467318579517,
+              "positive_wins": 1019,
+              "negative_wins": 924,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.537685698922222,
+              "pair_accuracy": 0.5409161091096243,
+              "positive_wins": 1051,
+              "negative_wins": 892,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5378485470803531,
+              "pair_accuracy": 0.5419454451878538,
+              "positive_wins": 1053,
+              "negative_wins": 890,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_max": {
+          "pairs": 956,
+          "feeds": 828,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5417673107890498,
+              "pair_accuracy": 0.5460251046025104,
+              "positive_wins": 522,
+              "negative_wins": 434,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.523671497584541,
+              "pair_accuracy": 0.5240585774058577,
+              "positive_wins": 501,
+              "negative_wins": 455,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4763285024154589,
+              "pair_accuracy": 0.47594142259414224,
+              "positive_wins": 455,
+              "negative_wins": 501,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5440821256038648,
+              "pair_accuracy": 0.5397489539748954,
+              "positive_wins": 511,
+              "negative_wins": 435,
+              "ties": 10
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.4965780998389694,
+              "pair_accuracy": 0.4884937238493724,
+              "positive_wins": 467,
+              "negative_wins": 489,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5138486312399355,
+              "pair_accuracy": 0.5209205020920502,
+              "positive_wins": 498,
+              "negative_wins": 458,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.4618357487922705,
+              "pair_accuracy": 0.4665271966527197,
+              "positive_wins": 446,
+              "negative_wins": 510,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.504247181964573,
+              "pair_accuracy": 0.502092050209205,
+              "positive_wins": 124,
+              "negative_wins": 120,
+              "ties": 712
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.46956521739130436,
+              "pair_accuracy": 0.4769874476987448,
+              "positive_wins": 456,
+              "negative_wins": 500,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.536231884057971,
+              "pair_accuracy": 0.5345188284518828,
+              "positive_wins": 511,
+              "negative_wins": 445,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5596417069243156,
+              "pair_accuracy": 0.5617154811715481,
+              "positive_wins": 537,
+              "negative_wins": 419,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5580716586151369,
+              "pair_accuracy": 0.5606694560669456,
+              "positive_wins": 536,
+              "negative_wins": 420,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_readout": {
+          "pairs": 1037,
+          "feeds": 877,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5401368301026221,
+              "pair_accuracy": 0.5486981677917069,
+              "positive_wins": 569,
+              "negative_wins": 468,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.5168757126567842,
+              "pair_accuracy": 0.5130183220829315,
+              "positive_wins": 532,
+              "negative_wins": 505,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4934435575826683,
+              "pair_accuracy": 0.4869816779170685,
+              "positive_wins": 505,
+              "negative_wins": 532,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5355283162295702,
+              "pair_accuracy": 0.5366441658630665,
+              "positive_wins": 553,
+              "negative_wins": 477,
+              "ties": 7
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5212846826301785,
+              "pair_accuracy": 0.5120540019286403,
+              "positive_wins": 531,
+              "negative_wins": 506,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.49686431014823274,
+              "pair_accuracy": 0.5081967213114754,
+              "positive_wins": 527,
+              "negative_wins": 510,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.467892436335994,
+              "pair_accuracy": 0.46673095467695275,
+              "positive_wins": 484,
+              "negative_wins": 553,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5059815659445075,
+              "pair_accuracy": 0.5067502410800385,
+              "positive_wins": 117,
+              "negative_wins": 103,
+              "ties": 817
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.46445267958950975,
+              "pair_accuracy": 0.46673095467695275,
+              "positive_wins": 484,
+              "negative_wins": 553,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.53554732041049,
+              "pair_accuracy": 0.5332690453230472,
+              "positive_wins": 553,
+              "negative_wins": 484,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.555919802356518,
+              "pair_accuracy": 0.5583413693346191,
+              "positive_wins": 579,
+              "negative_wins": 458,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5573451159255032,
+              "pair_accuracy": 0.5612343297974928,
+              "positive_wins": 582,
+              "negative_wins": 455,
+              "ties": 0
+            }
+          }
+        },
+        "actual_full_score_disagrees": {
+          "pairs": 66,
+          "feeds": 65,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5692307692307692,
+              "pair_accuracy": 0.5606060606060606,
+              "positive_wins": 37,
+              "negative_wins": 29,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.5384615384615385,
+              "pair_accuracy": 0.5454545454545454,
+              "positive_wins": 36,
+              "negative_wins": 30,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5846153846153848,
+              "pair_accuracy": 0.5909090909090909,
+              "positive_wins": 39,
+              "negative_wins": 27,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5307692307692307,
+              "pair_accuracy": 0.5378787878787878,
+              "positive_wins": 35,
+              "negative_wins": 30,
+              "ties": 1
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.6384615384615384,
+              "pair_accuracy": 0.6363636363636364,
+              "positive_wins": 42,
+              "negative_wins": 24,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.43846153846153846,
+              "pair_accuracy": 0.4393939393939394,
+              "positive_wins": 29,
+              "negative_wins": 37,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5307692307692309,
+              "pair_accuracy": 0.5303030303030303,
+              "positive_wins": 35,
+              "negative_wins": 31,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5384615384615383,
+              "pair_accuracy": 0.5378787878787878,
+              "positive_wins": 17,
+              "negative_wins": 12,
+              "ties": 37
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5,
+              "pair_accuracy": 0.5,
+              "positive_wins": 33,
+              "negative_wins": 33,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5461538461538462,
+              "pair_accuracy": 0.5454545454545454,
+              "positive_wins": 36,
+              "negative_wins": 30,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.48461538461538467,
+              "pair_accuracy": 0.48484848484848486,
+              "positive_wins": 32,
+              "negative_wins": 34,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5153846153846154,
+              "pair_accuracy": 0.5151515151515151,
+              "positive_wins": 34,
+              "negative_wins": 32,
+              "ties": 0
+            }
+          }
+        }
+      }
+    },
+    "prior": {
+      "feeds": 2524,
+      "candidates": 261151,
+      "positives": 3802,
+      "supported_feeds": 1705,
+      "supported_candidate_rows": 72327,
+      "supported_positives": 1175,
+      "feeds_with_supported_positive": 892,
+      "base_full_ndcg": 0.36537320340111124,
+      "mean_abs_base_gap": 0.10590196764423973,
+      "effects": {
+        "ordinary_vs_base": {
+          "delta": 3.1465248130138795e-05,
+          "top1_helped": 4,
+          "top1_hurt": 2,
+          "top1_changed": 56,
+          "feeds_helped": 292,
+          "feeds_hurt": 345,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 251,
+          "deep_to_top30": 10,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_base": {
+          "delta": 8.349972381787445e-05,
+          "top1_helped": 4,
+          "top1_hurt": 2,
+          "top1_changed": 58,
+          "feeds_helped": 287,
+          "feeds_hurt": 346,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 244,
+          "deep_to_top30": 9,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": 0.00022728303592600406,
+          "top1_helped": 5,
+          "top1_hurt": 2,
+          "top1_changed": 56,
+          "feeds_helped": 284,
+          "feeds_hurt": 342,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 245,
+          "deep_to_top30": 8,
+          "top30_to_deep": 7,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_vs_base": {
+          "delta": 3.65271575577616e-05,
+          "top1_helped": 4,
+          "top1_hurt": 2,
+          "top1_changed": 57,
+          "feeds_helped": 284,
+          "feeds_hurt": 352,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 247,
+          "deep_to_top30": 9,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_base": {
+          "delta": -9.104167059147254e-05,
+          "top1_helped": 3,
+          "top1_hurt": 3,
+          "top1_changed": 59,
+          "feeds_helped": 290,
+          "feeds_hurt": 357,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 251,
+          "deep_to_top30": 9,
+          "top30_to_deep": 7,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_unit_vs_base": {
+          "delta": -0.00014070593022926957,
+          "top1_helped": 5,
+          "top1_hurt": 4,
+          "top1_changed": 62,
+          "feeds_helped": 271,
+          "feeds_hurt": 355,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 239,
+          "deep_to_top30": 8,
+          "top30_to_deep": 11,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_unit_vs_base": {
+          "delta": -0.00020556256340351704,
+          "top1_helped": 3,
+          "top1_hurt": 2,
+          "top1_changed": 58,
+          "feeds_helped": 282,
+          "feeds_hurt": 362,
+          "deep_positives_before": 1426,
+          "deep_rise_any": 245,
+          "deep_to_top30": 10,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_ordinary": {
+          "delta": 5.20344756877357e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 2,
+          "feeds_helped": 75,
+          "feeds_hurt": 88,
+          "deep_positives_before": 1424,
+          "deep_rise_any": 53,
+          "deep_to_top30": 0,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": -0.00014378331210812957,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 10,
+          "feeds_helped": 119,
+          "feeds_hurt": 131,
+          "deep_positives_before": 1425,
+          "deep_rise_any": 92,
+          "deep_to_top30": 1,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": 4.697256626011285e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 5,
+          "feeds_helped": 94,
+          "feeds_hurt": 90,
+          "deep_positives_before": 1425,
+          "deep_rise_any": 76,
+          "deep_to_top30": 0,
+          "top30_to_deep": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_ordinary": {
+          "delta": -0.00012250691872161133,
+          "top1_helped": 0,
+          "top1_hurt": 2,
+          "top1_changed": 5,
+          "feeds_helped": 116,
+          "feeds_hurt": 137,
+          "deep_positives_before": 1424,
+          "deep_rise_any": 95,
+          "deep_to_top30": 1,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_unit": {
+          "delta": 4.966425963779698e-05,
+          "top1_helped": 2,
+          "top1_hurt": 3,
+          "top1_changed": 43,
+          "feeds_helped": 220,
+          "feeds_hurt": 227,
+          "deep_positives_before": 1429,
+          "deep_rise_any": 179,
+          "deep_to_top30": 11,
+          "top30_to_deep": 6,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_real_weight_unit": {
+          "delta": 0.00011452089281204445,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 9,
+          "feeds_helped": 148,
+          "feeds_hurt": 137,
+          "deep_positives_before": 1424,
+          "deep_rise_any": 132,
+          "deep_to_top30": 2,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "observed_choice": {
+        "all": {
+          "pairs": 1154,
+          "feeds": 874,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5425454313040126,
+              "pair_accuracy": 0.5450606585788561,
+              "positive_wins": 629,
+              "negative_wins": 525,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.4996345378496408,
+              "pair_accuracy": 0.49220103986135183,
+              "positive_wins": 568,
+              "negative_wins": 586,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4989798911995708,
+              "pair_accuracy": 0.49220103986135183,
+              "positive_wins": 568,
+              "negative_wins": 586,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5089795978239914,
+              "pair_accuracy": 0.5038994800693241,
+              "positive_wins": 576,
+              "negative_wins": 567,
+              "ties": 11
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5189153904828963,
+              "pair_accuracy": 0.5086655112651647,
+              "positive_wins": 587,
+              "negative_wins": 567,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5029172010293292,
+              "pair_accuracy": 0.49913344887348354,
+              "positive_wins": 576,
+              "negative_wins": 578,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5136633389493802,
+              "pair_accuracy": 0.512998266897747,
+              "positive_wins": 592,
+              "negative_wins": 562,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.49576114198539833,
+              "pair_accuracy": 0.4987001733102253,
+              "positive_wins": 162,
+              "negative_wins": 165,
+              "ties": 827
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.48518589534035755,
+              "pair_accuracy": 0.48440207972270366,
+              "positive_wins": 559,
+              "negative_wins": 595,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5175012154131148,
+              "pair_accuracy": 0.5121317157712305,
+              "positive_wins": 591,
+              "negative_wins": 563,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5470340776690892,
+              "pair_accuracy": 0.5459272097053726,
+              "positive_wins": 630,
+              "negative_wins": 524,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5479875483021936,
+              "pair_accuracy": 0.5450606585788561,
+              "positive_wins": 629,
+              "negative_wins": 525,
+              "ties": 0
+            }
+          }
+        },
+        "base_gap_at_most_0_25": {
+          "pairs": 1018,
+          "feeds": 770,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5280877455877453,
+              "pair_accuracy": 0.5324165029469549,
+              "positive_wins": 542,
+              "negative_wins": 476,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.49724442224442233,
+              "pair_accuracy": 0.4931237721021611,
+              "positive_wins": 502,
+              "negative_wins": 516,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4915168165168166,
+              "pair_accuracy": 0.4862475442043222,
+              "positive_wins": 495,
+              "negative_wins": 523,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.4996203796203797,
+              "pair_accuracy": 0.4955795677799607,
+              "positive_wins": 500,
+              "negative_wins": 509,
+              "ties": 9
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5110805860805859,
+              "pair_accuracy": 0.5058939096267191,
+              "positive_wins": 515,
+              "negative_wins": 503,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5012920412920414,
+              "pair_accuracy": 0.49803536345776034,
+              "positive_wins": 507,
+              "negative_wins": 511,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.49660339660339664,
+              "pair_accuracy": 0.49803536345776034,
+              "positive_wins": 507,
+              "negative_wins": 511,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.49942640692640683,
+              "pair_accuracy": 0.5009823182711198,
+              "positive_wins": 140,
+              "negative_wins": 138,
+              "ties": 740
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.48087828837828844,
+              "pair_accuracy": 0.4823182711198428,
+              "positive_wins": 491,
+              "negative_wins": 527,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5143115218115214,
+              "pair_accuracy": 0.5147347740667977,
+              "positive_wins": 524,
+              "negative_wins": 494,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5338320013320011,
+              "pair_accuracy": 0.5333988212180747,
+              "positive_wins": 543,
+              "negative_wins": 475,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5342649017649015,
+              "pair_accuracy": 0.5324165029469549,
+              "positive_wins": 542,
+              "negative_wins": 476,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_max": {
+          "pairs": 462,
+          "feeds": 397,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5438706968933666,
+              "pair_accuracy": 0.5562770562770563,
+              "positive_wins": 257,
+              "negative_wins": 205,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.5064771500539763,
+              "pair_accuracy": 0.5,
+              "positive_wins": 231,
+              "negative_wins": 231,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4935228499460238,
+              "pair_accuracy": 0.5,
+              "positive_wins": 231,
+              "negative_wins": 231,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5077665827036103,
+              "pair_accuracy": 0.512987012987013,
+              "positive_wins": 235,
+              "negative_wins": 223,
+              "ties": 4
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5417416336811799,
+              "pair_accuracy": 0.538961038961039,
+              "positive_wins": 249,
+              "negative_wins": 213,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5144536403982246,
+              "pair_accuracy": 0.5064935064935064,
+              "positive_wins": 234,
+              "negative_wins": 228,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5006597097277198,
+              "pair_accuracy": 0.5064935064935064,
+              "positive_wins": 234,
+              "negative_wins": 228,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.48625104953820303,
+              "pair_accuracy": 0.49242424242424243,
+              "positive_wins": 67,
+              "negative_wins": 74,
+              "ties": 321
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5185018591819596,
+              "pair_accuracy": 0.5194805194805194,
+              "positive_wins": 240,
+              "negative_wins": 222,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5249490224301304,
+              "pair_accuracy": 0.512987012987013,
+              "positive_wins": 237,
+              "negative_wins": 225,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5489684538802924,
+              "pair_accuracy": 0.5562770562770563,
+              "positive_wins": 257,
+              "negative_wins": 205,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5407820558954057,
+              "pair_accuracy": 0.5476190476190477,
+              "positive_wins": 253,
+              "negative_wins": 209,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_readout": {
+          "pairs": 552,
+          "feeds": 463,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5591792656587473,
+              "pair_accuracy": 0.5634057971014492,
+              "positive_wins": 311,
+              "negative_wins": 241,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.49399876581302077,
+              "pair_accuracy": 0.4855072463768116,
+              "positive_wins": 268,
+              "negative_wins": 284,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.4750077136686208,
+              "pair_accuracy": 0.47282608695652173,
+              "positive_wins": 261,
+              "negative_wins": 291,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.47537796976241903,
+              "pair_accuracy": 0.4773550724637681,
+              "positive_wins": 262,
+              "negative_wins": 287,
+              "ties": 3
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.517324899722308,
+              "pair_accuracy": 0.5126811594202898,
+              "positive_wins": 283,
+              "negative_wins": 269,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.48885117762007624,
+              "pair_accuracy": 0.4891304347826087,
+              "positive_wins": 270,
+              "negative_wins": 282,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.495490075079708,
+              "pair_accuracy": 0.49818840579710144,
+              "positive_wins": 275,
+              "negative_wins": 277,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.49739020878329737,
+              "pair_accuracy": 0.4954710144927536,
+              "positive_wins": 69,
+              "negative_wins": 74,
+              "ties": 409
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.46309266687236456,
+              "pair_accuracy": 0.47101449275362317,
+              "positive_wins": 260,
+              "negative_wins": 292,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5369073331276356,
+              "pair_accuracy": 0.5289855072463768,
+              "positive_wins": 292,
+              "negative_wins": 260,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5290651033631596,
+              "pair_accuracy": 0.5380434782608695,
+              "positive_wins": 297,
+              "negative_wins": 255,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5332047721896536,
+              "pair_accuracy": 0.5398550724637681,
+              "positive_wins": 298,
+              "negative_wins": 254,
+              "ties": 0
+            }
+          }
+        },
+        "actual_full_score_disagrees": {
+          "pairs": 33,
+          "feeds": 33,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.4545454545454545,
+              "pair_accuracy": 0.45454545454545453,
+              "positive_wins": 15,
+              "negative_wins": 18,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.6666666666666667,
+              "pair_accuracy": 0.6666666666666666,
+              "positive_wins": 22,
+              "negative_wins": 11,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.36363636363636365,
+              "pair_accuracy": 0.36363636363636365,
+              "positive_wins": 12,
+              "negative_wins": 21,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.6060606060606061,
+              "pair_accuracy": 0.6060606060606061,
+              "positive_wins": 19,
+              "negative_wins": 12,
+              "ties": 2
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.48484848484848486,
+              "pair_accuracy": 0.48484848484848486,
+              "positive_wins": 16,
+              "negative_wins": 17,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.6060606060606061,
+              "pair_accuracy": 0.6060606060606061,
+              "positive_wins": 20,
+              "negative_wins": 13,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5151515151515151,
+              "pair_accuracy": 0.5151515151515151,
+              "positive_wins": 17,
+              "negative_wins": 16,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5,
+              "pair_accuracy": 0.5,
+              "positive_wins": 10,
+              "negative_wins": 10,
+              "ties": 13
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5454545454545455,
+              "pair_accuracy": 0.5454545454545454,
+              "positive_wins": 18,
+              "negative_wins": 15,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5757575757575758,
+              "pair_accuracy": 0.5757575757575758,
+              "positive_wins": 19,
+              "negative_wins": 14,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5151515151515151,
+              "pair_accuracy": 0.5151515151515151,
+              "positive_wins": 17,
+              "negative_wins": 16,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.48484848484848486,
+              "pair_accuracy": 0.48484848484848486,
+              "positive_wins": 16,
+              "negative_wins": 17,
+              "ties": 0
+            }
+          }
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "positives": 3125,
+      "supported_feeds": 1379,
+      "supported_candidate_rows": 53010,
+      "supported_positives": 913,
+      "feeds_with_supported_positive": 724,
+      "base_full_ndcg": 0.3836177174603258,
+      "mean_abs_base_gap": 0.11204583485671613,
+      "effects": {
+        "ordinary_vs_base": {
+          "delta": -0.0008156443208165444,
+          "top1_helped": 2,
+          "top1_hurt": 5,
+          "top1_changed": 38,
+          "feeds_helped": 203,
+          "feeds_hurt": 258,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 149,
+          "deep_to_top30": 10,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_base": {
+          "delta": -0.0008600686066383699,
+          "top1_helped": 2,
+          "top1_hurt": 5,
+          "top1_changed": 40,
+          "feeds_helped": 204,
+          "feeds_hurt": 261,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 148,
+          "deep_to_top30": 10,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": -0.0005567937400400638,
+          "top1_helped": 2,
+          "top1_hurt": 4,
+          "top1_changed": 44,
+          "feeds_helped": 196,
+          "feeds_hurt": 265,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 149,
+          "deep_to_top30": 9,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_vs_base": {
+          "delta": -0.0008175165115444149,
+          "top1_helped": 2,
+          "top1_hurt": 5,
+          "top1_changed": 41,
+          "feeds_helped": 207,
+          "feeds_hurt": 258,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 151,
+          "deep_to_top30": 10,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_base": {
+          "delta": -0.0008348520859011635,
+          "top1_helped": 2,
+          "top1_hurt": 5,
+          "top1_changed": 41,
+          "feeds_helped": 204,
+          "feeds_hurt": 277,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 150,
+          "deep_to_top30": 9,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_unit_vs_base": {
+          "delta": -0.0005107857737983421,
+          "top1_helped": 2,
+          "top1_hurt": 3,
+          "top1_changed": 46,
+          "feeds_helped": 201,
+          "feeds_hurt": 286,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 162,
+          "deep_to_top30": 8,
+          "top30_to_deep": 9,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_unit_vs_base": {
+          "delta": -0.0007364766758572431,
+          "top1_helped": 3,
+          "top1_hurt": 5,
+          "top1_changed": 42,
+          "feeds_helped": 209,
+          "feeds_hurt": 267,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 157,
+          "deep_to_top30": 11,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_ordinary": {
+          "delta": -4.4424285821825484e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 2,
+          "feeds_helped": 55,
+          "feeds_hurt": 53,
+          "deep_positives_before": 1104,
+          "deep_rise_any": 37,
+          "deep_to_top30": 0,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": -0.00030327486659830583,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 16,
+          "feeds_helped": 87,
+          "feeds_hurt": 74,
+          "deep_positives_before": 1107,
+          "deep_rise_any": 70,
+          "deep_to_top30": 2,
+          "top30_to_deep": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": -4.255209509395495e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 3,
+          "feeds_helped": 61,
+          "feeds_hurt": 63,
+          "deep_positives_before": 1104,
+          "deep_rise_any": 47,
+          "deep_to_top30": 0,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_ordinary": {
+          "delta": -1.9207765084619195e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 3,
+          "feeds_helped": 92,
+          "feeds_hurt": 89,
+          "deep_positives_before": 1104,
+          "deep_rise_any": 69,
+          "deep_to_top30": 0,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_unit": {
+          "delta": -0.00032406631210282137,
+          "top1_helped": 0,
+          "top1_hurt": 2,
+          "top1_changed": 29,
+          "feeds_helped": 174,
+          "feeds_hurt": 162,
+          "deep_positives_before": 1112,
+          "deep_rise_any": 119,
+          "deep_to_top30": 8,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_real_weight_unit": {
+          "delta": -9.837541004392035e-05,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 11,
+          "feeds_helped": 116,
+          "feeds_hurt": 106,
+          "deep_positives_before": 1103,
+          "deep_rise_any": 83,
+          "deep_to_top30": 0,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "observed_choice": {
+        "all": {
+          "pairs": 888,
+          "feeds": 700,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5594642857142857,
+              "pair_accuracy": 0.5540540540540541,
+              "positive_wins": 492,
+              "negative_wins": 396,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.49359523809523814,
+              "pair_accuracy": 0.4988738738738739,
+              "positive_wins": 443,
+              "negative_wins": 445,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5147117346938775,
+              "pair_accuracy": 0.5123873873873874,
+              "positive_wins": 455,
+              "negative_wins": 433,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5310892857142857,
+              "pair_accuracy": 0.527027027027027,
+              "positive_wins": 465,
+              "negative_wins": 417,
+              "ties": 6
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5069022108843537,
+              "pair_accuracy": 0.5033783783783784,
+              "positive_wins": 447,
+              "negative_wins": 441,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.4998928571428572,
+              "pair_accuracy": 0.5101351351351351,
+              "positive_wins": 453,
+              "negative_wins": 435,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.4826692176870749,
+              "pair_accuracy": 0.48536036036036034,
+              "positive_wins": 431,
+              "negative_wins": 457,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4865119047619048,
+              "pair_accuracy": 0.4938063063063063,
+              "positive_wins": 112,
+              "negative_wins": 123,
+              "ties": 653
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5198392857142857,
+              "pair_accuracy": 0.5056306306306306,
+              "positive_wins": 449,
+              "negative_wins": 439,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.48496683673469393,
+              "pair_accuracy": 0.4797297297297297,
+              "positive_wins": 426,
+              "negative_wins": 462,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5463690476190477,
+              "pair_accuracy": 0.5371621621621622,
+              "positive_wins": 477,
+              "negative_wins": 411,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5536309523809524,
+              "pair_accuracy": 0.5472972972972973,
+              "positive_wins": 486,
+              "negative_wins": 402,
+              "ties": 0
+            }
+          }
+        },
+        "base_gap_at_most_0_25": {
+          "pairs": 782,
+          "feeds": 615,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5289788125153975,
+              "pair_accuracy": 0.5242966751918159,
+              "positive_wins": 410,
+              "negative_wins": 372,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.49307957625030796,
+              "pair_accuracy": 0.4961636828644501,
+              "positive_wins": 388,
+              "negative_wins": 394,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5094068736141905,
+              "pair_accuracy": 0.5115089514066496,
+              "positive_wins": 400,
+              "negative_wins": 382,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.518534737620103,
+              "pair_accuracy": 0.5147058823529411,
+              "positive_wins": 400,
+              "negative_wins": 377,
+              "ties": 5
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5058148558758313,
+              "pair_accuracy": 0.5,
+              "positive_wins": 391,
+              "negative_wins": 391,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.49740206947524024,
+              "pair_accuracy": 0.5051150895140665,
+              "positive_wins": 395,
+              "negative_wins": 387,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.4751336536092634,
+              "pair_accuracy": 0.4820971867007673,
+              "positive_wins": 377,
+              "negative_wins": 405,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4950135501355011,
+              "pair_accuracy": 0.5,
+              "positive_wins": 102,
+              "negative_wins": 102,
+              "ties": 578
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.515843187977334,
+              "pair_accuracy": 0.49872122762148335,
+              "positive_wins": 390,
+              "negative_wins": 392,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.47595035723084506,
+              "pair_accuracy": 0.46930946291560105,
+              "positive_wins": 367,
+              "negative_wins": 415,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5132483370288244,
+              "pair_accuracy": 0.5051150895140665,
+              "positive_wins": 395,
+              "negative_wins": 387,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5223269278147323,
+              "pair_accuracy": 0.5166240409207161,
+              "positive_wins": 404,
+              "negative_wins": 378,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_max": {
+          "pairs": 376,
+          "feeds": 329,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5569546967723259,
+              "pair_accuracy": 0.5611702127659575,
+              "positive_wins": 211,
+              "negative_wins": 165,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.46873643074250965,
+              "pair_accuracy": 0.48404255319148937,
+              "positive_wins": 182,
+              "negative_wins": 194,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5312635692574901,
+              "pair_accuracy": 0.5159574468085106,
+              "positive_wins": 194,
+              "negative_wins": 182,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5315892314372556,
+              "pair_accuracy": 0.526595744680851,
+              "positive_wins": 196,
+              "negative_wins": 176,
+              "ties": 4
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.4914965986394557,
+              "pair_accuracy": 0.4867021276595745,
+              "positive_wins": 183,
+              "negative_wins": 193,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5105297438124184,
+              "pair_accuracy": 0.523936170212766,
+              "positive_wins": 197,
+              "negative_wins": 179,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.4807931683311621,
+              "pair_accuracy": 0.4787234042553192,
+              "positive_wins": 180,
+              "negative_wins": 196,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4927811550151974,
+              "pair_accuracy": 0.4920212765957447,
+              "positive_wins": 46,
+              "negative_wins": 52,
+              "ties": 278
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5147995368360109,
+              "pair_accuracy": 0.5026595744680851,
+              "positive_wins": 189,
+              "negative_wins": 187,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.4782240555796785,
+              "pair_accuracy": 0.47074468085106386,
+              "positive_wins": 177,
+              "negative_wins": 199,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.521059487624837,
+              "pair_accuracy": 0.5186170212765957,
+              "positive_wins": 195,
+              "negative_wins": 181,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5362570560138948,
+              "pair_accuracy": 0.5345744680851063,
+              "positive_wins": 201,
+              "negative_wins": 175,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_readout": {
+          "pairs": 405,
+          "feeds": 360,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5962962962962963,
+              "pair_accuracy": 0.5950617283950618,
+              "positive_wins": 241,
+              "negative_wins": 164,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.48888888888888893,
+              "pair_accuracy": 0.5012345679012346,
+              "positive_wins": 203,
+              "negative_wins": 202,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5009259259259259,
+              "pair_accuracy": 0.5111111111111111,
+              "positive_wins": 207,
+              "negative_wins": 198,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5246527777777776,
+              "pair_accuracy": 0.5271604938271605,
+              "positive_wins": 212,
+              "negative_wins": 190,
+              "ties": 3
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.5048611111111111,
+              "pair_accuracy": 0.508641975308642,
+              "positive_wins": 206,
+              "negative_wins": 199,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.49884259259259256,
+              "pair_accuracy": 0.508641975308642,
+              "positive_wins": 206,
+              "negative_wins": 199,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.47291666666666665,
+              "pair_accuracy": 0.4765432098765432,
+              "positive_wins": 193,
+              "negative_wins": 212,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4697916666666666,
+              "pair_accuracy": 0.47160493827160493,
+              "positive_wins": 37,
+              "negative_wins": 60,
+              "ties": 308
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5344907407407407,
+              "pair_accuracy": 0.528395061728395,
+              "positive_wins": 214,
+              "negative_wins": 191,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.46550925925925923,
+              "pair_accuracy": 0.47160493827160493,
+              "positive_wins": 191,
+              "negative_wins": 214,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5425925925925925,
+              "pair_accuracy": 0.5456790123456791,
+              "positive_wins": 221,
+              "negative_wins": 184,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5488425925925926,
+              "pair_accuracy": 0.5555555555555556,
+              "positive_wins": 225,
+              "negative_wins": 180,
+              "ties": 0
+            }
+          }
+        },
+        "actual_full_score_disagrees": {
+          "pairs": 25,
+          "feeds": 25,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.6800000000000002,
+              "pair_accuracy": 0.68,
+              "positive_wins": 17,
+              "negative_wins": 8,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.4799999999999999,
+              "pair_accuracy": 0.48,
+              "positive_wins": 12,
+              "negative_wins": 13,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.6400000000000001,
+              "pair_accuracy": 0.64,
+              "positive_wins": 16,
+              "negative_wins": 9,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.47999999999999987,
+              "pair_accuracy": 0.48,
+              "positive_wins": 12,
+              "negative_wins": 13,
+              "ties": 0
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.43999999999999995,
+              "pair_accuracy": 0.44,
+              "positive_wins": 11,
+              "negative_wins": 14,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5199999999999999,
+              "pair_accuracy": 0.52,
+              "positive_wins": 13,
+              "negative_wins": 12,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.6,
+              "pair_accuracy": 0.6,
+              "positive_wins": 15,
+              "negative_wins": 10,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5800000000000001,
+              "pair_accuracy": 0.58,
+              "positive_wins": 8,
+              "negative_wins": 4,
+              "ties": 13
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.36,
+              "pair_accuracy": 0.36,
+              "positive_wins": 9,
+              "negative_wins": 16,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5199999999999999,
+              "pair_accuracy": 0.52,
+              "positive_wins": 13,
+              "negative_wins": 12,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.32,
+              "pair_accuracy": 0.32,
+              "positive_wins": 8,
+              "negative_wins": 17,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.6800000000000002,
+              "pair_accuracy": 0.68,
+              "positive_wins": 17,
+              "negative_wins": 8,
+              "ties": 0
+            }
+          }
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "positives": 7361,
+      "supported_feeds": 3134,
+      "supported_candidate_rows": 118579,
+      "supported_positives": 2088,
+      "feeds_with_supported_positive": 1561,
+      "base_full_ndcg": 0.3829634213681394,
+      "mean_abs_base_gap": 0.12027112686291282,
+      "effects": {
+        "ordinary_vs_base": {
+          "delta": -0.0002246695123066098,
+          "top1_helped": 6,
+          "top1_hurt": 10,
+          "top1_changed": 95,
+          "feeds_helped": 434,
+          "feeds_hurt": 605,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 342,
+          "deep_to_top30": 13,
+          "top30_to_deep": 16,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_base": {
+          "delta": -0.0003055221343360734,
+          "top1_helped": 6,
+          "top1_hurt": 10,
+          "top1_changed": 100,
+          "feeds_helped": 439,
+          "feeds_hurt": 620,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 338,
+          "deep_to_top30": 13,
+          "top30_to_deep": 15,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": -0.00023469455673511485,
+          "top1_helped": 6,
+          "top1_hurt": 9,
+          "top1_changed": 86,
+          "feeds_helped": 433,
+          "feeds_hurt": 596,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 322,
+          "deep_to_top30": 13,
+          "top30_to_deep": 16,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_vs_base": {
+          "delta": -0.00016785694982397777,
+          "top1_helped": 6,
+          "top1_hurt": 9,
+          "top1_changed": 93,
+          "feeds_helped": 437,
+          "feeds_hurt": 606,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 336,
+          "deep_to_top30": 14,
+          "top30_to_deep": 15,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_base": {
+          "delta": -0.00017712620062132372,
+          "top1_helped": 7,
+          "top1_hurt": 10,
+          "top1_changed": 107,
+          "feeds_helped": 457,
+          "feeds_hurt": 620,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 348,
+          "deep_to_top30": 14,
+          "top30_to_deep": 15,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_unit_vs_base": {
+          "delta": -0.00014517772266116298,
+          "top1_helped": 8,
+          "top1_hurt": 10,
+          "top1_changed": 103,
+          "feeds_helped": 484,
+          "feeds_hurt": 590,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 368,
+          "deep_to_top30": 9,
+          "top30_to_deep": 15,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_real_weight_unit_vs_base": {
+          "delta": -4.6024845245211705e-05,
+          "top1_helped": 7,
+          "top1_hurt": 9,
+          "top1_changed": 95,
+          "feeds_helped": 458,
+          "feeds_hurt": 615,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 341,
+          "deep_to_top30": 14,
+          "top30_to_deep": 17,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_ordinary": {
+          "delta": -8.085262202946357e-05,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 7,
+          "feeds_helped": 116,
+          "feeds_hurt": 146,
+          "deep_positives_before": 2564,
+          "deep_rise_any": 106,
+          "deep_to_top30": 1,
+          "top30_to_deep": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": -7.082757760095854e-05,
+          "top1_helped": 2,
+          "top1_hurt": 3,
+          "top1_changed": 25,
+          "feeds_helped": 175,
+          "feeds_hurt": 221,
+          "deep_positives_before": 2564,
+          "deep_rise_any": 140,
+          "deep_to_top30": 3,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": -0.00013766518451209555,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 13,
+          "feeds_helped": 159,
+          "feeds_hurt": 146,
+          "deep_positives_before": 2562,
+          "deep_rise_any": 142,
+          "deep_to_top30": 1,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_ordinary": {
+          "delta": 4.7543311685286035e-05,
+          "top1_helped": 2,
+          "top1_hurt": 1,
+          "top1_changed": 18,
+          "feeds_helped": 204,
+          "feeds_hurt": 218,
+          "deep_positives_before": 2564,
+          "deep_rise_any": 172,
+          "deep_to_top30": 3,
+          "top30_to_deep": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_unit": {
+          "delta": -3.1948477960160836e-05,
+          "top1_helped": 5,
+          "top1_hurt": 6,
+          "top1_changed": 85,
+          "feeds_helped": 344,
+          "feeds_hurt": 406,
+          "deep_positives_before": 2567,
+          "deep_rise_any": 257,
+          "deep_to_top30": 12,
+          "top30_to_deep": 7,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_unit_vs_sham_real_weight_unit": {
+          "delta": -0.0001311013553761121,
+          "top1_helped": 2,
+          "top1_hurt": 3,
+          "top1_changed": 29,
+          "feeds_helped": 262,
+          "feeds_hurt": 233,
+          "deep_positives_before": 2564,
+          "deep_rise_any": 238,
+          "deep_to_top30": 4,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "observed_choice": {
+        "all": {
+          "pairs": 2028,
+          "feeds": 1511,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5591647414281429,
+              "pair_accuracy": 0.5537475345167653,
+              "positive_wins": 1123,
+              "negative_wins": 905,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.498216235195057,
+              "pair_accuracy": 0.4960552268244576,
+              "positive_wins": 1006,
+              "negative_wins": 1022,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5301987702715696,
+              "pair_accuracy": 0.5310650887573964,
+              "positive_wins": 1077,
+              "negative_wins": 951,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5481206803344457,
+              "pair_accuracy": 0.5426528599605522,
+              "positive_wins": 1094,
+              "negative_wins": 921,
+              "ties": 13
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.49005128447550667,
+              "pair_accuracy": 0.4881656804733728,
+              "positive_wins": 990,
+              "negative_wins": 1038,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5004359362234939,
+              "pair_accuracy": 0.5029585798816568,
+              "positive_wins": 1020,
+              "negative_wins": 1008,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5226922996115582,
+              "pair_accuracy": 0.5266272189349113,
+              "positive_wins": 1068,
+              "negative_wins": 960,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.49363584426456697,
+              "pair_accuracy": 0.4948224852071006,
+              "positive_wins": 234,
+              "negative_wins": 255,
+              "ties": 1539
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.4990779460997858,
+              "pair_accuracy": 0.49506903353057197,
+              "positive_wins": 1004,
+              "negative_wins": 1024,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.516412688715799,
+              "pair_accuracy": 0.51232741617357,
+              "positive_wins": 1039,
+              "negative_wins": 989,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5691108105072364,
+              "pair_accuracy": 0.5631163708086785,
+              "positive_wins": 1142,
+              "negative_wins": 886,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5676496090129444,
+              "pair_accuracy": 0.5616370808678501,
+              "positive_wins": 1139,
+              "negative_wins": 889,
+              "ties": 0
+            }
+          }
+        },
+        "base_gap_at_most_0_25": {
+          "pairs": 1755,
+          "feeds": 1304,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5337422610620466,
+              "pair_accuracy": 0.5321937321937322,
+              "positive_wins": 934,
+              "negative_wins": 821,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.48152598934807533,
+              "pair_accuracy": 0.4877492877492878,
+              "positive_wins": 856,
+              "negative_wins": 899,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5143652806804649,
+              "pair_accuracy": 0.5196581196581197,
+              "positive_wins": 912,
+              "negative_wins": 843,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5365289575795714,
+              "pair_accuracy": 0.5321937321937322,
+              "positive_wins": 930,
+              "negative_wins": 817,
+              "ties": 8
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.46841162629122757,
+              "pair_accuracy": 0.47122507122507123,
+              "positive_wins": 827,
+              "negative_wins": 928,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.49734331576739566,
+              "pair_accuracy": 0.5065527065527066,
+              "positive_wins": 889,
+              "negative_wins": 866,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5254500569301186,
+              "pair_accuracy": 0.5299145299145299,
+              "positive_wins": 930,
+              "negative_wins": 825,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4908782126190103,
+              "pair_accuracy": 0.4925925925925926,
+              "positive_wins": 186,
+              "negative_wins": 212,
+              "ties": 1357
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5098963132130313,
+              "pair_accuracy": 0.5042735042735043,
+              "positive_wins": 885,
+              "negative_wins": 870,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5165653067110125,
+              "pair_accuracy": 0.5128205128205128,
+              "positive_wins": 900,
+              "negative_wins": 855,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5458606045454207,
+              "pair_accuracy": 0.543019943019943,
+              "positive_wins": 953,
+              "negative_wins": 802,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5441674485194425,
+              "pair_accuracy": 0.5413105413105413,
+              "positive_wins": 950,
+              "negative_wins": 805,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_max": {
+          "pairs": 843,
+          "feeds": 705,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5386052009456265,
+              "pair_accuracy": 0.5338078291814946,
+              "positive_wins": 450,
+              "negative_wins": 393,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.46216312056737596,
+              "pair_accuracy": 0.4578884934756821,
+              "positive_wins": 386,
+              "negative_wins": 457,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5378368794326241,
+              "pair_accuracy": 0.5421115065243179,
+              "positive_wins": 457,
+              "negative_wins": 386,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.554385342789598,
+              "pair_accuracy": 0.5480427046263345,
+              "positive_wins": 460,
+              "negative_wins": 379,
+              "ties": 4
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.466016548463357,
+              "pair_accuracy": 0.46856465005931197,
+              "positive_wins": 395,
+              "negative_wins": 448,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.46020094562647756,
+              "pair_accuracy": 0.4578884934756821,
+              "positive_wins": 386,
+              "negative_wins": 457,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.552434988179669,
+              "pair_accuracy": 0.5551601423487544,
+              "positive_wins": 468,
+              "negative_wins": 375,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.48238770685579185,
+              "pair_accuracy": 0.48576512455516013,
+              "positive_wins": 99,
+              "negative_wins": 123,
+              "ties": 621
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5188888888888888,
+              "pair_accuracy": 0.5124555160142349,
+              "positive_wins": 432,
+              "negative_wins": 411,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.49319148936170215,
+              "pair_accuracy": 0.48991696322657174,
+              "positive_wins": 413,
+              "negative_wins": 430,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5342198581560283,
+              "pair_accuracy": 0.531435349940688,
+              "positive_wins": 448,
+              "negative_wins": 395,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5384278959810875,
+              "pair_accuracy": 0.534994068801898,
+              "positive_wins": 451,
+              "negative_wins": 392,
+              "ties": 0
+            }
+          }
+        },
+        "real_vs_sham_opposite_readout": {
+          "pairs": 955,
+          "feeds": 791,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.5563843236409612,
+              "pair_accuracy": 0.5465968586387434,
+              "positive_wins": 522,
+              "negative_wins": 433,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.4973135271807839,
+              "pair_accuracy": 0.49842931937172774,
+              "positive_wins": 476,
+              "negative_wins": 479,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.5354298356510749,
+              "pair_accuracy": 0.5350785340314136,
+              "positive_wins": 511,
+              "negative_wins": 444,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5307100716392754,
+              "pair_accuracy": 0.5319371727748691,
+              "positive_wins": 504,
+              "negative_wins": 443,
+              "ties": 8
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.4744100294985252,
+              "pair_accuracy": 0.4732984293193717,
+              "positive_wins": 452,
+              "negative_wins": 503,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5061420143278553,
+              "pair_accuracy": 0.506806282722513,
+              "positive_wins": 484,
+              "negative_wins": 471,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5397387273493471,
+              "pair_accuracy": 0.5424083769633508,
+              "positive_wins": 518,
+              "negative_wins": 437,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.4929572271386433,
+              "pair_accuracy": 0.4931937172774869,
+              "positive_wins": 96,
+              "negative_wins": 109,
+              "ties": 750
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.4854403708386011,
+              "pair_accuracy": 0.4816753926701571,
+              "positive_wins": 460,
+              "negative_wins": 495,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.5145596291613994,
+              "pair_accuracy": 0.518324607329843,
+              "positive_wins": 495,
+              "negative_wins": 460,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.5633480825958705,
+              "pair_accuracy": 0.5570680628272251,
+              "positive_wins": 532,
+              "negative_wins": 423,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.5563000421407506,
+              "pair_accuracy": 0.5528795811518324,
+              "positive_wins": 528,
+              "negative_wins": 427,
+              "ties": 0
+            }
+          }
+        },
+        "actual_full_score_disagrees": {
+          "pairs": 55,
+          "feeds": 50,
+          "models": {
+            "base": {
+              "equal_feed_accuracy": 0.43000000000000005,
+              "pair_accuracy": 0.41818181818181815,
+              "positive_wins": 23,
+              "negative_wins": 32,
+              "ties": 0
+            },
+            "maximum_real": {
+              "equal_feed_accuracy": 0.44000000000000006,
+              "pair_accuracy": 0.43636363636363634,
+              "positive_wins": 24,
+              "negative_wins": 31,
+              "ties": 0
+            },
+            "maximum_sham": {
+              "equal_feed_accuracy": 0.41666666666666674,
+              "pair_accuracy": 0.41818181818181815,
+              "positive_wins": 23,
+              "negative_wins": 32,
+              "ties": 0
+            },
+            "maximum_known": {
+              "equal_feed_accuracy": 0.5133333333333334,
+              "pair_accuracy": 0.5181818181818182,
+              "positive_wins": 28,
+              "negative_wins": 26,
+              "ties": 1
+            },
+            "maximum_center": {
+              "equal_feed_accuracy": 0.4,
+              "pair_accuracy": 0.38181818181818183,
+              "positive_wins": 21,
+              "negative_wins": 34,
+              "ties": 0
+            },
+            "real_minus_center": {
+              "equal_feed_accuracy": 0.5,
+              "pair_accuracy": 0.509090909090909,
+              "positive_wins": 28,
+              "negative_wins": 27,
+              "ties": 0
+            },
+            "sham_minus_center": {
+              "equal_feed_accuracy": 0.5433333333333334,
+              "pair_accuracy": 0.5636363636363636,
+              "positive_wins": 31,
+              "negative_wins": 24,
+              "ties": 0
+            },
+            "real_excess_over_known": {
+              "equal_feed_accuracy": 0.5183333333333334,
+              "pair_accuracy": 0.5181818181818182,
+              "positive_wins": 12,
+              "negative_wins": 10,
+              "ties": 33
+            },
+            "specific_readout": {
+              "equal_feed_accuracy": 0.5,
+              "pair_accuracy": 0.5272727272727272,
+              "positive_wins": 29,
+              "negative_wins": 26,
+              "ties": 0
+            },
+            "specific_readout_shuffled": {
+              "equal_feed_accuracy": 0.43666666666666676,
+              "pair_accuracy": 0.45454545454545453,
+              "positive_wins": 25,
+              "negative_wins": 30,
+              "ties": 0
+            },
+            "full_readout": {
+              "equal_feed_accuracy": 0.52,
+              "pair_accuracy": 0.5272727272727272,
+              "positive_wins": 29,
+              "negative_wins": 26,
+              "ties": 0
+            },
+            "counterfactual_full_readout": {
+              "equal_feed_accuracy": 0.4800000000000001,
+              "pair_accuracy": 0.4727272727272727,
+              "positive_wins": 26,
+              "negative_wins": 29,
+              "ties": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

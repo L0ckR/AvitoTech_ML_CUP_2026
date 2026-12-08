@@ -1,0 +1,130 @@
+{
+  "interpretation": "Diagnostic of a test-trained imitation. External validation forecasts are unavailable.",
+  "target": "Equal mean of E155 and E125b within-feed percentile ranks. Equal weight per training feed.",
+  "fixed_validation_vote": {
+    "tree_percent": 80,
+    "imitation_percent": 20
+  },
+  "source_sha256": {
+    "E155": "19522cdf1fe45ed624b54dc6e3a1939434197a559fd118f6eb69e3eefed940c0",
+    "E125b": "8ca1f7a9cd78df16bc2011d7a4f5baf7d640626ba72328cf785125accfac2df5"
+  },
+  "features": [
+    "baseline",
+    "teacher",
+    "fdx",
+    "graph",
+    "gru",
+    "light",
+    "r02",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "category_id",
+    "M",
+    "H",
+    "baseline_rank",
+    "teacher_rank",
+    "fdx_rank",
+    "graph_rank",
+    "gru_rank",
+    "light_rank",
+    "r02_rank",
+    "f1_rank",
+    "f2_rank",
+    "f3_rank",
+    "f4_rank",
+    "f5_rank"
+  ],
+  "split": {
+    "fit_feeds": 17100,
+    "fit_rows": 1714685,
+    "hold_feeds": 11438,
+    "hold_rows": 1184284,
+    "removed_chosen_feeds_with_val_buyers": 57,
+    "fit_test_group_overlap": 0,
+    "fit_known_val_buyer_overlap": 0
+  },
+  "split_seed": 8345,
+  "lgb_version": "4.7.0",
+  "parameters": {
+    "objective": "regression",
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "max_bin": 127,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 3,
+    "seed": 8345,
+    "verbosity": -1
+  },
+  "iterations": 120,
+  "test_holdout_imitation_fidelity": {
+    "mean_feed_spearman": 0.9262618169665242,
+    "spearman_feeds": 11438,
+    "top1_equal_feeds": 5696,
+    "top1_agreement": 0.4979891589438713,
+    "mean_top10_overlap": 0.7560325231683861,
+    "exact_top10_sets": 1623
+  },
+  "validation": {
+    "waves": {
+      "early": {
+        "feeds": 2069,
+        "ndcg": {
+          "tree": 0.3890305195375092,
+          "mixed": 0.3891016038700496,
+          "proxy": 0.38498256219316307
+        },
+        "mixed_minus_tree": {
+          "delta_ndcg": 7.108433254041464e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0008948346756780728,
+            0.001030818698924462
+          ],
+          "better_feeds": 469,
+          "worse_feeds": 420
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": {
+          "tree": 0.3936268827881339,
+          "mixed": 0.3933267943739174,
+          "proxy": 0.3871182956327521
+        },
+        "mixed_minus_tree": {
+          "delta_ndcg": -0.00030008841421550787,
+          "cluster_bootstrap_ci95": [
+            -0.001109511118965093,
+            0.00046336504964759016
+          ],
+          "better_feeds": 1151,
+          "worse_feeds": 911
+        }
+      },
+      "held": {
+        "feeds": 6880,
+        "ndcg": {
+          "tree": 0.39224463343267124,
+          "mixed": 0.39205616659011766,
+          "proxy": 0.38647602346901044
+        },
+        "mixed_minus_tree": {
+          "delta_ndcg": -0.00018846684255300738,
+          "cluster_bootstrap_ci95": [
+            -0.0008073341414856237,
+            0.00042802097764212105
+          ],
+          "better_feeds": 1620,
+          "worse_feeds": 1331
+        }
+      }
+    },
+    "temporal_tree_receipt_sha256": "fd911a8cef26137797c838feab7c706791df0269ecfc79c4f1d1847131e9adae",
+    "organizer_scorer_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec"
+  }
+}

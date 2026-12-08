@@ -1,0 +1,6 @@
+{
+  "scope": "P-only supervised forecast of actual unit user-embedding change in adjacent distinct-time snapshots up to 24 hours apart, raw 62 verified official shards. Fixed midpoint 2026-09-13T00:00:00Z, both timestamps on same side. Earliest eligible pair per user before any target/vector inspection keeps users disjoint.",
+  "inputs": "At first snapshot, current user vector and unit centroids at history positions 0–7, 8–31, and 32–39. No target label, event type, position in displayed feed, future history, or actual elapsed time provided in features. Shared coverage requires the same before-feed inputs and two nonzero state vectors.",
+  "model": "Centered PCA32 fitted on concatenated before-feed vectors from training half only. Multiresponse fixed ridge lambda 64 learns residual to baseline a times last-8 tangent (a fitted on training only). Reproject forecasts tangent to initial state. Compare actual-target residual, shuffled residual within elapsed and approximate change-size bands, and no ridge baseline; identical row membership, fixed protocol, no tuning.",
+  "evaluation": "User-paired delta cosine to true later tangent in untouched last calendar half (primary), then within-one-hour subset. Report source changes only and possible R transfer separately. No remote."
+}

@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "members": {
+      "click": {
+        "root": ".cache/target040/click512-1621-matched",
+        "step": 64,
+        "weights_sha": "a1ebc1d304a50e55f7edc4825c498d4930d88074a802cf7dbc340d07a96b9967",
+        "val_sha": "09d7dcdd5401c92e34bb63190b0e71adce3525b08be63acaacd1c8ca2cf8308d"
+      },
+      "distilled": {
+        "root": ".cache/target040/student512-1621",
+        "step": 64,
+        "weights_sha": "0c16ab566f47bbf8042e437b2e3a088fe8a6d47b9ae11e1be0a168bd913cae70",
+        "val_sha": "aa366c1ad0a7819c60ce9bffa60207650f2f4d7224a28d443e3723632269388f"
+      }
+    },
+    "columns": [
+      "click",
+      "distilled"
+    ],
+    "selection": "click",
+    "coefficients": [
+      0.15471802586052455,
+      0.7512874743533132
+    ]
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "click": 0.3888813828782664,
+        "distilled": 0.38839145584937274,
+        "equal": 0.3885657338068976,
+        "weighted": 0.388395982965875
+      },
+      "paired": {
+        "distilled_minus_click": {
+          "delta": -0.000489927028893604,
+          "ci95": [
+            -0.0012541743441498107,
+            0.00025695110862200923
+          ],
+          "better": 4264,
+          "worse": 4137
+        },
+        "equal_minus_click": {
+          "delta": -0.0003156490713688431,
+          "ci95": [
+            -0.0008271780701649187,
+            0.0002145941713436638
+          ],
+          "better": 3248,
+          "worse": 3226
+        },
+        "weighted_minus_click": {
+          "delta": -0.0004853999123913573,
+          "ci95": [
+            -0.0011433559668518382,
+            0.00019303678244683695
+          ],
+          "better": 4002,
+          "worse": 3867
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "click": 0.38425152246694044,
+        "distilled": 0.38402328947679903,
+        "equal": 0.384262511701085,
+        "weighted": 0.38399112243401073,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "distilled_minus_click": {
+          "delta": -0.0002282329901413994,
+          "ci95": [
+            -0.0024305392512500843,
+            0.0019995920294864898
+          ],
+          "better": 649,
+          "worse": 574
+        },
+        "equal_minus_click": {
+          "delta": 1.09892341445798e-05,
+          "ci95": [
+            -0.0016045064859081541,
+            0.0015952156001945708
+          ],
+          "better": 486,
+          "worse": 445
+        },
+        "weighted_minus_click": {
+          "delta": -0.00026040003292966994,
+          "ci95": [
+            -0.002324644109114222,
+            0.0017112109565130748
+          ],
+          "better": 627,
+          "worse": 528
+        },
+        "click_minus_issued_swa512": {
+          "delta": -0.006554238871378625,
+          "ci95": [
+            -0.011133728852879967,
+            -0.0015728035474827527
+          ],
+          "better": 836,
+          "worse": 874
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "click": 0.39071974660502856,
+        "distilled": 0.3903064896619439,
+        "equal": 0.3907278690281558,
+        "weighted": 0.3905703075331672,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "distilled_minus_click": {
+          "delta": -0.0004132569430846275,
+          "ci95": [
+            -0.0017522047005211411,
+            0.0008738676512169525
+          ],
+          "better": 1392,
+          "worse": 1400
+        },
+        "equal_minus_click": {
+          "delta": 8.122423127260302e-06,
+          "ci95": [
+            -0.0008076134912764245,
+            0.0008038769282677901
+          ],
+          "better": 1040,
+          "worse": 1081
+        },
+        "weighted_minus_click": {
+          "delta": -0.00014943907186141866,
+          "ci95": [
+            -0.0012755893885503073,
+            0.0009416069710534113
+          ],
+          "better": 1299,
+          "worse": 1305
+        },
+        "click_minus_issued_swa512": {
+          "delta": -0.0005090409071508742,
+          "ci95": [
+            -0.003808077201516527,
+            0.002905111992472399
+          ],
+          "better": 1980,
+          "worse": 1975
+        }
+      }
+    }
+  },
+  "fit_feeds": 7492,
+  "fit_rows": 722307,
+  "fit_ndcg": {
+    "click": 0.38903878939397735,
+    "equal": 0.3884295539644023,
+    "weighted": 0.38827149546329803
+  },
+  "model_sha": "fca1d4877f7cbbf5bda66177e9ce6dac5c3711c16039ce5b4c071106c026da5d",
+  "val_sha": "38ead3698bae3a0fcc161e75d53ac94876cc119bf8ed580685a4952412711cb6",
+  "validation_design": "Earlier calibration scores cross-fitted by buyer. Later waves use all earlier eligible buyers."
+}

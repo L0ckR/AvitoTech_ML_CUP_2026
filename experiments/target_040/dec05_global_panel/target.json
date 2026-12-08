@@ -1,0 +1,150 @@
+{
+  "models": {
+    "val": {
+      "all": 0.3561630429094438,
+      "late": 0.3610783404782357,
+      "early_disjoint": 0.35726561320464817
+    },
+    "uniform": {
+      "all": 0.36476663595784553,
+      "late": 0.3701004386880436,
+      "early_disjoint": 0.359929131118607
+    },
+    "adapted": {
+      "all": 0.3635348109068813,
+      "late": 0.3679206064222201,
+      "early_disjoint": 0.36058474320893785
+    }
+  },
+  "paired": {
+    "adapted_minus_uniform": {
+      "all": {
+        "delta_ndcg": -0.0012318250509642521,
+        "cluster_bootstrap_ci95": [
+          -0.003771978467451483,
+          0.0012424935995569832
+        ],
+        "better_feeds": 6360,
+        "worse_feeds": 6314
+      },
+      "late": {
+        "delta_ndcg": -0.0021798322658226395,
+        "cluster_bootstrap_ci95": [
+          -0.006656081088227778,
+          0.0021537606451180287
+        ],
+        "better_feeds": 2096,
+        "worse_feeds": 2045
+      }
+    },
+    "adapted_minus_val": {
+      "all": {
+        "delta_ndcg": 0.007371767997437102,
+        "cluster_bootstrap_ci95": [
+          0.004738270598521234,
+          0.010294435202230848
+        ],
+        "better_feeds": 6780,
+        "worse_feeds": 6237
+      },
+      "late": {
+        "delta_ndcg": 0.006842265943984831,
+        "cluster_bootstrap_ci95": [
+          0.002098075787279887,
+          0.011791050093342505
+        ],
+        "better_feeds": 2216,
+        "worse_feeds": 2063
+      }
+    },
+    "uniform_minus_val": {
+      "all": {
+        "delta_ndcg": 0.008603593048401354,
+        "cluster_bootstrap_ci95": [
+          0.0059060390817767434,
+          0.011543320048788249
+        ],
+        "better_feeds": 6761,
+        "worse_feeds": 6191
+      },
+      "late": {
+        "delta_ndcg": 0.009022098209807473,
+        "cluster_bootstrap_ci95": [
+          0.004732310258646335,
+          0.014038695600470002
+        ],
+        "better_feeds": 2186,
+        "worse_feeds": 2061
+      }
+    },
+    "adapted_minus_adapted_source": {
+      "all": {
+        "delta_ndcg": 0.00048143934378506076,
+        "cluster_bootstrap_ci95": [
+          -0.0021193994720590495,
+          0.0031436913780649063
+        ],
+        "better_feeds": 6468,
+        "worse_feeds": 6202
+      },
+      "late": {
+        "delta_ndcg": 0.0012938916654299081,
+        "cluster_bootstrap_ci95": [
+          -0.002992873573361271,
+          0.005625840761194742
+        ],
+        "better_feeds": 2163,
+        "worse_feeds": 1992
+      }
+    },
+    "uniform_minus_uniform_source": {
+      "all": {
+        "delta_ndcg": 0.004183683381108985,
+        "cluster_bootstrap_ci95": [
+          0.0018652013045924122,
+          0.006590148092924111
+        ],
+        "better_feeds": 6639,
+        "worse_feeds": 6091
+      },
+      "late": {
+        "delta_ndcg": 0.0026308284706231433,
+        "cluster_bootstrap_ci95": [
+          -0.0019969111199740247,
+          0.006718871058456245
+        ],
+        "better_feeds": 2178,
+        "worse_feeds": 1984
+      }
+    }
+  },
+  "target_folds": {
+    "forward": {
+      "fit": 7492,
+      "target_fit_sha256": "804a3db91233f70a09c510290f823b271dacccbbaea2f0845d11171d20656275",
+      "known_buyer_overlap_with_late": 0,
+      "oof_eval": null
+    },
+    "fold0": {
+      "fit": 3708,
+      "target_fit_sha256": "c8d934ec4307ff8bdcb5856137ef3dec80e00ae1bb1fa6b4159860b848577b13",
+      "known_buyer_overlap_with_late": 0,
+      "oof_eval": 3784
+    },
+    "fold1": {
+      "fit": 3784,
+      "target_fit_sha256": "3265f90492f63daa1ecfb959e12f16ef973a2ca163da2db767c02fe33abcc40e",
+      "known_buyer_overlap_with_late": 0,
+      "oof_eval": 3708
+    }
+  },
+  "source_fidx": "full 16384-source roster for forward; its fixed nested 8192 in each restricted target fit fold",
+  "evaluation": "All = buyer OOF for each of the 7492 eligible fit-slate rows, single earlier fit for all remaining rows. Late = forward predictions only.",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "chosen": "adapted",
+  "submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_panel/target/target-global-submission.parquet",
+    "rows": 2904806,
+    "sha256": "7aa631af3f09c4705f45d97704d227e7ea12dbf36c2ccfd8ea8acc5d35b723e0"
+  }
+}

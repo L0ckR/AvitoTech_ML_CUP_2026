@@ -1,0 +1,290 @@
+{
+  "state": "completed",
+  "verified_at_utc": "2026-11-18T01:47:02.412566+00:00",
+  "metrics": {
+    "old_16shard_seed666": {
+      "tuning": {
+        "rows": 202266,
+        "groups": 2069,
+        "positives": 3125,
+        "ndcg": 0.3676978899009708,
+        "ndcg_at_30": 0.30771864615483974,
+        "ndcg_at_10": 0.23729419579391953
+      },
+      "late": {
+        "rows": 459944,
+        "groups": 4811,
+        "positives": 7361,
+        "ndcg": 0.3676320836169139,
+        "ndcg_at_30": 0.30869071516211355,
+        "ndcg_at_10": 0.24004102968595328
+      }
+    },
+    "full_seed666": {
+      "tuning": {
+        "rows": 202266,
+        "groups": 2069,
+        "positives": 3125,
+        "ndcg": 0.3780214089434554,
+        "ndcg_at_30": 0.32085411927382484,
+        "ndcg_at_10": 0.251245040783198
+      },
+      "late": {
+        "rows": 459944,
+        "groups": 4811,
+        "positives": 7361,
+        "ndcg": 0.3783800381533639,
+        "ndcg_at_30": 0.32300358464784257,
+        "ndcg_at_10": 0.25230892358120577
+      }
+    },
+    "full_seed42": {
+      "tuning": {
+        "rows": 202266,
+        "groups": 2069,
+        "positives": 3125,
+        "ndcg": 0.37639124729428225,
+        "ndcg_at_30": 0.31858585970779774,
+        "ndcg_at_10": 0.24824652299649486
+      },
+      "late": {
+        "rows": 459944,
+        "groups": 4811,
+        "positives": 7361,
+        "ndcg": 0.3771704816349717,
+        "ndcg_at_30": 0.32087797381953975,
+        "ndcg_at_10": 0.2510767267073072
+      }
+    },
+    "full_seed2026": {
+      "tuning": {
+        "rows": 202266,
+        "groups": 2069,
+        "positives": 3125,
+        "ndcg": 0.37654417328088063,
+        "ndcg_at_30": 0.3174597289400062,
+        "ndcg_at_10": 0.25191104459399194
+      },
+      "late": {
+        "rows": 459944,
+        "groups": 4811,
+        "positives": 7361,
+        "ndcg": 0.3773107427242544,
+        "ndcg_at_30": 0.3217068620036945,
+        "ndcg_at_10": 0.2518527279428658
+      }
+    },
+    "full_three_seed_ensemble": {
+      "tuning": {
+        "rows": 202266,
+        "groups": 2069,
+        "positives": 3125,
+        "ndcg": 0.3786964730277443,
+        "ndcg_at_30": 0.3214046005455544,
+        "ndcg_at_10": 0.25352344452728054
+      },
+      "late": {
+        "rows": 459944,
+        "groups": 4811,
+        "positives": 7361,
+        "ndcg": 0.37923958770993094,
+        "ndcg_at_30": 0.32364680335913404,
+        "ndcg_at_10": 0.2538725877767151
+      }
+    }
+  },
+  "official_raw_validation_labels_match": true,
+  "seed_variability": {
+    "tuning": {
+      "seeds": [
+        666,
+        42,
+        2026
+      ],
+      "values": [
+        0.3780214089434554,
+        0.37639124729428225,
+        0.37654417328088063
+      ],
+      "mean": 0.3769856098395394,
+      "sample_std": 0.0009002813044260622
+    },
+    "late": {
+      "seeds": [
+        666,
+        42,
+        2026
+      ],
+      "values": [
+        0.3783800381533639,
+        0.3771704816349717,
+        0.3773107427242544
+      ],
+      "mean": 0.37762042083753,
+      "sample_std": 0.0006615755007387469
+    }
+  },
+  "paired_user_bootstrap": {
+    "tuning": {
+      "primary_full_ensemble_vs_old_single": {
+        "delta_ndcg": 0.010998583126773482,
+        "ci95": [
+          0.004528894383450344,
+          0.017382545168030516
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 993,
+        "degraded_feeds": 803
+      },
+      "secondary_same_seed666_vs_old_single": {
+        "delta_ndcg": 0.010323519042484547,
+        "ci95": [
+          0.0035161848166844,
+          0.016926642470761852
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 968,
+        "degraded_feeds": 865
+      }
+    },
+    "late": {
+      "primary_full_ensemble_vs_old_single": {
+        "delta_ndcg": 0.011607504093017047,
+        "ci95": [
+          0.007540746637138193,
+          0.015758495660701657
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 2307,
+        "degraded_feeds": 1859
+      },
+      "secondary_same_seed666_vs_old_single": {
+        "delta_ndcg": 0.010747954536449965,
+        "ci95": [
+          0.006437875746210221,
+          0.015104222191721866
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 2269,
+        "degraded_feeds": 1926
+      }
+    }
+  },
+  "validation_ensemble_bit_exact_reconstruction": true,
+  "test_ensemble_bit_exact_reconstruction": true,
+  "test": {
+    "rows": 2904806,
+    "feeds": 28595,
+    "keys_match_template": true,
+    "finite_scores": true,
+    "unique_scores_per_feed": true,
+    "schema": {
+      "feed_id": "Int32",
+      "item_id": "Int32",
+      "score": "Float32"
+    },
+    "sha256": "d3839fb9d655535c729795747b31629105a008d184b42ee70ab695d791a191d5"
+  },
+  "choice_by_tuning_only": "full_three_seed_ensemble",
+  "selection": "Equal weights for all three predetermined seeds; no best-seed selection. Candidate choice uses tuning only.",
+  "limitations": [
+    "Late split has been reused in earlier research and is not an untouched final holdout.",
+    "Primary comparison changes both training scale and seed ensembling; its gain cannot be attributed solely to more data.",
+    "Same-seed comparison also changes pretraining schedule, shuffling, OOF-prior treatment, hardware and numeric precision.",
+    "Three seeds provide limited information about training variability.",
+    "Bootstrap intervals are marginal descriptive uncertainty, not multiplicity-adjusted confirmatory tests.",
+    "Local validation changes do not establish a public leaderboard improvement."
+  ],
+  "inputs": [
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-666/run.json",
+      "sha256": "d5e47485117e110ce5d0f33464d84314c49ec4819d6a12dd347d3da168f6e76a"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-666/pretrained.pt",
+      "sha256": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-666/model.pt",
+      "sha256": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet",
+      "sha256": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-42/run.json",
+      "sha256": "e0dbc6790cb1f097ab428df32299125da5a1ffb62d1076232b2de95f940b130a"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-42/pretrained.pt",
+      "sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-42/model.pt",
+      "sha256": "5328b3c02655eb52920ec2b47141665abf60cbc17a446831f562566a381d8d1e"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-42/validation_predictions.parquet",
+      "sha256": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-2026/run.json",
+      "sha256": "06bb112beb045326ad87ad59f0a7488c951c12cf87abfc9e1668934ceecb318f"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-2026/pretrained.pt",
+      "sha256": "cb9b1c3d4cbeb6010918bc3519e3a9bb36f52bd657c4127c3fa8c1dfa5f878dd"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-2026/model.pt",
+      "sha256": "bfa96332840c464e7785ee5d6315be9fbd7cc1816c7496e8abad33bfa023d24a"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-2026/validation_predictions.parquet",
+      "sha256": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325"
+    },
+    {
+      "path": "/home/lockr/projects/AvitoTech_ML_CUP_2026/solution/history-neural-production/validation_predictions.parquet",
+      "sha256": "aaa7b913bb9e7bb9b77484e8dee10f2a8e020b2a7086475d2524b4b249186d63"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/campaign.json",
+      "sha256": "5627de9da70aac5aa02e92738e56f2430f6eef34365ee72d3073c42e7e7a4f4b"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/ensemble-validation.parquet",
+      "sha256": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/submission-ensemble.parquet",
+      "sha256": "d3839fb9d655535c729795747b31629105a008d184b42ee70ab695d791a191d5"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-666/submission.parquet",
+      "sha256": "33221ef1cd2324e9e20fc997deea4db525c3b831c98a2f7ceaba1d8b08b725cb"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-42/submission.parquet",
+      "sha256": "a973bc992ba41be3c69054380aa7127fb7318d47598afc23af4a4db9ca2c43c9"
+    },
+    {
+      "path": "/tmp/avito-fulltrain/results/train-r02/seed-2026/submission.parquet",
+      "sha256": "c79c9634c0dba5f0cf7613a8db78bf6ee29297c76efcb943c80f3ee0488f7b42"
+    }
+  ],
+  "source_sha256": "78da7cff1fbb7841054e24d0977804393a015ffe77e7a2c0b8e3cb7000bbc83e",
+  "metric_source_sha256": "f2b53d760de46f54273f427f0fd180f93d9b4cc57e53f18559990cfb4beb2423"
+}

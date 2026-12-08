@@ -1,0 +1,147 @@
+{
+  "split": "val",
+  "arm": "old8",
+  "dtype": "float32",
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "released_device": "Tesla T4",
+  "archived_prior_sha256": "8196fe48d75732ddf907925ce04c15af8fcd2716d2905d8923affb5e7816fee2",
+  "columns": [
+    "item_log_views",
+    "item_engagement",
+    "item_log_history_users"
+  ],
+  "column_indices": [
+    30,
+    31,
+    32
+  ],
+  "normalization": "archive fp32 subtract / scale, clamp [-10,10]",
+  "fold_paths": {
+    "0": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-0.pt",
+      "sha256": "88aaa49997ca3adc9492b2649757ab3335bdee1b017556249e1b426bff4cdd38",
+      "feeds": 2515
+    },
+    "1": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-1.pt",
+      "sha256": "0868a77557d6d3bc4d386a26ebdec653ef8cd4792378f74ef3167282d987c465",
+      "feeds": 2513
+    },
+    "2": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-2.pt",
+      "sha256": "314665b76ea4387a6deb322fbf9dee666c8274107c898200a94153c3693a89f4",
+      "feeds": 2515
+    },
+    "3": {
+      "path": "/home/lockr/projects/AvitoTech_ML_CUP_2026/solution/history-neural-fulltrain-r02/seed-666/model.pt",
+      "sha256": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+      "feeds": 6880
+    }
+  },
+  "scored": 1389971,
+  "keys_sha256": "cb264c77d0032040b950be7934dae446efb7138b97f5209e6d285d3263a796bd",
+  "prediction_sha256": "1fb114e425bafbb12d5096bb670194b6a98e7167aa7c38c90e9d8f80a118bc1c",
+  "keyed_table_sha256": "d1861b6063fbc5a0d192e0a8037e32ef65e5f85e9c7426309c3d307c6742e66f",
+  "prior_changes": {
+    "0": [
+      969,
+      0,
+      0.0
+    ],
+    "1": [
+      988,
+      0,
+      0.0
+    ],
+    "2": [
+      875,
+      0,
+      0.0
+    ],
+    "3": [
+      2267,
+      0,
+      0.0
+    ]
+  },
+  "raw_changes": {
+    "unique_items": 1239391,
+    "row_changed_per_field": [
+      0,
+      0,
+      0
+    ],
+    "row_rms_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_abs_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "raw_candidate_means": [
+      0.18645996275741614,
+      0.9999147228742816,
+      0.1251800800069628
+    ]
+  },
+  "roster_sha256": "6ba9554cd3783b0bb7abe7350aa61658a5e697e3b25d8873cbcae869eb21cc92",
+  "archive_files": {
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof_nn_seed-666.parquet": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce"
+  },
+  "archive_agreement": {
+    "fit": {
+      "feeds": 5006,
+      "items": 465096,
+      "exact": 95838,
+      "max": 4.0531158447265625e-06,
+      "rms": 2.7210552938681104e-07,
+      "p999": 1.430511474609375e-06,
+      "different_ranks": 6,
+      "different_first": 0,
+      "changed_positive_rank": 0,
+      "delta_ndcg": 0.0
+    },
+    "cal": {
+      "feeds": 2524,
+      "items": 261151,
+      "exact": 56970,
+      "max": 2.86102294921875e-06,
+      "rms": 2.655592663998884e-07,
+      "p999": 1.430511474609375e-06,
+      "different_ranks": 4,
+      "different_first": 0,
+      "changed_positive_rank": 0,
+      "delta_ndcg": 0.0
+    },
+    "early": {
+      "feeds": 2069,
+      "items": 202266,
+      "exact": 47366,
+      "max": 2.384185791015625e-06,
+      "rms": 2.726735118632739e-07,
+      "p999": 1.430511474609375e-06,
+      "different_ranks": 0,
+      "different_first": 0,
+      "changed_positive_rank": 0,
+      "delta_ndcg": 0.0
+    },
+    "late": {
+      "feeds": 4811,
+      "items": 459944,
+      "exact": 108873,
+      "max": 3.0994415283203125e-06,
+      "rms": 2.7265125544018825e-07,
+      "p999": 1.430511474609375e-06,
+      "different_ranks": 16,
+      "different_first": 0,
+      "changed_positive_rank": 0,
+      "delta_ndcg": 0.0
+    }
+  },
+  "exact_to_native": 1389971
+}

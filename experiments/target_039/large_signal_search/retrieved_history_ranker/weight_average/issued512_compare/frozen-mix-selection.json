@@ -1,0 +1,113 @@
+{
+  "weight": 0.0,
+  "formula": "Float32((1-w) * Float64(SWA512 issued-scale score) + w * Float64(FT200 issued-scale score)); no additional standardization.",
+  "grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "full_ndcg": [
+    0.3744081237623924,
+    0.3743377485472026,
+    0.374133681989932,
+    0.37271668649490575,
+    0.372241583598514
+  ],
+  "max_tie_policy": "lowest FT share",
+  "gate": "strictly positive delta vs each of both parents on each of early and late",
+  "scope": "inner FT200 and common chronological parent trained on 3769 known earlier feeds; external FT200 is the 7533-feed release",
+  "chronology": {
+    "inner_fit": {
+      "feeds": 3769,
+      "rows": 349000,
+      "unix": [
+        1790024448,
+        1790075008
+      ],
+      "utc": [
+        "2026-09-21T21:00:48+00:00",
+        "2026-09-22T11:03:28+00:00"
+      ]
+    },
+    "calibration": {
+      "feeds": 2524,
+      "rows": 261151,
+      "unix": [
+        1790085376,
+        1790110848
+      ],
+      "utc": [
+        "2026-09-22T13:56:16+00:00",
+        "2026-09-22T21:00:48+00:00"
+      ]
+    },
+    "early": {
+      "feeds": 2069,
+      "rows": 202266,
+      "unix": [
+        1790197248,
+        1790233728
+      ],
+      "utc": [
+        "2026-09-23T21:00:48+00:00",
+        "2026-09-24T07:08:48+00:00"
+      ]
+    },
+    "late": {
+      "feeds": 4811,
+      "rows": 459944,
+      "unix": [
+        1790233856,
+        1790283648
+      ],
+      "utc": [
+        "2026-09-24T07:10:56+00:00",
+        "2026-09-24T21:00:48+00:00"
+      ]
+    }
+  },
+  "disjoint_known_buyers": true,
+  "calibration_targets_only": true,
+  "endpoints_bit_exact": true,
+  "ft200_prior_share": 0.5,
+  "ft200_outer_share": 0.5,
+  "matched_legacy_ft_full_ndcg": 0.372241583598514,
+  "matched_swa_and_ft_all_three_length_cells": true,
+  "scores_sha256": {
+    "swa512": "bf4ff4834029a302d991a3bc3521fc3f4df4356523fb066fafe2e984dc62bf40",
+    "inner_ft200": "69bc13a7072d292389246f20e95cc81f829c50b1352c9c807dfb8e27ead87384"
+  },
+  "provenance": {
+    "canonical": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+    "surrogate": "ab50be8ae3f5e537286bca8889ffa8376bf7420e85072cb8c1c2f1dae678542c",
+    "source512": "2d1ec5e4aca081a7c8e3ee1303ac184246b456fbc96905a694443521aa243872",
+    "source200": "129d71de70a60412847627dcb4f3b152f5e744ed431395dfa2c856e58653a37e",
+    "inner_ft_forecasts": {
+      "/tmp/avito-retrieved-history-ranker/grouped-adaptation/inner_temporal/42-val.parquet": "81129c1a15d43533d2d6542c30e5e0b6c8c481eaa68bb3bc8f0c8731c2eb5dc7",
+      "/tmp/avito-retrieved-history-ranker/grouped-adaptation/inner_temporal/666-val.parquet": "dd0670f9d722cb1fdf2b70a267bad7665b4b79a1b67cd481c0ef4de3dfe26e4b"
+    },
+    "inner_ft_seeds": {
+      "42": {
+        "source": "f1a66679ec457f22a323151dcb625a3128f69acff32d1dd43c4e96270294dcb0",
+        "fit_feeds": 3769,
+        "held_feeds": 2524,
+        "fit_sha": "f36902176949ad1cdc354b8bc8aaaffbd73b3a2aa8f57fd72eab4a02e64af2d2",
+        "held_sha": "e91d144399aa537814d47f2dbbd6cb5c8f26928270f296f54665952362a57cd8",
+        "weights_sha": "ea9a50c9d827b5900173bd268f1f0894121f0b7525d755af0e2b1d145c554d97"
+      },
+      "666": {
+        "source": "dc1f5644b179b22709d25f42d7c10b52c2b894d529b70d2a1c363d3cc67632a8",
+        "fit_feeds": 3769,
+        "held_feeds": 2524,
+        "fit_sha": "f36902176949ad1cdc354b8bc8aaaffbd73b3a2aa8f57fd72eab4a02e64af2d2",
+        "held_sha": "e91d144399aa537814d47f2dbbd6cb5c8f26928270f296f54665952362a57cd8",
+        "weights_sha": "954075d8b021d7e5db9f9a551bab52709a105936ee5c7a93a1889eb8aedf9dd4"
+      }
+    },
+    "surrogate_export": "ac7554a78be35546a0cecc34f48cf9f5caab31fbc22bcc6da2b4e4686fdd3b6b",
+    "inner_diagnostic": "2383280ca2939aa9363d40e29c95b7c1c743836bacd1c5295c7512f4fa93fe98",
+    "inner_selection": "068fdbcaafa4a26f9953fff8b5679bd8ca1c48c7cf3d14fbf45ea37bd704af48"
+  }
+}

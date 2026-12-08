@@ -1,0 +1,168 @@
+{
+  "identity": {
+    "sources": {
+      "graph": {
+        "step": 544,
+        "model_sha": "ddb9c74f1745083efe114c3f2a034c389107683bf246df847b3823bb219722e3",
+        "val_sha": "4a73db36a12729f9523bb6a8c8bc94cb23d71c6ed517705670f36b8a324b0da6"
+      },
+      "light": {
+        "step": 512,
+        "model_sha": "edb4292b638961df097bd4bde7d5532555782939ff9e485c05dc7c055f7ea41c",
+        "val_sha": "6332dacc7bd73a8efe3c9ec37e40c143707f0cd88c029b7c8c185aa01024f63f"
+      },
+      "graph_adapted": {
+        "root": ".cache/target040/graph192-601/folds-512-expanded",
+        "step": "adapted",
+        "weights_sha": "919566a3fbe7611c28b7ad22d59a609032a23436c3d21b30f6e1a49a347fb585",
+        "val_sha": "57aae9f363297a1d02aab0542faba7f358d41b6f3492ff0a1b80dfc9b7c55ba4",
+        "held_folds": [
+          "f3e7ccbb4b5f4c00be3076a8b6936607610f96dc919480be1293818138fc1bde",
+          "412ff9dc1444c56c54f71cdc2ba4181c79a01ce649bad09720c2e292bdf384b4",
+          "f1e72b9254eab72b8c4c63c78d9bdabec1c4cff13abfaca3c3cb5b7c5c2b3cec",
+          "49b1143f9e4de1673a3411c05a234877d17335b589d816c8639c11d1fce41aaf",
+          "1eb228f2394333d8f8bd273512803a1c66786dc5cd559afd4144c79fdafb4454"
+        ]
+      }
+    },
+    "rule": "mean of within-feed z-scores, light weight .4 if M<50 else .2"
+  },
+  "model_sha": "2f4d44e317aae9d5640e7c37e12e33fe751ea17579cd0aa23303fa9cbd1d6664",
+  "validation_sha": "555e7cf93b0b901b961a5a2ff2e54e738600ee7e3f438578fc318f32f29600c4",
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "graph": 0.39111234479323487,
+        "light": 0.3820657530324915,
+        "constant": 0.39064512225823983,
+        "conditional": 0.3899624206395629
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -0.0004672225349950282,
+          "ci95": [
+            -0.0013231182475480032,
+            0.00034529128967293463
+          ],
+          "better": 4260,
+          "worse": 4359
+        },
+        "conditional_minus_constant": {
+          "delta": -0.0006827016186769129,
+          "ci95": [
+            -0.001279696999192094,
+            -8.079384561088428e-05
+          ],
+          "better": 927,
+          "worse": 1040
+        },
+        "conditional_minus_graph": {
+          "delta": -0.0011499241536719414,
+          "ci95": [
+            -0.0022065401194259022,
+            -0.0001097750441705104
+          ],
+          "better": 4699,
+          "worse": 4884
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "graph": 0.3898816397576461,
+        "light": 0.3823716615160192,
+        "constant": 0.3877865329663559,
+        "conditional": 0.3875094352057018,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -0.0020951067912902137,
+          "ci95": [
+            -0.004167840048178251,
+            -7.8772439644306e-05
+          ],
+          "better": 646,
+          "worse": 651
+        },
+        "conditional_minus_constant": {
+          "delta": -0.000277097760654198,
+          "ci95": [
+            -0.0019143203238061186,
+            0.0013469484104659658
+          ],
+          "better": 148,
+          "worse": 138
+        },
+        "conditional_minus_graph": {
+          "delta": -0.002372204551944412,
+          "ci95": [
+            -0.004922330683581453,
+            0.00023920142365262923
+          ],
+          "better": 708,
+          "worse": 715
+        },
+        "conditional_minus_issued_swa512": {
+          "delta": -0.003296326132617311,
+          "ci95": [
+            -0.0074807639292954415,
+            0.001196858482892522
+          ],
+          "better": 841,
+          "worse": 797
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "graph": 0.39361311631052026,
+        "light": 0.38172687610881084,
+        "constant": 0.3926257870426474,
+        "conditional": 0.39124881347220203,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "constant_minus_graph": {
+          "delta": -0.0009873292678728802,
+          "ci95": [
+            -0.0023514761735595243,
+            0.0005705646444946099
+          ],
+          "better": 1412,
+          "worse": 1422
+        },
+        "conditional_minus_constant": {
+          "delta": -0.0013769735704454115,
+          "ci95": [
+            -0.002487040927183632,
+            -0.00028673900570771484
+          ],
+          "better": 308,
+          "worse": 348
+        },
+        "conditional_minus_graph": {
+          "delta": -0.002364302838318292,
+          "ci95": [
+            -0.004177602950545631,
+            -0.0004534556637038748
+          ],
+          "better": 1565,
+          "worse": 1600
+        },
+        "conditional_minus_issued_swa512": {
+          "delta": 2.0025960022531315e-05,
+          "ci95": [
+            -0.002810758361796599,
+            0.003038353891509985
+          ],
+          "better": 1882,
+          "worse": 1914
+        }
+      }
+    }
+  }
+}

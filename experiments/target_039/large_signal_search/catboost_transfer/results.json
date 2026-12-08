@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "rows": 1389971,
+    "fit_rows": 726714,
+    "fit_feeds": 7533,
+    "placebo_rows_assigned_different_donor": 1326179,
+    "placebo_rows_with_different_leaf_path": 1314553,
+    "mean_absolute_teacher_logit_donor_distance": 0.1495134282120579,
+    "teacher": {
+      "model_sha256": "dc69d83c3ae819b8a52c39ef5c6445b48e5aa7181f2febc9e228c8b949589137",
+      "production_shards": 64,
+      "production_rows": 30712553,
+      "trees": 64,
+      "leaves": 4096,
+      "original_logit_decomposition_max_error": 0.0,
+      "official_held_prediction_replay_max_error": 0.0
+    }
+  },
+  "fit": {
+    "scalar_fit_to_current": {
+      "iterations": 5,
+      "initial_training_loss": 3.846201182712598,
+      "training_loss": 3.8460174357114516,
+      "penalized_loss": 3.846035659368284
+    },
+    "teacher_temperature_fit": {
+      "iterations": 4,
+      "initial_training_loss": 3.9578622994135415,
+      "training_loss": 3.953071656326424,
+      "penalized_loss": 3.953137775362662
+    },
+    "scalar_coefficients": [
+      -0.08270327676154429,
+      0.02556670937108572
+    ],
+    "standalone_temperature": 1.214187894893002,
+    "leaf_ridge": 0.005,
+    "leaf_fit_standalone_actual": {
+      "iterations": 11,
+      "initial_training_loss": 3.953071656326424,
+      "training_loss": 3.929603130149946,
+      "penalized_loss": 3.9369393111162636,
+      "nonzero_leaves": 2669,
+      "original_or_reassigned_path_rms_update": 0.14654057835163992
+    },
+    "max_model_mutation_replay_error": 2.4424906541753444e-15,
+    "leaf_fit_current_actual": {
+      "iterations": 11,
+      "initial_training_loss": 3.8460174357114516,
+      "training_loss": 3.8378010689716655,
+      "penalized_loss": 3.841187889481257,
+      "nonzero_leaves": 2669,
+      "original_or_reassigned_path_rms_update": 0.05671404678994874
+    },
+    "leaf_fit_standalone_shuffled": {
+      "iterations": 13,
+      "initial_training_loss": 3.953071656326424,
+      "training_loss": 3.94009395905848,
+      "penalized_loss": 3.944492721482964,
+      "nonzero_leaves": 2669,
+      "original_or_reassigned_path_rms_update": 0.10845187115437788
+    },
+    "leaf_fit_current_shuffled": {
+      "iterations": 11,
+      "initial_training_loss": 3.8460174357114516,
+      "training_loss": 3.8392554512092554,
+      "penalized_loss": 3.842127948780142,
+      "nonzero_leaves": 2669,
+      "original_or_reassigned_path_rms_update": 0.04890416854205831
+    }
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "ndcg": {
+        "two_periods": 0.3836177174603258,
+        "teacher_production_cb64": 0.3580375894711442,
+        "current_plus_teacher_scalar": 0.3812817073290434,
+        "released_R_only_catboost": 0.35867226892555376,
+        "r02": 0.3786964730277443,
+        "standalone_leaf_actual": 0.35897577249200274,
+        "current_leaf_actual": 0.382687231226038,
+        "standalone_leaf_shuffled": 0.35475388208273406,
+        "current_leaf_shuffled": 0.3813520406181258
+      },
+      "weighted_listnet": {
+        "two_periods": 3.8730938064558584,
+        "teacher_production_cb64": 3.984549394736767,
+        "current_plus_teacher_scalar": 3.8729957183692214,
+        "released_R_only_catboost": 3.951489703067873,
+        "r02": null,
+        "standalone_leaf_actual": 3.9641190399673745,
+        "current_leaf_actual": 3.8720237112908436,
+        "standalone_leaf_shuffled": 3.9763645866335664,
+        "current_leaf_shuffled": 3.8730207135513948
+      },
+      "paired": {
+        "standalone_leaf_actual_vs_teacher_production_cb64": {
+          "delta_ndcg": 0.0009381830208585038,
+          "ci95": [
+            -0.0021153582455835256,
+            0.004171133293403754
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 827,
+          "degraded_feeds": 764,
+          "public_length_weighted_delta": 0.0008404107992015425,
+          "first_fixed": 19,
+          "first_lost": 21,
+          "deep_first_fixed": 0
+        },
+        "standalone_leaf_actual_vs_standalone_leaf_shuffled": {
+          "delta_ndcg": 0.004221890409268641,
+          "ci95": [
+            0.0002889683613557302,
+            0.008421014303135932
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 892,
+          "degraded_feeds": 765,
+          "public_length_weighted_delta": 0.003836878744533446,
+          "first_fixed": 45,
+          "first_lost": 32,
+          "deep_first_fixed": 0
+        },
+        "current_plus_teacher_scalar_vs_two_periods": {
+          "delta_ndcg": -0.0023360101312823807,
+          "ci95": [
+            -0.00399566267995227,
+            -0.0007365329348761877
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 307,
+          "degraded_feeds": 370,
+          "public_length_weighted_delta": -0.002310884533936806,
+          "first_fixed": 4,
+          "first_lost": 19,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_two_periods": {
+          "delta_ndcg": -0.0009304862342878714,
+          "ci95": [
+            -0.004024223530397932,
+            0.0020054267724402804
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 643,
+          "degraded_feeds": 682,
+          "public_length_weighted_delta": -0.0008613187505368465,
+          "first_fixed": 22,
+          "first_lost": 34,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_current_plus_teacher_scalar": {
+          "delta_ndcg": 0.0014055238969945094,
+          "ci95": [
+            -0.0012582983856833782,
+            0.004081846951907171
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 639,
+          "degraded_feeds": 662,
+          "public_length_weighted_delta": 0.0014495657833999585,
+          "first_fixed": 26,
+          "first_lost": 23,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_current_leaf_shuffled": {
+          "delta_ndcg": 0.0013351906079121538,
+          "ci95": [
+            -0.0016274923313514026,
+            0.004281321545391052
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 679,
+          "degraded_feeds": 711,
+          "public_length_weighted_delta": 0.0013027515579915874,
+          "first_fixed": 27,
+          "first_lost": 28,
+          "deep_first_fixed": 0
+        }
+      },
+      "oracle_best_of_actual_proposed_orders_vs_current": 0.0486194039980344
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "ndcg": {
+        "two_periods": 0.3829634213681394,
+        "teacher_production_cb64": 0.3632198953341952,
+        "current_plus_teacher_scalar": 0.3828311032849425,
+        "released_R_only_catboost": 0.36379842100686677,
+        "r02": 0.37923958770993094,
+        "standalone_leaf_actual": 0.36323677391192216,
+        "current_leaf_actual": 0.3824884540410449,
+        "standalone_leaf_shuffled": 0.36263281738617054,
+        "current_leaf_shuffled": 0.3823108467978396
+      },
+      "weighted_listnet": {
+        "two_periods": 3.832352252491133,
+        "teacher_production_cb64": 3.9461838728600824,
+        "current_plus_teacher_scalar": 3.8323097779346518,
+        "released_R_only_catboost": 3.9153523748950274,
+        "r02": null,
+        "standalone_leaf_actual": 3.923568039913269,
+        "current_leaf_actual": 3.832858769952016,
+        "standalone_leaf_shuffled": 3.934472093115805,
+        "current_leaf_shuffled": 3.8330985320018893
+      },
+      "paired": {
+        "standalone_leaf_actual_vs_teacher_production_cb64": {
+          "delta_ndcg": 1.6878577726900214e-05,
+          "ci95": [
+            -0.002061667492587672,
+            0.0021032977634407057
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1959,
+          "degraded_feeds": 1675,
+          "public_length_weighted_delta": 4.112801869447914e-05,
+          "first_fixed": 61,
+          "first_lost": 61,
+          "deep_first_fixed": 0
+        },
+        "standalone_leaf_actual_vs_standalone_leaf_shuffled": {
+          "delta_ndcg": 0.0006039565257515559,
+          "ci95": [
+            -0.0018546532409294536,
+            0.003004129205963327
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1982,
+          "degraded_feeds": 1755,
+          "public_length_weighted_delta": 0.0005863421920283174,
+          "first_fixed": 92,
+          "first_lost": 83,
+          "deep_first_fixed": 1
+        },
+        "current_plus_teacher_scalar_vs_two_periods": {
+          "delta_ndcg": -0.00013231808319687566,
+          "ci95": [
+            -0.0011348956136618003,
+            0.0008604285950862046
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 710,
+          "degraded_feeds": 864,
+          "public_length_weighted_delta": 4.142092371456075e-05,
+          "first_fixed": 24,
+          "first_lost": 26,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_two_periods": {
+          "delta_ndcg": -0.0004749673270944856,
+          "ci95": [
+            -0.002085962770590907,
+            0.0010924935563872303
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1460,
+          "degraded_feeds": 1555,
+          "public_length_weighted_delta": -0.00029720800205154923,
+          "first_fixed": 50,
+          "first_lost": 53,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_current_plus_teacher_scalar": {
+          "delta_ndcg": -0.00034264924389761027,
+          "ci95": [
+            -0.0018520247705695633,
+            0.0009987411190335701
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1423,
+          "degraded_feeds": 1526,
+          "public_length_weighted_delta": -0.0003386289257661098,
+          "first_fixed": 38,
+          "first_lost": 39,
+          "deep_first_fixed": 0
+        },
+        "current_leaf_actual_vs_current_leaf_shuffled": {
+          "delta_ndcg": 0.00017760724320534213,
+          "ci95": [
+            -0.0014918278815148581,
+            0.0017553775480074567
+          ],
+          "samples": 3000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1581,
+          "degraded_feeds": 1571,
+          "public_length_weighted_delta": 0.00018376784309959994,
+          "first_fixed": 47,
+          "first_lost": 48,
+          "deep_first_fixed": 0
+        }
+      },
+      "oracle_best_of_actual_proposed_orders_vs_current": 0.05044330357992184
+    }
+  }
+}

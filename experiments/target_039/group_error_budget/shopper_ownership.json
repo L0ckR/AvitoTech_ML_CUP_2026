@@ -1,0 +1,73 @@
+{
+  "production_distinct_shopper_pair_observations": 29804,
+  "production_group_pairs_with_matched_opposites": 2357,
+  "all_fit_pairs": 7979,
+  "covered_fit_pairs": 3870,
+  "covered_fit_feeds": 1654,
+  "covered_fit_users": 1652,
+  "covered": {
+    "own_accuracy": 0.510594315245478,
+    "swapped_accuracy": 0.5085271317829457,
+    "r02_accuracy": 0.6421188630490956,
+    "own_minus_swapped": 0.0020671834625322996,
+    "paired_user_ci95": [
+      -0.021804039457107,
+      0.026602099549162535
+    ],
+    "own_ties": 0,
+    "oof_logloss": {
+      "r02_and_sizes": 0.6278363044792896,
+      "plus_own": 0.6279315771871246,
+      "plus_swapped": 0.6278653893646821
+    },
+    "oof_own_minus_controls_logloss_reduction": {
+      "r02_and_sizes": {
+        "mean": -9.52727078348474e-05,
+        "ci95": [
+          -0.0006246391576880808,
+          0.0004356541977622968
+        ]
+      },
+      "plus_swapped": {
+        "mean": -6.618782244237868e-05,
+        "ci95": [
+          -0.0005851125698075381,
+          0.00045836990668155734
+        ]
+      }
+    }
+  },
+  "all": {
+    "own_accuracy": 0.5051384885323975,
+    "swapped_accuracy": 0.504135856623637,
+    "r02_accuracy": 0.6517107406943226,
+    "own_minus_swapped": 0.0010026319087604962,
+    "paired_user_ci95": [
+      -0.01108232817986611,
+      0.012954426849482642
+    ],
+    "own_ties": 4109,
+    "oof_logloss": {
+      "r02_and_sizes": 0.6214251593457556,
+      "plus_own": 0.6214546475227335,
+      "plus_swapped": 0.6214408986515759
+    },
+    "oof_own_minus_controls_logloss_reduction": {
+      "r02_and_sizes": {
+        "mean": -2.9488176977943283e-05,
+        "ci95": [
+          -0.000290309561598692,
+          0.0002284836488476891
+        ]
+      },
+      "plus_swapped": {
+        "mean": -1.3748871157639161e-05,
+        "ci95": [
+          -0.0002677895690635053,
+          0.00023289195633987786
+        ]
+      }
+    }
+  },
+  "procedure": "One early production observation per shopper and unordered group pair. Only within identical pair and original display orientation with both outcomes from distinct known shoppers, subtract mean shopper vector of B-winners from A-winners. Pool the two orientations by harmonic observation count, with shrinkage of 8. Vectors normalized and diagonally whitened using only production users. Null reassigns whole vectors in a seeded random cycle within each precise pairing and display orientation. Apply both contrasts to normalized current shopper on first five distinct randomized fit group heads; zero for unsupported pairs, ties count half. No production position or held randomized outcomes for inference. OOF calibrations as in duel_fit_transfer.py. Exploratory probe, no model selection."
+}

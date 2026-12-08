@@ -1,0 +1,38 @@
+{
+  "source": "Earlier known users, both choices of the same two exact ads, same screen order in both buyers",
+  "source_train": [
+    "early-same",
+    "early-diff"
+  ],
+  "strata_mass": [
+    0.5,
+    0.5
+  ],
+  "cutoff_unix": 1789689600,
+  "source_test": "Later users never seen in any pre-cutoff raw training slate, official users excluded",
+  "objective": "softplus(-sum of two chosen minus displayed alternative margins, including fixed nuisance offset)",
+  "offset": "6 screen-position terms and published user-item cosine, fit only on both early strata with equal total mass and ridge .025",
+  "history": "128 newest first; previously staged history only. Cosine with candidate, same-category and exact-ID flags, prior event type and source. No candidate ID, screen position or history item ID embeddings",
+  "network": "width16 event embedding/MLP, two width3 convolution blocks with dilations 1 and 4, masked max and mean over latest 4/16/64/128 events; bag uses pointwise blocks and one global pool",
+  "init_seed": 42,
+  "epochs": 4,
+  "quarter_batch_size": 256,
+  "train_shuffles": [
+    67101,
+    67102,
+    67103,
+    67104
+  ],
+  "optimizer": "AdamW peak 0.001, 75-step warmup, cosine to 0.0002, weight decay .02, gradient norm clipped to 1.5",
+  "sham_eval_salt": 57001,
+  "intervention_salts": [
+    57011,
+    57013,
+    57017,
+    57019
+  ],
+  "shuffle": "SplitMix64 key from feed ID, slot, and salt; same bijective whole-event permutation for every candidate in feed; right padding stays in place.",
+  "export": "feed_id,item_id,real,sham,bag,real_order_sham4,sham_order_sham4,sham_real_order, all logits exclude nuisance and user-item cosine.",
+  "stopping": "exact 4 epochs, independent of any late or official labels",
+  "model_source_sha256": "ce63be79e19ee973536494a7bf218dcb0b8d94d48ce65218187ceb4170ec982f"
+}

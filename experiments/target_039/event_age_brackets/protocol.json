@@ -1,0 +1,16 @@
+{
+  "seed": 20261119,
+  "source": "62 verified official raw production shards, official randomized validation for the downstream check",
+  "anchor": "Consecutive known-user snapshots with unique timestamps, elapsed 5 minutes to 72 hours, unique match of eight older leading tuples with at least three known distinct ID, followed by exact overlap of the full observed suffix. Require all later old events to be covered by the overlap.",
+  "target": "For latest 64 events of the later snapshot, predict if the event is younger than the actual snapshot gap. Label by the first position of the aligned older snapshot. Exclude unknown item IDs. The event timestamp itself is interval-censored.",
+  "chronology": "Fit ends before September 15 UTC, hold starts September 17 UTC. Exclude all known randomized users and exclude known production hold users from P fit. Use one earliest eligible anchor per user within each cohort.",
+  "control": "Order and current history activity counts with real elapsed time. The full arm adds per-event type, category, source, repetition and local transition context. Matched elapsed control has the same full features and labels but fit gaps permuted among distinct users inside date, history length, and distinct-item activity classes. Held always sees real elapsed.",
+  "primary": "Probability log loss averaged equally across held snapshots; paired user bootstrap; diagnostic near the aligned boundary and bracket variation at fixed history position.",
+  "randomized": {
+    "feature": "Mean of P(event younger than 8h) and P(event younger than 24h) weights normalized candidate-history cosine. Same features and code for every arm; fixed order-affinity always in common score.",
+    "fit": "Only 7,533 chronological official OOF folds after known held-user exclusion",
+    "held": "2,069 early and 4,811 late chronological feeds, 662,210 keyed labels",
+    "policy": "Equal 48-tree ListNet head per arm. Compare against order+activity and matched-time controls. For blend use 75% archived r02 rank and 25% head rank while keeping original SID scores on feeds of width 51–119.",
+    "test_predictions": false
+  }
+}

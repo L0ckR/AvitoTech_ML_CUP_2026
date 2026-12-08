@@ -1,0 +1,164 @@
+{
+  "seed": 666,
+  "epoch": 5,
+  "device": "CPU FP32",
+  "rows": 662210,
+  "elapsed_seconds": 88.9611792939977,
+  "parity": {
+    "max_logit_diff": 0.0006761550903320312,
+    "mean_abs_logit_diff": 9.28482404560782e-05,
+    "p99_abs_logit_diff": 0.00030684471130371094,
+    "fraction_candidate_rank_equal": 0.99673668473747,
+    "fraction_feeds_all_ranks_equal": 0.8777616279069768,
+    "fraction_top1_equal": 0.9998546511627907,
+    "max_candidate_rank_difference": 2
+  },
+  "splits": {
+    "tuning": {
+      "feeds": 2069,
+      "ndcg": {
+        "clean": 0.3780301907011327,
+        "reverse_history": 0.3750580563483337,
+        "mask_history": 0.36951824748473605,
+        "pretrained_clean": 0.3748976229243957,
+        "published": 0.3780214089434554
+      },
+      "delta_to_clean": {
+        "reverse_history": {
+          "delta_ndcg": -0.0029721343527989697,
+          "ci95": [
+            -0.007612340695208394,
+            0.0016796959106416796
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 767,
+          "degraded_feeds": 771
+        },
+        "mask_history": {
+          "delta_ndcg": -0.008511943216396636,
+          "ci95": [
+            -0.014421538640169478,
+            -0.002313568250967962
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 852,
+          "degraded_feeds": 870
+        },
+        "published": {
+          "delta_ndcg": -8.781757677330759e-06,
+          "ci95": [
+            -2.6531171381842495e-05,
+            1.2466477321981986e-07
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 1,
+          "degraded_feeds": 6
+        },
+        "pretrained_clean": {
+          "delta_ndcg": -0.003132567776736977,
+          "ci95": [
+            -0.007763757444879971,
+            0.0012492569020886009
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 781,
+          "degraded_feeds": 877
+        },
+        "fine_tuning_gain": {
+          "delta_ndcg": 0.003132567776736977,
+          "ci95": [
+            -0.0012492569020886009,
+            0.007763757444879971
+          ]
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "clean": 0.3783047544509719,
+        "reverse_history": 0.37720158763513784,
+        "mask_history": 0.3694109804257823,
+        "pretrained_clean": 0.3766201472426084,
+        "published": 0.3783800381533639
+      },
+      "delta_to_clean": {
+        "reverse_history": {
+          "delta_ndcg": -0.0011031668158340492,
+          "ci95": [
+            -0.0038557279522268982,
+            0.0017689958366687748
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1788,
+          "degraded_feeds": 1774
+        },
+        "mask_history": {
+          "delta_ndcg": -0.0088937740251896,
+          "ci95": [
+            -0.012907770680653926,
+            -0.004863474239914574
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 2018,
+          "degraded_feeds": 2035
+        },
+        "published": {
+          "delta_ndcg": 7.528370239196245e-05,
+          "ci95": [
+            -3.125525412010617e-06,
+            0.00022993172505737122
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 7,
+          "degraded_feeds": 10
+        },
+        "pretrained_clean": {
+          "delta_ndcg": -0.0016846072083635433,
+          "ci95": [
+            -0.004494490460430518,
+            0.0010868020357823773
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1785,
+          "degraded_feeds": 2015
+        },
+        "fine_tuning_gain": {
+          "delta_ndcg": 0.0016846072083635433,
+          "ci95": [
+            -0.0010868020357823773,
+            0.004494490460430518
+          ]
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": {
+    "model.pt": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+    "pretrained.pt": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3"
+  }
+}

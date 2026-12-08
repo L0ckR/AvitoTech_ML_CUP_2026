@@ -1,0 +1,72 @@
+{
+  "epochs": 5,
+  "torch": "2.14.0+cu130",
+  "polars": "1.43.2",
+  "numpy": "2.5.3",
+  "threads": 2,
+  "source_sha256": "e770078e0dc71b2a6578b9df93f55bac61ef62b51a9dc65878d2e1c85ef1eb51",
+  "model_source_sha256": {
+    "objective.py": "b146639b99fc2f4f0409a491c070eda220ef6ad174706aebc29c3532dfd9c4c1",
+    "pilot.py": "ca50ab30c5954ef9337d4155247f1773ca6ac399aa6ed18f889c60ca21c18204",
+    "protocol.md": "2d4af103310448cad42dd1c109882db1cb2921f38a8173cd6e9c463e3056aadc"
+  },
+  "fit_feeds": 2068,
+  "late_feeds": 4811,
+  "known_user_overlap": 0,
+  "steps_per_model": {
+    "teacher": [
+      350,
+      350
+    ],
+    "restricted": [
+      350,
+      350
+    ],
+    "matched": [
+      350,
+      350
+    ]
+  },
+  "ndcg": {
+    "blend_matched": 0.36882336093302653,
+    "blend_restricted": 0.3687871039899058,
+    "teacher": 0.35661440031984487,
+    "restricted": 0.3590907311196928,
+    "matched": 0.35914597372506285,
+    "anchor": 0.3676320836169139
+  },
+  "paired": {
+    "matched_minus_restricted": {
+      "delta": 5.5242605370086034e-05,
+      "ci95": [
+        -0.00021669850770740073,
+        0.0004096595444704139
+      ]
+    },
+    "blend_matched_minus_blend_restricted": {
+      "delta": 3.6256943120758695e-05,
+      "ci95": [
+        -0.00020082332372988525,
+        0.00025611859896927284
+      ]
+    },
+    "blend_matched_minus_anchor": {
+      "delta": 0.001191277316112612,
+      "ci95": [
+        -7.0573385983407e-05,
+        0.0024545118838594647
+      ]
+    },
+    "blend_restricted_minus_anchor": {
+      "delta": 0.0011550203729918534,
+      "ci95": [
+        -0.00013933485906779172,
+        0.002407204380422068
+      ]
+    }
+  },
+  "teacher_probability_total_variation_crop_vs_restriction": 0.008117477433781693,
+  "late_clusters": 4809,
+  "late_candidates": 459944,
+  "metric_crosscheck": 0.35914597372506285
+}

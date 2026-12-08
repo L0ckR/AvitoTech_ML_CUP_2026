@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "params": {
+    "history_limit": 256,
+    "width": 128,
+    "layers": 2,
+    "dropout": 0.1,
+    "feature_count": 33
+  },
+  "fit": 8192,
+  "steps": 256,
+  "arms": [
+    "real",
+    "ordinary",
+    "shuffled"
+  ],
+  "early_per_stratum": 4096,
+  "largest_source_period_timestamp": 1789689472,
+  "model_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+  "plan_sha256": "e2b6daf66c943988cf706d3b73bfde953495533cc38976a09763152ea88f66f6",
+  "schedule_sha256": "f227222d5bd5dab1818b7bfd25ead9680c893d7aaff8416b6631a25a2d40bb26",
+  "roster_sha256": "6d624f5feaaf422e226d6cc4cf8a6fc01817abf031fb16e18916d5b09f0be368",
+  "source_stats_caveat": "late source may have been seen in original r02 pretraining",
+  "choice_loss": "real and shuffled 0.5*softplus(-signed sum), ordinary mean of two softplus(-margin)",
+  "anchor": "0.5*per-feed mean squared difference from frozen FP32 teacher after per-feed mean subtraction",
+  "optimizer": "AdamW lr=3e-5, weight_decay=.01, norm clipping=1",
+  "local_gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "checks": {
+    "equal_quartet_ordinary_gradient_at_tie": true,
+    "sham_sign_reverses_assignment_gradient": true,
+    "teacher_ignores_padding_and_per_feed_shift": true
+  }
+}

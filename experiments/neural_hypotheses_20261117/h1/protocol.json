@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-11-17T17:07:46.990791+00:00",
+  "state": "prepared_not_trained",
+  "name": "H1 learned reranking of near-tied candidates",
+  "authorization": "User selected this hypothesis; training may start only after main fulltrain 3-seed campaign completes.",
+  "main_dependency": {
+    "campaign_state_required": "completed",
+    "seeds": [
+      666,
+      42,
+      2026
+    ],
+    "each_seed_artifacts": [
+      "pretrained.pt",
+      "model.pt",
+      "run.json",
+      "validation_predictions.parquet",
+      "submission.parquet"
+    ],
+    "ensemble_artifacts": [
+      "ensemble-validation.parquet",
+      "submission-ensemble.parquet"
+    ]
+  },
+  "splits": {
+    "fit_end": 1790110848,
+    "tune_end": 1790233728,
+    "fit_feeds": 7543,
+    "tune_feeds": 2069,
+    "late_feeds": 4811,
+    "late_reused": true
+  },
+  "oof": {
+    "folds": 3,
+    "group": "user_id>0 else distinct feed group",
+    "assignment": "Seed20261117 shuffles unique sorted group IDs, then equal group-count splits; every user confined to one fold.",
+    "nn": "For each fold and each of 3 seeds, initialize its production-only pretrained.pt, adapt on other folds for exactly mainrun selected_epoch at main LR and original20-epoch cosine horizon. No checkpoint selection on OOF fold labels.",
+    "nn_normalization": "Keep pretrained checkpoint normalization fixed. It was estimated from earlyfit feature values without labels; this is a shared unsupervised transform, explicitly not claimed fully nested preprocessing.",
+    "nn_randomness": "Deterministic seed=main seed+1009*fold index for fold adaptation.",
+    "catboost": "Three OOF fits using released full-model get_params, exactly240trees with no early stopping and category_id categorical; all meta rows excluded from base fit. Full released model scores tune/late/test.",
+    "lightgbm": "Released production-only model reused; it never trained on randomized split labels.",
+    "selection_scope": "Main per-seed epoch counts were selected on tune; this is allowed external hyperparameter selection, so tune is a selection set not an unbiased assessment."
+  },
+  "base_ranking": {
+    "recipe": "Same equal-weight mean of unique within-feed ordinal ranks of the 3 seed raw NN scores; seed-score ties item_id ascending; final mean ties item_id ascending.",
+    "check": "Must reproduce main ensemble validation and test scores exactly after keyed alignment.",
+    "near_tie_gate": "Order by pre-ordinal equal-mean NN rank score. Among disjoint pairs (1,2),(3,4),...,(29,30), permit changes when score gap<=25th percentile of all adjacent gaps in that feed.",
+    "difference_from_screen": "The earlier screen used one NN raw score. Main3seed output has final unique ordinal scores with constant gaps, so H1 gate uses the ensemble mean ranks before final ordinalization. This definition is frozen before main results are read.",
+    "audit": "Report fraction of equal pre-ordinal mean scores and number of eligible pairs/feeds."
+  },
+  "meta_features": [
+    "nn_mean_rank_percentile_difference",
+    "nn_mean_robust_raw_difference",
+    "catboost_robust_raw_difference",
+    "catboost_rank_percentile_difference",
+    "lightgbm_robust_raw_difference",
+    "lightgbm_rank_percentile_difference"
+  ],
+  "raw_normalization": "Within each feed and model, divide raw-score differences by max(q90-q10,1e-6), clip differences to[-10,10]. Rank differences divided by feed size.",
+  "meta_training": {
+    "samples": "Only eligible OOF pairs whose binary candidate labels differ, plus mirrored pair with opposite target.",
+    "target": "Probability first candidate is relevant rather than second.",
+    "weights": "Each source feed has total weight1 across its informative pairs and both orientations.",
+    "estimator": "sklearn Pipeline StandardScaler(with_mean=False)+LogisticRegression(C=0.1,fit_intercept=False,solver=lbfgs,max_iter=2000,tol=1e-8)",
+    "minimum_informative_pairs": 32,
+    "swap_rule": "Swap eligible pair iff fitted decision_function(first-minus-second)<0; zero keeps baseline order.",
+    "hyperparameter_search": false
+  },
+  "selection": "Evaluate fixed H1 vs exact main equal3seed ensemble on2069tune. Select H1 deployment only if tune fullNDCG strictly improves; otherwise baseline. Evaluate candidate and selected on4811late but never choose usinglate.",
+  "statistics": "Paired usercluster bootstrap5000 and two-sided signflip19999 for fixed H1 candidate vs exact main3seed ensemble on tune and late. Replicability p=max(p_tune,p_late), require both deltas positive; campaign collector applies joint Holm across exactly H1 and H2 replicability tests. Late is reused, so all significance remains exploratory. Candidate metrics remain visible even if deployment selects baseline.",
+  "outputs": [
+    "folds.parquet",
+    "oof_nn_seed-*.parquet",
+    "oof_catboost.parquet",
+    "oof_meta_pairs.parquet",
+    "reranker.joblib",
+    "validation_predictions.parquet",
+    "submission-h1-candidate.parquet",
+    "submission.parquet",
+    "run.json"
+  ],
+  "constraints": [
+    "No base-model score trained on its meta-row labels may be used for fitting the reranker.",
+    "No targets, position, user/item IDs are meta-features.",
+    "Never overwrite main campaign checkpoints, inputs or predictions."
+  ]
+}

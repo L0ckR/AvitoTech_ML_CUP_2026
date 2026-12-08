@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-11-17T16:52:37.134006+00:00",
+  "status": "frozen_before_any_recovery_prediction_or_target_effect_check",
+  "purpose": "Frozen-model input intervention only; no model training or weight/threshold selection",
+  "baseline_checkpoint": "solution/history-neural-production/model.pt",
+  "baseline_checkpoint_sha256": "3f90611c0f1985f70026643863be6325e8b2069959e7e0d83bf8d342311aac59",
+  "map_source": "16 local production shards from neural-raw/train, candidate and history item_id to available train embedding index; positive IDs only; assert unique consistent index per ID and all production timestamps strictly before val. No val/test vectors added to lookup.",
+  "compatibility_audit": "embedding_recovery_audit.json; val6.153%/test7.685% of missing history events recoverable, sharedknownvectors mean cosine0.99878/0.99844; exactbyte agreement83.25%/73.83%, so vectors may be stale rather than identical",
+  "variants": [
+    {
+      "id": "recover_history_vectors",
+      "change": "Replace only history embeddings whose original split index is -1 and same positiveitemID has a train embedding; leave all categorical codes, order, labels, candidate vectors, numeric features, normalization and model weights unchanged."
+    },
+    {
+      "id": "recover_history_vectors_and_numeric",
+      "change": "Same replacements, plus recompute ONLY history_cosine_max and history_cosine_mean numeric features for latest32 events using recovered embeddings, matching original definition with missing vectors excluded. All other features and modelweights unchanged."
+    }
+  ],
+  "evaluation": "Same2069tune and4811late feeds, selected checkpoints unchanged. FP32 inference; match baseline predictions from samecheckpoint as an implementation check. Deterministic withinfeed NN order, itemID tie break. Full macroNDCG. Paired usercluster bootstrap5000, signflip19999. Holm over2variant replicability p=max(two-sided p_tune,p_late); require bothpositive. Include both variants in campaignglobalHolm together with4conditionalblend+4priorrecipes.",
+  "safety": "Only wrapper code and separate outputs; never modify originalrawdata/coremodelweights or existingtestsubmissions. No recovered-model test submission generated before userselects hypothesis.",
+  "limitations": [
+    "Pure input intervention is a distribution shift relative to training; result does not establish value after retraining.",
+    "All labeled validation slices alreadyreused; statistical evidence remains exploratory.",
+    "No extra same-period or future embeddings used tofill validation."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "fit_buyers": 24000,
+  "cal_buyers": 16000,
+  "held_buyers": 7601,
+  "fit_rows": 2191553,
+  "held_rows": 685276,
+  "cut_time_fit_cal": 1788954624,
+  "cut_time_cal_test": 1789689600,
+  "calibration": {
+    "subsequent": {
+      "base": 0.8630812395684861,
+      "expert": 0.21593524800973948,
+      "scale": 0.3640360184434893
+    },
+    "matched": {
+      "base": 1.02639923234734,
+      "expert": -0.016192561861293937,
+      "scale": 0.25957838935954924
+    },
+    "forecasted": {
+      "base": 0.9878358420839843,
+      "expert": 0.03184754949717547,
+      "scale": 0.42284291844761923
+    }
+  },
+  "held_production": {
+    "all": {
+      "baseline": 0.3711091237874884,
+      "feeds": 7601,
+      "subsequent": {
+        "ndcg": 0.3821548518803535,
+        "delta": 0.011045728092865114,
+        "improved": 2320,
+        "worsened": 2780,
+        "first_fixed": 258,
+        "first_lost": 188
+      },
+      "matched": {
+        "ndcg": 0.37118455769004394,
+        "delta": 7.543390255556549e-05,
+        "improved": 1516,
+        "worsened": 798,
+        "first_fixed": 14,
+        "first_lost": 23
+      },
+      "forecasted": {
+        "ndcg": 0.37077009147797213,
+        "delta": -0.00033903230951624376,
+        "improved": 1731,
+        "worsened": 1750,
+        "first_fixed": 31,
+        "first_lost": 41
+      },
+      "topic_contains_current_click": {
+        "actual_chosen": 0.5332193132482568,
+        "sham_chosen": 0.18602815419023813,
+        "forecast_chosen": 0.5859755295355874
+      }
+    },
+    "other_topic_same_category": {
+      "baseline": 0.3495925078383861,
+      "feeds": 5149,
+      "subsequent": {
+        "ndcg": 0.3584236851145884,
+        "delta": 0.008831177276202315,
+        "improved": 1661,
+        "worsened": 2019,
+        "first_fixed": 156,
+        "first_lost": 134
+      },
+      "matched": {
+        "ndcg": 0.3496644079641056,
+        "delta": 7.190012571955323e-05,
+        "improved": 1120,
+        "worsened": 579,
+        "first_fixed": 7,
+        "first_lost": 13
+      },
+      "forecasted": {
+        "ndcg": 0.34940800945567013,
+        "delta": -0.00018449838271594756,
+        "improved": 1335,
+        "worsened": 1333,
+        "first_fixed": 18,
+        "first_lost": 22
+      },
+      "topic_contains_current_click": {
+        "actual_chosen": 0.5259273645368032,
+        "sham_chosen": 0.1806175956496407,
+        "forecast_chosen": 0.5878811419693144
+      }
+    }
+  }
+}

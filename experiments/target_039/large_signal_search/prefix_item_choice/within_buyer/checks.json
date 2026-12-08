@@ -1,0 +1,87 @@
+{
+  "raw_histories": {
+    "train": {
+      "sampled_decisions": 256,
+      "verified_same_cat_sid": 125,
+      "verified_same_cat_coarse_only": 79,
+      "verified_unrestricted_category": 171
+    },
+    "hold": {
+      "sampled_decisions": 256,
+      "verified_same_cat_coarse_only": 90,
+      "verified_unrestricted_category": 175,
+      "verified_same_cat_sid": 120
+    }
+  },
+  "frozen_organic_disjoint_buyers": {
+    "same_cat_sid": {
+      "ordered": {
+        "accuracy": 0.5338,
+        "pairs": 5000,
+        "logloss": 0.7704358100891113
+      },
+      "shuffled": {
+        "accuracy": 0.5168,
+        "pairs": 5000,
+        "logloss": 0.7852111458778381
+      },
+      "ordered_with_perturbed_order": {
+        "accuracy": 0.5186,
+        "pairs": 5000,
+        "logloss": 0.7961792945861816
+      },
+      "ordered_minus_shuffled": {
+        "delta": 0.017,
+        "improved": 373,
+        "spoiled": 288,
+        "unchanged": 4339
+      }
+    },
+    "same_cat_coarse_only": {
+      "ordered": {
+        "accuracy": 0.578,
+        "pairs": 5000,
+        "logloss": 0.8363568186759949
+      },
+      "shuffled": {
+        "accuracy": 0.5634,
+        "pairs": 5000,
+        "logloss": 0.8601988554000854
+      },
+      "ordered_with_perturbed_order": {
+        "accuracy": 0.5626,
+        "pairs": 5000,
+        "logloss": 0.880820631980896
+      },
+      "ordered_minus_shuffled": {
+        "delta": 0.0146,
+        "improved": 388,
+        "spoiled": 315,
+        "unchanged": 4297
+      }
+    },
+    "unrestricted_category": {
+      "ordered": {
+        "accuracy": 0.6064,
+        "pairs": 5000,
+        "logloss": 0.9336286187171936
+      },
+      "shuffled": {
+        "accuracy": 0.5748,
+        "pairs": 5000,
+        "logloss": 0.9834195375442505
+      },
+      "ordered_with_perturbed_order": {
+        "accuracy": 0.5618,
+        "pairs": 5000,
+        "logloss": 1.0348279476165771
+      },
+      "ordered_minus_shuffled": {
+        "delta": 0.0316,
+        "improved": 408,
+        "spoiled": 250,
+        "unchanged": 4342
+      }
+    }
+  }
+}

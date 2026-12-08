@@ -1,0 +1,204 @@
+{
+  "rows": 2904806,
+  "feeds": 28595,
+  "template_sha256": "7837aabc8084c244c30c3da6ed28fdd666fda5ea6ae19075c00bb4204de7b53c",
+  "template_keys_verified": true,
+  "parents": {
+    "leader": {
+      "file": "/home/lockr/projects/AvitoTech_ML_CUP_2026/experiments/target_040/fdx_transfer/result-20pct/submission.parquet",
+      "sha256": "b764b9d1176f9dcd11344a2698316fc3d859e440941e32be6bf94535e4e2a3d5",
+      "score_summary": {
+        "quantile_probabilities": [
+          0,
+          0.01,
+          0.25,
+          0.5,
+          0.75,
+          0.99,
+          1
+        ],
+        "quantiles": [
+          1.0,
+          2.0,
+          29.0,
+          70.0,
+          135.0,
+          270.0,
+          300.0
+        ],
+        "mean": 88.67732578354631,
+        "std": 71.30089650973584,
+        "feeds_with_ties": 0,
+        "constant_feeds": 0,
+        "extra_rows_with_tied_scores": 0
+      },
+      "known_public_ndcg": "0.3841589015848645"
+    },
+    "E155": {
+      "file": "/home/lockr/.codex/attachments/0921a747-a2d5-46df-91ce-72bad2ec9f53/E155.parquet",
+      "sha256": "19522cdf1fe45ed624b54dc6e3a1939434197a559fd118f6eb69e3eefed940c0",
+      "score_summary": {
+        "quantile_probabilities": [
+          0,
+          0.01,
+          0.25,
+          0.5,
+          0.75,
+          0.99,
+          1
+        ],
+        "quantiles": [
+          -5.716805458068848,
+          -2.5703762054443358,
+          -0.6194435656070709,
+          0.14668387919664383,
+          0.7281457781791687,
+          1.7898363769054426,
+          6.56716251373291
+        ],
+        "mean": 4.9999983467003385e-05,
+        "std": 0.9747044371638157,
+        "feeds_with_ties": 3,
+        "constant_feeds": 0,
+        "extra_rows_with_tied_scores": 3
+      },
+      "known_public_ndcg": null
+    },
+    "E125b": {
+      "file": "/home/lockr/.codex/attachments/32dcb4c5-4583-4387-9a9e-e70e7c734cd4/E125b.parquet",
+      "sha256": "8ca1f7a9cd78df16bc2011d7a4f5baf7d640626ba72328cf785125accfac2df5",
+      "score_summary": {
+        "quantile_probabilities": [
+          0,
+          0.01,
+          0.25,
+          0.5,
+          0.75,
+          0.99,
+          1
+        ],
+        "quantiles": [
+          -5.488322734832764,
+          -3.740026354789734,
+          -1.6529435217380524,
+          -0.8377515077590942,
+          -0.2222110517323017,
+          0.8764240145683375,
+          10.667343139648438
+        ],
+        "mean": -0.9968527288100419,
+        "std": 1.041734430044541,
+        "feeds_with_ties": 18,
+        "constant_feeds": 0,
+        "extra_rows_with_tied_scores": 23
+      },
+      "known_public_ndcg": null
+    },
+    "fdx": {
+      "file": "/home/lockr/projects/AvitoTech_ML_CUP_2026/experiments/target_040/fdx_transfer/result-20pct/submission-fdx.parquet",
+      "sha256": "f42534e05c2c9ae02a10edb87379b950afad5f7e3c98a8436837b735f2e74cf6",
+      "score_summary": {
+        "quantile_probabilities": [
+          0,
+          0.01,
+          0.25,
+          0.5,
+          0.75,
+          0.99,
+          1
+        ],
+        "quantiles": [
+          15.31356143951416,
+          21.003770923614503,
+          30.243749618530273,
+          33.03474426269531,
+          38.3404541015625,
+          55.859083366394046,
+          67.75208282470703
+        ],
+        "mean": 34.846183138143196,
+        "std": 6.739680250804086,
+        "feeds_with_ties": 224,
+        "constant_feeds": 0,
+        "extra_rows_with_tied_scores": 227
+      },
+      "known_public_ndcg": "0.38360427686430054"
+    }
+  },
+  "test_rank_comparisons": {
+    "leader__E155": {
+      "mean_feed_spearman": 0.9135521281111596,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 13014,
+      "top1_agreement": 0.4551145305123273,
+      "mean_top10_overlap": 0.7316663752404267,
+      "exact_top10_sets": 3955
+    },
+    "leader__E125b": {
+      "mean_feed_spearman": 0.8934106555019968,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 12382,
+      "top1_agreement": 0.4330127644693128,
+      "mean_top10_overlap": 0.7081412834411611,
+      "exact_top10_sets": 3602
+    },
+    "leader__fdx": {
+      "mean_feed_spearman": 0.9481956838650658,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 16789,
+      "top1_agreement": 0.5871306172407763,
+      "mean_top10_overlap": 0.8011120825319112,
+      "exact_top10_sets": 4898
+    },
+    "E155__E125b": {
+      "mean_feed_spearman": 0.9602835099800061,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 20114,
+      "top1_agreement": 0.7034096870082183,
+      "mean_top10_overlap": 0.8457912222416507,
+      "exact_top10_sets": 6121
+    },
+    "E155__fdx": {
+      "mean_feed_spearman": 0.8964999409269356,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 12692,
+      "top1_agreement": 0.44385382059800665,
+      "mean_top10_overlap": 0.7152579122224165,
+      "exact_top10_sets": 3638
+    },
+    "E125b__fdx": {
+      "mean_feed_spearman": 0.8809698378595209,
+      "spearman_feeds": 28595,
+      "top1_equal_feeds": 12048,
+      "top1_agreement": 0.4213324007693653,
+      "mean_top10_overlap": 0.6969784927434866,
+      "exact_top10_sets": 3438
+    }
+  },
+  "weights_percent": {
+    "leader": 80,
+    "E155": 10,
+    "E125b": 10
+  },
+  "rank_method": "Within-feed mean rank. Final ties use leader rank, then smaller item_id.",
+  "submission": "submission-leader80-e15510-e125b10.parquet",
+  "submission_sha256": "cb5524a4066634edaf66e081913f28fb31100fb59aa034add217851688dd7da8",
+  "saved_order_and_scores_verified": true,
+  "independent_rank_replay": true,
+  "changes_vs_leader": {
+    "first_changed": 3320,
+    "any_rank_changed": 24725,
+    "candidate_ranks_changed": 2223896,
+    "top10_set_changed": 13127
+  },
+  "ensemble_vs_leader": {
+    "mean_feed_spearman": 0.9973117776097316,
+    "spearman_feeds": 28595,
+    "top1_equal_feeds": 25275,
+    "top1_agreement": 0.8838957859765694,
+    "mean_top10_overlap": 0.9427242524916946,
+    "exact_top10_sets": 15468
+  },
+  "validation_ndcg": null,
+  "public_ndcg": null
+}

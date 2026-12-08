@@ -1,0 +1,35 @@
+{
+  "question": "Does the original r02 improve when the present slate updates history tokens in its first attention block?",
+  "arms": {
+    "standard": "Original r02 mask in both Transformer blocks",
+    "slate": "First block removes the prefix-to-candidate attention restriction. Second block retains the original mask. Key padding is unchanged."
+  },
+  "initialization": "Two original r02 production initialization checkpoints, each fit on 3,151,208 feeds in 512 shards. No additional production updates.",
+  "seeds": [666, 42],
+  "history_limit": 256,
+  "fit": {
+    "timestamp_through": 1790110848,
+    "source_feeds": 7543,
+    "exclude_earlier_feeds_with_known_held_users": true,
+    "eligible_feeds": 7533,
+    "epochs": 1,
+    "steps": 236,
+    "batch_size": 32,
+    "loss": "ListNet",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "clip_gradient_norm": 1.0,
+    "numeric_precision": "CPU FP32"
+  },
+  "held": {
+    "early_feeds": 2069,
+    "early_timestamp_through": 1790233728,
+    "late_feeds": 4811,
+    "candidate_rows": 662210
+  },
+  "primary": "Full NDCG differences between the two equally rank-averaged seeds in each arm, early and late, with 5,000 paired user-cluster bootstrap draws.",
+  "secondary": "Give each two-seed ensemble 25% rank weight against 75% archive r02. Preserve the incumbent SID on lengths 51–119. Compare both arm ensembles and the incumbent SID.",
+  "audit": "Verify both block masks, gradient from history tokens to real and padded candidate embeddings, candidate permutation equivariance, padding invariance, and exact held candidate keys and labels.",
+  "checkpoint_selection": "Final fixed step for both arms. No leaderboard, weight selection or held-label tuning."
+}

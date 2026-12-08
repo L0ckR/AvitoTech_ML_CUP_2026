@@ -1,0 +1,29 @@
+{
+  "state": "passed",
+  "checked_at_utc": "2026-11-17T17:24:06.545034+00:00",
+  "training_study_started": false,
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "polars": "1.35.2",
+    "device": "cpu"
+  },
+  "source_sha256": {
+    "cpu_checks.py": "3ba3c8940680f54f3b5e3c8eb7f21996ce9ca6b5183aa18f844397dd1167a647",
+    "history_status.py": "8946dff264f95dad1a40d121370e2070cdc228979e3f43e4bce1d5841b420070",
+    "protocol.json": "819124b99c7ead0a4a292f446df417325c3cdb6796f2c615311a9af0464914d9",
+    "run.py": "c0e12085577812fa3c3dfb08589eafb13e665ad08c47a1183dcfe65e7b4a2b7e"
+  },
+  "checks": [
+    "Zero status constructor consumes no extra RNG",
+    "Native vs augmented zero-state predictions are bit-exact",
+    "Dropout RNG/output parity at identical seed",
+    "Known-reference status has zero gradient; missing/recovered status gradients connected",
+    "Padding status does not change predictions",
+    "Past-only targeted train lookup excludes ID0, conflicting indices and all-zero vectors",
+    "Known vectors and shared base tensors/numeric features are unchanged",
+    "Empty histories and negative indexing handled",
+    "Per-feed official NDCG and anonymous user clustering correct",
+    "Training is blocked before main campaign completion",
+    "Python compile and git whitespace checks passed"
+  ]
+}

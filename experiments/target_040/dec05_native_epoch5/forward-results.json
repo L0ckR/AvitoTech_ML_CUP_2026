@@ -1,0 +1,425 @@
+{
+  "scope": "epoch5 fixed on the disjoint 4096-feed source-dev group before target adaptation; no further checkpoint or mixture selection",
+  "source_sha256": "f1fed7a4982fd2a1e656972a083da1e3c6c00a9da1d97a2381e80607585e95df",
+  "protocol": {
+    "model_sha256": "f1fed7a4982fd2a1e656972a083da1e3c6c00a9da1d97a2381e80607585e95df",
+    "source_fidx": {
+      "random": "9ea609b1d99ad13ec37cfb8561bf9872a3e4398a756fa2a7c6fc666ba3346a42",
+      "ordered": "d7a76052b9dbd8ec4e12ca19510f63e46a58ed326447bdf264686b3f51707510"
+    },
+    "columns": 28,
+    "history": 256,
+    "lr": 5e-05,
+    "wd": 0.02,
+    "seed": 12295,
+    "trainable": "all FDX parameters supervised by click head",
+    "train_domain": "copy random domain to validation row, use that row on every input",
+    "loss": "sum per-slate listwise click CE / 64",
+    "batch_padded_candidates": 8192,
+    "batch_feeds": 64,
+    "source_overlap_eval_known_buyers": 0,
+    "gpu_execution": {
+      "allocator_limit": 1825361100,
+      "storage": "CPU with complete dataclass batches transferred to CUDA",
+      "training_micro_feeds": 4,
+      "eval_max_feeds": 16,
+      "eval_max_candidates": 2048,
+      "loss_accumulation": "sum all per-feed CE / 64 before one optimizer update",
+      "dropout": "logical step seed shared by all arms; each CUDA microbatch draws its own masks"
+    },
+    "source_checkpoint": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/distilled/exam-student/source.pt",
+    "source_selection": {
+      "checkpoints": {
+        "early": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+        "swa": "1f8ad14d199c769dffcb63067d6e72ddaf17518101a88c8835217fb0a86cb7fd",
+        "source": "f1fed7a4982fd2a1e656972a083da1e3c6c00a9da1d97a2381e80607585e95df"
+      },
+      "dev": {
+        "early": 0.5425958691880669,
+        "swa": 0.5440074460673447,
+        "source": 0.5453665250088613
+      },
+      "forward": {
+        "early": 0.5430773859465745,
+        "swa": 0.5511082449361188,
+        "source": 0.5525476404477023
+      },
+      "source_sha": "3478a56abb90207d696ff326569551cdef51b6c9ccf37545cff508f369bb17be",
+      "student_train_sha": "a4cea8f322146a272d38bb315185d3ae36326bf3d61855b69a0db14c95f05088",
+      "slates_per_wave": 4096,
+      "source_ids_sha": [
+        "9a4822bec1f2bb422d4326297b3ca23b161218bac93639acf1d765cd0e12d224",
+        "d4b9f29087942157187fca1aa017794796a01b92f14a2d978baf62fb960958dc"
+      ],
+      "time_boundary": 1789121792.0,
+      "exploration_min": [
+        0.7168368101119995,
+        0.7148642539978027
+      ],
+      "scope": "New feeds and known buyers for the student and native FDX. E125 soft-label teachers had trained on the common panel.",
+      "selected": "source"
+    },
+    "split": "forward",
+    "train_val_feeds": 7492,
+    "vfit_sha256": "804a3db91233f70a09c510290f823b271dacccbbaea2f0845d11171d20656275",
+    "steps": 255,
+    "common_prefix_steps": 50,
+    "val_slots_each": 11892,
+    "additional_slots": 4400,
+    "device": "cuda",
+    "ordered_flat_fidx_sha256": "54f6628749cc2533c66bc830497f0a047abfe20b223096c4cfff413e1112ac9f",
+    "batch_sizes_sha256": "cce0939ea2ab7902e7704fe4fd417e8c7c13533ab15b184fe88d94ba5d469eb4",
+    "baseline_source_sha256": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2"
+  },
+  "scores_sha256": {
+    "mean_before": "40cc544aecaf66bd1f6fdd0d13fa66dc2cce3a7983a0552a4322ce95f278fe41",
+    "mean_after": "18deda690fd082824505f3c7c94030cf45ab0bd85baf648eb6cc429839f1e898",
+    "epoch5_before": "eb6a15faf1791c69e7db86237d87d10e695e56214617e690765f1619871a95ac",
+    "epoch5_after": "798e5799686bb408487658fc70433366046d6803238b950aa33b50c515debb14"
+  },
+  "forward": {
+    "solo": {
+      "official": {
+        "mean_before": {
+          "clean_early": 0.3850278506293258,
+          "early": 0.38468097426428344,
+          "late": 0.38539518704726655
+        },
+        "mean_after": {
+          "clean_early": 0.3840754874664405,
+          "early": 0.3837742805697215,
+          "late": 0.3875040552370704
+        },
+        "epoch5_before": {
+          "clean_early": 0.38414279034568277,
+          "early": 0.3840789836163647,
+          "late": 0.38647054849067913
+        },
+        "epoch5_after": {
+          "clean_early": 0.38428121813410593,
+          "early": 0.38423454259165085,
+          "late": 0.38815080051813244
+        }
+      },
+      "paired": {
+        "mean_after_vs_mean_before": {
+          "clean_early": {
+            "delta_ndcg": -0.0009523631628850345,
+            "cluster_bootstrap_ci95": [
+              -0.0035438346207391147,
+              0.0015871300718339604
+            ],
+            "better_feeds": 663,
+            "worse_feeds": 727
+          },
+          "early": {
+            "delta_ndcg": -0.0009066936945617137,
+            "cluster_bootstrap_ci95": [
+              -0.0034992077179386454,
+              0.0016368489028156816
+            ],
+            "better_feeds": 672,
+            "worse_feeds": 732
+          },
+          "late": {
+            "delta_ndcg": 0.002108868189804636,
+            "cluster_bootstrap_ci95": [
+              0.0002888977283715123,
+              0.003977813761980899
+            ],
+            "better_feeds": 1615,
+            "worse_feeds": 1610
+          }
+        },
+        "epoch5_after_vs_epoch5_before": {
+          "clean_early": {
+            "delta_ndcg": 0.00013842778842357105,
+            "cluster_bootstrap_ci95": [
+              -0.001545443897462674,
+              0.0018350808141382993
+            ],
+            "better_feeds": 566,
+            "worse_feeds": 584
+          },
+          "early": {
+            "delta_ndcg": 0.00015555897528679341,
+            "cluster_bootstrap_ci95": [
+              -0.0014727196286323178,
+              0.0018456362661994517
+            ],
+            "better_feeds": 575,
+            "worse_feeds": 588
+          },
+          "late": {
+            "delta_ndcg": 0.0016802520274526002,
+            "cluster_bootstrap_ci95": [
+              0.0003303608229856484,
+              0.0030917153606925007
+            ],
+            "better_feeds": 1402,
+            "worse_feeds": 1343
+          }
+        },
+        "epoch5_before_vs_mean_before": {
+          "clean_early": {
+            "delta_ndcg": -0.0008850602836435986,
+            "cluster_bootstrap_ci95": [
+              -0.005566493851585251,
+              0.003974659174473794
+            ],
+            "better_feeds": 825,
+            "worse_feeds": 819
+          },
+          "early": {
+            "delta_ndcg": -0.0006019906479193199,
+            "cluster_bootstrap_ci95": [
+              -0.005486028616249121,
+              0.004396977314847628
+            ],
+            "better_feeds": 835,
+            "worse_feeds": 826
+          },
+          "late": {
+            "delta_ndcg": 0.0010753614434131048,
+            "cluster_bootstrap_ci95": [
+              -0.0023318640557611348,
+              0.004181828679510821
+            ],
+            "better_feeds": 1968,
+            "worse_feeds": 1920
+          }
+        },
+        "epoch5_after_vs_mean_after": {
+          "clean_early": {
+            "delta_ndcg": 0.00020573066766500745,
+            "cluster_bootstrap_ci95": [
+              -0.003936081921632334,
+              0.0043374874626085315
+            ],
+            "better_feeds": 818,
+            "worse_feeds": 819
+          },
+          "early": {
+            "delta_ndcg": 0.00046026202192918727,
+            "cluster_bootstrap_ci95": [
+              -0.003607985088588264,
+              0.004752127720335386
+            ],
+            "better_feeds": 827,
+            "worse_feeds": 827
+          },
+          "late": {
+            "delta_ndcg": 0.000646745281061069,
+            "cluster_bootstrap_ci95": [
+              -0.002436791682545431,
+              0.00362730562020946
+            ],
+            "better_feeds": 1963,
+            "worse_feeds": 1840
+          }
+        },
+        "epoch5_adaptation_gain_vs_mean_adaptation_gain": {
+          "clean_early": {
+            "delta_ndcg": 0.0010907909513086047,
+            "cluster_bootstrap_ci95": [
+              -0.0018353909611583702,
+              0.004065413511068575
+            ],
+            "better_feeds": 827,
+            "worse_feeds": 718
+          },
+          "early": {
+            "delta_ndcg": 0.001062252669848507,
+            "cluster_bootstrap_ci95": [
+              -0.0018299554805137593,
+              0.0038777697137801588
+            ],
+            "better_feeds": 834,
+            "worse_feeds": 725
+          },
+          "late": {
+            "delta_ndcg": -0.0004286161623520356,
+            "cluster_bootstrap_ci95": [
+              -0.0023264850826433376,
+              0.0016538473468380712
+            ],
+            "better_feeds": 1818,
+            "worse_feeds": 1788
+          }
+        }
+      }
+    },
+    "fixed_ensemble": {
+      "official": {
+        "mean_before": {
+          "clean_early": 0.38419445984582956,
+          "early": 0.38388263189330873,
+          "late": 0.38865835969545287
+        },
+        "mean_after": {
+          "clean_early": 0.3853916392281791,
+          "early": 0.3850679698178684,
+          "late": 0.3881875748194061
+        },
+        "epoch5_before": {
+          "clean_early": 0.38419830039261854,
+          "early": 0.3839614447785309,
+          "late": 0.38838256366198903
+        },
+        "epoch5_after": {
+          "clean_early": 0.38476423091408857,
+          "early": 0.38452287085557063,
+          "late": 0.3884940848249782
+        }
+      },
+      "paired": {
+        "mean_after_vs_mean_before": {
+          "clean_early": {
+            "delta_ndcg": 0.0011971793823503535,
+            "cluster_bootstrap_ci95": [
+              0.00035338052413506796,
+              0.002145138748997639
+            ],
+            "better_feeds": 344,
+            "worse_feeds": 337
+          },
+          "early": {
+            "delta_ndcg": 0.0011853379245603808,
+            "cluster_bootstrap_ci95": [
+              0.00034081755581950597,
+              0.0021614361033811718
+            ],
+            "better_feeds": 347,
+            "worse_feeds": 341
+          },
+          "late": {
+            "delta_ndcg": -0.0004707848760479026,
+            "cluster_bootstrap_ci95": [
+              -0.00106766229101766,
+              0.00010843948144318169
+            ],
+            "better_feeds": 780,
+            "worse_feeds": 794
+          }
+        },
+        "epoch5_after_vs_epoch5_before": {
+          "clean_early": {
+            "delta_ndcg": 0.0005659305214699536,
+            "cluster_bootstrap_ci95": [
+              -8.025295377306677e-05,
+              0.001242063132135973
+            ],
+            "better_feeds": 222,
+            "worse_feeds": 204
+          },
+          "early": {
+            "delta_ndcg": 0.0005614260770396491,
+            "cluster_bootstrap_ci95": [
+              -6.074554557233434e-05,
+              0.0012286130246395674
+            ],
+            "better_feeds": 226,
+            "worse_feeds": 206
+          },
+          "late": {
+            "delta_ndcg": 0.00011152116298972619,
+            "cluster_bootstrap_ci95": [
+              -0.000345733757359507,
+              0.0005622736045350365
+            ],
+            "better_feeds": 566,
+            "worse_feeds": 508
+          }
+        },
+        "epoch5_before_vs_mean_before": {
+          "clean_early": {
+            "delta_ndcg": 3.840546790003599e-06,
+            "cluster_bootstrap_ci95": [
+              -0.001463792500477468,
+              0.0014980138167537936
+            ],
+            "better_feeds": 506,
+            "worse_feeds": 453
+          },
+          "early": {
+            "delta_ndcg": 7.881288522319672e-05,
+            "cluster_bootstrap_ci95": [
+              -0.0012936919137036293,
+              0.0014727317606317253
+            ],
+            "better_feeds": 513,
+            "worse_feeds": 457
+          },
+          "late": {
+            "delta_ndcg": -0.00027579603346434623,
+            "cluster_bootstrap_ci95": [
+              -0.0011769595393972404,
+              0.0006994639512454507
+            ],
+            "better_feeds": 1181,
+            "worse_feeds": 1039
+          }
+        },
+        "epoch5_after_vs_mean_after": {
+          "clean_early": {
+            "delta_ndcg": -0.0006274083140903964,
+            "cluster_bootstrap_ci95": [
+              -0.001995323866724599,
+              0.0007190004675027499
+            ],
+            "better_feeds": 512,
+            "worse_feeds": 438
+          },
+          "early": {
+            "delta_ndcg": -0.000545098962297535,
+            "cluster_bootstrap_ci95": [
+              -0.0018462408696703638,
+              0.000799759715631661
+            ],
+            "better_feeds": 521,
+            "worse_feeds": 439
+          },
+          "late": {
+            "delta_ndcg": 0.0003065100055732828,
+            "cluster_bootstrap_ci95": [
+              -0.0006082850147360076,
+              0.0011878519415291517
+            ],
+            "better_feeds": 1134,
+            "worse_feeds": 981
+          }
+        },
+        "epoch5_adaptation_gain_vs_mean_adaptation_gain": {
+          "clean_early": {
+            "delta_ndcg": -0.0006312488608803999,
+            "cluster_bootstrap_ci95": [
+              -0.001714721366320956,
+              0.0004135602232120285
+            ],
+            "better_feeds": 410,
+            "worse_feeds": 401
+          },
+          "early": {
+            "delta_ndcg": -0.0006239118475207315,
+            "cluster_bootstrap_ci95": [
+              -0.0017192258805665825,
+              0.0003999930822971462
+            ],
+            "better_feeds": 416,
+            "worse_feeds": 403
+          },
+          "late": {
+            "delta_ndcg": 0.0005823060390376289,
+            "cluster_bootstrap_ci95": [
+              -0.00013188113617699078,
+              0.001277133713019983
+            ],
+            "better_feeds": 934,
+            "worse_feeds": 925
+          }
+        }
+      }
+    },
+    "flat_keys_sha256": "0543d82a215f66510fbab334a7ba24aca139ef4203faa851960306c70e7e3c15"
+  }
+}

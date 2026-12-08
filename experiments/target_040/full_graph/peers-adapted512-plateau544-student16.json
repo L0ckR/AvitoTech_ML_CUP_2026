@@ -1,0 +1,185 @@
+{
+  "identity": {
+    "members": {
+      "adapted": {
+        "root": ".cache/target040/graph192-601/folds-512",
+        "step": "adapted",
+        "weights_sha": "6c080e08efa9cc8cde69855550a1100dc620140e20907c7ef14e2bac85d3b324",
+        "val_sha": "d90314bf80ad3d5782126110acce728995801f37ee7fd271762cf7a6c0c13b7f",
+        "held_folds": [
+          "f3e7ccbb4b5f4c00be3076a8b6936607610f96dc919480be1293818138fc1bde",
+          "412ff9dc1444c56c54f71cdc2ba4181c79a01ce649bad09720c2e292bdf384b4",
+          "f1e72b9254eab72b8c4c63c78d9bdabec1c4cff13abfaca3c3cb5b7c5c2b3cec",
+          "49b1143f9e4de1673a3411c05a234877d17335b589d816c8639c11d1fce41aaf",
+          "1eb228f2394333d8f8bd273512803a1c66786dc5cd559afd4144c79fdafb4454"
+        ]
+      },
+      "plateau": {
+        "root": ".cache/target040/graph192-601",
+        "step": 544,
+        "weights_sha": "ddb9c74f1745083efe114c3f2a034c389107683bf246df847b3823bb219722e3",
+        "val_sha": "4a73db36a12729f9523bb6a8c8bc94cb23d71c6ed517705670f36b8a324b0da6"
+      },
+      "student": {
+        "root": ".cache/target040/student512-1621",
+        "step": 16,
+        "weights_sha": "7849aa101a167d2a95d5abf2512030ba286ac0de793fd9222984af84cfe72609",
+        "val_sha": "a2ffcf9f3841a0585e13c29d497aa92eac64403a49ae2d71bdf6c4ac28b69afc"
+      }
+    },
+    "columns": [
+      "adapted",
+      "plateau",
+      "student"
+    ],
+    "selection": "equal",
+    "coefficients": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "fixed_equal": true
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "adapted": 0.39031155779649546,
+        "plateau": 0.38927842402081786,
+        "student": 0.3899963572486803,
+        "equal": 0.38997418968716857
+      },
+      "paired": {
+        "plateau_minus_adapted": {
+          "delta": -0.0010331337756775858,
+          "ci95": [
+            -0.0025435004902000175,
+            0.0005642449090993466
+          ],
+          "better": 5622,
+          "worse": 5612
+        },
+        "student_minus_adapted": {
+          "delta": -0.0003152005478151776,
+          "ci95": [
+            -0.001695384411063698,
+            0.0009271501822772231
+          ],
+          "better": 5335,
+          "worse": 5293
+        },
+        "equal_minus_adapted": {
+          "delta": -0.0003373681093269206,
+          "ci95": [
+            -0.0014213428332475928,
+            0.0007439857106824854
+          ],
+          "better": 5168,
+          "worse": 4803
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "adapted": 0.38728655813682505,
+        "plateau": 0.3874048537598437,
+        "student": 0.3864375144747738,
+        "equal": 0.38796131214669194,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "plateau_minus_adapted": {
+          "delta": 0.00011829562301866696,
+          "ci95": [
+            -0.003876495008542494,
+            0.004247880846115504
+          ],
+          "better": 809,
+          "worse": 814
+        },
+        "student_minus_adapted": {
+          "delta": -0.0008490436620512368,
+          "ci95": [
+            -0.004430547335192612,
+            0.002604549657842908
+          ],
+          "better": 754,
+          "worse": 782
+        },
+        "equal_minus_adapted": {
+          "delta": 0.0006747540098668927,
+          "ci95": [
+            -0.00210035264170066,
+            0.003496229753460383
+          ],
+          "better": 749,
+          "worse": 695
+        },
+        "equal_minus_issued_swa512": {
+          "delta": -0.0028444491916271145,
+          "ci95": [
+            -0.006834518918442739,
+            0.0016474367766955837
+          ],
+          "better": 859,
+          "worse": 821
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "adapted": 0.3921822334225402,
+        "plateau": 0.3922330321984358,
+        "student": 0.3925374099667647,
+        "equal": 0.3923710167774244,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "plateau_minus_adapted": {
+          "delta": 5.0798775895628776e-05,
+          "ci95": [
+            -0.0026328360518554773,
+            0.0025847219311089004
+          ],
+          "better": 1902,
+          "worse": 1828
+        },
+        "student_minus_adapted": {
+          "delta": 0.0003551765442245545,
+          "ci95": [
+            -0.0018866461242758167,
+            0.0026958472807245156
+          ],
+          "better": 1822,
+          "worse": 1686
+        },
+        "equal_minus_adapted": {
+          "delta": 0.00018878335488422247,
+          "ci95": [
+            -0.0017163122263318992,
+            0.002078796392371021
+          ],
+          "better": 1747,
+          "worse": 1547
+        },
+        "equal_minus_issued_swa512": {
+          "delta": 0.0011422292652449844,
+          "ci95": [
+            -0.0018223977660294709,
+            0.0042023766547595095
+          ],
+          "better": 1929,
+          "worse": 1920
+        }
+      }
+    }
+  },
+  "fit_feeds": 0,
+  "fit_rows": 0,
+  "fit_ndcg": {},
+  "model_sha": "cd223aed1f79f618245ab3e70491fb963e692aead8030b5ca45550c71e429d71",
+  "val_sha": "ed9f53db2eaf8a2fa7b4f68825966d587f82be6dacb4fc33bfa6b2438aa3bc56",
+  "validation_design": "Fixed equal-weight mean of within-feed z-scores. Fine-tunes are out of fold on validation."
+}

@@ -1,0 +1,1680 @@
+{
+  "scorer": "official full NDCG, verified feed keys and candidate labels",
+  "design": "Buyer-group outer folds for each new readout; 7492 earlier feeds fit, 2052 buyer-disjoint early feeds select alpha/ridge, 4811 later feeds checked. Prior E125 epoch and native epoch for main pair selected earlier on same 2069; native_fixed uses fixed native SWA and fixed E125 final.",
+  "graph": {
+    "val": {
+      "feeds": 14423,
+      "rows": 1389971,
+      "k": 6,
+      "valid_edges": 8334804,
+      "changed_placebo_endpoints": 8113379
+    },
+    "test": {
+      "feeds": 28595,
+      "rows": 2904806,
+      "k": 6,
+      "valid_edges": 17419656,
+      "changed_placebo_endpoints": 16973111
+    }
+  },
+  "arms": {
+    "full": {
+      "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "heads": {
+        "control": {
+          "early": {
+            "ndcg": 0.39451407971706054,
+            "raw": 0.3940272157915262,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 0.000398236209619069,
+            "ci_placebo": [
+              -0.00010122748106264241,
+              0.0009550711395363668
+            ]
+          },
+          "late": {
+            "ndcg": 0.39681722089427585,
+            "raw": 0.3960723071529976,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 0.00017091888613520774,
+            "ci_placebo": [
+              -0.0002942830057486487,
+              0.0006550339739349692
+            ]
+          },
+          "all": {
+            "ndcg": 0.39532752998164244,
+            "raw": 0.39517164288219686,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": -5.0023474900228184e-05,
+            "ci_placebo": [
+              -0.00027661927310337436,
+              0.00017636533886043152
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/control-submission.parquet",
+            "rows": 2904806,
+            "sha256": "59300caaa5a895bee7e0ca9cdd68afb8c3f8b436a1dce670f5abb1743b33346f"
+          }
+        },
+        "placebo": {
+          "early": {
+            "ndcg": 0.39411584350744155,
+            "raw": 0.3940272157915262,
+            "delta_vs_control": -0.000398236209619069,
+            "ci_control": [
+              -0.0009631087525409954,
+              8.770245372238115e-05
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "ndcg": 0.3966463020081403,
+            "raw": 0.3960723071529976,
+            "delta_vs_control": -0.00017091888613520774,
+            "ci_control": [
+              -0.0006791653230447464,
+              0.00027581362314196524
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "ndcg": 0.39537755345654274,
+            "raw": 0.39517164288219686,
+            "delta_vs_control": 5.0023474900228184e-05,
+            "ci_control": [
+              -0.00018612762973031283,
+              0.0002919676520907307
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "neighbours": {
+          "early": {
+            "ndcg": 0.39457411189681674,
+            "raw": 0.3940272157915262,
+            "delta_vs_control": 6.0032179756477875e-05,
+            "ci_control": [
+              -0.00043489090696686533,
+              0.00060315922912559
+            ],
+            "delta_vs_placebo": 0.00045826838937554695,
+            "ci_placebo": [
+              2.2827464523538977e-06,
+              0.000994126758320524
+            ]
+          },
+          "late": {
+            "ndcg": 0.3965727605789495,
+            "raw": 0.3960723071529976,
+            "delta_vs_control": -0.0002444603153261331,
+            "ci_control": [
+              -0.0006818355914897957,
+              0.0001976614378453406
+            ],
+            "delta_vs_placebo": -7.354142919092525e-05,
+            "ci_placebo": [
+              -0.0004747018072586399,
+              0.0003417311689782774
+            ]
+          },
+          "all": {
+            "ndcg": 0.39524682132328065,
+            "raw": 0.39517164288219686,
+            "delta_vs_control": -8.070865836185557e-05,
+            "ci_control": [
+              -0.0004900053449394756,
+              0.0002823943035486657
+            ],
+            "delta_vs_placebo": -0.00013073213326208376,
+            "ci_placebo": [
+              -0.000543466248577871,
+              0.0002615280160623631
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/neighbours-submission.parquet",
+            "rows": 2904806,
+            "sha256": "5be9b4b7292c67a7ee338b655ea04713db2bf6bbbcf719bf10267877f1468989"
+          }
+        }
+      },
+      "readout_vs_previous": {
+        "all": {
+          "base": "historical",
+          "original": 0.3962142476486379,
+          "current": 0.39532752998164217,
+          "delta": -0.0008867176669957258,
+          "ci95": [
+            -0.0020269599157335836,
+            0.00023799009820894634
+          ]
+        },
+        "early": {
+          "base": "historical",
+          "original": 0.3965008147213715,
+          "current": 0.3945140797170607,
+          "delta": -0.001986735004310831,
+          "ci95": [
+            -0.004739898724412895,
+            0.0009110703166333195
+          ]
+        },
+        "late": {
+          "base": "historical",
+          "original": 0.3968079072080273,
+          "current": 0.3968172208942714,
+          "delta": 9.313686244143773e-06,
+          "ci95": [
+            -0.0018785393773044154,
+            0.0019463651499399966
+          ]
+        }
+      },
+      "transfer": {
+        "base": "historical",
+        "beta": 0.5,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "all": {
+            "feeds": 14423,
+            "ndcg": {
+              "base": 0.3962142476486379,
+              "neighbours": 0.3963138491004313,
+              "placebo": 0.39614424455991665
+            },
+            "delta_vs_base": 9.960145179338163e-05,
+            "ci95": [
+              -4.6958426513391804e-05,
+              0.0002566949080329972
+            ],
+            "delta_vs_placebo": 0.00016960454051455213,
+            "ci95_vs_placebo": [
+              1.317208555354551e-05,
+              0.0003348186120668333
+            ]
+          },
+          "early": {
+            "feeds": 2069,
+            "ndcg": {
+              "base": 0.3965008147213715,
+              "neighbours": 0.3960940377815507,
+              "placebo": 0.3959718165604766
+            },
+            "delta_vs_base": -0.0004067769398208456,
+            "ci95": [
+              -0.0009901006939282667,
+              6.192861785221516e-05
+            ],
+            "delta_vs_placebo": 0.00012222122107410888,
+            "ci95_vs_placebo": [
+              -6.248458623425829e-06,
+              0.00030649690482235323
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "ndcg": {
+              "base": 0.3968079072080273,
+              "neighbours": 0.3968605266268383,
+              "placebo": 0.396900364250813
+            },
+            "delta_vs_base": 5.26194188110379e-05,
+            "ci95": [
+              -7.445457152341471e-05,
+              0.0001816043827187275
+            ],
+            "delta_vs_placebo": -3.9837623974672446e-05,
+            "ci95_vs_placebo": [
+              -0.00015879829341503576,
+              7.620463864146614e-05
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/transfer-submission.parquet",
+          "rows": 2904806,
+          "sha256": "78979bbd793660dabb37944f6db699133ea2a15b7ba9cbd44a3b889b8d8c49aa"
+        }
+      },
+      "repeated": {
+        "base": "historical",
+        "weight": 0.5,
+        "prior": 0.5,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "early": {
+            "feeds": 2069,
+            "rows": 202266,
+            "covered": 19779,
+            "ndcg": {
+              "base": 0.3965008147213715,
+              "uniform": 0.3966172714317704,
+              "expected": 0.39652488228953503
+            },
+            "delta": 2.406756816351542e-05,
+            "ci95": [
+              -0.0006798353536593932,
+              0.0008256806784234679
+            ],
+            "delta_vs_uniform": -9.23891422354115e-05,
+            "ci95_vs_uniform": [
+              -0.00022064269972701646,
+              1.1847627935987218e-05
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "rows": 459944,
+            "covered": 43000,
+            "ndcg": {
+              "base": 0.3968079072080273,
+              "uniform": 0.39686394173969625,
+              "expected": 0.3968549441735044
+            },
+            "delta": 4.703696547721486e-05,
+            "ci95": [
+              -0.00023533392318807376,
+              0.00036624640230724614
+            ],
+            "delta_vs_uniform": -8.997566191747582e-06,
+            "ci95_vs_uniform": [
+              -0.00017269470407779613,
+              0.0002051081406861389
+            ]
+          },
+          "all": {
+            "feeds": 14423,
+            "rows": 1389971,
+            "covered": 111144,
+            "ndcg": {
+              "base": 0.3962142476486379,
+              "uniform": 0.39632863539722657,
+              "expected": 0.3963353542684641
+            },
+            "delta": 0.00012110661982625063,
+            "ci95": [
+              -2.112581602248681e-05,
+              0.00028047389371835046
+            ],
+            "delta_vs_uniform": 6.718871237589044e-06,
+            "ci95_vs_uniform": [
+              -8.642725632702409e-05,
+              0.00010633173886706123
+            ]
+          }
+        },
+        "test": {
+          "feeds": 28595,
+          "covered": 367075,
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/repeated-submission.parquet",
+          "rows": 2904806,
+          "sha256": "b388779767194d0660265a368e9c75c81622e8e3670c58f485ec9db3c07d8867"
+        }
+      },
+      "cohort": {
+        "base": "historical",
+        "weight": 0.5,
+        "prior": 8,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "early": {
+            "feeds": 2069,
+            "rows": 202266,
+            "covered": 202262,
+            "ndcg": {
+              "base": 0.3965008147213715,
+              "category": 0.39666073433252724,
+              "cluster": 0.39686045930197644
+            },
+            "delta": 0.0003596445806048991,
+            "ci95": [
+              -0.0006855321774266302,
+              0.0014375446858872955
+            ],
+            "control": "category",
+            "delta_vs_control": 0.00019972496944915528,
+            "ci95_vs_control": [
+              -0.0007280605937283332,
+              0.0011500092129108723
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "rows": 459944,
+            "covered": 459935,
+            "ndcg": {
+              "base": 0.3968079072080273,
+              "category": 0.39693152414850974,
+              "cluster": 0.39666640719383167
+            },
+            "delta": -0.00014150001419558573,
+            "ci95": [
+              -0.0008509007232622031,
+              0.0006069119732217658
+            ],
+            "control": "category",
+            "delta_vs_control": -0.0002651169546781013,
+            "ci95_vs_control": [
+              -0.0009812483201209919,
+              0.0004263972606116672
+            ]
+          },
+          "all": {
+            "feeds": 14423,
+            "rows": 1389971,
+            "covered": 1272352,
+            "ndcg": {
+              "base": 0.3962142476486379,
+              "category": 0.396179061141343,
+              "cluster": 0.39604209073910857
+            },
+            "delta": -0.00017215690952933642,
+            "ci95": [
+              -0.0005797309437635431,
+              0.00022395365875697463
+            ],
+            "control": "category",
+            "delta_vs_control": -0.00013697040223444308,
+            "ci95_vs_control": [
+              -0.0005363784114277965,
+              0.00029538794428949825
+            ]
+          }
+        },
+        "test": {
+          "feeds": 28595,
+          "covered": 2904788,
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/cohort-submission.parquet",
+          "rows": 2904806,
+          "sha256": "32d31efbc90383343cdafbecc061339dacd378a7cf847549b1781dc923badf33"
+        }
+      },
+      "swap": {
+        "base": "historical",
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "fit_queries": 7492,
+        "tune_queries": 2052,
+        "configs": [
+          {
+            "fold": -1,
+            "threshold": null,
+            "curve": [
+              0.3963151713355479,
+              0.39481584502632655,
+              0.3963151713355479,
+              0.3963151713355479,
+              0.3963151713355479
+            ]
+          },
+          {
+            "fold": 0,
+            "threshold": null,
+            "curve": [
+              0.40098310582652674,
+              0.3988704829982307,
+              0.40098310582652674,
+              0.40098310582652674,
+              0.40098310582652674
+            ]
+          },
+          {
+            "fold": 1,
+            "threshold": null,
+            "curve": [
+              0.3941493024613284,
+              0.3932511916744184,
+              0.3941493024613284,
+              0.3941493024613284,
+              0.3941493024613284
+            ]
+          },
+          {
+            "fold": 2,
+            "threshold": null,
+            "curve": [
+              0.39559753778742246,
+              0.3941511808847905,
+              0.39559753778742246,
+              0.39559753778742246,
+              0.39559753778742246
+            ]
+          },
+          {
+            "fold": 3,
+            "threshold": null,
+            "curve": [
+              0.3940586596794119,
+              0.39184228215451905,
+              0.3940586596794119,
+              0.3940586596794119,
+              0.3940586596794119
+            ]
+          },
+          {
+            "fold": 4,
+            "threshold": null,
+            "curve": [
+              0.3973717218337799,
+              0.3960974635588821,
+              0.3973717218337799,
+              0.3973717218337799,
+              0.3973717218337799
+            ]
+          }
+        ],
+        "waves": {
+          "early": {
+            "local": {
+              "ndcg": 0.39650081472137133,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.39650081472137133,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "local": {
+              "ndcg": 0.3968079072080306,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.3968079072080306,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "local": {
+              "ndcg": 0.3962142476486379,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.3962142476486379,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/full/swap-submission.parquet",
+          "rows": 2904806,
+          "sha256": "c756a78162cc7b8352910d45dcc2dcec00ebf4546824cb389cda4afa5e68f57f"
+        }
+      }
+    },
+    "ep2": {
+      "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "heads": {
+        "control": {
+          "early": {
+            "ndcg": 0.38433991777663057,
+            "raw": 0.375736959115705,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 0.00010109522998475172,
+            "ci_placebo": [
+              -0.002296012968537505,
+              0.0022939776234897707
+            ]
+          },
+          "late": {
+            "ndcg": 0.38769504758018275,
+            "raw": 0.3801966112039053,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 0.0006528918957117188,
+            "ci_placebo": [
+              -0.0005849015129279783,
+              0.0019860569768771134
+            ]
+          },
+          "all": {
+            "ndcg": 0.3851055628288179,
+            "raw": 0.37933627782283413,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 0.00022702394520938355,
+            "ci_placebo": [
+              -0.0004293605799132577,
+              0.0009255340760606126
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/control-submission.parquet",
+            "rows": 2904806,
+            "sha256": "8cd7bd671d0d466f448737998a57ce6a350b3e1f588ef85eee930ae2e5da68aa"
+          }
+        },
+        "placebo": {
+          "early": {
+            "ndcg": 0.3842388225466449,
+            "raw": 0.375736959115705,
+            "delta_vs_control": -0.00010109522998475172,
+            "ci_control": [
+              -0.002425614652258285,
+              0.0022305533468611268
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "ndcg": 0.38704215568447087,
+            "raw": 0.3801966112039053,
+            "delta_vs_control": -0.0006528918957117188,
+            "ci_control": [
+              -0.001959953483073687,
+              0.0006464638715901632
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "ndcg": 0.3848785388836083,
+            "raw": 0.37933627782283413,
+            "delta_vs_control": -0.00022702394520938355,
+            "ci_control": [
+              -0.0008867482929806377,
+              0.00040555523831345587
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "neighbours": {
+          "early": {
+            "ndcg": 0.38407888198602397,
+            "raw": 0.375736959115705,
+            "delta_vs_control": -0.00026103579060709597,
+            "ci_control": [
+              -0.001889750535646581,
+              0.0014123457058402822
+            ],
+            "delta_vs_placebo": -0.0001599405606223444,
+            "ci_placebo": [
+              -0.002651849744625226,
+              0.002151432920104743
+            ]
+          },
+          "late": {
+            "ndcg": 0.3869351460909548,
+            "raw": 0.3801966112039053,
+            "delta_vs_control": -0.0007599014892273472,
+            "ci_control": [
+              -0.0018779587691117438,
+              0.00039266697632889437
+            ],
+            "delta_vs_placebo": -0.00010700959351562841,
+            "ci_placebo": [
+              -0.0015393711624335918,
+              0.0014112379333564196
+            ]
+          },
+          "all": {
+            "ndcg": 0.38498554939268753,
+            "raw": 0.37933627782283413,
+            "delta_vs_control": -0.00012001343613024659,
+            "ci_control": [
+              -0.0007426028313633763,
+              0.0004602221221593139
+            ],
+            "delta_vs_placebo": 0.0001070105090791371,
+            "ci_placebo": [
+              -0.000625120623039838,
+              0.000894473748748139
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/neighbours-submission.parquet",
+            "rows": 2904806,
+            "sha256": "828833900f3fd3b1997461fa03f2e2198786892d4d170a49b9d43992afcc6f45"
+          }
+        }
+      },
+      "readout_vs_previous": {
+        "all": {
+          "base": "bounded-covis-raw-click",
+          "original": 0.38420964795842166,
+          "current": 0.3851055628288176,
+          "delta": 0.0008959148703959031,
+          "ci95": [
+            -0.0004752366451032561,
+            0.002372503725425057
+          ]
+        },
+        "early": {
+          "base": "bounded-covis-raw-click",
+          "original": 0.38441179055540425,
+          "current": 0.3843399177766298,
+          "delta": -7.187277877444693e-05,
+          "ci95": [
+            -0.00382135583250637,
+            0.0034127452799290504
+          ]
+        },
+        "late": {
+          "base": "bounded-covis-raw-click",
+          "original": 0.38480912113420895,
+          "current": 0.3876950475801794,
+          "delta": 0.002885926445970471,
+          "ci95": [
+            0.000574708741557128,
+            0.005263839232594938
+          ]
+        }
+      },
+      "transfer": {
+        "base": "bounded-covis-raw-click",
+        "beta": 0.5,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "all": {
+            "feeds": 14423,
+            "ndcg": {
+              "base": 0.38420964795842166,
+              "neighbours": 0.38387032515065356,
+              "placebo": 0.38346464373902306
+            },
+            "delta_vs_base": -0.0003393228077680482,
+            "ci95": [
+              -0.0007582265250882958,
+              4.9937241433002964e-05
+            ],
+            "delta_vs_placebo": 0.00040568141163061167,
+            "ci95_vs_placebo": [
+              -0.0001188596282787904,
+              0.0009127053194701758
+            ]
+          },
+          "early": {
+            "feeds": 2069,
+            "ndcg": {
+              "base": 0.38441179055540425,
+              "neighbours": 0.38300950217862784,
+              "placebo": 0.38349713339001196
+            },
+            "delta_vs_base": -0.0014022883767763885,
+            "ci95": [
+              -0.0026437503225760274,
+              -0.00029533651009924674
+            ],
+            "delta_vs_placebo": -0.0004876312113841141,
+            "ci95_vs_placebo": [
+              -0.002421667663427548,
+              0.0013676497458825901
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "ndcg": {
+              "base": 0.38480912113420895,
+              "neighbours": 0.3842756994228247,
+              "placebo": 0.38370379031304097
+            },
+            "delta_vs_base": -0.0005334217113842606,
+            "ci95": [
+              -0.0012344190924991846,
+              0.00021392220895368673
+            ],
+            "delta_vs_placebo": 0.0005719091097837459,
+            "ci95_vs_placebo": [
+              -0.0003060231614761654,
+              0.0014565826488616839
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/transfer-submission.parquet",
+          "rows": 2904806,
+          "sha256": "de2282bb93d4fdf509417637650ad1c8ed5a7eb3ec745734750ef0ff72d4ac71"
+        }
+      },
+      "repeated": {
+        "base": "bounded-covis-raw-click",
+        "weight": 0.5,
+        "prior": 0.5,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "early": {
+            "feeds": 2069,
+            "rows": 202266,
+            "covered": 19779,
+            "ndcg": {
+              "base": 0.38441179055540425,
+              "uniform": 0.38474659560279934,
+              "expected": 0.38486546307578046
+            },
+            "delta": 0.00045367252037621945,
+            "ci95": [
+              -0.0010283957952067005,
+              0.002070394587888802
+            ],
+            "delta_vs_uniform": 0.00011886747298111,
+            "ci95_vs_uniform": [
+              -6.280269951092274e-05,
+              0.00034018307807067176
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "rows": 459944,
+            "covered": 43000,
+            "ndcg": {
+              "base": 0.38480912113420895,
+              "uniform": 0.3846209659404329,
+              "expected": 0.3845707443150733
+            },
+            "delta": -0.0002383768191356552,
+            "ci95": [
+              -0.0008161519311120205,
+              0.0003252590174338903
+            ],
+            "delta_vs_uniform": -5.022162535954791e-05,
+            "ci95_vs_uniform": [
+              -0.00016614616588069472,
+              5.314150746783708e-05
+            ]
+          },
+          "all": {
+            "feeds": 14423,
+            "rows": 1389971,
+            "covered": 111144,
+            "ndcg": {
+              "base": 0.38420964795842166,
+              "uniform": 0.38424369017940535,
+              "expected": 0.38428894662279744
+            },
+            "delta": 7.929866437580468e-05,
+            "ci95": [
+              -0.000281506497126637,
+              0.0004464447523548262
+            ],
+            "delta_vs_uniform": 4.525644339213322e-05,
+            "ci95_vs_uniform": [
+              -5.7857784756102574e-05,
+              0.0001577327783148673
+            ]
+          }
+        },
+        "test": {
+          "feeds": 28595,
+          "covered": 367075,
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/repeated-submission.parquet",
+          "rows": 2904806,
+          "sha256": "834a0480b2bc71d621257f0fbab2197f663f8ec792414b4328952e2577fd5339"
+        }
+      },
+      "cohort": {
+        "base": "bounded-covis-raw-click",
+        "weight": 0.5,
+        "prior": 8,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "early": {
+            "feeds": 2069,
+            "rows": 202266,
+            "covered": 202262,
+            "ndcg": {
+              "base": 0.38441179055540425,
+              "category": 0.3849880328654081,
+              "cluster": 0.3825288691067238
+            },
+            "delta": -0.001882921448680419,
+            "ci95": [
+              -0.0036202642932255643,
+              -0.00029882079498977853
+            ],
+            "control": "category",
+            "delta_vs_control": -0.0024591637586843153,
+            "ci95_vs_control": [
+              -0.004348569254732459,
+              -0.0008273861751713904
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "rows": 459944,
+            "covered": 459935,
+            "ndcg": {
+              "base": 0.38480912113420895,
+              "category": 0.38486984626333093,
+              "cluster": 0.3836071503955954
+            },
+            "delta": -0.0012019707386136196,
+            "ci95": [
+              -0.002623142551715396,
+              0.0001703304040741594
+            ],
+            "control": "category",
+            "delta_vs_control": -0.0012626958677355422,
+            "ci95_vs_control": [
+              -0.002571931333904735,
+              -1.3671048048190459e-05
+            ]
+          },
+          "all": {
+            "feeds": 14423,
+            "rows": 1389971,
+            "covered": 1272352,
+            "ndcg": {
+              "base": 0.38420964795842166,
+              "category": 0.3841178399262346,
+              "cluster": 0.38321149704584
+            },
+            "delta": -0.0009981509125816534,
+            "ci95": [
+              -0.0016727911891044217,
+              -0.0002736101090743009
+            ],
+            "control": "category",
+            "delta_vs_control": -0.0009063428803945274,
+            "ci95_vs_control": [
+              -0.001640798573324405,
+              -0.00021657630188743495
+            ]
+          }
+        },
+        "test": {
+          "feeds": 28595,
+          "covered": 2904788,
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/cohort-submission.parquet",
+          "rows": 2904806,
+          "sha256": "f387ad554e31aed80d554db3480faefc9f707bd5050a685442378e6555b3302a"
+        }
+      },
+      "swap": {
+        "base": "bounded-covis-raw-click",
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "fit_queries": 7492,
+        "tune_queries": 2052,
+        "configs": [
+          {
+            "fold": -1,
+            "threshold": null,
+            "curve": [
+              0.3847223323284138,
+              0.38222493336494273,
+              0.3847223323284138,
+              0.3847223323284138,
+              0.3847223323284138
+            ]
+          },
+          {
+            "fold": 0,
+            "threshold": null,
+            "curve": [
+              0.38874429331713145,
+              0.3859849066148923,
+              0.38874429331713145,
+              0.38874429331713145,
+              0.38874429331713145
+            ]
+          },
+          {
+            "fold": 1,
+            "threshold": null,
+            "curve": [
+              0.38180922717314714,
+              0.38027407189322676,
+              0.3815056449023517,
+              0.38180922717314714,
+              0.38180922717314714
+            ]
+          },
+          {
+            "fold": 2,
+            "threshold": 0.01,
+            "curve": [
+              0.3844916576019954,
+              0.3822715045855675,
+              0.3847569697784905,
+              0.3844916576019954,
+              0.3844916576019954
+            ]
+          },
+          {
+            "fold": 3,
+            "threshold": null,
+            "curve": [
+              0.3846480609572406,
+              0.3813060923169323,
+              0.38390048536722676,
+              0.3846480609572406,
+              0.3846480609572406
+            ]
+          },
+          {
+            "fold": 4,
+            "threshold": null,
+            "curve": [
+              0.3844221491365321,
+              0.38107597575343094,
+              0.3844221491365321,
+              0.3844221491365321,
+              0.3844221491365321
+            ]
+          }
+        ],
+        "waves": {
+          "early": {
+            "local": {
+              "ndcg": 0.38441179055540364,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.38441179055540364,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "local": {
+              "ndcg": 0.3848091211342121,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.3848091211342121,
+              "swaps": 0,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "local": {
+              "ndcg": 0.3842096479584216,
+              "swaps": 4,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "placebo": {
+              "ndcg": 0.3842096479584216,
+              "swaps": 1,
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "delta_vs_placebo": 0.0,
+            "ci95_vs_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/ep2/swap-submission.parquet",
+          "rows": 2904806,
+          "sha256": "bf84fa5a238a04952e92cc6213a80c0ced3e54a33848203380a720c6955300f9"
+        }
+      }
+    },
+    "native": {
+      "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "heads": {
+        "control": {
+          "early": {
+            "ndcg": 0.3832475194731228,
+            "raw": 0.37788802601144444,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": -0.0002374857289786535,
+            "ci_placebo": [
+              -0.0026333864759573488,
+              0.002277879250874876
+            ]
+          },
+          "late": {
+            "ndcg": 0.3845629114864085,
+            "raw": 0.37883150835038876,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": -0.000261762539133619,
+            "ci_placebo": [
+              -0.0019061238954561298,
+              0.0013006605731771348
+            ]
+          },
+          "all": {
+            "ndcg": 0.383032724409454,
+            "raw": 0.3766607837488356,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 7.819971664609863e-05,
+            "ci_placebo": [
+              -0.0006244232939944093,
+              0.0007706113361718261
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/native/control-submission.parquet",
+            "rows": 2904806,
+            "sha256": "64cd4795a1f32cf2d9e08124a132293aa63d47d6a0f5d366512a9ec8e9102948"
+          }
+        },
+        "placebo": {
+          "early": {
+            "ndcg": 0.3834850052021021,
+            "raw": 0.37788802601144444,
+            "delta_vs_control": 0.0002374857289786535,
+            "ci_control": [
+              -0.002243939577874734,
+              0.002695752621017467
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "ndcg": 0.38482467402554194,
+            "raw": 0.37883150835038876,
+            "delta_vs_control": 0.000261762539133619,
+            "ci_control": [
+              -0.001305445416778473,
+              0.0018205498504098546
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "ndcg": 0.3829545246928081,
+            "raw": 0.3766607837488356,
+            "delta_vs_control": -7.819971664609863e-05,
+            "ci_control": [
+              -0.0008012397925056597,
+              0.0006273853417859841
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "neighbours": {
+          "early": {
+            "ndcg": 0.38323909339166773,
+            "raw": 0.37788802601144444,
+            "delta_vs_control": -8.426081454845871e-06,
+            "ci_control": [
+              -0.0019719926705503393,
+              0.00198876054195906
+            ],
+            "delta_vs_placebo": -0.00024591181043349947,
+            "ci_placebo": [
+              -0.0029283083468871363,
+              0.0024490674885685507
+            ]
+          },
+          "late": {
+            "ndcg": 0.38404715939758954,
+            "raw": 0.37883150835038876,
+            "delta_vs_control": -0.0005157520888176842,
+            "ci_control": [
+              -0.0018248272637383142,
+              0.0008184854797249932
+            ],
+            "delta_vs_placebo": -0.0007775146279513032,
+            "ci_placebo": [
+              -0.0023363609553074885,
+              0.0007335641647315545
+            ]
+          },
+          "all": {
+            "ndcg": 0.382124124023467,
+            "raw": 0.3766607837488356,
+            "delta_vs_control": -0.000908600385987223,
+            "ci_control": [
+              -0.0016719558509184125,
+              -0.0001625280751474301
+            ],
+            "delta_vs_placebo": -0.0008304006693411245,
+            "ci_placebo": [
+              -0.0015568761357077135,
+              -5.578324329474481e-05
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/native/neighbours-submission.parquet",
+            "rows": 2904806,
+            "sha256": "c606b83fdc35a563f53897d56504eebbbf8f9ed612423357cf0ceaed1280c369"
+          }
+        }
+      },
+      "readout_vs_previous": {
+        "all": {
+          "base": "strict-first-native",
+          "original": 0.38367429294217564,
+          "current": 0.383032724409454,
+          "delta": -0.0006415685327216034,
+          "ci95": [
+            -0.0022499107115567935,
+            0.0010324614096646853
+          ]
+        },
+        "early": {
+          "base": "strict-first-native",
+          "original": 0.38706597461406406,
+          "current": 0.3832475194731232,
+          "delta": -0.0038184551409408754,
+          "ci95": [
+            -0.008520933221161705,
+            0.0006958572168202572
+          ]
+        },
+        "late": {
+          "base": "strict-first-native",
+          "original": 0.38450858385701014,
+          "current": 0.3845629114864052,
+          "delta": 5.432762939507104e-05,
+          "ci95": [
+            -0.0029796132349408583,
+            0.0029772966874288594
+          ]
+        }
+      },
+      "transfer": {
+        "base": "strict-first-native",
+        "beta": 0.5,
+        "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+        "waves": {
+          "all": {
+            "feeds": 14423,
+            "ndcg": {
+              "base": 0.38367429294217564,
+              "neighbours": 0.3836243889547357,
+              "placebo": 0.3836434717059023
+            },
+            "delta_vs_base": -4.9903987439836006e-05,
+            "ci95": [
+              -0.00015995459586873664,
+              5.834820328609036e-05
+            ],
+            "delta_vs_placebo": -1.9082751166542367e-05,
+            "ci95_vs_placebo": [
+              -0.0001281544472770726,
+              8.566384814169717e-05
+            ]
+          },
+          "early": {
+            "feeds": 2069,
+            "ndcg": {
+              "base": 0.38706597461406406,
+              "neighbours": 0.38706341100023217,
+              "placebo": 0.386948460591746
+            },
+            "delta_vs_base": -2.563613831840386e-06,
+            "ci95": [
+              -0.0002701312110487796,
+              0.0002548060780807913
+            ],
+            "delta_vs_placebo": 0.00011495040848620248,
+            "ci95_vs_placebo": [
+              -0.0001718712096180195,
+              0.0003825314529160997
+            ]
+          },
+          "late": {
+            "feeds": 4811,
+            "ndcg": {
+              "base": 0.38450858385701014,
+              "neighbours": 0.38439295437481213,
+              "placebo": 0.38438102954863135
+            },
+            "delta_vs_base": -0.00011562948219795328,
+            "ci95": [
+              -0.0002718321610393739,
+              3.748093566903452e-05
+            ],
+            "delta_vs_placebo": 1.1924826180803347e-05,
+            "ci95_vs_placebo": [
+              -0.00018772738490729766,
+              0.00021762994342904872
+            ]
+          }
+        },
+        "test": {
+          "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/native/transfer-submission.parquet",
+          "rows": 2904806,
+          "sha256": "cf8ed6dcc36fd7bf9ac1cbaefb0032aa2d9caa78579d6ef32bef4d9880fdfd9d"
+        }
+      }
+    },
+    "native_fixed": {
+      "official_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "heads": {
+        "control": {
+          "early": {
+            "ndcg": 0.3814594379476288,
+            "raw": 0.37492934351961293,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": 2.7568078282273548e-05,
+            "ci_placebo": [
+              -0.002174798499325479,
+              0.00225255233767047
+            ]
+          },
+          "late": {
+            "ndcg": 0.3833618226082121,
+            "raw": 0.38000809328581436,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": -0.0011744998920031429,
+            "ci_placebo": [
+              -0.0027733861910861717,
+              0.00035711001264476073
+            ]
+          },
+          "all": {
+            "ndcg": 0.3811814160325478,
+            "raw": 0.37643836858594704,
+            "delta_vs_control": 0.0,
+            "ci_control": [
+              0.0,
+              0.0
+            ],
+            "delta_vs_placebo": -0.0014905056210132732,
+            "ci_placebo": [
+              -0.0023757627659300937,
+              -0.0005552621916267576
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/native_fixed/control-submission.parquet",
+            "rows": 2904806,
+            "sha256": "65d92fabf1cfcac36a2bb7fc4f5891354a19e04591323a47a20cfee65175ce6d"
+          }
+        },
+        "placebo": {
+          "early": {
+            "ndcg": 0.38143186986934713,
+            "raw": 0.37492934351961293,
+            "delta_vs_control": -2.7568078282273548e-05,
+            "ci_control": [
+              -0.0023218439473754685,
+              0.0023501430237021334
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "ndcg": 0.3845363225002152,
+            "raw": 0.38000809328581436,
+            "delta_vs_control": 0.0011744998920031429,
+            "ci_control": [
+              -0.00039761741971173494,
+              0.0027119618841146003
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "ndcg": 0.382671921653561,
+            "raw": 0.37643836858594704,
+            "delta_vs_control": 0.0014905056210132732,
+            "ci_control": [
+              0.000547304158213285,
+              0.00239682735723124
+            ],
+            "delta_vs_placebo": 0.0,
+            "ci_placebo": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "neighbours": {
+          "early": {
+            "ndcg": 0.38133109554171846,
+            "raw": 0.37492934351961293,
+            "delta_vs_control": -0.00012834240591096542,
+            "ci_control": [
+              -0.0031464157125694844,
+              0.002896786619876843
+            ],
+            "delta_vs_placebo": -0.00010077432762869175,
+            "ci_placebo": [
+              -0.004092157966696861,
+              0.0037205738700264515
+            ]
+          },
+          "late": {
+            "ndcg": 0.3838754118240563,
+            "raw": 0.38000809328581436,
+            "delta_vs_control": 0.0005135892158448742,
+            "ci_control": [
+              -0.0016815693573447787,
+              0.0027008814583678533
+            ],
+            "delta_vs_placebo": -0.0006609106761582684,
+            "ci_placebo": [
+              -0.003312846190012011,
+              0.0019727450902752605
+            ]
+          },
+          "all": {
+            "ndcg": 0.3818981516401079,
+            "raw": 0.37643836858594704,
+            "delta_vs_control": 0.0007167356075601234,
+            "ci_control": [
+              -0.00015263780425119224,
+              0.0015633228894406748
+            ],
+            "delta_vs_placebo": -0.0007737700134531498,
+            "ci_placebo": [
+              -0.0018058210148072602,
+              0.000242767411017892
+            ]
+          },
+          "test": {
+            "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_competitors/native_fixed/neighbours-submission.parquet",
+            "rows": 2904806,
+            "sha256": "5d961ca707c32f504b0f1cbbfe2ffc8a1914611657b4d813fb5386adec9a4e76"
+          }
+        }
+      },
+      "readout_vs_previous": {
+        "all": {
+          "base": "strict-first-native",
+          "original": 0.38367429294217564,
+          "current": 0.38118141603254757,
+          "delta": -0.0024928769096280276,
+          "ci95": [
+            -0.00428731073483205,
+            -0.0006218821380252528
+          ]
+        },
+        "early": {
+          "base": "strict-first-native",
+          "original": 0.38706597461406406,
+          "current": 0.3814594379476294,
+          "delta": -0.005606536666434691,
+          "ci95": [
+            -0.010536339548972113,
+            -0.0007417992919841397
+          ]
+        },
+        "late": {
+          "base": "strict-first-native",
+          "original": 0.38450858385701014,
+          "current": 0.38336182260820856,
+          "delta": -0.001146761248801539,
+          "ci95": [
+            -0.004512107757846588,
+            0.002125703287271264
+          ]
+        }
+      }
+    }
+  },
+  "label_oracles": {
+    "full": {
+      "base": "historical",
+      "forward_late": 4811,
+      "coverage": {
+        "local": 1195,
+        "placebo": 1015,
+        "baseline_top1_miss": 4230,
+        "baseline_top1_hit": 581,
+        "multi_category": 4795
+      },
+      "raw_ndcg": 0.3968079072080273,
+      "stable_tie_base": 0.3968079072080273,
+      "methods": {
+        "base": {
+          "ndcg": 0.3968079072080273,
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "clicked_categories": {
+          "ndcg": 0.5674790469657225,
+          "gain": 0.17067113975769516,
+          "ci95": [
+            0.1641402252590437,
+            0.17722959932179067
+          ]
+        },
+        "within_category": {
+          "ndcg": 0.6924141819770051,
+          "gain": 0.2956062747689779,
+          "ci95": [
+            0.2875271909670537,
+            0.30361079076408193
+          ]
+        },
+        "local": {
+          "ndcg": 0.5219520611382759,
+          "gain": 0.12514415393024864,
+          "ci95": [
+            0.11856410664500573,
+            0.1318328461711973
+          ]
+        },
+        "placebo": {
+          "ndcg": 0.5042833004749477,
+          "gain": 0.1074753932669205,
+          "ci95": [
+            0.10104330983246068,
+            0.1138131028464716
+          ]
+        }
+      },
+      "local_minus_placebo": {
+        "delta": 0.01766876066332813,
+        "ci95": [
+          0.011030114454427272,
+          0.024553521231224597
+        ]
+      }
+    },
+    "ep2": {
+      "base": "bounded-covis-raw-click",
+      "forward_late": 4811,
+      "coverage": {
+        "local": 1192,
+        "placebo": 996,
+        "baseline_top1_miss": 4265,
+        "baseline_top1_hit": 546,
+        "multi_category": 4795
+      },
+      "raw_ndcg": 0.38480912113420895,
+      "stable_tie_base": 0.3848092711750554,
+      "methods": {
+        "base": {
+          "ndcg": 0.3848092711750554,
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "clicked_categories": {
+          "ndcg": 0.5547359495138698,
+          "gain": 0.1699266783388144,
+          "ci95": [
+            0.16354023111486574,
+            0.17651728103053524
+          ]
+        },
+        "within_category": {
+          "ndcg": 0.6821635307211282,
+          "gain": 0.2973542595460728,
+          "ci95": [
+            0.28911438542778317,
+            0.305696797657666
+          ]
+        },
+        "local": {
+          "ndcg": 0.5092274555040206,
+          "gain": 0.12441818432896516,
+          "ci95": [
+            0.11792274726469124,
+            0.1307878013093137
+          ]
+        },
+        "placebo": {
+          "ndcg": 0.49183910769144285,
+          "gain": 0.10702983651638735,
+          "ci95": [
+            0.10088895694008107,
+            0.11346669641527896
+          ]
+        }
+      },
+      "local_minus_placebo": {
+        "delta": 0.017388347812577802,
+        "ci95": [
+          0.010554426823606102,
+          0.02398290970065234
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "question": "Does a training-time gate based on the frozen production teacher's per-feed ListNet advantage improve latent alignment over an equally frequent shuffled gate and over labels alone?",
+  "source": "https://arxiv.org/html/2607.24092v1#S3.SS2.SSS2",
+  "teacher": "Original full-production r02 seed 666 before randomized adaptation. Cached 128 pre-readout features and logits, no production breadth continuation.",
+  "fit": "All 7533 chronological available randomized fit feeds after excluding 10 feeds of known users also in holdout. Out-of-fold original three-seed r02 rank aggregate is the common starting score. Fit the same positive normal-quantile inverse temperature to the teacher and anchor jointly on fit labels only.",
+  "student": "A 128-to-64-to-128 GELU residual of the production hidden state. The last layer starts at zero, and the original P readout direction is held fixed after converting to production-standardized coordinates. All arms start with exactly the r02 anchor ordering.",
+  "arms": ["conditional", "shuffled", "labels"],
+  "conditional": "On every training batch, activate L1 between student and detached teacher penultimate states for feeds on which teacher ListNet is lower than the current conditional student loss. Mean across hidden dimensions, candidates per feed, and activated feeds. Fixed coefficient 1.0.",
+  "shuffled": "Permute the CONDITIONAL arm's same current gate within the batch and established width bands <=50, 51-119, >=120. Preserve exact activation counts in each band. Same model, loss, budget, and initialized weights.",
+  "optimization": "Seeds 666 and 42. Two fixed passes, each 118 AdamW updates, width-bucketed 64-feed batches, learning rate 0.001, weight decay 0.01, CPU FP32. No early stopping, hyperparameter search, or gate at inference.",
+  "evaluation": "Both official held slices, 2069 and 4811, exact keys/labels. Equal-rank mean across the two students. Paired user bootstrap for conditional relative to shuffled and labels alone, as standalone and in a fixed 25% rank blend preserving incumbent SID in its existing width band 51-119. Compare also with incumbent SID.",
+  "interpretation": "A mechanism screen with a frozen backbone, original production teacher and one penalty weight. Previously consulted validation waves. Positive held differences must be interpreted against both active controls. No ODS inference, heavy fitting or borrowed held labels."
+}

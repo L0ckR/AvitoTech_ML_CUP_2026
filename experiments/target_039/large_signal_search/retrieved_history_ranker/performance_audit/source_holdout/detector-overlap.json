@@ -1,0 +1,148 @@
+{
+  "roster_sha256": "6bcec8c33f55dcfd6494784500edce46c71349f0090b55e00c4fdf2294680b4e",
+  "detector_calibration_sha256": "641b32b5ce1d16e252c5ea43569e6724d23024eda3ab6725315b5b425c8815b7",
+  "selection_cut_timestamp": 1789603200,
+  "proxy_first_12": [
+    2,
+    8,
+    12,
+    21,
+    26,
+    28,
+    30,
+    32,
+    48,
+    51,
+    56,
+    57
+  ],
+  "em_next_24": [
+    65,
+    79,
+    81,
+    83,
+    86,
+    99,
+    113,
+    118,
+    126,
+    130,
+    153,
+    164,
+    166,
+    175,
+    187,
+    188,
+    191,
+    194,
+    198,
+    210,
+    213,
+    221,
+    222,
+    233
+  ],
+  "position_only_fit_receipt": {
+    "source_position_teacher": {
+      "fit_feeds": 34850,
+      "known_fit_buyers": 33299,
+      "all_prior": {
+        "cohort_feeds": 7156,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      },
+      "primary": {
+        "cohort_feeds": 326,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      },
+      "p_ge_0_8": {
+        "cohort_feeds": 115,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      }
+    },
+    "proxy_distillation": {
+      "fit_feeds": 16106,
+      "known_fit_buyers": 16043,
+      "all_prior": {
+        "cohort_feeds": 7156,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      },
+      "primary": {
+        "cohort_feeds": 326,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      },
+      "p_ge_0_8": {
+        "cohort_feeds": 115,
+        "exact_feed_overlap": 0,
+        "shared_known_buyers": 0,
+        "cohort_feeds_of_shared_buyers": 0
+      }
+    },
+    "EM_calibration": {
+      "fit_feeds": 6519,
+      "known_fit_buyers": 6506,
+      "all_prior": {
+        "cohort_feeds": 7156,
+        "exact_feed_overlap": 20,
+        "shared_known_buyers": 20,
+        "cohort_feeds_of_shared_buyers": 36
+      },
+      "primary": {
+        "cohort_feeds": 326,
+        "exact_feed_overlap": 3,
+        "shared_known_buyers": 5,
+        "cohort_feeds_of_shared_buyers": 7
+      },
+      "p_ge_0_8": {
+        "cohort_feeds": 115,
+        "exact_feed_overlap": 2,
+        "shared_known_buyers": 3,
+        "cohort_feeds_of_shared_buyers": 3
+      }
+    },
+    "detector_audit_fold4": {
+      "fit_feeds": 3159,
+      "known_fit_buyers": 3154,
+      "all_prior": {
+        "cohort_feeds": 7156,
+        "exact_feed_overlap": 8,
+        "shared_known_buyers": 8,
+        "cohort_feeds_of_shared_buyers": 20
+      },
+      "primary": {
+        "cohort_feeds": 326,
+        "exact_feed_overlap": 1,
+        "shared_known_buyers": 2,
+        "cohort_feeds_of_shared_buyers": 2
+      },
+      "p_ge_0_8": {
+        "cohort_feeds": 115,
+        "exact_feed_overlap": 1,
+        "shared_known_buyers": 1,
+        "cohort_feeds_of_shared_buyers": 1
+      }
+    }
+  },
+  "neural_ranker_fit_overlapping_feeds": 0,
+  "neural_ranker_fit_overlapping_buyers": 0,
+  "labels_used_for_detector": false,
+  "fold4_in_detector_fit": false,
+  "notes": "Expert LightGBM and proxy use historical positions; the EM stage uses feature/order correlation and null permutations. Shared buyers with another feed and exact feed overlap are separate counts. No click labels used in this audit.",
+  "EM_known_buyer_exclusion": {
+    "path": "/tmp/avito-retrieved-history-ranker/source-holdout/detector-em-users.npy",
+    "sha256": "a22f8dff00430a44ea17106727931ac1fc36fffc9be4d60f70eba9a6cbb1f894",
+    "dtype": "int32",
+    "count": 20,
+    "primary_remaining_feeds": 319,
+    "primary_remaining_buyers": 305
+  }
+}

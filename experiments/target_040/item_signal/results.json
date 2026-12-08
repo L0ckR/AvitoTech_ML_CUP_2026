@@ -1,0 +1,76 @@
+{
+  "inputs_sha256": {
+    "solution/history-neural-fulltrain-r02/ensemble-validation.parquet": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "research/feature_discovery_20261117/screening_features.parquet": "e770078e0dc71b2a6578b9df93f55bac61ef62b51a9dc65878d2e1c85ef1eb51",
+    "solution/item_priors.parquet": "d4ac09a200bc22e39c31f4e90916e265a670bc9999ace4ba0f533e9e07bf1a21",
+    "research/prior_expansion_20261117/candidate_item_priors64.parquet": "89fa4ddee44f31988f13451bbf901a87e6848b01bf074a67512db544eb8064ff",
+    "experiments/target_040/item_signal/measure.py": "1c38a224e594122cbad3c1d0701a63ff28fc29af682b20bbef9771235231c4cd"
+  },
+  "split_timestamp": 1790224384,
+  "fit_feeds": 1033,
+  "calibration_catalog_items": 41969,
+  "covered_rows": 261337,
+  "weights": {
+    "flat": [
+      0.7180897414773619,
+      0.2510508370130386
+    ],
+    "peer": [
+      0.7195851934104077,
+      0.24377683052702523,
+      -0.5026557788042437
+    ]
+  },
+  "waves": {
+    "early_holdout": {
+      "feeds": 1036,
+      "rows": 96794,
+      "metrics": {
+        "base": 0.38905259615361065,
+        "flat": 0.38900018385680984,
+        "peer": 0.3887164889313621
+      },
+      "paired_user_bootstrap": {
+        "peer_vs_base": {
+          "delta": -0.00033610722224853743,
+          "ci95": [
+            -0.0007129814216362291,
+            2.5968237985904813e-05
+          ]
+        },
+        "peer_vs_flat": {
+          "delta": -0.0002836949254476995,
+          "ci95": [
+            -0.0006066199388693286,
+            8.915807776031906e-06
+          ]
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "rows": 459944,
+      "metrics": {
+        "base": 0.37923958770993094,
+        "flat": 0.3793834778208197,
+        "peer": 0.3793304962895037
+      },
+      "paired_user_bootstrap": {
+        "peer_vs_base": {
+          "delta": 9.090857957274383e-05,
+          "ci95": [
+            -7.220238618155028e-05,
+            0.0002543016721494112
+          ]
+        },
+        "peer_vs_flat": {
+          "delta": -5.298153131603795e-05,
+          "ci95": [
+            -0.0001897678496983091,
+            7.987138976496598e-05
+          ]
+        }
+      }
+    }
+  }
+}

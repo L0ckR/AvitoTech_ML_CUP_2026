@@ -1,0 +1,1061 @@
+{
+  "commit": "aeb69b77d3c23fc5ce05d126a0899a65fe4e7027",
+  "repository": "https://github.com/hivaze/avito-personal-ranking-2026",
+  "metric": "official full-list NDCG, binary target, unweighted mean per feed; ties pessimistic (negative first)",
+  "archive_scope": {
+    "tree_entries": 10263,
+    "blobs": 9378,
+    "truncated": false,
+    "parquet_numpy_arrow_published": 0,
+    "note": "The cited lab scripts generate feed_table.parquet, cand_scores.npz, and ens_G3_to_val.npy. None of these payloads are in the pinned public Git tree. The docs/figures/data public_scores.csv stores submission averages. No full absolute G3 train-only length-bin table was identified in the pinned archive."
+  },
+  "model": {
+    "name": "G3 TO-only",
+    "members": 20,
+    "families": {
+      "F10": 6,
+      "F7x": 7,
+      "F7x70": 7
+    },
+    "train": "click-labelled train only; 30,000 train-period exploratory holdout feeds excluded",
+    "pool": "within each complete feed, z-normalize each source member, average the 20 normalized scores equally; ranking by this train-only branch",
+    "adaptation": "G3 final has 1/2 train-only + 1/2 user-grouped OOF fine-tuned, each branch normalized per feed; G3 TO-only excludes the adapted half",
+    "full_validation_feeds": 14423,
+    "pool_to": 0.40035372191676866,
+    "pool_ft": 0.3998354846368935,
+    "pool_fin": 0.4003217606689888,
+    "pool_hold": 0.32379340105635496,
+    "public_to": 0.392346,
+    "public_final": 0.39282,
+    "public_file": "cand_G3_TOonly.parquet",
+    "holdout_rows_are_feeds": 30000,
+    "validation_tie_audit": {
+      "adjoining_ties": 2,
+      "feeds_with_ties": 2,
+      "mixed_label_ties": 0,
+      "optimistic_minus_pessimistic": 0.0
+    }
+  },
+  "restricted": {
+    "feeds": 14306,
+    "covered_fraction": 0.9918879567357692,
+    "excluded": 117,
+    "mask": "Drop a validation feed iff user_id != 0 and a validation or test feed with the same user_id has a strictly greater rounded timestamp. Equality is kept.",
+    "formula": "G3_TO[b] = segments_G3.csv['G3'][b] - segments_G3.csv['FThalf G3-G3to'][b]; both columns are arithmetic feed means on exactly the same mask.",
+    "to_ndcg": 0.40047241468966116,
+    "final_ndcg": 0.4004600862112779,
+    "exhaustive_axes": 18,
+    "min_published_bin_feeds": 30,
+    "definitions": {
+      "M": "candidate count, integer inclusive bins [5,10],[11,25],[26,50],[51,100],[101,200],[201,300]",
+      "H": "actual stored history length, bins 0, 1–19, 20–63, 64–191, 192–255, 256 (cap)",
+      "npos [L]": "sum of binary targets in the full feed, grouped 1, 2, 3–5, 6+",
+      "cold_share_luo": "share of candidates whose it_hist_all_luo (nan->0) is zero; cut at 0.15, 0.30, 0.45, equality goes to upper bin",
+      "pos coldness luo [L]": "all-cold/all-warm/mixed refer to positive candidates only and use the same LUO condition",
+      "luo_definition": "count of item occurrences in history snapshots across train/val/test, minus occurrences in later snapshots of this same user; other users later snapshots can be included (transductive).",
+      "user": "uid0 explicitly anonymous; otherwise exact train feed counts 0,1,2–4,5+",
+      "day": "(timestamp+10800)//86400 < 20720 -> Tue, else Thu, see segment_build; labels are author groups, not exact dates for the lone rounded boundary feed",
+      "val_share": "among restricted validation feeds; pub_share and priv_share are source-side input proportions on the two test periods and never observed subgroup NDCG"
+    },
+    "axes": {
+      "M": [
+        {
+          "bin": "005-10",
+          "n": 1204,
+          "g3_final": 0.6707447182989891,
+          "g3_final_minus_to": -0.000624065453358784,
+          "g3_to": 0.6713687837523479,
+          "val_share": 0.08416049210121627,
+          "pub_share": 0.07334734875029199,
+          "priv_share": 0.07657365347177157
+        },
+        {
+          "bin": "011-25",
+          "n": 2146,
+          "g3_final": 0.5221948054991894,
+          "g3_final_minus_to": -0.0018222252964498321,
+          "g3_to": 0.5240170307956392,
+          "val_share": 0.1500069900740948,
+          "pub_share": 0.1345480028030834,
+          "priv_share": 0.13892078071182548
+        },
+        {
+          "bin": "026-50",
+          "n": 2595,
+          "g3_final": 0.4345612880828729,
+          "g3_final_minus_to": -0.00122330529830496,
+          "g3_to": 0.43578459338117786,
+          "val_share": 0.18139242275968126,
+          "pub_share": 0.18476991357159542,
+          "priv_share": 0.18234912394548994
+        },
+        {
+          "bin": "051-100",
+          "n": 3113,
+          "g3_final": 0.3637593799482216,
+          "g3_final_minus_to": 0.0005946516959222751,
+          "g3_to": 0.36316472825229934,
+          "val_share": 0.21760100657066964,
+          "pub_share": 0.20766176127073113,
+          "priv_share": 0.216143363450307
+        },
+        {
+          "bin": "101-200",
+          "n": 2945,
+          "g3_final": 0.30753288836611753,
+          "g3_final_minus_to": 0.0007738652247273324,
+          "g3_to": 0.3067590231413902,
+          "val_share": 0.20585768209143018,
+          "pub_share": 0.21373510861948142,
+          "priv_share": 0.2095043178755054
+        },
+        {
+          "bin": "201-300",
+          "n": 2303,
+          "g3_final": 0.2757366267100361,
+          "g3_final_minus_to": 0.001532693231935498,
+          "g3_to": 0.2742039334781006,
+          "val_share": 0.16098140640290787,
+          "pub_share": 0.18593786498481663,
+          "priv_share": 0.1765087605451006
+        }
+      ],
+      "H": [
+        {
+          "bin": "0",
+          "n": 193,
+          "g3_final": 0.3742718718604172,
+          "g3_final_minus_to": 0.005280272870546886,
+          "g3_to": 0.36899159898987033,
+          "val_share": 0.013490843002935831,
+          "pub_share": 0.008526045316514833,
+          "priv_share": 0.008585833374931363
+        },
+        {
+          "bin": "1-19",
+          "n": 551,
+          "g3_final": 0.42775376930016584,
+          "g3_final_minus_to": 0.0029990055274547157,
+          "g3_to": 0.42475476377271115,
+          "val_share": 0.03851530826226758,
+          "pub_share": 0.03597290352721327,
+          "priv_share": 0.03708880347426746
+        },
+        {
+          "bin": "192-255",
+          "n": 2969,
+          "g3_final": 0.3988426081054604,
+          "g3_final_minus_to": -0.0010425785929909924,
+          "g3_to": 0.3998851866984514,
+          "val_share": 0.20753529987417865,
+          "pub_share": 0.2018220042046251,
+          "priv_share": 0.20591024809065042
+        },
+        {
+          "bin": "20-63",
+          "n": 1206,
+          "g3_final": 0.4054759778781554,
+          "g3_final_minus_to": 0.0002449519144392299,
+          "g3_to": 0.4052310259637162,
+          "val_share": 0.08430029358311199,
+          "pub_share": 0.08467647745853772,
+          "priv_share": 0.08391154594918385
+        },
+        {
+          "bin": "256",
+          "n": 4112,
+          "g3_final": 0.38932218295378695,
+          "g3_final_minus_to": -0.0003558779365725448,
+          "g3_to": 0.3896780608903595,
+          "val_share": 0.28743184677757583,
+          "pub_share": 0.29385657556645645,
+          "priv_share": 0.2856786302600709
+        },
+        {
+          "bin": "64-191",
+          "n": 5275,
+          "g3_final": 0.40701320305079636,
+          "g3_final_minus_to": 0.00026833326778550785,
+          "g3_to": 0.40674486978301083,
+          "val_share": 0.3687264084999301,
+          "pub_share": 0.37514599392665265,
+          "priv_share": 0.378824938850896
+        }
+      ],
+      "npos [L]": [
+        {
+          "bin": "1",
+          "n": 10664,
+          "g3_final": 0.39544900912443565,
+          "g3_final_minus_to": 3.0085284478710785e-05,
+          "g3_to": 0.3954189238399569,
+          "val_share": 0.7454215014679155,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "2",
+          "n": 2196,
+          "g3_final": 0.39746971408805515,
+          "g3_final_minus_to": -0.0010131891249877045,
+          "g3_to": 0.39848290321304286,
+          "val_share": 0.1535020271214875,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "3-5",
+          "n": 1185,
+          "g3_final": 0.4232882885300519,
+          "g3_final_minus_to": 0.0015226885083922026,
+          "g3_to": 0.4217656000216597,
+          "val_share": 0.08283237802320705,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "6+",
+          "n": 261,
+          "g3_final": 0.5267189501535638,
+          "g3_final_minus_to": -0.00029357566821429463,
+          "g3_to": 0.5270125258217782,
+          "val_share": 0.018244093387389908,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ],
+      "pos coldness luo [L]": [
+        {
+          "bin": "all-cold",
+          "n": 3398,
+          "g3_final": 0.35644657446721384,
+          "g3_final_minus_to": 0.002526892623821623,
+          "g3_to": 0.35391968184339223,
+          "val_share": 0.23752271774080805,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "all-warm",
+          "n": 9049,
+          "g3_final": 0.4133358771271604,
+          "g3_final_minus_to": -0.0013039678013415364,
+          "g3_to": 0.4146398449285019,
+          "val_share": 0.6325318048371312,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "mixed",
+          "n": 1859,
+          "g3_final": 0.4182357080017613,
+          "g3_final_minus_to": 0.0016335945598937546,
+          "g3_to": 0.41660211344186754,
+          "val_share": 0.12994547742206067,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ],
+      "cold_share_luo": [
+        {
+          "bin": "15-30%",
+          "n": 3157,
+          "g3_final": 0.4092470094563641,
+          "g3_final_minus_to": 0.0001696759212721057,
+          "g3_to": 0.409077333535092,
+          "val_share": 0.22067663917237523,
+          "pub_share": 0.11025461340808222,
+          "priv_share": 0.06624070284031348
+        },
+        {
+          "bin": "30-45%",
+          "n": 7126,
+          "g3_final": 0.3746783273148993,
+          "g3_final_minus_to": 0.00011813917877413637,
+          "g3_to": 0.3745601881361252,
+          "val_share": 0.49811267999440795,
+          "pub_share": 0.4689324924083158,
+          "priv_share": 0.412219837268507
+        },
+        {
+          "bin": "<15%",
+          "n": 315,
+          "g3_final": 0.559258500971396,
+          "g3_final_minus_to": -0.0021441164167248154,
+          "g3_to": 0.5614026173881208,
+          "val_share": 0.022018733398574027,
+          "pub_share": 0.00805886475122635,
+          "priv_share": 0.006688963210702341
+        },
+        {
+          "bin": ">=45%",
+          "n": 3708,
+          "g3_final": 0.4290358673767094,
+          "g3_final_minus_to": -0.00023692049942918413,
+          "g3_to": 0.4292727878761386,
+          "val_share": 0.2591919474346428,
+          "pub_share": 0.4127540294323756,
+          "priv_share": 0.5148504966804772
+        }
+      ],
+      "user": [
+        {
+          "bin": "tr0",
+          "n": 9333,
+          "g3_final": 0.40378831287441813,
+          "g3_final_minus_to": -0.0001492140995217926,
+          "g3_to": 0.4039375269739399,
+          "val_share": 0.6523836152663218,
+          "pub_share": 0.6565054893716421,
+          "priv_share": 0.6722408026755853
+        },
+        {
+          "bin": "tr1",
+          "n": 2760,
+          "g3_final": 0.39145147726354723,
+          "g3_final_minus_to": -9.733811279890785e-06,
+          "g3_to": 0.3914612110748271,
+          "val_share": 0.19292604501607716,
+          "pub_share": 0.18944171922448025,
+          "priv_share": 0.18679179354065792
+        },
+        {
+          "bin": "tr2-4",
+          "n": 1427,
+          "g3_final": 0.39243706363165176,
+          "g3_final_minus_to": -0.0008595299697286534,
+          "g3_to": 0.3932965936013804,
+          "val_share": 0.09974835733258773,
+          "pub_share": 0.10207895351553375,
+          "priv_share": 0.09164877951380222
+        },
+        {
+          "bin": "tr5+",
+          "n": 128,
+          "g3_final": 0.39410222185310684,
+          "g3_final_minus_to": -0.005381091507719159,
+          "g3_to": 0.399483313360826,
+          "val_share": 0.008947294841325318,
+          "pub_share": 0.010978743284279373,
+          "priv_share": 0.007986821744122198
+        },
+        {
+          "bin": "uid0",
+          "n": 658,
+          "g3_final": 0.40967601494626554,
+          "g3_final_minus_to": 0.004800058173266008,
+          "g3_to": 0.40487595677299953,
+          "val_share": 0.04599468754368796,
+          "pub_share": 0.04099509460406447,
+          "priv_share": 0.04133180252583238
+        }
+      ],
+      "day": [
+        {
+          "bin": "Thu",
+          "n": 6822,
+          "g3_final": 0.3994293660265007,
+          "g3_final_minus_to": -0.0004818948609919225,
+          "g3_to": 0.3999112608874926,
+          "val_share": 0.47686285474626033,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "Tue",
+          "n": 7484,
+          "g3_final": 0.4013996336592403,
+          "g3_final_minus_to": 0.0004157022354270041,
+          "g3_to": 0.4009839314238133,
+          "val_share": 0.5231371452537397,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ]
+    },
+    "note": "All 18 published partitions on the retained cohort in the saved source CSV agree on the retained mean. For user_id=0, all 658 validation feeds are retained, so that absolute subgroup is exact on full val as well."
+  },
+  "excluded_residual": {
+    "n": 117,
+    "to_ndcg": 0.38584074064326557,
+    "final_ndcg": 0.3834082118827664,
+    "to_formula": "(14423*pool_to - 14306*restricted.to_ndcg)/117",
+    "independent_reported_final_minus_to": -0.00243,
+    "qualification": "Subtraction across two author implementations. Full pool_to exactly matches the tie-audited stored prediction. Recombined retained final matches independently rebuilt held-masked final to 1e-15 and excluded final-minus-TO agrees with the independent has_later check to 5 decimals; raw per-feed scores are unavailable for independent score-by-score proof.",
+    "final_minus_to": -0.002432528760499153
+  },
+  "full_pairwise_differences": {
+    "feeds": 14423,
+    "direction": "train-only G3 minus original two-branch G3 final; each bin is a paired mean difference, not an absolute subgroup NDCG",
+    "axes": {
+      "M": [
+        {
+          "bin": "M101-200",
+          "n": 2985,
+          "to_minus_g3_final": -0.0007530923133067965,
+          "val_share": 0.20696110379255356,
+          "pub_share": 0.21373510861948142,
+          "priv_share": 0.2095043178755054
+        },
+        {
+          "bin": "M11-25",
+          "n": 2155,
+          "to_minus_g3_final": 0.0018349509220511328,
+          "val_share": 0.14941413020869446,
+          "pub_share": 0.1345480028030834,
+          "priv_share": 0.13892078071182548
+        },
+        {
+          "bin": "M201-300",
+          "n": 2321,
+          "to_minus_g3_final": -0.0015179325339035978,
+          "val_share": 0.16092352492546627,
+          "pub_share": 0.18593786498481663,
+          "priv_share": 0.1765087605451006
+        },
+        {
+          "bin": "M26-50",
+          "n": 2610,
+          "to_minus_g3_final": 0.0011795792605550708,
+          "val_share": 0.18096096512514734,
+          "pub_share": 0.18476991357159542,
+          "priv_share": 0.18234912394548994
+        },
+        {
+          "bin": "M5-10",
+          "n": 1214,
+          "to_minus_g3_final": 0.0009229366163694549,
+          "val_share": 0.08417111557928308,
+          "pub_share": 0.07334734875029199,
+          "priv_share": 0.07657365347177157
+        },
+        {
+          "bin": "M51-100",
+          "n": 3138,
+          "to_minus_g3_final": -0.0006122967228176755,
+          "val_share": 0.2175691603688553,
+          "pub_share": 0.20766176127073113,
+          "priv_share": 0.216143363450307
+        }
+      ],
+      "H": [
+        {
+          "bin": "H0",
+          "n": 194,
+          "to_minus_g3_final": -0.005253054969152315,
+          "val_share": 0.013450738403938154,
+          "pub_share": 0.008526045316514833,
+          "priv_share": 0.008585833374931363
+        },
+        {
+          "bin": "H1-19",
+          "n": 551,
+          "to_minus_g3_final": -0.0029990055274547157,
+          "val_share": 0.038202870415308884,
+          "pub_share": 0.03597290352721327,
+          "priv_share": 0.03708880347426746
+        },
+        {
+          "bin": "H192-255",
+          "n": 2992,
+          "to_minus_g3_final": 0.0009915577570523825,
+          "val_share": 0.20744643971434515,
+          "pub_share": 0.2018220042046251,
+          "priv_share": 0.20591024809065042
+        },
+        {
+          "bin": "H20-63",
+          "n": 1209,
+          "to_minus_g3_final": -0.0002467537890812853,
+          "val_share": 0.08382444706371767,
+          "pub_share": 0.08467647745853772,
+          "priv_share": 0.08391154594918385
+        },
+        {
+          "bin": "H256",
+          "n": 4176,
+          "to_minus_g3_final": 0.0004698435373421806,
+          "val_share": 0.28953754420023575,
+          "pub_share": 0.29385657556645645,
+          "priv_share": 0.2856786302600709
+        },
+        {
+          "bin": "H64-191",
+          "n": 5301,
+          "to_minus_g3_final": -0.0002825807024468517,
+          "val_share": 0.36753796020245444,
+          "pub_share": 0.37514599392665265,
+          "priv_share": 0.378824938850896
+        }
+      ],
+      "npos": [
+        {
+          "bin": "npos1",
+          "n": 10742,
+          "to_minus_g3_final": 5.689280554219925e-06,
+          "val_share": 0.7447826388407405,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "npos2",
+          "n": 2217,
+          "to_minus_g3_final": 0.000981289909209759,
+          "val_share": 0.15371281980170562,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "npos3",
+          "n": 726,
+          "to_minus_g3_final": -0.0008634295639601741,
+          "val_share": 0.050336268460098456,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "npos4-5",
+          "n": 473,
+          "to_minus_g3_final": -0.002539791486381986,
+          "val_share": 0.03279484157248839,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "npos6+",
+          "n": 265,
+          "to_minus_g3_final": 0.00019816729355033418,
+          "val_share": 0.018373431324967066,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ],
+      "user": [
+        {
+          "bin": "tr0",
+          "n": 9379,
+          "to_minus_g3_final": 0.0001503862126982886,
+          "val_share": 0.650280801497608,
+          "pub_share": 0.6565054893716421,
+          "priv_share": 0.6722408026755853
+        },
+        {
+          "bin": "tr1",
+          "n": 2793,
+          "to_minus_g3_final": -1.1463364322669296e-05,
+          "val_share": 0.19364903279484158,
+          "pub_share": 0.18944171922448025,
+          "priv_share": 0.18679179354065792
+        },
+        {
+          "bin": "tr2-4",
+          "n": 1456,
+          "to_minus_g3_final": 0.0010652362916414042,
+          "val_share": 0.10094987173264924,
+          "pub_share": 0.10207895351553375,
+          "priv_share": 0.09164877951380222
+        },
+        {
+          "bin": "tr5+",
+          "n": 137,
+          "to_minus_g3_final": 0.005036322640610629,
+          "val_share": 0.009498717326492408,
+          "pub_share": 0.010978743284279373,
+          "priv_share": 0.007986821744122198
+        },
+        {
+          "bin": "uid0",
+          "n": 658,
+          "to_minus_g3_final": -0.004800058173266008,
+          "val_share": 0.04562157664840879,
+          "pub_share": 0.04099509460406447,
+          "priv_share": 0.04133180252583238
+        }
+      ],
+      "day": [
+        {
+          "bin": "Thu",
+          "n": 6881,
+          "to_minus_g3_final": 0.0004902665519012809,
+          "val_share": 0.47708521112112595,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "Tue",
+          "n": 7542,
+          "to_minus_g3_final": -0.000386177017621874,
+          "val_share": 0.522914788878874,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ],
+      "pos_cold": [
+        {
+          "bin": "pos_all_cold",
+          "n": 2510,
+          "to_minus_g3_final": -0.0051429556240800275,
+          "val_share": 0.174027594813839,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "pos_some_cold",
+          "n": 1683,
+          "to_minus_g3_final": -0.0021653629656497447,
+          "val_share": 0.11668862233931915,
+          "pub_share": null,
+          "priv_share": null
+        },
+        {
+          "bin": "pos_warm",
+          "n": 10230,
+          "to_minus_g3_final": 0.0016631575331728181,
+          "val_share": 0.7092837828468419,
+          "pub_share": null,
+          "priv_share": null
+        }
+      ],
+      "luo_cold": [
+        {
+          "bin": "luo20-35%",
+          "n": 5040,
+          "to_minus_g3_final": 0.0004182448499399265,
+          "val_share": 0.3494418636899397,
+          "pub_share": 0.22015884139219807,
+          "priv_share": 0.15025208406129886
+        },
+        {
+          "bin": "luo35-50%",
+          "n": 6519,
+          "to_minus_g3_final": -0.00016665465194177497,
+          "val_share": 0.4519864105941898,
+          "pub_share": 0.5161177295024527,
+          "priv_share": 0.5071631807517596
+        },
+        {
+          "bin": "luo50-65%",
+          "n": 1645,
+          "to_minus_g3_final": 0.0002911634785072173,
+          "val_share": 0.11405394162102198,
+          "pub_share": 0.19843494510628357,
+          "priv_share": 0.2674586931562921
+        },
+        {
+          "bin": "luo<20%",
+          "n": 894,
+          "to_minus_g3_final": 0.00068497013515974,
+          "val_share": 0.06198433058309644,
+          "pub_share": 0.02581172623218874,
+          "priv_share": 0.01747117256526731
+        },
+        {
+          "bin": "luo>=65%",
+          "n": 325,
+          "to_minus_g3_final": -0.005082715427499809,
+          "val_share": 0.022533453511752063,
+          "pub_share": 0.039476757766876897,
+          "priv_share": 0.05765486946538212
+        }
+      ]
+    },
+    "caveat": "In this DIFFERENT table pos_cold means not observed in either train candidates or train histories. The luo_cold per-feed share has separate edges 20/35/50/65%; do not merge those two coldness definitions with the restricted LUO rows.",
+    "five_relative_length_bins": [
+      {
+        "bin": "M<20",
+        "final_minus_to": -0.0024327251064734288,
+        "to_pool_minus_mean_member": 0.0046946223324743335
+      },
+      {
+        "bin": "M20-49",
+        "final_minus_to": -0.00045813390751884837,
+        "to_pool_minus_mean_member": 0.0058693085082015236
+      },
+      {
+        "bin": "M50-99",
+        "final_minus_to": 0.0005366838804793943,
+        "to_pool_minus_mean_member": 0.004348222897097608
+      },
+      {
+        "bin": "M100-199",
+        "final_minus_to": 0.0007286601257165196,
+        "to_pool_minus_mean_member": 0.004132405900684891
+      },
+      {
+        "bin": "M200+",
+        "final_minus_to": 0.0014425315167147722,
+        "to_pool_minus_mean_member": 0.002402965236098174
+      }
+    ]
+  },
+  "alternative_scores": {
+    "final_ft_other_model": {
+      "name": "FD16P20kd, all-data 16 full-view distilled students + four popularity-light; both branches",
+      "val": 0.40271,
+      "coverage": 14423,
+      "score_decimal_places": 4,
+      "source": "other_final_report",
+      "rows": [
+        {
+          "bin": "H=0",
+          "n": 194,
+          "ndcg": 0.3784,
+          "cluster_se": 0.0176
+        },
+        {
+          "bin": "1-4",
+          "n": 150,
+          "ndcg": 0.4396,
+          "cluster_se": 0.0246
+        },
+        {
+          "bin": "5-9",
+          "n": 135,
+          "ndcg": 0.447,
+          "cluster_se": 0.0245
+        },
+        {
+          "bin": "10-19",
+          "n": 266,
+          "ndcg": 0.4149,
+          "cluster_se": 0.0159
+        },
+        {
+          "bin": "20-49",
+          "n": 785,
+          "ndcg": 0.4114,
+          "cluster_se": 0.0093
+        },
+        {
+          "bin": "50-99",
+          "n": 1552,
+          "ndcg": 0.4091,
+          "cluster_se": 0.0065
+        },
+        {
+          "bin": "100-255",
+          "n": 7165,
+          "ndcg": 0.406,
+          "cluster_se": 0.0029
+        },
+        {
+          "bin": "H=256",
+          "n": 4176,
+          "ndcg": 0.3906,
+          "cluster_se": 0.0037
+        },
+        {
+          "bin": "REST",
+          "n": 10247,
+          "ndcg": 0.4077,
+          "cluster_se": 0.0025
+        },
+        {
+          "bin": "uid0",
+          "n": 658,
+          "ndcg": 0.4093,
+          "cluster_se": 0.0101
+        },
+        {
+          "bin": "seen in train (uid != 0)",
+          "n": 4386,
+          "ndcg": 0.394,
+          "cluster_se": 0.0036
+        },
+        {
+          "bin": "never in train (uid != 0)",
+          "n": 9379,
+          "ndcg": 0.4063,
+          "cluster_se": 0.0026
+        },
+        {
+          "bin": "never in train incl. uid0",
+          "n": 10037,
+          "ndcg": 0.4065,
+          "cluster_se": 0.0025
+        },
+        {
+          "bin": "H<=9",
+          "n": 479,
+          "ndcg": 0.4169,
+          "cluster_se": 0.0126
+        },
+        {
+          "bin": "H 1-9",
+          "n": 285,
+          "ndcg": 0.4431,
+          "cluster_se": 0.0173
+        },
+        {
+          "bin": "ALL",
+          "n": 14423,
+          "ndcg": 0.4027,
+          "cluster_se": 0.0021
+        }
+      ],
+      "warning": "These full-val absolute history NDCGs belong to the later FD16P20 model."
+    },
+    "mean_individual_members": {
+      "name": "Mean NDCG of 20 individual train-only networks",
+      "members": {
+        "F7x": 7,
+        "V28l": 7,
+        "F10": 6
+      },
+      "val": 0.39548,
+      "coverage": 14423,
+      "source": "other_members_table",
+      "warning": "Model pool and member set both differ from G3. G3 uses seven F7x70 in place of seven V28l. No interpolation with a6_mbin reconstructs the G3 pool from these rows.",
+      "rows": [
+        {
+          "bin": "M[5,10)",
+          "rounded_share": 0.0723,
+          "ndcg": 0.68315
+        },
+        {
+          "bin": "M[10,20)",
+          "rounded_share": 0.1043,
+          "ndcg": 0.54923
+        },
+        {
+          "bin": "M[20,30)",
+          "rounded_share": 0.0926,
+          "ndcg": 0.46835
+        },
+        {
+          "bin": "M[30,50)",
+          "rounded_share": 0.1394,
+          "ndcg": 0.42287
+        },
+        {
+          "bin": "M[50,75)",
+          "rounded_share": 0.1261,
+          "ndcg": 0.36988
+        },
+        {
+          "bin": "M[75,100)",
+          "rounded_share": 0.0945,
+          "ndcg": 0.34229
+        },
+        {
+          "bin": "M[100,150)",
+          "rounded_share": 0.1289,
+          "ndcg": 0.31089
+        },
+        {
+          "bin": "M[150,200)",
+          "rounded_share": 0.0801,
+          "ndcg": 0.2923
+        },
+        {
+          "bin": "M[200,250)",
+          "rounded_share": 0.0645,
+          "ndcg": 0.27411
+        },
+        {
+          "bin": "M[250,301)",
+          "rounded_share": 0.0973,
+          "ndcg": 0.27049
+        },
+        {
+          "bin": "K=1",
+          "rounded_share": 0.7448,
+          "ndcg": 0.39082
+        },
+        {
+          "bin": "K=2",
+          "rounded_share": 0.1537,
+          "ndcg": 0.39171
+        },
+        {
+          "bin": "K=3",
+          "rounded_share": 0.0503,
+          "ndcg": 0.40602
+        },
+        {
+          "bin": "K>=4",
+          "rounded_share": 0.0512,
+          "ndcg": 0.46419
+        },
+        {
+          "bin": "allpos_cold",
+          "rounded_share": 0.2373,
+          "ndcg": 0.35241
+        },
+        {
+          "bin": "somecold",
+          "rounded_share": 0.1306,
+          "ndcg": 0.41153
+        },
+        {
+          "bin": "allpos_warm",
+          "rounded_share": 0.6322,
+          "ndcg": 0.40832
+        }
+      ]
+    }
+  },
+  "sources": {
+    "segment_table": {
+      "path": "lab/nn_x/insights/errors/segments_G3.csv",
+      "git_blob": "b7254134c849f04c339a95a23782830e871df7e9",
+      "sha256": "a93020d399994000745f79bfc3785d87ac25b55c25b4a2f1d5dfc7f7b2dee63f",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/errors/segments_G3.csv"
+    },
+    "segment_build": {
+      "path": "lab/nn_x/insights/errors/00_build.py",
+      "git_blob": "883ae97ad59ee4fce6d0787825c9f4f856146dce",
+      "sha256": "88824a86502caf24e4b41acb99f1843f4cd75aed316085d8737bf5a39228d0c0",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/errors/00_build.py"
+    },
+    "segment_definition": {
+      "path": "lab/nn_x/insights/errors/01_segments.py",
+      "git_blob": "8cd31724da9b05d83c6485844d616e7889e8d770",
+      "sha256": "62226c914b5b8d7a59245968ab05852e7e8f9131f10f38378ca41d9bdc837612",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/errors/01_segments.py"
+    },
+    "segment_pool": {
+      "path": "lab/nn_x/insights/errors/lib.py",
+      "git_blob": "979f47be28d76d52e4dd24ddcab66bfdbefebfe8",
+      "sha256": "3961a1e837593c96461a188c6f72a2e85d933875160886582920f136725723c8",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/errors/lib.py"
+    },
+    "segment_notes": {
+      "path": "lab/nn_x/insights/errors/findings.txt",
+      "git_blob": "39a179a0742b938bc8638ec72fb9216d821b8603",
+      "sha256": "69dda9536922c85599c5dff17c550153f38e172e16e9f65f3dadd7827d374251",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/errors/findings.txt"
+    },
+    "mask": {
+      "path": "lab/eda/errors/segments/build_feed_table.py",
+      "git_blob": "c97d698802a83c3a00933d26e21c9feba63bc1a0",
+      "sha256": "9cb62a184a240fb8c88d7100b16eb02a89bc00a3ea59c7b13933fc4e6e917e45",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/eda/errors/segments/build_feed_table.py"
+    },
+    "family_scores": {
+      "path": "lab/nn_x/insights/ensemble/a1_family_table.csv",
+      "git_blob": "af364ccac1caf1082a6a4c08f33f46b3a7417268",
+      "sha256": "bdd92ddcfa2e31ee7344cf5cb27782a0febb11d289fa3769a4416f782d7f23d5",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/ensemble/a1_family_table.csv"
+    },
+    "family_calculation": {
+      "path": "lab/nn_x/insights/ensemble/a1_family_table.py",
+      "git_blob": "dddbf60ee7dd258e967dde947b8214ba4e2591b2",
+      "sha256": "a752ff3bfc4a32b24a13b8a484446e51910cbdced14fb7e0532878b4a8b2e180",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/ensemble/a1_family_table.py"
+    },
+    "family_pool": {
+      "path": "lab/nn_x/insights/ensemble/lib.py",
+      "git_blob": "2ae9a69921a034feb055ce7780d6a4b9ab5a30a3",
+      "sha256": "f54d70d4dd7987da782afffd237a72c32c0408e27afe46f750779b50fe96ebcb",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/ensemble/lib.py"
+    },
+    "public_log": {
+      "path": "docs/figures/data/public_scores.csv",
+      "git_blob": "260bb27f95c8c8d35b6a777fadfaf10ded30d596",
+      "sha256": "614a1608069bee4c5bfe0cc4951e6a5361e940654bd097c472bf41087196e2c2",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/docs/figures/data/public_scores.csv"
+    },
+    "dossier": {
+      "path": "docs/03-solution.md",
+      "git_blob": "0fd99c2ab620ee114b0272c5da1f033c3c1ca572",
+      "sha256": "fe89c0c106eb16f0ee7ca09fd74589bc89f52f84630787b77bd2540943c784be",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/docs/03-solution.md"
+    },
+    "full_pair_deltas": {
+      "path": "lab/nn_x/audit/valpub/landscape/out/s2_slices.csv",
+      "git_blob": "5813d8446ce3be85da5d46b02977ac306ddc7249",
+      "sha256": "edd2bab88638c666af95e6997f73660d9325c39dc9d5d5b82687d22cd2341ab8",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/audit/valpub/landscape/out/s2_slices.csv"
+    },
+    "full_pair_calculation": {
+      "path": "lab/nn_x/audit/valpub/landscape/s2_pairs_slices.py",
+      "git_blob": "75f216e017f7d9dff26259813edb847ee351b93b",
+      "sha256": "dcc93c5bc0b78721f55082de3cf48a9e966ce695f3f392cbe588d852778606b2",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/audit/valpub/landscape/s2_pairs_slices.py"
+    },
+    "full_slice_definitions": {
+      "path": "lab/nn_x/audit/valpub/landscape/lib.py",
+      "git_blob": "af95ae9459eefb9752963beed105a834044e4966",
+      "sha256": "77f3e6e249c98eafe2e6dc755bd01164ccf701bb0033d138c7155a1493fe7abf",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/audit/valpub/landscape/lib.py"
+    },
+    "full_saves": {
+      "path": "lab/nn_x/audit/valpub/landscape/out/s1_matrix.csv",
+      "git_blob": "bf0a7530e8c98cfad10a5ce1ca73802292f52e54",
+      "sha256": "fb10438996e7d1ac720fd49ff7610fd06e3af23c14494365316a129fd324eb5d",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/audit/valpub/landscape/out/s1_matrix.csv"
+    },
+    "tie_check": {
+      "path": "lab/nn_x/insights/labels_loss/out/04_ties.txt",
+      "git_blob": "21143f0f8f16d34fcb5becc42857817ff2431363",
+      "sha256": "ff21c6c93215087c10939f5325f3fc3b39e1f584794ebb05efb52a3fc8229efa",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/labels_loss/out/04_ties.txt"
+    },
+    "excluded_check": {
+      "path": "lab/nn_x/audit/weakspots/t7_branches.txt",
+      "git_blob": "dbda99a9e89976e6d2807429d7ff600fb8973762",
+      "sha256": "4cf54189075960a88dc889c1260036280c2c43b641ccc471f40f09fa782a207f",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/audit/weakspots/t7_branches.txt"
+    },
+    "same_final_on_restricted": {
+      "path": "lab/nn_x/pretrain2/P1/out/cluster_diag.json",
+      "git_blob": "a97682620ea10668f9e936be2a119daf65fc7265",
+      "sha256": "bbef61702bb90494669009624234af0ff089b055871f5a71fa18c3cb7a0502da",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/pretrain2/P1/out/cluster_diag.json"
+    },
+    "other_final_report": {
+      "path": "experiments/mixing-and-segments/results/seg_segment_table.txt",
+      "git_blob": "dc9985a77c8bca723d766bb843f0b4ece6fd9cd2",
+      "sha256": "f138b66df1de6495356a0d33f3185e54fa8051f3ca77d2301f1832b8d85875bf",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/experiments/mixing-and-segments/results/seg_segment_table.txt"
+    },
+    "other_final_model": {
+      "path": "experiments/mixing-and-segments/README.md",
+      "git_blob": "386d54b24f37e500d66047094abd9c8051f622cb",
+      "sha256": "1761665c878a848893040f6ebc665c47edbd53f9501c65cdc8bf2096c1b01baa",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/experiments/mixing-and-segments/README.md"
+    },
+    "other_members_table": {
+      "path": "lab/nn_x/insights/labels_loss/out/alignment_slices_val.csv",
+      "git_blob": "4089bae160c8ab3b0b17fde23425dceefd1684be",
+      "sha256": "2875b967a50a54020810a6bf61416dffbe6353da7de2c13daede03f098c36774",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/labels_loss/out/alignment_slices_val.csv"
+    },
+    "other_members_fit": {
+      "path": "lab/nn_x/insights/labels_loss/02_weights.py",
+      "git_blob": "8744601f0255a811d7f973881a09a77cde634aa9",
+      "sha256": "0ccaef0a3b3811711c267f858169daf2dc2ba6e387ccdad5f86aa4d5aa8ffed8",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/labels_loss/02_weights.py"
+    },
+    "other_members_csv": {
+      "path": "lab/nn_x/insights/labels_loss/11_export_csv.py",
+      "git_blob": "1a3ca5dbc0b7bcae2c3686dc437777f86b81084c",
+      "sha256": "6e9590d408bb5072b8c4d40cdae9944f1ff697ea7fa918343094690418b53588",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/labels_loss/11_export_csv.py"
+    },
+    "full_five_length_deltas": {
+      "path": "lab/nn_x/insights/ensemble/a6_mbin.csv",
+      "git_blob": "1645b6b27091b4bf1648a97956ab624ec127d3c7",
+      "sha256": "772f118d9c943662376cb1c3fd62edf538435b3a4db6736cfc8aee73813c8146",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/ensemble/a6_mbin.csv"
+    },
+    "five_length_calculation": {
+      "path": "lab/nn_x/insights/ensemble/a6_msplit.py",
+      "git_blob": "c87e80d74676d802c581bbfa0f02e6e542c215db",
+      "sha256": "1adba85cef3f0fee21f7851967f7e7983552962f56498a8b8ac6503df52844c6",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/insights/ensemble/a6_msplit.py"
+    },
+    "license": {
+      "path": "LICENSE",
+      "git_blob": "c9502973ddddb70bee56dede37d2fbda21fcd149",
+      "sha256": "a809f6d4281dc91f8a8e41d8eed76450d0a9414dd27db2058b13d879ad96cb3c",
+      "link": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/LICENSE"
+    }
+  },
+  "locally_preserved_files": {
+    "segments_G3.csv": "segment_table",
+    "a1_family_table.csv": "family_scores"
+  },
+  "license_notice": "MIT License\n\nCopyright (c) 2026 Avito ML Cup 2026 team\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

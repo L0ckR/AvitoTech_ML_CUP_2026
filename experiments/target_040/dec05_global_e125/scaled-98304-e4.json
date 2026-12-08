@@ -1,0 +1,586 @@
+{
+  "training": {
+    "uniform": {
+      "protocol": {
+        "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+        "global_panel_feeds": 630241,
+        "total_train": 3151208,
+        "source_fidx_sha256": {
+          "uniform": "060b8059f630cc1ebba660f094c05f808fb0957df290a29472fa222b49f8e891",
+          "adapted": "3012e5500553d379662df04e8e6c3c8dccb65fa6704ea435394c584fc9832b14"
+        },
+        "arm_train_feeds": 98304,
+        "union_labeled_feeds": 196608,
+        "policy_fit_feeds": 32768,
+        "policy_fit_plus_union": 227338,
+        "global_screen_rows": 3151208,
+        "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+        "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "seed": 512590,
+        "epochs": 4,
+        "optimizer_batch": 64,
+        "microbatch": 32,
+        "early_diagnostic": {
+          "feeds": 2052,
+          "fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99",
+          "purpose": "Monitoring only; predeclared final epoch and raw 50/50 remain fixed."
+        }
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "steps": 6144,
+      "epochs": [
+        {
+          "epoch": 1,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 1536,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 290.424,
+          "candidate_exposures": 5784558,
+          "early_disjoint_ndcg": 0.3687887983468597,
+          "peak_reserved_bytes": 713031680
+        },
+        {
+          "epoch": 2,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 3072,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 234.258,
+          "candidate_exposures": 5784558,
+          "early_disjoint_ndcg": 0.3731392814077183,
+          "peak_reserved_bytes": 650117120
+        },
+        {
+          "epoch": 3,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 4608,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 248.959,
+          "candidate_exposures": 5784558,
+          "early_disjoint_ndcg": 0.371997530353082,
+          "peak_reserved_bytes": 1145044992
+        },
+        {
+          "epoch": 4,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 6144,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 252.601,
+          "candidate_exposures": 5784558,
+          "early_disjoint_ndcg": 0.3690742475484937,
+          "peak_reserved_bytes": 648019968
+        }
+      ]
+    },
+    "adapted": {
+      "protocol": {
+        "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+        "global_panel_feeds": 630241,
+        "total_train": 3151208,
+        "source_fidx_sha256": {
+          "uniform": "060b8059f630cc1ebba660f094c05f808fb0957df290a29472fa222b49f8e891",
+          "adapted": "3012e5500553d379662df04e8e6c3c8dccb65fa6704ea435394c584fc9832b14"
+        },
+        "arm_train_feeds": 98304,
+        "union_labeled_feeds": 196608,
+        "policy_fit_feeds": 32768,
+        "policy_fit_plus_union": 227338,
+        "global_screen_rows": 3151208,
+        "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+        "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "seed": 512590,
+        "epochs": 4,
+        "optimizer_batch": 64,
+        "microbatch": 32,
+        "early_diagnostic": {
+          "feeds": 2052,
+          "fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99",
+          "purpose": "Monitoring only; predeclared final epoch and raw 50/50 remain fixed."
+        }
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "steps": 6144,
+      "epochs": [
+        {
+          "epoch": 1,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 1536,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 248.679,
+          "candidate_exposures": 5788796,
+          "early_disjoint_ndcg": 0.36849005628921283,
+          "peak_reserved_bytes": 648019968
+        },
+        {
+          "epoch": 2,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 3072,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 251.091,
+          "candidate_exposures": 5788796,
+          "early_disjoint_ndcg": 0.3702843256121515,
+          "peak_reserved_bytes": 650117120
+        },
+        {
+          "epoch": 3,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 4608,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 241.167,
+          "candidate_exposures": 5788796,
+          "early_disjoint_ndcg": 0.36860524804889283,
+          "peak_reserved_bytes": 1145044992
+        },
+        {
+          "epoch": 4,
+          "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+          "step": 6144,
+          "device": "cuda",
+          "free_bytes_before": 7571767296,
+          "seconds": 267.527,
+          "candidate_exposures": 5788796,
+          "early_disjoint_ndcg": 0.364383511119946,
+          "peak_reserved_bytes": 648019968
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "uniform": {
+      "all": 0.3695619403836464,
+      "early": 0.3692351131891981,
+      "late": 0.37001946985384204,
+      "early_disjoint": 0.36907856075845336
+    },
+    "adapted": {
+      "all": 0.37005419982745785,
+      "early": 0.3644216483342364,
+      "late": 0.37236500680453444,
+      "early_disjoint": 0.3643771245381661
+    },
+    "equal": {
+      "all": 0.3735055112510286,
+      "early": 0.37053334287279444,
+      "late": 0.37518313899733924,
+      "early_disjoint": 0.37053772316270145
+    }
+  },
+  "paired": {
+    "adapted_minus_uniform": {
+      "all": {
+        "delta_ndcg": 0.0004922594438112834,
+        "cluster_bootstrap_ci95": [
+          -0.0019510615141717107,
+          0.0028617075662360977
+        ],
+        "better_feeds": 6602,
+        "worse_feeds": 6073
+      },
+      "early": {
+        "delta_ndcg": -0.00481346485496157,
+        "cluster_bootstrap_ci95": [
+          -0.011755654587336637,
+          0.0014993681490420414
+        ],
+        "better_feeds": 928,
+        "worse_feeds": 923
+      },
+      "late": {
+        "delta_ndcg": 0.0023455369506926974,
+        "cluster_bootstrap_ci95": [
+          -0.0016259519844284691,
+          0.0065384949358347835
+        ],
+        "better_feeds": 2214,
+        "worse_feeds": 1990
+      },
+      "early_disjoint": {
+        "delta_ndcg": -0.004701436220287064,
+        "cluster_bootstrap_ci95": [
+          -0.011412214154845649,
+          0.001860694306882747
+        ],
+        "better_feeds": 917,
+        "worse_feeds": 917
+      }
+    },
+    "equal_minus_uniform": {
+      "all": {
+        "delta_ndcg": 0.003943570867382153,
+        "cluster_bootstrap_ci95": [
+          0.0022449338935979337,
+          0.005517247003641366
+        ],
+        "better_feeds": 6556,
+        "worse_feeds": 5089
+      },
+      "early": {
+        "delta_ndcg": 0.0012982296835963119,
+        "cluster_bootstrap_ci95": [
+          -0.003430485617579979,
+          0.0059816122262233515
+        ],
+        "better_feeds": 913,
+        "worse_feeds": 777
+      },
+      "late": {
+        "delta_ndcg": 0.005163669143496824,
+        "cluster_bootstrap_ci95": [
+          0.0023967356034223686,
+          0.008055416379955134
+        ],
+        "better_feeds": 2172,
+        "worse_feeds": 1682
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.0014591624042479437,
+        "cluster_bootstrap_ci95": [
+          -0.0031854597750781625,
+          0.006076116058566159
+        ],
+        "better_feeds": 902,
+        "worse_feeds": 772
+      }
+    },
+    "equal_minus_adapted": {
+      "all": {
+        "delta_ndcg": 0.0034513114235708684,
+        "cluster_bootstrap_ci95": [
+          0.0019289693736506293,
+          0.00490100146607077
+        ],
+        "better_feeds": 6157,
+        "worse_feeds": 5341
+      },
+      "early": {
+        "delta_ndcg": 0.006111694538557885,
+        "cluster_bootstrap_ci95": [
+          0.0019720214153203177,
+          0.010168191908439966
+        ],
+        "better_feeds": 937,
+        "worse_feeds": 755
+      },
+      "late": {
+        "delta_ndcg": 0.0028181321928041265,
+        "cluster_bootstrap_ci95": [
+          0.0001678927584438602,
+          0.005488144992273893
+        ],
+        "better_feeds": 2014,
+        "worse_feeds": 1776
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.006160598624535007,
+        "cluster_bootstrap_ci95": [
+          0.0019270711809701632,
+          0.010512445460813615
+        ],
+        "better_feeds": 928,
+        "worse_feeds": 747
+      }
+    }
+  },
+  "scope": "Two E125 networks trained from random initialization on matched subsets of the same global manifest; click-free policy scores all source impression metadata. No other train donors or pretrained weights, and no val labels in training, epoch choice or fixed mean.",
+  "mean": "Fixed equal mean after standardization within each feed",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "best_on_clean_early": "equal",
+  "submissions": {
+    "equal": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_e125/scaled-98304-e4/equal-submission.parquet",
+      "rows": 2904806,
+      "sha256": "a1382d8cd0333d3064cf2bd4b6186d674d11d0357950c90bf90039f0e469b0d5"
+    }
+  },
+  "test_adapted_vs_uniform": {
+    "top1_changed": 17512,
+    "top10_set_changed": 25303
+  },
+  "early_curve": {
+    "1": {
+      "uniform": 0.3687887983468597,
+      "adapted": 0.36849005628921283,
+      "equal": 0.37076803329917324
+    },
+    "2": {
+      "uniform": 0.3731392814077183,
+      "adapted": 0.3702843256121515,
+      "equal": 0.3732399022474857
+    },
+    "3": {
+      "uniform": 0.371997530353082,
+      "adapted": 0.36860524804889283,
+      "equal": 0.37218662117259604
+    },
+    "4": {
+      "uniform": 0.3690742475484937,
+      "adapted": 0.364383511119946,
+      "equal": 0.3705377231627016
+    }
+  },
+  "vs_nested_16k": {
+    "uniform": {
+      "all": {
+        "delta_ndcg": 0.017410733422199703,
+        "cluster_bootstrap_ci95": [
+          0.014705199330548866,
+          0.02004474213472929
+        ],
+        "better_feeds": 7378,
+        "worse_feeds": 5573
+      },
+      "early": {
+        "delta_ndcg": 0.01959477385323182,
+        "cluster_bootstrap_ci95": [
+          0.012836290104699314,
+          0.027342169436666078
+        ],
+        "better_feeds": 1073,
+        "worse_feeds": 805
+      },
+      "late": {
+        "delta_ndcg": 0.01660836128123983,
+        "cluster_bootstrap_ci95": [
+          0.01186677738360468,
+          0.021165184265700503
+        ],
+        "better_feeds": 2485,
+        "worse_feeds": 1823
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.019581371572382274,
+        "cluster_bootstrap_ci95": [
+          0.01216813256316369,
+          0.026701059541312307
+        ],
+        "better_feeds": 1065,
+        "worse_feeds": 797
+      }
+    },
+    "adapted": {
+      "all": {
+        "delta_ndcg": 0.01416955640112138,
+        "cluster_bootstrap_ci95": [
+          0.011574368300087456,
+          0.016628105645348383
+        ],
+        "better_feeds": 7172,
+        "worse_feeds": 5685
+      },
+      "early": {
+        "delta_ndcg": 0.012851137264446984,
+        "cluster_bootstrap_ci95": [
+          0.0062874569169840576,
+          0.019346058026316233
+        ],
+        "better_feeds": 1003,
+        "worse_feeds": 846
+      },
+      "late": {
+        "delta_ndcg": 0.015301740079296666,
+        "cluster_bootstrap_ci95": [
+          0.01084769877469842,
+          0.019706700055446166
+        ],
+        "better_feeds": 2359,
+        "worse_feeds": 1896
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.012417150325430252,
+        "cluster_bootstrap_ci95": [
+          0.005771919259023033,
+          0.019078511998428346
+        ],
+        "better_feeds": 994,
+        "worse_feeds": 838
+      }
+    },
+    "equal": {
+      "all": {
+        "delta_ndcg": 0.012294796285999447,
+        "cluster_bootstrap_ci95": [
+          0.009966164062335529,
+          0.014586048443532515
+        ],
+        "better_feeds": 7040,
+        "worse_feeds": 5563
+      },
+      "early": {
+        "delta_ndcg": 0.011877813179391945,
+        "cluster_bootstrap_ci95": [
+          0.005730934593905263,
+          0.018652337203052385
+        ],
+        "better_feeds": 995,
+        "worse_feeds": 843
+      },
+      "late": {
+        "delta_ndcg": 0.012624452073704134,
+        "cluster_bootstrap_ci95": [
+          0.008605645813499652,
+          0.016505731918999095
+        ],
+        "better_feeds": 2363,
+        "worse_feeds": 1842
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.011640447282300782,
+        "cluster_bootstrap_ci95": [
+          0.005503066672648718,
+          0.017793465058528614
+        ],
+        "better_feeds": 986,
+        "worse_feeds": 835
+      }
+    }
+  },
+  "epoch_one_vs_16k_four_epochs": {
+    "uniform": {
+      "metrics": {
+        "all": 0.37062739696047603,
+        "early": 0.36868841001698166,
+        "late": 0.37267471636474037,
+        "early_disjoint": 0.3687886487394467
+      },
+      "paired": {
+        "all": {
+          "delta_ndcg": 0.018476189999029516,
+          "cluster_bootstrap_ci95": [
+            0.01593330271045175,
+            0.020862558824476036
+          ],
+          "better_feeds": 7731,
+          "worse_feeds": 5191
+        },
+        "early": {
+          "delta_ndcg": 0.019048070681014273,
+          "cluster_bootstrap_ci95": [
+            0.012714209407552489,
+            0.026325805464148883
+          ],
+          "better_feeds": 1116,
+          "worse_feeds": 759
+        },
+        "late": {
+          "delta_ndcg": 0.01926360779213811,
+          "cluster_bootstrap_ci95": [
+            0.014865549160859533,
+            0.023674027067932413
+          ],
+          "better_feeds": 2610,
+          "worse_feeds": 1691
+        },
+        "early_disjoint": {
+          "delta_ndcg": 0.01929145955337452,
+          "cluster_bootstrap_ci95": [
+            0.01261236641966551,
+            0.02595949397891243
+          ],
+          "better_feeds": 1109,
+          "worse_feeds": 751
+        }
+      }
+    },
+    "adapted": {
+      "metrics": {
+        "all": 0.37144725679484447,
+        "early": 0.36825223145515856,
+        "late": 0.3737765809694372,
+        "early_disjoint": 0.3684900562892129
+      },
+      "paired": {
+        "all": {
+          "delta_ndcg": 0.015562613368508315,
+          "cluster_bootstrap_ci95": [
+            0.013123793513653122,
+            0.018117112083815598
+          ],
+          "better_feeds": 7468,
+          "worse_feeds": 5218
+        },
+        "early": {
+          "delta_ndcg": 0.016681720385368717,
+          "cluster_bootstrap_ci95": [
+            0.010360504138012733,
+            0.023358596247444626
+          ],
+          "better_feeds": 1045,
+          "worse_feeds": 774
+        },
+        "late": {
+          "delta_ndcg": 0.016713314244199546,
+          "cluster_bootstrap_ci95": [
+            0.012622492846306043,
+            0.020905979051314527
+          ],
+          "better_feeds": 2507,
+          "worse_feeds": 1712
+        },
+        "early_disjoint": {
+          "delta_ndcg": 0.01653008207647647,
+          "cluster_bootstrap_ci95": [
+            0.010147734663040406,
+            0.0230132812905365
+          ],
+          "better_feeds": 1034,
+          "worse_feeds": 769
+        }
+      }
+    },
+    "equal": {
+      "metrics": {
+        "all": 0.3728064243421076,
+        "early": 0.3707274742372452,
+        "late": 0.3749199610608681,
+        "early_disjoint": 0.37076803329917385
+      },
+      "paired": {
+        "all": {
+          "delta_ndcg": 0.011595709377078421,
+          "cluster_bootstrap_ci95": [
+            0.009456857748066224,
+            0.013733489359611772
+          ],
+          "better_feeds": 7080,
+          "worse_feeds": 5357
+        },
+        "early": {
+          "delta_ndcg": 0.012071944543842045,
+          "cluster_bootstrap_ci95": [
+            0.00644891168533987,
+            0.018422689033405066
+          ],
+          "better_feeds": 1014,
+          "worse_feeds": 801
+        },
+        "late": {
+          "delta_ndcg": 0.0123612741372332,
+          "cluster_bootstrap_ci95": [
+            0.008792332408498972,
+            0.016076553159478976
+          ],
+          "better_feeds": 2411,
+          "worse_feeds": 1733
+        },
+        "early_disjoint": {
+          "delta_ndcg": 0.011870757418772493,
+          "cluster_bootstrap_ci95": [
+            0.006152067201765577,
+            0.017666856121904675
+          ],
+          "better_feeds": 1005,
+          "worse_feeds": 793
+        }
+      }
+    }
+  },
+  "epoch_one_note": "The first epoch has 1536 updates, the 16k comparator has 1024. The scaled model follows a 6144-step schedule, so its learning rate has not yet decayed to zero."
+}

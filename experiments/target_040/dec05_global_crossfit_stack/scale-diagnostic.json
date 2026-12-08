@@ -1,0 +1,77 @@
+{
+  "comparison": "Secondary check specified after the primary readout. Replace both plain tree outputs by residual trees, keeping the previous fixed 25% feed-standardized weight per tree and per net. No tuning or training.",
+  "metrics": {
+    "same_scale_residual": {
+      "all": 0.3341045209070942,
+      "late": 0.3380133915462259,
+      "early_disjoint": 0.32548792520626824
+    },
+    "same_scale_plain": {
+      "all": 0.3773407818577986,
+      "late": 0.37906225465928645,
+      "early_disjoint": 0.37487459770934023
+    },
+    "primary_stack": {
+      "all": 0.3731412668518165,
+      "late": 0.37415112762811015,
+      "early_disjoint": 0.37065072838850477
+    },
+    "primary_posthoc": {
+      "all": 0.3773407818577986,
+      "late": 0.37906225465928645,
+      "early_disjoint": 0.37487459770934023
+    }
+  },
+  "paired": {
+    "primary_stack": {
+      "all": {
+        "delta_ndcg": -0.03903674594472204,
+        "cluster_bootstrap_ci95": [
+          -0.04236853821733887,
+          -0.035738584497371564
+        ],
+        "better_feeds": 5105,
+        "worse_feeds": 8427
+      },
+      "late": {
+        "delta_ndcg": -0.0361377360818826,
+        "cluster_bootstrap_ci95": [
+          -0.04189994533767166,
+          -0.030224685014544103
+        ],
+        "better_feeds": 1697,
+        "worse_feeds": 2797
+      }
+    },
+    "primary_posthoc": {
+      "all": {
+        "delta_ndcg": -0.04323626095070395,
+        "cluster_bootstrap_ci95": [
+          -0.047043753497529726,
+          -0.039571160768061005
+        ],
+        "better_feeds": 5261,
+        "worse_feeds": 8475
+      },
+      "late": {
+        "delta_ndcg": -0.041048863113058255,
+        "cluster_bootstrap_ci95": [
+          -0.04748596132797989,
+          -0.03434788212455227
+        ],
+        "better_feeds": 1782,
+        "worse_feeds": 2774
+      }
+    }
+  },
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "test": {
+    "feeds": 28595,
+    "rows": 2904806,
+    "ranking": {
+      "top1_changed": 25068,
+      "top10_set_changed": 26121
+    },
+    "all_finite": true
+  }
+}

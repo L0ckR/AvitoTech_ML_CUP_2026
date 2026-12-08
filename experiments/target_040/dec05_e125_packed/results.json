@@ -1,0 +1,556 @@
+{
+  "training": {
+    "current": {
+      "protocol": {
+        "panel": {
+          "common": 630241,
+          "eligible": 626143,
+          "feeds": 49152,
+          "panel_fidx_sha256": "6b0f9e7756f63e10f1ab5823c6ae9cf735c5fa3d9d5bb6444b9c76429be61bd3",
+          "known_val_test_buyers": 0,
+          "strata": "raw length [1,32],[33,64],[65,128],[129,192],193+ crossed with prandom [0,.1),[.1,.5),[.5,.9),[.9,1]",
+          "eligible_by_stratum": [
+            20578,
+            139245,
+            79624,
+            9123,
+            70830,
+            35436,
+            10901,
+            2985,
+            80555,
+            27800,
+            10434,
+            3375,
+            38111,
+            13586,
+            5934,
+            1684,
+            47295,
+            17723,
+            9197,
+            1727
+          ],
+          "selected_by_stratum": [
+            1615,
+            10931,
+            6250,
+            716,
+            5560,
+            2782,
+            856,
+            234,
+            6324,
+            2182,
+            819,
+            265,
+            2992,
+            1066,
+            466,
+            132,
+            3713,
+            1391,
+            722,
+            136
+          ],
+          "seed": 512590,
+          "cap_sha256": [
+            "7a592975ef789be377cd572456dca2c9147bfc83bd0f850a2d8c1625e3a56222",
+            "ebf746a7ae223ca5ffd1885641c026d4c09efd7cc18d79da62d0a695b4c50cb5",
+            "760504f0bc42cea9d898e51704cdf7279099a78dbd217eadaee1e9a5aaf83d96",
+            "d6912d4228f9729bf011317b36511f4981e13ad8b599beef3f3701bf8cf078a9",
+            "f9196dfbf4ecdcbb989907be8209f787aeb221bb1921cf797008427643982638"
+          ],
+          "candidates_before": 3829868,
+          "candidates_after": 3007738,
+          "epochs": 5,
+          "current_steps": [
+            632,
+            632,
+            632,
+            632,
+            632
+          ],
+          "archive_steps": [
+            192,
+            192,
+            192,
+            192,
+            192
+          ]
+        },
+        "seed": 512590,
+        "epochs": 5,
+        "model": {
+          "width": 128,
+          "heads": 4,
+          "layers": 1,
+          "hist_layers": 1,
+          "dropout": 0.1,
+          "use_history": false,
+          "cand_self": true,
+          "sim_channels": 16,
+          "sim_proj": 15,
+          "cand_density": 4,
+          "aux_pos": true
+        },
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "optimizer": "AdamW, clip global grad norm once per logical step, wd=1e-4",
+        "lr": 0.001,
+        "warmup_fraction": 0.016,
+        "scheduler": "Shared cosine to zero, warmup fraction 0.016 approximates 200 updates in the archive 5-epoch common20 schedule.",
+        "loss": "mean per positive slate of click CE + 0.30 * CE to normalized (1+pos)^-1",
+        "dtype": "BF16 train and predict with final relevance layer FP32 at inference",
+        "cap": 128,
+        "physical_max_tokens": 8192,
+        "physical_max_feeds": 128,
+        "selection": "Max official-equivalent NDCG on 2052 earlier buyer-separated validation slates every half epoch.",
+        "early_feeds": 2052,
+        "early_fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99"
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "steps": 3160,
+      "early_curve": {
+        "1": 0.3574484490738499,
+        "2": 0.36550258626441423,
+        "3": 0.3645907341007727,
+        "4": 0.36044026665225287,
+        "5": 0.3611096115364456,
+        "6": 0.363276300171452,
+        "7": 0.35543028147333466,
+        "8": 0.3609757431494358,
+        "9": 0.35693772504954885,
+        "10": 0.35549909797679313
+      },
+      "best_half": 2,
+      "seconds_each_half": {
+        "1": 14.878,
+        "2": 13.316,
+        "3": 13.165,
+        "4": 12.646,
+        "5": 13.28,
+        "6": 15.819,
+        "7": 17.622,
+        "8": 17.192,
+        "9": 16.051,
+        "10": 16.306
+      },
+      "peak_gpu_reserved": 2975858688,
+      "peak_gpu_allocated": 2750172160
+    },
+    "archive": {
+      "protocol": {
+        "panel": {
+          "common": 630241,
+          "eligible": 626143,
+          "feeds": 49152,
+          "panel_fidx_sha256": "6b0f9e7756f63e10f1ab5823c6ae9cf735c5fa3d9d5bb6444b9c76429be61bd3",
+          "known_val_test_buyers": 0,
+          "strata": "raw length [1,32],[33,64],[65,128],[129,192],193+ crossed with prandom [0,.1),[.1,.5),[.5,.9),[.9,1]",
+          "eligible_by_stratum": [
+            20578,
+            139245,
+            79624,
+            9123,
+            70830,
+            35436,
+            10901,
+            2985,
+            80555,
+            27800,
+            10434,
+            3375,
+            38111,
+            13586,
+            5934,
+            1684,
+            47295,
+            17723,
+            9197,
+            1727
+          ],
+          "selected_by_stratum": [
+            1615,
+            10931,
+            6250,
+            716,
+            5560,
+            2782,
+            856,
+            234,
+            6324,
+            2182,
+            819,
+            265,
+            2992,
+            1066,
+            466,
+            132,
+            3713,
+            1391,
+            722,
+            136
+          ],
+          "seed": 512590,
+          "cap_sha256": [
+            "7a592975ef789be377cd572456dca2c9147bfc83bd0f850a2d8c1625e3a56222",
+            "ebf746a7ae223ca5ffd1885641c026d4c09efd7cc18d79da62d0a695b4c50cb5",
+            "760504f0bc42cea9d898e51704cdf7279099a78dbd217eadaee1e9a5aaf83d96",
+            "d6912d4228f9729bf011317b36511f4981e13ad8b599beef3f3701bf8cf078a9",
+            "f9196dfbf4ecdcbb989907be8209f787aeb221bb1921cf797008427643982638"
+          ],
+          "candidates_before": 3829868,
+          "candidates_after": 3007738,
+          "epochs": 5,
+          "current_steps": [
+            632,
+            632,
+            632,
+            632,
+            632
+          ],
+          "archive_steps": [
+            192,
+            192,
+            192,
+            192,
+            192
+          ]
+        },
+        "seed": 512590,
+        "epochs": 5,
+        "model": {
+          "width": 128,
+          "heads": 4,
+          "layers": 1,
+          "hist_layers": 1,
+          "dropout": 0.1,
+          "use_history": false,
+          "cand_self": true,
+          "sim_channels": 16,
+          "sim_proj": 15,
+          "cand_density": 4,
+          "aux_pos": true
+        },
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "optimizer": "AdamW, clip global grad norm once per logical step, wd=1e-4",
+        "lr": 0.001,
+        "warmup_fraction": 0.016,
+        "scheduler": "Shared cosine to zero, warmup fraction 0.016 approximates 200 updates in the archive 5-epoch common20 schedule.",
+        "loss": "mean per positive slate of click CE + 0.30 * CE to normalized (1+pos)^-1",
+        "dtype": "BF16 train and predict with final relevance layer FP32 at inference",
+        "cap": 128,
+        "physical_max_tokens": 8192,
+        "physical_max_feeds": 128,
+        "selection": "Max official-equivalent NDCG on 2052 earlier buyer-separated validation slates every half epoch.",
+        "early_feeds": 2052,
+        "early_fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99"
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "steps": 960,
+      "early_curve": {
+        "1": 0.36109010755102766,
+        "2": 0.36374087489836887,
+        "3": 0.363039830815681,
+        "4": 0.3629236887319377,
+        "5": 0.3617316361571001,
+        "6": 0.3625424592591134,
+        "7": 0.35558391700899,
+        "8": 0.3616988084694219,
+        "9": 0.35737287537245804,
+        "10": 0.35882747059193637
+      },
+      "best_half": 2,
+      "seconds_each_half": {
+        "1": 14.774,
+        "2": 16.72,
+        "3": 16.205,
+        "4": 15.078,
+        "5": 15.147,
+        "6": 15.082,
+        "7": 14.328,
+        "8": 14.976,
+        "9": 15.055,
+        "10": 14.741
+      },
+      "peak_gpu_reserved": 3084910592,
+      "peak_gpu_allocated": 2752210432
+    }
+  },
+  "scores": {
+    "current_selected": {
+      "all": 0.3669826059226809,
+      "early": 0.3651415221410725,
+      "late": 0.3679892629181904,
+      "early_disjoint": 0.36550258626441434
+    },
+    "current_last": {
+      "all": 0.35942971343043206,
+      "early": 0.35505604505551197,
+      "late": 0.3615483338826638,
+      "early_disjoint": 0.35549765233720165
+    },
+    "archive_selected": {
+      "all": 0.36479776064098135,
+      "early": 0.36340125681510654,
+      "late": 0.36590522195640335,
+      "early_disjoint": 0.3637405243987823
+    },
+    "archive_last": {
+      "all": 0.3615161223345187,
+      "early": 0.35869286353501706,
+      "late": 0.36256789822823,
+      "early_disjoint": 0.35882703204121197
+    }
+  },
+  "paired": {
+    "selected": {
+      "all": {
+        "delta_ndcg": -0.0021848452816994788,
+        "cluster_bootstrap_ci95": [
+          -0.0035390705747856605,
+          -0.0007939747039160357
+        ],
+        "better_feeds": 5227,
+        "worse_feeds": 5902
+      },
+      "early": {
+        "delta_ndcg": -0.001740265325965966,
+        "cluster_bootstrap_ci95": [
+          -0.0055196175297081975,
+          0.002220457829207158
+        ],
+        "better_feeds": 795,
+        "worse_feeds": 815
+      },
+      "late": {
+        "delta_ndcg": -0.002084040961785882,
+        "cluster_bootstrap_ci95": [
+          -0.004177616395065936,
+          0.00013733643703064767
+        ],
+        "better_feeds": 1718,
+        "worse_feeds": 1970
+      },
+      "early_disjoint": {
+        "delta_ndcg": -0.0017620618656322314,
+        "cluster_bootstrap_ci95": [
+          -0.005622171002433314,
+          0.0020429265835780717
+        ],
+        "better_feeds": 786,
+        "worse_feeds": 808
+      }
+    },
+    "last": {
+      "all": {
+        "delta_ndcg": 0.0020864089040866373,
+        "cluster_bootstrap_ci95": [
+          0.0003713428248748322,
+          0.0037892138343649604
+        ],
+        "better_feeds": 6120,
+        "worse_feeds": 5674
+      },
+      "early": {
+        "delta_ndcg": 0.0036368184795053412,
+        "cluster_bootstrap_ci95": [
+          -0.0006903883484575925,
+          0.008044202845437455
+        ],
+        "better_feeds": 898,
+        "worse_feeds": 821
+      },
+      "late": {
+        "delta_ndcg": 0.0010195643455666074,
+        "cluster_bootstrap_ci95": [
+          -0.0018431593606957973,
+          0.0040976948791141546
+        ],
+        "better_feeds": 2083,
+        "worse_feeds": 1859
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.0033293797040107103,
+        "cluster_bootstrap_ci95": [
+          -0.001237408222417483,
+          0.008000226598002803
+        ],
+        "better_feeds": 890,
+        "worse_feeds": 814
+      }
+    }
+  },
+  "anchors": {
+    "strict_competitors": {
+      "anchor_oof": {
+        "all": 0.3855004033708045
+      },
+      "anchor_forward": {
+        "late": 0.38765346127100075,
+        "early": 0.3848341093845845
+      },
+      "arms": {
+        "current": {
+          "weight": 0.25,
+          "clean_early": {
+            "0.0": 0.38517919511514387,
+            "0.03125": 0.38465606354630705,
+            "0.0625": 0.38528234730564137,
+            "0.125": 0.38469432526494407,
+            "0.25": 0.3854225841573895
+          },
+          "all": 0.38415681016478925,
+          "forward": {
+            "early": 0.38527906364848435,
+            "late": 0.3856475304957845
+          },
+          "paired": {
+            "all": {
+              "delta_ndcg": -0.0013435932060149966,
+              "cluster_bootstrap_ci95": [
+                -0.0023726880368512525,
+                -0.00034570818263238466
+              ],
+              "better_feeds": 4946,
+              "worse_feeds": 5014
+            },
+            "late": {
+              "delta_ndcg": -0.0020059307752166634,
+              "cluster_bootstrap_ci95": [
+                -0.0037374815107972656,
+                -0.00027433852995135125
+              ],
+              "better_feeds": 1645,
+              "worse_feeds": 1601
+            }
+          }
+        },
+        "archive": {
+          "weight": 0.25,
+          "clean_early": {
+            "0.0": 0.38517919511514387,
+            "0.03125": 0.3847189751032314,
+            "0.0625": 0.385146218876329,
+            "0.125": 0.3853745182661558,
+            "0.25": 0.3856456903296962
+          },
+          "all": 0.38388302898270404,
+          "forward": {
+            "early": 0.385573327278427,
+            "late": 0.3848074644086587
+          },
+          "paired": {
+            "all": {
+              "delta_ndcg": -0.001617374388100151,
+              "cluster_bootstrap_ci95": [
+                -0.002715015879494016,
+                -0.0004986314976398156
+              ],
+              "better_feeds": 5048,
+              "worse_feeds": 5117
+            },
+            "late": {
+              "delta_ndcg": -0.0028459968623414785,
+              "cluster_bootstrap_ci95": [
+                -0.004757485015929769,
+                -0.0009981279428891228
+              ],
+              "better_feeds": 1640,
+              "worse_feeds": 1689
+            }
+          }
+        }
+      }
+    },
+    "historical": {
+      "anchor_oof": {
+        "all": 0.3964476498421286
+      },
+      "anchor_forward": {
+        "late": 0.397448142359056,
+        "early": 0.3965759997924084
+      },
+      "arms": {
+        "current": {
+          "weight": 0.03125,
+          "clean_early": {
+            "0.0": 0.3962165691034357,
+            "0.03125": 0.39624275787212415,
+            "0.0625": 0.3960622875571935,
+            "0.125": 0.3954785803531472,
+            "0.25": 0.39324980127081816
+          },
+          "all": 0.3962935723187169,
+          "forward": {
+            "early": 0.3966027866330687,
+            "late": 0.39721597998018904
+          },
+          "paired": {
+            "all": {
+              "delta_ndcg": -0.00015407752341157303,
+              "cluster_bootstrap_ci95": [
+                -0.00033148754381342056,
+                2.9890569991777088e-05
+              ],
+              "better_feeds": 1956,
+              "worse_feeds": 2055
+            },
+            "late": {
+              "delta_ndcg": -0.00023216237886697447,
+              "cluster_bootstrap_ci95": [
+                -0.0005028507343390917,
+                4.265712024930759e-05
+              ],
+              "better_feeds": 646,
+              "worse_feeds": 705
+            }
+          }
+        },
+        "archive": {
+          "weight": 0.0,
+          "clean_early": {
+            "0.0": 0.3962165691034357,
+            "0.03125": 0.39598997489461657,
+            "0.0625": 0.3958556326306739,
+            "0.125": 0.39534683999916437,
+            "0.25": 0.3925998889758971
+          },
+          "all": 0.3964476498421286,
+          "forward": {
+            "early": 0.3965759997924084,
+            "late": 0.397448142359056
+          },
+          "paired": {
+            "all": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            },
+            "late": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "selection": "Within arm choose best of ten half-epoch checkpoints on the earlier buyer-separated 2052 feeds; reported late held out.",
+  "scorer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "early_selected_arm": "current",
+  "submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_e125_packed/source-submission.parquet",
+    "rows": 2904806,
+    "sha256": "1c23cf614b24eefd0f4b8d9234a145e96291ffc75d6b6bb5f156996ae985a3e6"
+  }
+}

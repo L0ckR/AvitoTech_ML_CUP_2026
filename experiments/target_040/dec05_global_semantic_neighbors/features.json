@@ -1,0 +1,100 @@
+{
+  "donor_sha256": "a14823cec37cf4f8d2f2d589acd8d8e683346360b288d241ff70a5927c6c6fb8",
+  "unique_source_plus_policy_plus_donors": 131229,
+  "donor_events": 11561266,
+  "top_neighbors": 48,
+  "query_history_limit": 48,
+  "max_distinct_matched_triggers": 24,
+  "max_prior_occurrences_per_trigger": 12,
+  "donor_window": 12,
+  "rewiring": {
+    "rewired_nonempty_histories": 64301,
+    "original_nonempty_histories": 64320,
+    "median_seconds_earlier": 3584.0,
+    "no_equal_or_future_time": true,
+    "donor_pairing_sha256": "f9a4af21cd6e8ffb2cf2a4222c8c78e3f1e38f018caf3d170059f7304d3d13a8"
+  },
+  "splits": {
+    "train": {
+      "coverage": {
+        "true": {
+          "rows": 2422698,
+          "positive": 2081357,
+          "high_cosine": 1857224,
+          "usable_feeds": 28286,
+          "cold_positive": 1757213
+        },
+        "shuffled": {
+          "rows": 2422698,
+          "positive": 2072872,
+          "high_cosine": 1150521,
+          "usable_feeds": 28272,
+          "cold_positive": 1749140
+        }
+      },
+      "query_feeds": 32768,
+      "rows": 2422698,
+      "manual_shortlists": 12,
+      "columns": [
+        "donor_neighbor_maxcos",
+        "donor_neighbor_top",
+        "donor_neighbor_smoothed",
+        "donor_neighbor_hits"
+      ]
+    },
+    "val": {
+      "coverage": {
+        "true": {
+          "rows": 1389971,
+          "positive": 1310700,
+          "high_cosine": 1181792,
+          "usable_feeds": 13606,
+          "cold_positive": 1117602
+        },
+        "shuffled": {
+          "rows": 1389971,
+          "positive": 1308291,
+          "high_cosine": 775140,
+          "usable_feeds": 13607,
+          "cold_positive": 1115358
+        }
+      },
+      "query_feeds": 14423,
+      "rows": 1389971,
+      "manual_shortlists": 12,
+      "columns": [
+        "donor_neighbor_maxcos",
+        "donor_neighbor_top",
+        "donor_neighbor_smoothed",
+        "donor_neighbor_hits"
+      ]
+    },
+    "test": {
+      "coverage": {
+        "true": {
+          "rows": 2904806,
+          "positive": 2743407,
+          "high_cosine": 2456180,
+          "usable_feeds": 26938,
+          "cold_positive": 2380467
+        },
+        "shuffled": {
+          "rows": 2904806,
+          "positive": 2737819,
+          "high_cosine": 1595395,
+          "usable_feeds": 26934,
+          "cold_positive": 2375233
+        }
+      },
+      "query_feeds": 28595,
+      "rows": 2904806,
+      "manual_shortlists": 12,
+      "columns": [
+        "donor_neighbor_maxcos",
+        "donor_neighbor_top",
+        "donor_neighbor_smoothed",
+        "donor_neighbor_hits"
+      ]
+    }
+  }
+}

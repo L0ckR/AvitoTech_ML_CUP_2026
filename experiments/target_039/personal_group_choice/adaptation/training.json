@@ -1,0 +1,149 @@
+{
+  "protocol": "Early wave 0 only. Canonical real positive group head versus a group with zero recorded positives, among the first five r02 groups. The original teacher-duel builder requires both groups to have a semantic ID; inference includes fallback groups. Equal feed weights in binary loss. Three buyer-cluster OOF folds on target-domain data. All early feeds for calibrating r02 blend using OOF utilities. Refit heads on all early informative pairs. Fit-time nuisance is log(rank_b/rank_a). Inference omits this term and adds the original monotone r02 anchor once. Same complete-slate queue rules as source.",
+  "rounds": 28,
+  "parameters": {
+    "objective": "binary",
+    "verbosity": -1,
+    "num_threads": 3,
+    "deterministic": true,
+    "force_col_wise": true,
+    "learning_rate": 0.035,
+    "max_depth": 2,
+    "num_leaves": 4,
+    "min_data_in_leaf": 160,
+    "lambda_l2": 8.0,
+    "max_bin": 63,
+    "seed": 724
+  },
+  "source_calibration": {
+    "ridge": 0.01,
+    "center": [
+      0.5,
+      0.25
+    ],
+    "bounds": "nonnegative"
+  },
+  "fit_folds": [
+    {
+      "fold": 0,
+      "fit_pairs": 5370,
+      "validation_pairs": 2609,
+      "fit_feeds": 1398,
+      "validation_feeds": 688,
+      "arms": {
+        "signal": {
+          "source_scale": 0.2783381604322134,
+          "rank_nuisance": 0.35275166196314284
+        },
+        "swap": {
+          "source_scale": 0.10703153002893914,
+          "rank_nuisance": 0.4447109082984137
+        },
+        "no_history": {
+          "source_scale": 0.10467274648930013,
+          "rank_nuisance": 0.4449734975192256
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "fit_pairs": 5403,
+      "validation_pairs": 2576,
+      "fit_feeds": 1411,
+      "validation_feeds": 675,
+      "arms": {
+        "signal": {
+          "source_scale": 0.21381432701378172,
+          "rank_nuisance": 0.39582266119211773
+        },
+        "swap": {
+          "source_scale": 0.10590949008395786,
+          "rank_nuisance": 0.45852398675059247
+        },
+        "no_history": {
+          "source_scale": 0.1007045111852211,
+          "rank_nuisance": 0.4596436127809103
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "fit_pairs": 5185,
+      "validation_pairs": 2794,
+      "fit_feeds": 1363,
+      "validation_feeds": 723,
+      "arms": {
+        "signal": {
+          "source_scale": 0.28911478183011935,
+          "rank_nuisance": 0.4109539965233025
+        },
+        "swap": {
+          "source_scale": 0.1550757972864545,
+          "rank_nuisance": 0.49164847210728063
+        },
+        "no_history": {
+          "source_scale": 0.14769754248811318,
+          "rank_nuisance": 0.4932174966794933
+        }
+      }
+    }
+  ],
+  "early_feeds": 7533,
+  "early_real_pairs": 7979,
+  "early_informative_feeds": 2086,
+  "early_informative_user_groups": 2084,
+  "early_crossfit_duels": {
+    "r02_rank": {
+      "logloss": 0.6723537074070663,
+      "accuracy": 0.6536033876637904
+    },
+    "signal": {
+      "logloss": 0.6245806942147953,
+      "accuracy": 0.6508868648130395
+    },
+    "swap": {
+      "logloss": 0.6281581750464488,
+      "accuracy": 0.6527245126238416
+    },
+    "no_history": {
+      "logloss": 0.6280947947064193,
+      "accuracy": 0.6521252796420582
+    },
+    "r02_calibrated": {
+      "logloss": 0.6291530880028494,
+      "accuracy": 0.6536033876637904
+    }
+  },
+  "fit_model": {
+    "signal": {
+      "source_scale": 0.26006305051412926,
+      "rank_nuisance": 0.3856022202656789
+    },
+    "swap": {
+      "source_scale": 0.12239251810493387,
+      "rank_nuisance": 0.46394696391402684
+    },
+    "no_history": {
+      "source_scale": 0.1174450279480965,
+      "rank_nuisance": 0.4649266880353355
+    }
+  },
+  "strengths": {
+    "signal": 0.2010204253146214,
+    "swap": 0.1243116098300673,
+    "no_history": 0.12991700544747595,
+    "own_on_swap": 0.2010204253146214
+  },
+  "anchor": [
+    0.2274361940056895,
+    0.6096997455025055,
+    0.5596061857200418
+  ],
+  "fixed_weight_diagnostic": 0.25,
+  "blinded_holdout_pairs": 67644,
+  "sha256": {
+    "unlabeled_features": "c0c53579cf2b5676eb8fadddd6f6d5e7dda16c459fc6d071d58fb6c7ff9ccb16",
+    "predictions": "0ef112f67d5a101a5c715557c2879c48480f65d615b66089093b60673ada01b1",
+    "reload_verified_model_manifest": "34868d234575d6b2c262271eaa8c1bd2361fcbd1d61ffa9ded14756689f7e621"
+  }
+}

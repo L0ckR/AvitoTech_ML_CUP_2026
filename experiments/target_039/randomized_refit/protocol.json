@@ -1,0 +1,23 @@
+{
+  "id": "randomized-refit-039",
+  "state": "prepared",
+  "seeds": [666, 42],
+  "initialization": "Original archived r02 production checkpoints and their archived normalizations",
+  "arms": {
+    "control": {"inclusive_fit_timestamp": 1790110848, "unique_feeds": 7543},
+    "expanded": {"inclusive_fit_timestamp": 1790254208, "unique_feeds": 12027}
+  },
+  "shuffle": "Within each pass the same larger pool permutation is generated for a matched seed, then restricted to the arm's cutoff",
+  "steps": 472,
+  "batch_size": 32,
+  "feed_occurrences": 15104,
+  "loss": "ListNet",
+  "optimizer": "AdamW, fixed LR 0.0001, weight decay 0.01, norm clip 1",
+  "precision": "FP32; optimizer post-hook counts actual updates",
+  "dropout_seeds": "For each matched seed, both arms explicitly reseed each step with seed*100000 + step number",
+  "suffix": {"after_timestamp": 1790254208, "feeds": 2396},
+  "selection": "No selection; fixed endpoint and one untouched suffix",
+  "primary": "Expanded vs matched control, within each seed and in equal two-seed rank ensembles",
+  "secondary": "Archived r02 and known keyed SID 51–119, including metrics preserving existing SID on its active feeds",
+  "test_predictions": false
+}

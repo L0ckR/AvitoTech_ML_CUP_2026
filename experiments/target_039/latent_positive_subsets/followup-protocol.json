@@ -1,0 +1,5 @@
+{
+  "design_timing": "Fixed after seeing primary single-draw NDCG and shared-positive held log loss, before measuring any count-marginalized ranking.",
+  "change": "On the exact same training and learned inference logits, mix fixed-cardinality inclusion probabilities over a count prior estimated only on the 7,533 R-fit feeds. Gate is the same fitted expert gate. In the control, all candidates follow a single marginalized distribution. Score is expected inclusion divided by IDCG of the count. Both use the same prior grouped by candidate count <=50, 51-119, >=120. m in 1..5; counts>5 pooled at 5 and reported. m exceeding number of candidates pooled at that number.",
+  "controls": "Keep original single-draw output separately; coherent expected gain against marginal expected gain, coherent single draw, r02, and the same 25% SID preserving policies. True held cardinalities only for reported likelihood diagnostics and labeled evaluation slices. Inference uses only width-based batches. Numerically verify exact inclusion probabilities against enumeration; marginal control ordering is mathematically invariant under the mixture of counts. No inference tuning."
+}

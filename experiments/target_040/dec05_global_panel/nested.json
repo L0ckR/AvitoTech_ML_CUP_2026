@@ -1,0 +1,146 @@
+{
+  "mode": "nested",
+  "models": {
+    "uniform-8k": {
+      "all": 0.3587818420667722,
+      "late": 0.3621761733658409,
+      "early_disjoint": 0.3526781185755584
+    },
+    "adapted-8k": {
+      "all": 0.3612958189880458,
+      "late": 0.3630234847451342,
+      "early_disjoint": 0.35418001983599223
+    },
+    "uniform": {
+      "all": 0.3605829525767361,
+      "late": 0.3674696102174195,
+      "early_disjoint": 0.3533540477417792
+    },
+    "adapted": {
+      "all": 0.3630533715630961,
+      "late": 0.3666267147567908,
+      "early_disjoint": 0.3583555565964546
+    }
+  },
+  "paired": {
+    "adapted_minus_uniform": {
+      "all": {
+        "delta_ndcg": 0.002470418986359671,
+        "cluster_bootstrap_ci95": [
+          -3.6311329943514416e-05,
+          0.0049127387446901
+        ],
+        "better_feeds": 6507,
+        "worse_feeds": 6261
+      },
+      "late": {
+        "delta_ndcg": -0.0008428954606294059,
+        "cluster_bootstrap_ci95": [
+          -0.005610303894763811,
+          0.003430179118076875
+        ],
+        "better_feeds": 2124,
+        "worse_feeds": 2109
+      }
+    },
+    "adapted-8k_minus_uniform-8k": {
+      "all": {
+        "delta_ndcg": 0.002513976921273406,
+        "cluster_bootstrap_ci95": [
+          -0.0003448786660963848,
+          0.005288616927045972
+        ],
+        "better_feeds": 6709,
+        "worse_feeds": 6299
+      },
+      "late": {
+        "delta_ndcg": 0.0008473113792937591,
+        "cluster_bootstrap_ci95": [
+          -0.003927837360050955,
+          0.005648938099130809
+        ],
+        "better_feeds": 2218,
+        "worse_feeds": 2091
+      }
+    },
+    "adapted_minus_adapted-8k": {
+      "all": {
+        "delta_ndcg": 0.0017575525750504308,
+        "cluster_bootstrap_ci95": [
+          -0.0006175831888955064,
+          0.004181857177287617
+        ],
+        "better_feeds": 6424,
+        "worse_feeds": 6263
+      },
+      "late": {
+        "delta_ndcg": 0.0036032300116555257,
+        "cluster_bootstrap_ci95": [
+          -0.0007527899922004344,
+          0.007756190080943568
+        ],
+        "better_feeds": 2135,
+        "worse_feeds": 2060
+      }
+    },
+    "uniform_minus_uniform-8k": {
+      "all": {
+        "delta_ndcg": 0.0018011105099641645,
+        "cluster_bootstrap_ci95": [
+          -0.0006692189764681425,
+          0.004374567483469023
+        ],
+        "better_feeds": 6503,
+        "worse_feeds": 6269
+      },
+      "late": {
+        "delta_ndcg": 0.005293436851578691,
+        "cluster_bootstrap_ci95": [
+          0.0007919300567914057,
+          0.010248838856478048
+        ],
+        "better_feeds": 2198,
+        "worse_feeds": 2053
+      }
+    }
+  },
+  "benchmark": {
+    "all": {
+      "old_separate_strict_cohort": 0.3859589147382455,
+      "chosen_minus_benchmark": {
+        "delta_ndcg": -0.022905543175149493,
+        "cluster_bootstrap_ci95": [
+          -0.025906299935747112,
+          -0.0199303418079757
+        ],
+        "better_feeds": 5513,
+        "worse_feeds": 7558
+      }
+    },
+    "late": {
+      "old_separate_strict_cohort": 0.38779654964630467,
+      "chosen_minus_benchmark": {
+        "delta_ndcg": -0.02116983488951739,
+        "cluster_bootstrap_ci95": [
+          -0.02631082388238862,
+          -0.01601716205800903
+        ],
+        "better_feeds": 1831,
+        "worse_feeds": 2497
+      }
+    }
+  },
+  "waves": {
+    "all": 14423,
+    "late": 4811,
+    "early_buyer_disjoint": 2052
+  },
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "chosen": "adapted",
+  "submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_panel/nested-global-source-submission.parquet",
+    "rows": 2904806,
+    "sha256": "b679a04e62d3909d2f945d469c0dcbe486b1b9f3fd95aade021ac52706bd40cc"
+  },
+  "selection": "Cached compares four real 32768-source arms; nested compares the two 16384-source arms. Choose highest earlier buyer-separated 2052-feed NDCG. Benchmark is the distinct previous source roster, scores are never mixed."
+}

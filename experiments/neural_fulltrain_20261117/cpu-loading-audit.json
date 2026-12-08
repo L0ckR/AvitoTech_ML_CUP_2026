@@ -1,0 +1,33 @@
+{
+  "cpu_only": true,
+  "cuda_calls": false,
+  "torch_threads": 2,
+  "polars_threads": 2,
+  "part": "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+  "feeds": 6133,
+  "candidate_rows": 482732,
+  "history_events": 1146056,
+  "prior_table_read_s": 0.11501571899862029,
+  "feeddata_build_s": 34.17207796599541,
+  "loader_iteration_s": 0.7217722799978219,
+  "getitem_s": 0.3040716487157624,
+  "collate_s": 0.3782581820705673,
+  "steps": 96,
+  "total_cpu_work_s": 34.893850245993235,
+  "cpu_feed_throughput_excluding_gpu": 175.7616301085672,
+  "input_bytes_per_batch_mean": 20584647.052083332,
+  "batch_max_candidates_mean": 277.0416666666667,
+  "batch_max_candidates_range": [
+    232,
+    298
+  ],
+  "batch_max_history_mean": 256.0,
+  "candidate_padding_fraction": 0.7158817294104421,
+  "history_padding_fraction": 0.27005034240991355,
+  "caveats": [
+    "Local CPU and cached filesystem differ from Kaggle.",
+    "Excludes pinned-memory work, H2D, GPU, runtime CPU contention of two simultaneous seeds.",
+    "DataLoader per-item/collate timers add minor overhead."
+  ],
+  "same_shard_warm_feeddata_s": 1.4578387279907474
+}

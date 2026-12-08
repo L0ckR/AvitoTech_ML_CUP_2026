@@ -1,0 +1,48 @@
+{
+  "versions": {
+    "polars": "1.35.2",
+    "numpy": "2.5.5",
+    "catboost": "1.2.10",
+    "click": "8.5.1",
+    "loguru": "0.8.0",
+    "torch": "2.8.0"
+  },
+  "python": "3.12.3",
+  "model": "neural",
+  "stages": {
+    "train": {
+      "seconds": 353.67,
+      "wall_seconds": 353.67454202799127,
+      "max_rss_kib": 13276796,
+      "args": [
+        "/tmp/avito-ml-cup-2026/venv/bin/python",
+        "/tmp/avito-ml-cup-2026/baseline/neural_baseline.py",
+        "--device",
+        "cuda",
+        "train",
+        "--data",
+        "/tmp/avito-reference-audit/data",
+        "--output",
+        "/tmp/avito-reference-audit/neural16-compat"
+      ]
+    },
+    "predict": {
+      "seconds": 7.0,
+      "wall_seconds": 7.005217295023613,
+      "max_rss_kib": 1650032,
+      "args": [
+        "/tmp/avito-ml-cup-2026/venv/bin/python",
+        "/tmp/avito-ml-cup-2026/baseline/neural_baseline.py",
+        "--device",
+        "cuda",
+        "predict",
+        "--data",
+        "/tmp/avito-reference-audit/data",
+        "--model",
+        "/tmp/avito-reference-audit/neural16-compat/model.pt",
+        "--output",
+        "/tmp/avito-reference-audit/neural16-compat-validation.parquet"
+      ]
+    }
+  }
+}

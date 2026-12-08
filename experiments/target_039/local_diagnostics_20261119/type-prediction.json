@@ -1,0 +1,202 @@
+{
+  "shards": [
+    "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+  ],
+  "cutoffs": {
+    "train_timestamp_before": 1789603200,
+    "held_timestamp_at_or_after": 1789689600
+  },
+  "coverage": {
+    "fit": {
+      "known_user_snapshots": 71900,
+      "valid_newest_metadata": 50789,
+      "usable": 50618
+    },
+    "hold": {
+      "known_user_snapshots": 14023,
+      "valid_newest_metadata": 10011,
+      "usable": 9986
+    },
+    "gap": {
+      "known_user_snapshots": 7893,
+      "valid_newest_metadata": 5550
+    }
+  },
+  "feature_rejections": {
+    "zero_target_vector": 0,
+    "short_unique_embedding_prefix": 196,
+    "target_item_repeat_in_raw_prefix": 5668
+  },
+  "shuffle_changed_fraction": 0.16274842941246198,
+  "fit_type_counts": [
+    44985,
+    0,
+    0,
+    4145,
+    0,
+    0,
+    1488,
+    0,
+    0,
+    0
+  ],
+  "held_type_counts": [
+    8915,
+    0,
+    0,
+    800,
+    0,
+    0,
+    271,
+    0,
+    0,
+    0
+  ],
+  "held_metrics": {
+    "marginals": {
+      "logloss": 0.34166162618725743,
+      "accuracy": 0.9024634488283597
+    },
+    "history_tags": {
+      "logloss": 0.2047217962686253,
+      "accuracy": 0.9305027037852994
+    },
+    "history_and_similarity": {
+      "logloss": 0.20034956661067266,
+      "accuracy": 0.9320048067294212
+    },
+    "shuffled_history_and_similarity": {
+      "logloss": 0.3274182949341372,
+      "accuracy": 0.903264570398558
+    }
+  },
+  "paired": {
+    "history_tags_vs_marginals": {
+      "logloss_reduction": {
+        "ci95": [
+          0.1270912529729348,
+          0.14710300102018806
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 8640,
+        "degraded_feeds": 1346,
+        "delta_nats": 0.13693982991863213
+      },
+      "accuracy_increase": {
+        "ci95": [
+          0.02343280592829962,
+          0.03264570398557981
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 414,
+        "degraded_feeds": 134,
+        "delta_accuracy": 0.028039254956939715
+      }
+    },
+    "history_and_similarity_vs_marginals": {
+      "logloss_reduction": {
+        "ci95": [
+          0.13122117865673816,
+          0.15176881531345515
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 8713,
+        "degraded_feeds": 1273,
+        "delta_nats": 0.1413120595765848
+      },
+      "accuracy_increase": {
+        "ci95": [
+          0.025035049068696174,
+          0.03414780692970158
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 423,
+        "degraded_feeds": 128,
+        "delta_accuracy": 0.029541357901061487
+      }
+    },
+    "history_and_similarity_vs_history_tags": {
+      "logloss_reduction": {
+        "ci95": [
+          0.0021463284361196303,
+          0.006502919291913584
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 6447,
+        "degraded_feeds": 3539,
+        "delta_nats": 0.00437222965795268
+      },
+      "accuracy_increase": {
+        "ci95": [
+          -0.0005007009813739235,
+          0.0035049068696174643
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 58,
+        "degraded_feeds": 43,
+        "delta_accuracy": 0.0015021029441217705
+      }
+    },
+    "history_and_similarity_vs_shuffled_history_and_similarity": {
+      "logloss_reduction": {
+        "ci95": [
+          0.11771312536562738,
+          0.13676248106327707
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 8706,
+        "degraded_feeds": 1280,
+        "delta_nats": 0.12706872832346458
+      },
+      "accuracy_increase": {
+        "ci95": [
+          0.024434207891047468,
+          0.03324654516322852
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 9986,
+        "feeds": 9986,
+        "improved_feeds": 411,
+        "degraded_feeds": 124,
+        "delta_accuracy": 0.028740236330863207
+      }
+    }
+  }
+}

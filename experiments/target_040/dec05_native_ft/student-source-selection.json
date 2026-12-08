@@ -1,0 +1,44 @@
+{
+  "chosen": "mean_epoch_1_2",
+  "device": "cuda",
+  "feeds": 2052,
+  "early_fidx_sha256": "34dbd826e549c233772b3f30f302d22fca13d7a872699e86d2724d4e7b0ddd99",
+  "rule": "highest NDCG among final early, final SWA, fixed mean(epoch 1,2), all re-scored on identical early buyer-disjoint feeds, hardware and inference batches",
+  "hashes": {
+    "final_early": {
+      "weights": "cc0a100683046bbc12d648e6a3bf05f75099313aafd2dbd5de99944c2de1aab0",
+      "val": "2ed3d392e128294432a9ce9cc2b4813584155b0b38269041bfb2adf913c6066f"
+    },
+    "final_swa": {
+      "weights": "1f8ad14d199c769dffcb63067d6e72ddaf17518101a88c8835217fb0a86cb7fd",
+      "val": "dc6bc103b0398ee6a34e16bd637c149e36fde07bd33da9dcb337477f44c447a4"
+    },
+    "mean_epoch_1_2": {
+      "weights": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+      "val": "99008c106403e75c65945df60b76938182c97e2c0d756454a3b76efadf8760ee"
+    }
+  },
+  "mean_source_sha256": [
+    "028684c82ac2a9f872b63520362c731434f2b714323e45e7524738e4c2e9fbc9",
+    "0ff338865c455e94a4f8ac3c5ed7740ffe7631fd2b46586d0a78e2c673942304"
+  ],
+  "ranker_config_sha256": "5fc67b3da617bf72b3253891e5e53e03914c1e2f0bf9e69f60de865c81cfe286",
+  "matched_early": {
+    "final_early": 0.38452156319284864,
+    "final_swa": 0.3846927908624755,
+    "mean_epoch_1_2": 0.3850278506293258
+  },
+  "leave_validation_fold_out_choices": [
+    "mean_epoch_1_2",
+    "final_swa",
+    "mean_epoch_1_2",
+    "mean_epoch_1_2",
+    "final_swa"
+  ],
+  "archived_early": {
+    "final_early": 0.38455676275538775,
+    "final_swa": 0.3847255812264769,
+    "mean_epoch_1_2": 0.38459135687527024
+  },
+  "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/distilled/average-early/selected.pt"
+}

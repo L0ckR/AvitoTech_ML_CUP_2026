@@ -1,0 +1,104 @@
+{
+  "roster_sha256": "3478a56abb90207d696ff326569551cdef51b6c9ccf37545cff508f369bb17be",
+  "prior": {
+    "donors": 42308,
+    "fidx_sha256": "0431737f7ae73fcf99888c3aa730cabb5836526a07cdff34f04a4298c57bd100",
+    "first_utc_day": 20701,
+    "last_utc_day": 20709,
+    "votes": 1795132,
+    "buyer_folds": 4
+  },
+  "common": [
+    "population_category",
+    "supply_over_population",
+    "history_over_population",
+    "recent_category_share",
+    "history_given_category_cos",
+    "history_global_cos"
+  ],
+  "extra": [
+    "category_suffix_lift",
+    "action_suffix_lift",
+    "semantic_suffix_lift",
+    "semantic_typed_support",
+    "next_item_global_cos_shift",
+    "next_item_category_cos_shift",
+    "category_return_given_switch",
+    "context_effective_support"
+  ],
+  "source_roles": {
+    "calibration": "039c77a6c0a7357082e80cf2f00c98cc97553eaea79d8a93ed041f0cc7afac15",
+    "control": "1d4f4f0d88437b16030b799e7424f3add74cf8db2a20063d04abbb8e4377bd14"
+  },
+  "splits": {
+    "train": {
+      "feeds": 65401,
+      "rows": 5484607,
+      "fidx_sha256": "ba93f4fc6b46454e128e3c66de8a58a3c5b93abb859ca88793223dc85eba1281",
+      "available_hist_witness": 21844,
+      "witness_nll": {
+        "marginals": 1.8172657882948953,
+        "true": 2.0248225431543845,
+        "shuffled": 2.106121684777095
+      },
+      "true_minus_shuffled_witness_nll": {
+        "delta_nll": -0.08129914162270535,
+        "cluster_bootstrap_ci95": [
+          -0.0953376337241495,
+          -0.06877301397711898
+        ],
+        "lower_loss_feeds": 11067,
+        "higher_loss_feeds": 8304
+      },
+      "permuted_successors": 4722262,
+      "eligible_successors": 4776496,
+      "changed_row_fraction": 0.9538482884917734
+    },
+    "val": {
+      "feeds": 14423,
+      "rows": 1389971,
+      "fidx_sha256": "49a2750682e68d025b65490c6119bd2c8811e5dc3a25ad825b5bd70bad630a7f",
+      "available_hist_witness": 13848,
+      "witness_nll": {
+        "marginals": 1.7598202608346885,
+        "true": 1.9851609009582023,
+        "shuffled": 2.042961359216239
+      },
+      "true_minus_shuffled_witness_nll": {
+        "delta_nll": -0.05780045825803333,
+        "cluster_bootstrap_ci95": [
+          -0.07382809277977495,
+          -0.041679311328196494
+        ],
+        "lower_loss_feeds": 6982,
+        "higher_loss_feeds": 5477
+      },
+      "permuted_successors": 1099436,
+      "eligible_successors": 1112545,
+      "changed_row_fraction": 0.9603315464855022
+    },
+    "test": {
+      "feeds": 28595,
+      "rows": 2904806,
+      "fidx_sha256": "72d240a891080adbe8fcc06ec61717046e7d866f97d035dd6dc3c09a80ded380",
+      "available_hist_witness": 27642,
+      "witness_nll": {
+        "marginals": 1.8094308162782653,
+        "true": 2.0436914777290274,
+        "shuffled": 2.1193356855261953
+      },
+      "true_minus_shuffled_witness_nll": {
+        "delta_nll": -0.07564420779716015,
+        "cluster_bootstrap_ci95": [
+          -0.08727498161868036,
+          -0.06365219750285075
+        ],
+        "lower_loss_feeds": 13697,
+        "higher_loss_feeds": 11155
+      },
+      "permuted_successors": 2200393,
+      "eligible_successors": 2226300,
+      "changed_row_fraction": 0.9667822911409575
+    }
+  }
+}

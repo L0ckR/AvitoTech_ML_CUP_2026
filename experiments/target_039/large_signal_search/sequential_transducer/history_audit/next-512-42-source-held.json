@@ -1,0 +1,213 @@
+{
+  "source_shards": 512,
+  "seed": 42,
+  "checkpoint_stage": "source",
+  "roster_scope": "held",
+  "weights_sha256": {
+    "hstu": "5ed5785255d13e590be851e59d407e6b398a8a4191b08f384975949df9aa60cc",
+    "softmax": "9d452760118809c45500506dc3d6a48a742518ed19a59d69ee6b4d4842cd2711",
+    "hstu_noaux": "6a24fc006b95a221112c5f0776f569b0812eef80928415cecc76fd8156a13326"
+  },
+  "model_sha256": "7af7836853dab062ce260de00c18f187177fb6e45deb5a43e3fec559c47e2c0b",
+  "eligible_known_val_buyers": 6428,
+  "buyers": 2000,
+  "pair_selection_sha256": "380c94102a436320c42441ad2b5daf5f26d0c1e38c6c117caafff5f8bc4945e0",
+  "newest_first_anchor_slot_quantiles": [
+    5.0,
+    23.0,
+    50.0,
+    85.0,
+    127.0
+  ],
+  "max_query_change_after_removing_all_future_and_altering_user": {
+    "hstu": 0.0,
+    "softmax": 0.0,
+    "hstu_noaux": 0.0
+  },
+  "metrics": {
+    "all": {
+      "last_item_cosine": {
+        "buyers": 2000,
+        "correct": 1188,
+        "wrong": 812,
+        "ties": 0,
+        "accuracy": 0.594,
+        "mean_margin": 0.059699101021920796,
+        "win_vs_cos": 0,
+        "loss_vs_cos": 0,
+        "accuracy_delta_vs_cos": 0.0
+      },
+      "hstu": {
+        "buyers": 2000,
+        "correct": 1176,
+        "wrong": 824,
+        "ties": 0,
+        "accuracy": 0.588,
+        "mean_margin": 0.034305267356336114,
+        "win_vs_cos": 198,
+        "loss_vs_cos": 210,
+        "accuracy_delta_vs_cos": -0.006
+      },
+      "softmax": {
+        "buyers": 2000,
+        "correct": 1168,
+        "wrong": 832,
+        "ties": 0,
+        "accuracy": 0.584,
+        "mean_margin": 0.032942440412938596,
+        "win_vs_cos": 204,
+        "loss_vs_cos": 224,
+        "accuracy_delta_vs_cos": -0.01
+      },
+      "hstu_noaux": {
+        "buyers": 2000,
+        "correct": 964,
+        "wrong": 1036,
+        "ties": 0,
+        "accuracy": 0.482,
+        "mean_margin": -0.0007622645059600472,
+        "win_vs_cos": 408,
+        "loss_vs_cos": 632,
+        "accuracy_delta_vs_cos": -0.112
+      }
+    },
+    "same_category": {
+      "last_item_cosine": {
+        "buyers": 961,
+        "correct": 563,
+        "wrong": 398,
+        "ties": 0,
+        "accuracy": 0.5858480749219563,
+        "mean_margin": 0.024272055267627688,
+        "win_vs_cos": 0,
+        "loss_vs_cos": 0,
+        "accuracy_delta_vs_cos": 0.0
+      },
+      "hstu": {
+        "buyers": 961,
+        "correct": 543,
+        "wrong": 418,
+        "ties": 0,
+        "accuracy": 0.5650364203954215,
+        "mean_margin": 0.012725693827861305,
+        "win_vs_cos": 107,
+        "loss_vs_cos": 127,
+        "accuracy_delta_vs_cos": -0.02081165452653486
+      },
+      "softmax": {
+        "buyers": 961,
+        "correct": 538,
+        "wrong": 423,
+        "ties": 0,
+        "accuracy": 0.5598335067637877,
+        "mean_margin": 0.011341703127251704,
+        "win_vs_cos": 115,
+        "loss_vs_cos": 140,
+        "accuracy_delta_vs_cos": -0.026014568158168574
+      },
+      "hstu_noaux": {
+        "buyers": 961,
+        "correct": 478,
+        "wrong": 483,
+        "ties": 0,
+        "accuracy": 0.49739854318418314,
+        "mean_margin": 0.0011486767604171795,
+        "win_vs_cos": 202,
+        "loss_vs_cos": 287,
+        "accuracy_delta_vs_cos": -0.08844953173777315
+      }
+    },
+    "all_three_same_category": {
+      "last_item_cosine": {
+        "buyers": 697,
+        "correct": 418,
+        "wrong": 279,
+        "ties": 0,
+        "accuracy": 0.599713055954089,
+        "mean_margin": 0.030576848821317674,
+        "win_vs_cos": 0,
+        "loss_vs_cos": 0,
+        "accuracy_delta_vs_cos": 0.0
+      },
+      "hstu": {
+        "buyers": 697,
+        "correct": 402,
+        "wrong": 295,
+        "ties": 0,
+        "accuracy": 0.5767575322812052,
+        "mean_margin": 0.016520382299313758,
+        "win_vs_cos": 68,
+        "loss_vs_cos": 84,
+        "accuracy_delta_vs_cos": -0.02295552367288379
+      },
+      "softmax": {
+        "buyers": 697,
+        "correct": 392,
+        "wrong": 305,
+        "ties": 0,
+        "accuracy": 0.5624103299856528,
+        "mean_margin": 0.01416924758313205,
+        "win_vs_cos": 74,
+        "loss_vs_cos": 100,
+        "accuracy_delta_vs_cos": -0.03730272596843615
+      },
+      "hstu_noaux": {
+        "buyers": 697,
+        "correct": 352,
+        "wrong": 345,
+        "ties": 0,
+        "accuracy": 0.5050215208034433,
+        "mean_margin": 0.001183463741558867,
+        "win_vs_cos": 147,
+        "loss_vs_cos": 213,
+        "accuracy_delta_vs_cos": -0.09469153515064563
+      }
+    },
+    "neither_option_in_older_prefix": {
+      "last_item_cosine": {
+        "buyers": 1776,
+        "correct": 1062,
+        "wrong": 714,
+        "ties": 0,
+        "accuracy": 0.597972972972973,
+        "mean_margin": 0.06129676669510658,
+        "win_vs_cos": 0,
+        "loss_vs_cos": 0,
+        "accuracy_delta_vs_cos": 0.0
+      },
+      "hstu": {
+        "buyers": 1776,
+        "correct": 1051,
+        "wrong": 725,
+        "ties": 0,
+        "accuracy": 0.5917792792792793,
+        "mean_margin": 0.034577425409880305,
+        "win_vs_cos": 174,
+        "loss_vs_cos": 185,
+        "accuracy_delta_vs_cos": -0.006193693693693694
+      },
+      "softmax": {
+        "buyers": 1776,
+        "correct": 1046,
+        "wrong": 730,
+        "ties": 0,
+        "accuracy": 0.588963963963964,
+        "mean_margin": 0.0330156717315182,
+        "win_vs_cos": 181,
+        "loss_vs_cos": 197,
+        "accuracy_delta_vs_cos": -0.009009009009009009
+      },
+      "hstu_noaux": {
+        "buyers": 1776,
+        "correct": 862,
+        "wrong": 914,
+        "ties": 0,
+        "accuracy": 0.48536036036036034,
+        "mean_margin": 5.72832078916264e-06,
+        "win_vs_cos": 358,
+        "loss_vs_cos": 558,
+        "accuracy_delta_vs_cos": -0.11261261261261261
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "rows": 29806,
+  "feeds": 10146,
+  "sha256": "dd42d6f5501fd940accfe53381f0e1e205d3f44727c18967400eb51dc657fdfa",
+  "groups_sha256": "064c3033a668f1660f829e3b403def4069cd92f1da3f0f932ddb124322c92106",
+  "real_duels_sha256": "444cdf95f1b86cd85dc626d64833376d238a3f6973d1501a2f57c6baec78c396",
+  "codebook_sha256": "a4aea6cc15f01ffd8d5b12da16634e3ccd524c09b0d9b87718c562644e2024d0",
+  "history_window_raw": 64,
+  "history_features": [
+    "last_cos",
+    "max4",
+    "max16",
+    "max64",
+    "cos_half4",
+    "cos_half16",
+    "top3_mean",
+    "node_half8",
+    "cat_half8",
+    "same_node_last",
+    "similar85_half8",
+    "type1_max",
+    "type_gt1_max",
+    "type_gt1_cos_half8",
+    "source0_cos_half8",
+    "source1_cos_half8",
+    "source2plus_cos_half8",
+    "win_half4",
+    "win_half16",
+    "win_tanh_half8",
+    "type_gt1_win_half8"
+  ],
+  "stateless_recipient_features": [
+    "common_f1",
+    "common_f2",
+    "common_f3",
+    "common_f4",
+    "common_f5"
+  ],
+  "recipient_feeds_without_donor": 1,
+  "distinct_donors": 9574,
+  "donor_lag_seconds_quantiles": [
+    128.0,
+    9728.0,
+    1118464.0
+  ],
+  "matching_tier_feed_counts": [
+    10119,
+    25,
+    1,
+    1
+  ],
+  "known_recipient_feeds": 10146,
+  "same_latest_history_category_rate": 0.3411764705882353,
+  "changed_history_pair_feature_rows": 29690,
+  "waves": [
+    {
+      "wave": -1,
+      "pairs": 29806,
+      "feeds": 10146
+    }
+  ],
+  "policy": "Use one strictly earlier known donor per feed, distinct from recipient user_id, with prior history. Match on modal category of slate and capped raw history-length bucket, fallback to length then all; sample from up to 128 recent matching snapshots. Production donor pool excludes all known randomized users. Randomized donor pool uses only clean wave-0 snapshots. Both arms have zero history features if no earlier donor. Recipient ID missing precludes certainty about identity."
+}

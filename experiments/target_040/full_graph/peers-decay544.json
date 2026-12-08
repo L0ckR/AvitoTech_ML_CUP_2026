@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "members": {
+      "plateau": {
+        "root": ".cache/target040/graph192-601",
+        "step": 544,
+        "weights_sha": "ddb9c74f1745083efe114c3f2a034c389107683bf246df847b3823bb219722e3",
+        "val_sha": "4a73db36a12729f9523bb6a8c8bc94cb23d71c6ed517705670f36b8a324b0da6"
+      },
+      "cooldown": {
+        "root": ".cache/target040/graph192-601/cooldown-512-640",
+        "step": 544,
+        "weights_sha": "a517ce7eef36bd43df00b9c23170c1cedcfa28e1fc7b2324a0b57994cc8857ad",
+        "val_sha": "32e669093f48bf93184da54a3de6a72e3ef9eac2b5b7f1773b419fa2e160edc0"
+      }
+    },
+    "columns": [
+      "plateau",
+      "cooldown"
+    ],
+    "selection": "plateau",
+    "coefficients": [
+      0.292639001405278,
+      0.6118295126251253
+    ]
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "plateau": 0.38927842402081786,
+        "cooldown": 0.3889220959680282,
+        "equal": 0.38903173687057047,
+        "weighted": 0.3890920751174831
+      },
+      "paired": {
+        "cooldown_minus_plateau": {
+          "delta": -0.000356328052789672,
+          "ci95": [
+            -0.0009584507777818728,
+            0.0001922360257628232
+          ],
+          "better": 3602,
+          "worse": 3487
+        },
+        "equal_minus_plateau": {
+          "delta": -0.0002466871502474394,
+          "ci95": [
+            -0.0006729123591457094,
+            0.00014888202411022917
+          ],
+          "better": 2685,
+          "worse": 2563
+        },
+        "weighted_minus_plateau": {
+          "delta": -0.00018634890333476745,
+          "ci95": [
+            -0.0006672437194686166,
+            0.00025739044291129133
+          ],
+          "better": 3069,
+          "worse": 2940
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "plateau": 0.3874048537598437,
+        "cooldown": 0.38688986124460173,
+        "equal": 0.3866914059129585,
+        "weighted": 0.3872901654100556,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "cooldown_minus_plateau": {
+          "delta": -0.0005149925152419796,
+          "ci95": [
+            -0.0021760974136675647,
+            0.001057572063100843
+          ],
+          "better": 512,
+          "worse": 492
+        },
+        "equal_minus_plateau": {
+          "delta": -0.000713447846885325,
+          "ci95": [
+            -0.0018630836376488749,
+            0.0003192696525820293
+          ],
+          "better": 390,
+          "worse": 369
+        },
+        "weighted_minus_plateau": {
+          "delta": -0.00011468834978807941,
+          "ci95": [
+            -0.0013695822862854667,
+            0.001117536101866538
+          ],
+          "better": 449,
+          "worse": 414
+        },
+        "plateau_minus_issued_swa512": {
+          "delta": -0.00340090757847534,
+          "ci95": [
+            -0.00783813215557012,
+            0.0012159902746578398
+          ],
+          "better": 846,
+          "worse": 843
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "plateau": 0.3922330321984358,
+        "cooldown": 0.3916653185590797,
+        "equal": 0.3922442603400431,
+        "weighted": 0.3922735579257292,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "cooldown_minus_plateau": {
+          "delta": -0.0005677136393561281,
+          "ci95": [
+            -0.001484754976618418,
+            0.0003204045703872922
+          ],
+          "better": 1199,
+          "worse": 1154
+        },
+        "equal_minus_plateau": {
+          "delta": 1.1228141607237922e-05,
+          "ci95": [
+            -0.000617770389984286,
+            0.0006633513879199102
+          ],
+          "better": 880,
+          "worse": 860
+        },
+        "weighted_minus_plateau": {
+          "delta": 4.052572729340345e-05,
+          "ci95": [
+            -0.0006428333131541143,
+            0.0007854647387714308
+          ],
+          "better": 1020,
+          "worse": 989
+        },
+        "plateau_minus_issued_swa512": {
+          "delta": 0.001004244686256391,
+          "ci95": [
+            -0.0020706615981178453,
+            0.004302056168063459
+          ],
+          "better": 1952,
+          "worse": 1943
+        }
+      }
+    }
+  },
+  "fit_feeds": 7492,
+  "fit_rows": 722307,
+  "fit_ndcg": {
+    "plateau": 0.3880671269135354,
+    "equal": 0.38776969304077863,
+    "weighted": 0.38769143771466014
+  },
+  "model_sha": "85729a524550377eb153522bcbe0223a85c67b2455cd602dd7de397aca159629",
+  "val_sha": "de3f3bbf4e9f9edc2204d9ac477bb4ddcf0790a1df3f8f78315324d34e08f557",
+  "validation_design": "Earlier calibration scores cross-fitted by buyer. Later waves use all earlier eligible buyers."
+}

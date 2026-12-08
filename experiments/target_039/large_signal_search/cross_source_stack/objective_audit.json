@@ -1,0 +1,372 @@
+{
+  "definition": "Gradient dLoss/dbeta at scores b + beta*x. x=b for logit multiplier, or centered within-feed ascending percentile of b.",
+  "input_sha256": "64bd391ae3be65108230b5dd6c0070d0808f11b51cd5637c740013d0cab32538",
+  "full": {
+    "feeds": 5006,
+    "candidates": 465096,
+    "positives": 7678,
+    "ties_slates": 1,
+    "objective": {
+      "temperature": {
+        "ce_per_feed": {
+          "gradient": 0.0007110207066526711,
+          "curvature": 0.45530995438532434,
+          "loss": 3.7452431297673536,
+          "finite_difference": 0.000711020167953171
+        },
+        "ce_gain_over_idcg": {
+          "gradient": 0.0052015441341422795,
+          "curvature": 0.5001891139354036,
+          "loss": 4.159794618569333,
+          "finite_difference": 0.00520154354050307
+        },
+        "pair_as_coded": {
+          "gradient": 0.215598718624942,
+          "curvature": 0.2234518821163221,
+          "loss": 0.7303756779808118,
+          "finite_difference": 0.21559871813351494
+        },
+        "pair_fixed_denominator": {
+          "gradient": 0.00040468771302434533,
+          "curvature": 0.02509465477970625,
+          "loss": 0.05443195258119331,
+          "finite_difference": 0.0004046876523419914
+        },
+        "pair_uniform": {
+          "gradient": 0.001069686930477621,
+          "curvature": 0.17930828304179938,
+          "loss": 0.5525395762668192,
+          "finite_difference": 0.0010696865471275007
+        }
+      },
+      "rank_percentile": {
+        "ce_per_feed": {
+          "gradient": 0.00046511853399922715,
+          "curvature": 0.05689990770976442,
+          "loss": 3.7452431297673536,
+          "finite_difference": 0.00046511851650784646
+        },
+        "ce_gain_over_idcg": {
+          "gradient": 0.0019545166860700375,
+          "curvature": 0.062127342047609786,
+          "loss": 4.159794618569333,
+          "finite_difference": 0.0019545166669786116
+        },
+        "pair_as_coded": {
+          "gradient": 0.07792169145652529,
+          "curvature": 0.031499420139710445,
+          "loss": 0.7303756779808118,
+          "finite_difference": 0.07792169143788306
+        },
+        "pair_fixed_denominator": {
+          "gradient": 0.0001445818573667156,
+          "curvature": 0.0037607259635524,
+          "loss": 0.05443195258119331,
+          "finite_difference": 0.0001445818550247098
+        },
+        "pair_uniform": {
+          "gradient": 0.00019182717370904584,
+          "curvature": 0.023977931782982093,
+          "loss": 0.5525395762668192,
+          "finite_difference": 0.00019182716054973073
+        }
+      }
+    },
+    "by_highest_positive": {
+      "1": {
+        "feeds": 522,
+        "weight": 0.10427487015581302,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": -0.06694925125816752,
+          "ce_gain_over_idcg": -0.06946736522347782,
+          "pair_as_coded": -0.020144899928697224,
+          "pair_fixed_denominator": -0.008698719002117598,
+          "pair_uniform": -0.0179807737289328
+        }
+      },
+      "2-5": {
+        "feeds": 1301,
+        "weight": 0.25988813423891327,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": -0.07613315620944192,
+          "ce_gain_over_idcg": -0.07925976531415069,
+          "pair_as_coded": -0.013655745685307023,
+          "pair_fixed_denominator": -0.00011841881350724162,
+          "pair_uniform": -0.0253885089294168
+        }
+      },
+      "6-10": {
+        "feeds": 802,
+        "weight": 0.160207750699161,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": -0.01008005764780994,
+          "ce_gain_over_idcg": -0.010100803819007152,
+          "pair_as_coded": 0.017472212179577857,
+          "pair_fixed_denominator": 0.0026378402344976255,
+          "pair_uniform": -0.006429004393603403
+        }
+      },
+      "11-30": {
+        "feeds": 1298,
+        "weight": 0.2592888533759488,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": 0.03391154122353861,
+          "ce_gain_over_idcg": 0.0385313567192394,
+          "pair_as_coded": 0.0763828004275627,
+          "pair_fixed_denominator": 0.004340635551237356,
+          "pair_uniform": 0.007493983691498559
+        }
+      },
+      "31+": {
+        "feeds": 1083,
+        "weight": 0.2163403915301638,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": 0.11996194459853339,
+          "ce_gain_over_idcg": 0.12549812177153855,
+          "pair_as_coded": 0.15554435163180585,
+          "pair_fixed_denominator": 0.0022433497429141967,
+          "pair_uniform": 0.043373990290932106
+        }
+      }
+    },
+    "one_dimensional_fit": {
+      "ce_per_feed": {
+        "optimal_logit_multiplier": 0.9984392460172161,
+        "gradient_at_original_per_unit_mass": 0.000711020706652676,
+        "effective_weight_mass_per_slate": 1.0
+      },
+      "ce_gain_over_idcg": {
+        "optimal_logit_multiplier": 0.9896391878850306,
+        "gradient_at_original_per_unit_mass": 0.004749595297353101,
+        "effective_weight_mass_per_slate": 1.0951552308132517
+      },
+      "pair_as_coded": {
+        "optimal_logit_multiplier": 0.37567056918905756,
+        "gradient_at_original_per_unit_mass": 0.21559871862494198,
+        "effective_weight_mass_per_slate": 1.0
+      },
+      "pair_fixed_denominator": {
+        "optimal_logit_multiplier": 0.9840594821250253,
+        "gradient_at_original_per_unit_mass": 0.003723083385170835,
+        "effective_weight_mass_per_slate": 0.10869692433863504
+      },
+      "pair_uniform": {
+        "optimal_logit_multiplier": 0.9940570864641898,
+        "gradient_at_original_per_unit_mass": 0.0010696869304776158,
+        "effective_weight_mass_per_slate": 1.0
+      }
+    }
+  },
+  "toy": {
+    "feeds": 9,
+    "candidates": 81,
+    "positives": 9,
+    "ties_slates": 0,
+    "objective": {
+      "temperature": {
+        "ce_per_feed": {
+          "gradient": -8.326672684688674e-17,
+          "curvature": 0.668942513072919,
+          "loss": 1.8204582595278405,
+          "finite_difference": -5.067282357607006e-10
+        },
+        "ce_gain_over_idcg": {
+          "gradient": -8.326672684688674e-17,
+          "curvature": 0.668942513072919,
+          "loss": 1.8204582595278405,
+          "finite_difference": -5.067282357607006e-10
+        },
+        "pair_as_coded": {
+          "gradient": 0.226152786115842,
+          "curvature": 0.290692632007911,
+          "loss": 0.6898347191109242,
+          "finite_difference": 0.22615278544818984
+        },
+        "pair_fixed_denominator": {
+          "gradient": -1.734723475976807e-18,
+          "curvature": 0.10693818424935661,
+          "loss": 0.1452552686300184,
+          "finite_difference": -2.6962340086283954e-10
+        },
+        "pair_uniform": {
+          "gradient": 6.938893903907228e-18,
+          "curvature": 0.2429578637695714,
+          "loss": 0.5057788066076653,
+          "finite_difference": -5.252417667467313e-10
+        }
+      },
+      "rank_percentile": {
+        "ce_per_feed": {
+          "gradient": -2.949029909160572e-17,
+          "curvature": 0.05730454039901044,
+          "loss": 1.8204582595278405,
+          "finite_difference": -2.404193337468552e-11
+        },
+        "ce_gain_over_idcg": {
+          "gradient": -2.949029909160572e-17,
+          "curvature": 0.05730454039901044,
+          "loss": 1.8204582595278405,
+          "finite_difference": -2.404193337468552e-11
+        },
+        "pair_as_coded": {
+          "gradient": 0.06306297994885099,
+          "curvature": 0.027503461193238533,
+          "loss": 0.6898347191109242,
+          "finite_difference": 0.0630629799300185
+        },
+        "pair_fixed_denominator": {
+          "gradient": -8.673617379884035e-19,
+          "curvature": 0.009331166235864087,
+          "loss": 0.1452552686300184,
+          "finite_difference": -6.948925159247499e-12
+        },
+        "pair_uniform": {
+          "gradient": -2.6020852139652106e-18,
+          "curvature": 0.02355218917126034,
+          "loss": 0.5057788066076653,
+          "finite_difference": -1.459805193393393e-11
+        }
+      }
+    },
+    "by_highest_positive": {
+      "1": {
+        "feeds": 1,
+        "weight": 0.3843045460641484,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": -0.3320922800056107,
+          "ce_gain_over_idcg": -0.3320922800056107,
+          "pair_as_coded": -0.08660566182727589,
+          "pair_fixed_denominator": -0.0495156606316061,
+          "pair_uniform": -0.08855112195846276
+        }
+      },
+      "2-5": {
+        "feeds": 4,
+        "weight": 0.4601586221702376,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": 0.13162312544918617,
+          "ce_gain_over_idcg": 0.13162312544918617,
+          "pair_as_coded": 0.10707061329682732,
+          "pair_fixed_denominator": 0.01513252588525516,
+          "pair_uniform": -0.0019293167237267698
+        }
+      },
+      "6-10": {
+        "feeds": 4,
+        "weight": 0.155536831765614,
+        "temperature_gradient_contribution": {
+          "ce_per_feed": 0.20046915455642442,
+          "ce_gain_over_idcg": 0.20046915455642442,
+          "pair_as_coded": 0.2056878346462906,
+          "pair_fixed_denominator": 0.034383134746350935,
+          "pair_uniform": 0.09048043868218955
+        }
+      }
+    },
+    "data_generating_logits": [
+      1.8,
+      1.0,
+      0.7,
+      0.3,
+      0.15,
+      0.0,
+      -0.2,
+      -0.9,
+      -1.5
+    ],
+    "true_choice_probabilities": [
+      0.3843045460641484,
+      0.17267916358854285,
+      0.1279238707184716,
+      0.08574993490906305,
+      0.07380565295416007,
+      0.06352511420290521,
+      0.0520099645907094,
+      0.025827384066457872,
+      0.014174368905541537
+    ],
+    "optimal_pair_as_coded_logit_multiplier": 0.46444160251557093
+  },
+  "individual_fixed_source_gradient": {
+    "r02_source": {
+      "ce_per_feed": -0.0015443267162783673,
+      "ce_gain_over_idcg": 0.0013842631299222172,
+      "pair_as_coded": 0.14740481806652775
+    },
+    "catboost_source": {
+      "ce_per_feed": -0.006322959229155218,
+      "ce_gain_over_idcg": -0.004906038600855593,
+      "pair_as_coded": 0.14137110085034948
+    },
+    "hstu_source": {
+      "ce_per_feed": -0.013774483509547068,
+      "ce_gain_over_idcg": -0.012371901677348623,
+      "pair_as_coded": 0.12749745151304692
+    },
+    "choice_direct": {
+      "ce_per_feed": -0.005756551404023406,
+      "ce_gain_over_idcg": -0.0029929592222114054,
+      "pair_as_coded": 0.12055521230262764
+    },
+    "choice_intrinsic": {
+      "ce_per_feed": -0.00955086822887585,
+      "ce_gain_over_idcg": -0.008930642055729262,
+      "pair_as_coded": 0.08756023055804704
+    },
+    "covisit_old": {
+      "ce_per_feed": 0.0007261611719080046,
+      "ce_gain_over_idcg": 0.003377330639049929,
+      "pair_as_coded": 0.13233338030663663
+    },
+    "covisit_recent": {
+      "ce_per_feed": 0.00034497478017790314,
+      "ce_gain_over_idcg": 0.002442721970202254,
+      "pair_as_coded": 0.12487256865496364
+    },
+    "item_popularity": {
+      "ce_per_feed": -0.009858969177216913,
+      "ce_gain_over_idcg": -0.012750248479335355,
+      "pair_as_coded": 0.00576134006579573
+    },
+    "item_choice": {
+      "ce_per_feed": -0.02287776377432992,
+      "ce_gain_over_idcg": -0.024937407877377433,
+      "pair_as_coded": -0.0069200989569169905
+    },
+    "cross_numeric": {
+      "ce_per_feed": -0.01702194611355495,
+      "ce_gain_over_idcg": -0.016112342160610863,
+      "pair_as_coded": 0.07458059329580922
+    },
+    "history_sequence": {
+      "ce_per_feed": -0.019991125292996164,
+      "ce_gain_over_idcg": -0.0195279910439371,
+      "pair_as_coded": 0.14021657566673837
+    },
+    "history_bag": {
+      "ce_per_feed": -0.013631369847524432,
+      "ce_gain_over_idcg": -0.01311563216663176,
+      "pair_as_coded": 0.13474431084043906
+    },
+    "audience_content": {
+      "ce_per_feed": 0.00724295832760679,
+      "ce_gain_over_idcg": 0.008334548528655545,
+      "pair_as_coded": 0.08554718573656125
+    },
+    "audience_id": {
+      "ce_per_feed": -0.0032105363992784484,
+      "ce_gain_over_idcg": -0.003941613319212396,
+      "pair_as_coded": 0.0032576183272636787
+    },
+    "basket_organic": {
+      "ce_per_feed": 0.006094983749943192,
+      "ce_gain_over_idcg": 0.008741088373366047,
+      "pair_as_coded": 0.09877037510656513
+    },
+    "basket_choice": {
+      "ce_per_feed": -0.006717097878059287,
+      "ce_gain_over_idcg": -0.006597077281532686,
+      "pair_as_coded": 0.07642205208324582
+    }
+  }
+}

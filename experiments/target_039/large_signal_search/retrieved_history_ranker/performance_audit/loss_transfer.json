@@ -1,0 +1,249 @@
+{
+  "train_parts": [
+    456,
+    394,
+    443,
+    402
+  ],
+  "seed": 42,
+  "local_schedule_shard_indices_zero_based": [
+    80,
+    81,
+    82,
+    83
+  ],
+  "reference_fixed_commit": "aeb69b77d3c23fc5ce05d126a0899a65fe4e7027",
+  "source_git_blobs": {
+    "batch": "1c494ec509b5d67f6a2b115eab2addd09bc8bf5d",
+    "loss": "c918045c64e6693b28816672c9d2bc856df07c12",
+    "recipe": "15e1b89bd2e6b83d40cdca55d6d5571363f21463"
+  },
+  "reference_transcribed_recipe": {
+    "model": "full",
+    "width": 128,
+    "targets": {
+      "teacher_weight": 0.0,
+      "position_weight": 0.5,
+      "position_weight_end": 0.1,
+      "position_temperature": 10.0
+    },
+    "schedule": {
+      "epochs": 10,
+      "learning_rate": 0.002,
+      "weight_decay": 0.02,
+      "warmup_steps": 500,
+      "cooldown_fraction": 0.2,
+      "exploration_probability": 0.02
+    },
+    "batches": {
+      "max_candidates": 32768,
+      "max_feeds": 512
+    },
+    "holdout": {
+      "feeds": 30000,
+      "select_from_step": 12000,
+      "eval_every": 2500
+    },
+    "record": {
+      "members": [
+        "w5_e10_base_s951",
+        "w5_e10_base_s952",
+        "w5_e10_base_s953",
+        "w5_e10_base_s954"
+      ]
+    }
+  },
+  "matched_four_shards": {
+    "feeds": 24563,
+    "classes": {
+      "all": {
+        "n": 24563,
+        "feed_fraction": 1.0,
+        "click_fraction": 1.0,
+        "target_count_mean": 1.7227537352929203,
+        "click_weight_fraction_both": 1.0,
+        "click_logit_gradient_fraction_at_uniform_both": 1.0,
+        "graph_pos_weight_fraction": 1.0,
+        "reference_pos_weight_fraction_4_shard_plan": 1.0,
+        "graph_pos_to_click": 0.5054757155070635,
+        "reference_pos_to_click_4_shard_plan": 0.8963074543011847
+      },
+      "short_5_50": {
+        "n": 12690,
+        "feed_fraction": 0.516630704718479,
+        "click_fraction": 0.40871065318082994,
+        "target_count_mean": 1.3628841607565012,
+        "click_weight_fraction_both": 0.516630704718479,
+        "click_logit_gradient_fraction_at_uniform_both": 0.4982419112578649,
+        "graph_pos_weight_fraction": 0.5280460408858986,
+        "reference_pos_weight_fraction_4_shard_plan": 0.3096419358674368,
+        "graph_pos_to_click": 0.5166445739668493,
+        "reference_pos_to_click_4_shard_plan": 0.5372006981920795
+      },
+      "medium_51_119": {
+        "n": 6061,
+        "feed_fraction": 0.24675324675324675,
+        "click_fraction": 0.2609651195765195,
+        "target_count_mean": 1.821976571522851,
+        "click_weight_fraction_both": 0.24675324675324675,
+        "click_logit_gradient_fraction_at_uniform_both": 0.25468684302120803,
+        "graph_pos_weight_fraction": 0.24372871040589042,
+        "reference_pos_weight_fraction_4_shard_plan": 0.21317565048176748,
+        "graph_pos_to_click": 0.4992799320903375,
+        "reference_pos_to_click_4_shard_plan": 0.7743400628620017
+      },
+      "long_120plus": {
+        "n": 5812,
+        "feed_fraction": 0.23661604852827423,
+        "click_fraction": 0.33032422724265054,
+        "target_count_mean": 2.4050240880935996,
+        "click_weight_fraction_both": 0.23661604852827423,
+        "click_logit_gradient_fraction_at_uniform_both": 0.24707124572092726,
+        "graph_pos_weight_fraction": 0.22822524870821098,
+        "reference_pos_weight_fraction_4_shard_plan": 0.47718241365079567,
+        "graph_pos_to_click": 0.48755070336564826,
+        "reference_pos_to_click_4_shard_plan": 1.807578805735705
+      },
+      "one_label": {
+        "n": 16377,
+        "feed_fraction": 0.6667345193990962,
+        "click_fraction": 0.3870167312600435,
+        "target_count_mean": 1.0,
+        "click_weight_fraction_both": 0.6667345193990962,
+        "click_logit_gradient_fraction_at_uniform_both": 0.6707567627657236,
+        "graph_pos_weight_fraction": 0.6664356435786409,
+        "reference_pos_weight_fraction_4_shard_plan": 0.6099420001356629,
+        "graph_pos_to_click": 0.5052491268652626,
+        "reference_pos_to_click_4_shard_plan": 0.8199598873411952
+      },
+      "multiple_labels": {
+        "n": 8186,
+        "feed_fraction": 0.3332654806009038,
+        "click_fraction": 0.6129832687399566,
+        "target_count_mean": 3.168702663083313,
+        "click_weight_fraction_both": 0.3332654806009038,
+        "click_logit_gradient_fraction_at_uniform_both": 0.32924323723427656,
+        "graph_pos_weight_fraction": 0.333564356421359,
+        "reference_pos_weight_fraction_4_shard_plan": 0.39005799986433703,
+        "graph_pos_to_click": 0.5059290311907639,
+        "reference_pos_to_click_4_shard_plan": 1.0490492212329885
+      }
+    },
+    "graph_updates": 194,
+    "reference_updates_on_sample": 86,
+    "changed_fraction_of_normalized_click_coefficients": 0.0,
+    "position_weight_distribution_total_variation": 0.28495420253526926,
+    "exploration_probability_source": "graph cache in both arms to isolate packing",
+    "loss_gradient_parity_on_real_clicks_and_positions_at_common_random_logits": [
+      {
+        "n": 128,
+        "click_gradient_max_abs_after_dividing_graph_by_4": 0.0,
+        "position_gradient_max_abs_at_equal_batch": 0.0
+      },
+      {
+        "n": 128,
+        "click_gradient_max_abs_after_dividing_graph_by_4": 0.0,
+        "position_gradient_max_abs_at_equal_batch": 0.0
+      },
+      {
+        "n": 128,
+        "click_gradient_max_abs_after_dividing_graph_by_4": 0.0,
+        "position_gradient_max_abs_at_equal_batch": 0.0
+      },
+      {
+        "n": 128,
+        "click_gradient_max_abs_after_dividing_graph_by_4": 0.0,
+        "position_gradient_max_abs_at_equal_batch": 0.0
+      }
+    ]
+  },
+  "all_randomized_validation": {
+    "class_population": {
+      "all": {
+        "n": 14423,
+        "feed_fraction": 1.0,
+        "click_fraction": 1.0,
+        "target_count_mean": 1.5241627955349095
+      },
+      "short_5_50": {
+        "n": 5979,
+        "feed_fraction": 0.4145462109131249,
+        "click_fraction": 0.33189282627484873,
+        "target_count_mean": 1.220270948319117
+      },
+      "medium_51_119": {
+        "n": 3956,
+        "feed_fraction": 0.2742841295153574,
+        "click_fraction": 0.27266524132284037,
+        "target_count_mean": 1.5151668351870575
+      },
+      "long_120plus": {
+        "n": 4488,
+        "feed_fraction": 0.3111696595715177,
+        "click_fraction": 0.3954419324023109,
+        "target_count_mean": 1.9369429590017826
+      },
+      "one_label": {
+        "n": 10742,
+        "feed_fraction": 0.7447826388407405,
+        "click_fraction": 0.4886503207023609,
+        "target_count_mean": 1.0
+      },
+      "multiple_labels": {
+        "n": 3681,
+        "feed_fraction": 0.2552173611592595,
+        "click_fraction": 0.5113496792976391,
+        "target_count_mean": 3.053789731051345
+      }
+    },
+    "feeds": 14423,
+    "unobserved_display_position": true,
+    "position_loss_weight": 0.0
+  },
+  "whole_epoch": {
+    "eligible": 3144052,
+    "graph_steps": 24791,
+    "reference_steps_same_feeds": 9963,
+    "reference_recipe_steps_its_training_set": 9835,
+    "graph_relative_step_count_same_feeds": 2.488306734919201,
+    "published_global_buckets_on_all_eligible_feeds": {
+      "5_48": {
+        "all_train_feed_fraction": 0.5037547088915832,
+        "validation_feed_fraction": 0.404700825071067,
+        "published_order_coefficient_fraction_if_nonempty": 0.3107497741644083,
+        "published_order_to_click_if_nonempty": 0.5004170268166237,
+        "graph_sample_order_fraction": 0.5157324431097787,
+        "graph_sample_order_to_click": 0.5161897632931086
+      },
+      "49_128": {
+        "all_train_feed_fraction": 0.2783172797396481,
+        "validation_feed_fraction": 0.30784164182208973,
+        "published_order_coefficient_fraction_if_nonempty": 0.2390846130683529,
+        "published_order_to_click_if_nonempty": 0.6968701002463875,
+        "graph_sample_order_fraction": 0.27339729846217653,
+        "graph_sample_order_to_click": 0.49875122799094673
+      },
+      "129plus": {
+        "all_train_feed_fraction": 0.21792801136876871,
+        "validation_feed_fraction": 0.28745753310684324,
+        "published_order_coefficient_fraction_if_nonempty": 0.45016561276723877,
+        "published_order_to_click_if_nonempty": 1.6757129909497837,
+        "graph_sample_order_fraction": 0.21087025842804483,
+        "graph_sample_order_to_click": 0.48919378337866304
+      }
+    },
+    "on_plateau_graph_position_to_click_if_nonempty": 0.5046430529774952,
+    "on_plateau_reference_position_to_click_if_nonempty": 0.8112232240433682,
+    "graph_over_reference_position_to_click_if_nonempty": 0.6220766837298003
+  },
+  "schedule": {
+    "peak_lr_both": 0.002,
+    "warmup_updates_both": 500,
+    "plateau_until_epoch_fraction": 0.8,
+    "final_lr_floor_as_fraction_of_peak_both": 0.03,
+    "graph_warmup_in_epochs": 0.020168609576055825,
+    "reference_warmup_in_epochs_on_matched_feeds": 0.05018568704205561,
+    "graph_cooldown_exploration_replacement_probability": 0.0,
+    "reference_cooldown_exploration_replacement_probability": 0.02
+  }
+}

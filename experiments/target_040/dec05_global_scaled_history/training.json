@@ -1,0 +1,63 @@
+{
+  "parameters": {
+    "objective": "lambdarank",
+    "label_gain": [
+      0,
+      1
+    ],
+    "lambdarank_truncation_level": 80,
+    "num_leaves": 45,
+    "min_data_in_leaf": 140,
+    "learning_rate": 0.065,
+    "max_bin": 95,
+    "feature_fraction": 0.88,
+    "lambda_l2": 4,
+    "num_threads": 2,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "seed": 4837,
+    "deterministic": true
+  },
+  "rounds": 96,
+  "base_features": 81,
+  "exact_features": 8,
+  "source_offset_table_sha256": "80301ec0635ff39844bd84daa72f15c5f61a470fea5ed8221faa458cd984249c",
+  "arms": {
+    "uniform-16384": {
+      "feeds": 16384,
+      "candidates": 1210846,
+      "positive": 27484,
+      "source_fidx_sha256": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+      "model_sha256": "f541693e98ccb8d3081b1de187b4ec5523bdcc46b3ddbe758f8f17b4edba8ec2",
+      "history_relative_gain": 0.011354757089723718,
+      "fit_wall_seconds": 103.13726995999968
+    },
+    "adapted-16384": {
+      "feeds": 16384,
+      "candidates": 1211852,
+      "positive": 25861,
+      "source_fidx_sha256": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e",
+      "model_sha256": "0f6547ab3b1e8fbaeb5bfcd52703eeadd9a0fed082821dc959cbeed99195edf8",
+      "history_relative_gain": 0.013268324586841044,
+      "fit_wall_seconds": 75.44810183299887
+    },
+    "uniform-65536": {
+      "feeds": 65536,
+      "candidates": 4839330,
+      "positive": 110990,
+      "source_fidx_sha256": "c14cb6346898aef387d3858fa6deb36cdd8d0e3d55823e4766d9e575db48b604",
+      "model_sha256": "cd18d54e1019935ef3da13ed4be8bcb4734ad1eb283e73b3d77889955cc22d2d",
+      "history_relative_gain": 0.01089422050183694,
+      "fit_wall_seconds": 335.37049166199904
+    },
+    "adapted-65536": {
+      "feeds": 65536,
+      "candidates": 4842120,
+      "positive": 105037,
+      "source_fidx_sha256": "735bb59ac827c5db571f8ec3db0d950d5624875136f27ed9456349cd142c7ee3",
+      "model_sha256": "7368c9602b82f24e737323b09ce5c66b2131a097681b4ed3b78780ede5469095",
+      "history_relative_gain": 0.015366462744136628,
+      "fit_wall_seconds": 325.1338512530001
+    }
+  }
+}

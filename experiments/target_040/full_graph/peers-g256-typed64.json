@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "members": {
+      "graph": {
+        "root": ".cache/target040/graph192-601",
+        "step": 256,
+        "weights_sha": "a48f4e7b2cbe2f2c0f1dd000f7d6810e30db88e6d8424fc2f8efd2cf22473d47",
+        "val_sha": "b9b896a571dd3aa58bd4c386662a81de08c5a2f7ae936950d10448fc89f99ab5"
+      },
+      "typed": {
+        "root": ".cache/target040/typed256-1537",
+        "step": 64,
+        "weights_sha": "e16f5ab62dfde3f46b472547223aab5b61a4c70683f430e7308e6bd5d9a4760d",
+        "val_sha": "89289a4b176b9f7efc80e4dea5e790785625964ee28732171a410b94e4d923eb"
+      }
+    },
+    "columns": [
+      "graph",
+      "typed"
+    ],
+    "selection": "equal",
+    "coefficients": [
+      0.35278137556436895,
+      0.5446590984743479
+    ]
+  },
+  "waves": {
+    "all": {
+      "feeds": 14423,
+      "ndcg": {
+        "graph": 0.3870609172004316,
+        "typed": 0.38757506377631773,
+        "equal": 0.3874531385189518,
+        "weighted": 0.3872621800007588
+      },
+      "paired": {
+        "typed_minus_graph": {
+          "delta": 0.0005141465758860458,
+          "ci95": [
+            -0.0008796003205334239,
+            0.0018026115679699352
+          ],
+          "better": 5389,
+          "worse": 5337
+        },
+        "equal_minus_graph": {
+          "delta": 0.00039222131852007685,
+          "ci95": [
+            -0.0004998070253219311,
+            0.0012677136626099532
+          ],
+          "better": 4652,
+          "worse": 4378
+        },
+        "weighted_minus_graph": {
+          "delta": 0.00020126280032720976,
+          "ci95": [
+            -0.0008243023785134467,
+            0.0012196767918844415
+          ],
+          "better": 4865,
+          "worse": 4631
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "graph": 0.38305941128080245,
+        "typed": 0.3837338812747381,
+        "equal": 0.38344973986154735,
+        "weighted": 0.3829189607396108,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "typed_minus_graph": {
+          "delta": 0.0006744699939355913,
+          "ci95": [
+            -0.0028966298218911397,
+            0.004151814790940653
+          ],
+          "better": 754,
+          "worse": 781
+        },
+        "equal_minus_graph": {
+          "delta": 0.0003903285807448218,
+          "ci95": [
+            -0.0020734093978627293,
+            0.002858611891365105
+          ],
+          "better": 641,
+          "worse": 652
+        },
+        "weighted_minus_graph": {
+          "delta": -0.00014045054119174495,
+          "ci95": [
+            -0.00286181960848556,
+            0.0024899737110992844
+          ],
+          "better": 668,
+          "worse": 698
+        },
+        "equal_minus_issued_swa512": {
+          "delta": -0.007356021476771731,
+          "ci95": [
+            -0.012033626116223722,
+            -0.0027113775896690042
+          ],
+          "better": 804,
+          "worse": 903
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "graph": 0.3878611834870675,
+        "typed": 0.3888428620902605,
+        "equal": 0.38840336619805194,
+        "weighted": 0.38868141346731083,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "typed_minus_graph": {
+          "delta": 0.0009816786031929352,
+          "ci95": [
+            -0.0015001550295414036,
+            0.0034733152929444524
+          ],
+          "better": 1812,
+          "worse": 1736
+        },
+        "equal_minus_graph": {
+          "delta": 0.0005421827109844352,
+          "ci95": [
+            -0.0010324906087298576,
+            0.0021257544047284626
+          ],
+          "better": 1566,
+          "worse": 1410
+        },
+        "weighted_minus_graph": {
+          "delta": 0.0008202299802433516,
+          "ci95": [
+            -0.0010871699954654109,
+            0.002624377717174819
+          ],
+          "better": 1645,
+          "worse": 1499
+        },
+        "equal_minus_issued_swa512": {
+          "delta": -0.0028254213141275125,
+          "ci95": [
+            -0.0057938276671462025,
+            0.0002607087346315516
+          ],
+          "better": 1829,
+          "worse": 2051
+        }
+      }
+    }
+  },
+  "fit_feeds": 7492,
+  "fit_rows": 722307,
+  "fit_ndcg": {
+    "graph": 0.38765678932205905,
+    "equal": 0.3879586954977117,
+    "weighted": 0.38755457036994634
+  },
+  "model_sha": "9aad06d106dc06881fe4ca879006e46146c46878f07b47248e7bed52d5b3da92",
+  "val_sha": "960f1fcc5ca91cd63203113334bfa785b189f46d3d2b18a805d5cf15903c0738",
+  "validation_design": "Earlier calibration scores cross-fitted by buyer. Later waves use all earlier eligible buyers."
+}

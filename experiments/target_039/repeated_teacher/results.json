@@ -1,0 +1,146 @@
+{
+  "donor_max_timestamp": 1790110848,
+  "donor_feeds": 7543,
+  "donor_oof_assignment": {
+    "folds": 3,
+    "user_groups": 7534
+  },
+  "weight": 0.2,
+  "early": {
+    "rows": 202266,
+    "feeds": 2069,
+    "covered_rows": 18347,
+    "covered_feeds": 1810,
+    "at_least_two_distinct_users": 4510,
+    "positive_rows": 3125,
+    "matched_rows": 18185,
+    "matched_positive_rows": 287,
+    "matched_feeds": 1810,
+    "views_zero_share_among_matched": 0.20021996150673632,
+    "label_free_correlation_to_recipient_r02": {
+      "real": 0.36629323092143334,
+      "placebo": 0.13871173325544128
+    },
+    "ndcg": {
+      "r02": 0.3786964730277443,
+      "real": 0.3785372576120455,
+      "placebo": 0.37778746424306675,
+      "oracle_matched": 0.4529770843957448,
+      "oracle_all_covered": 0.4536877294138895
+    },
+    "paired": {
+      "real_vs_r02": {
+        "delta_ndcg": -0.00015921541569883957,
+        "ci95": [
+          -0.0011458957990219448,
+          0.0008692818970247719
+        ],
+        "p_signflip_two_sided": 0.77035,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 121,
+        "degraded_feeds": 184
+      },
+      "real_vs_placebo": {
+        "delta_ndcg": 0.0007497933689786947,
+        "ci95": [
+          -0.0008513410201150709,
+          0.0023205700076374034
+        ],
+        "p_signflip_two_sided": 0.37265,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 187,
+        "degraded_feeds": 187
+      },
+      "placebo_vs_r02": {
+        "delta_ndcg": -0.000909008784677534,
+        "ci95": [
+          -0.002290605698626501,
+          0.0005251012067265614
+        ],
+        "p_signflip_two_sided": 0.2066,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 139,
+        "degraded_feeds": 192
+      }
+    },
+    "restricted_oracle_gain": {
+      "oracle_matched": 0.07428061136800053,
+      "oracle_all_covered": 0.07499125638614522
+    }
+  },
+  "late": {
+    "rows": 459944,
+    "feeds": 4811,
+    "covered_rows": 39739,
+    "covered_feeds": 4137,
+    "at_least_two_distinct_users": 9598,
+    "positive_rows": 7361,
+    "matched_rows": 39394,
+    "matched_positive_rows": 656,
+    "matched_feeds": 4132,
+    "views_zero_share_among_matched": 0.18865817129512108,
+    "label_free_correlation_to_recipient_r02": {
+      "real": 0.3491625965419691,
+      "placebo": 0.14639288937672565
+    },
+    "ndcg": {
+      "r02": 0.37923958770993094,
+      "real": 0.37840103694014693,
+      "placebo": 0.37915074514794694,
+      "oracle_matched": 0.44981077705460043,
+      "oracle_all_covered": 0.4505074749841483
+    },
+    "paired": {
+      "real_vs_r02": {
+        "delta_ndcg": -0.0008385507697840283,
+        "ci95": [
+          -0.001597986044609683,
+          -7.29450282921548e-05
+        ],
+        "p_signflip_two_sided": 0.02975,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 311,
+        "degraded_feeds": 434
+      },
+      "real_vs_placebo": {
+        "delta_ndcg": -0.0007497082078000136,
+        "ci95": [
+          -0.0015667697245454976,
+          5.536142884065849e-06
+        ],
+        "p_signflip_two_sided": 0.0666,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 412,
+        "degraded_feeds": 450
+      },
+      "placebo_vs_r02": {
+        "delta_ndcg": -8.884256198401461e-05,
+        "ci95": [
+          -0.0008866202966158231,
+          0.0007526440637372177
+        ],
+        "p_signflip_two_sided": 0.835,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 357,
+        "degraded_feeds": 414
+      }
+    },
+    "restricted_oracle_gain": {
+      "oracle_matched": 0.07057118934466948,
+      "oracle_all_covered": 0.07126788727421736
+    }
+  },
+  "only_metadata_test_coverage": {
+    "rows": 2904806,
+    "feeds": 28595,
+    "covered_rows": 341152,
+    "covered_feeds": 25684,
+    "at_least_two_distinct_users": 104500
+  }
+}

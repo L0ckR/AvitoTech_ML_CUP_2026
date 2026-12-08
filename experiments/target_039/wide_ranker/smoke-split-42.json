@@ -1,0 +1,95 @@
+{
+  "source_seed": 42,
+  "source_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+  "prior_sha256": "8196fe48d75732ddf907925ce04c15af8fcd2716d2905d8923affb5e7816fee2",
+  "relative_antisymmetric_split": 0.05,
+  "model_params": {
+    "before": {
+      "history_limit": 256,
+      "width": 128,
+      "layers": 2,
+      "dropout": 0.1,
+      "feature_count": 33
+    },
+    "after": {
+      "history_limit": 256,
+      "width": 256,
+      "layers": 2,
+      "dropout": 0.1,
+      "feature_count": 33
+    }
+  },
+  "parameters": {
+    "before": 723457,
+    "after": 2429953
+  },
+  "explicitly_mapped_tensors": 46,
+  "evaluated_feed_ids": [
+    1071077,
+    3149803,
+    1728324,
+    1329896,
+    1866199,
+    1424029,
+    64764,
+    3099535,
+    2394715,
+    1750106,
+    2229310,
+    59343,
+    1318282,
+    710532,
+    1054677,
+    2520655,
+    86832,
+    496600,
+    326571,
+    705332,
+    1910218,
+    337966,
+    394843,
+    95155,
+    722573,
+    2754607,
+    208871
+  ],
+  "evaluated_empty_histories": 3,
+  "inference": {
+    "candidates": 2696,
+    "feeds": 27,
+    "max_abs_logit_difference": 1.430511474609375e-06,
+    "mean_abs_logit_difference": 2.2591619597278623e-07,
+    "different_candidate_ranks": 0
+  },
+  "dropout_training_update": {
+    "training_feeds": 8,
+    "nonpadding_candidates": 534,
+    "listnet": 3.606121301651001,
+    "gradient_norm": 0.6782228350639343,
+    "optimizer_steps": 1,
+    "max_abs_gradient_pair_difference": {
+      "head.0.weight": 0.009191188029944897,
+      "head.4.bias": 0.0006501325406134129,
+      "encoder.layers.0.self_attn.in_proj_bias": 3.327548620291054e-05,
+      "encoder.layers.0.linear1.bias": 0.0003664233663585037
+    },
+    "after_step_pair_asymmetry": {
+      "head.0.weight": {
+        "max_abs_difference": 0.00020003318786621094,
+        "different_entries": 33881
+      },
+      "head.4.bias": {
+        "max_abs_difference": 0.00019997358322143555,
+        "different_entries": 20
+      },
+      "encoder.layers.0.self_attn.in_proj_bias": {
+        "max_abs_difference": 0.00019949674606323242,
+        "different_entries": 50
+      },
+      "encoder.layers.0.linear1.bias": {
+        "max_abs_difference": 0.0001999884843826294,
+        "different_entries": 101
+      }
+    }
+  }
+}

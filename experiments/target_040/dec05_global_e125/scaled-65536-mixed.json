@@ -1,0 +1,325 @@
+{
+  "source": {
+    "source_fidx_sha256": {
+      "e125_uniform": "c14cb6346898aef387d3858fa6deb36cdd8d0e3d55823e4766d9e575db48b604",
+      "tree_uniform": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+      "e125_adapted": "735bb59ac827c5db571f8ec3db0d950d5624875136f27ed9456349cd142c7ee3",
+      "tree_adapted": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e"
+    },
+    "offset_sha256": "c5b1f5068aef16436bd29b58e275a836f2942ff11b9051b70bb04e6e2187faca",
+    "pair_uses": "exact adapted tree rows",
+    "unique_supervised": 135168,
+    "offset_calibration_rows": 4096,
+    "policy_fit_rows": 32768,
+    "union_with_policy_fit": 166517,
+    "union_with_policy_sha256": "015333e0f268f98add07d03c040fec6a89635257a3c56cd62e496baa4cd3cfc7",
+    "labeled_sha256": "4a1f1ad3bcc1b77eb7084eee921bbf800b393864908f66017895437be99cf8fb",
+    "global_roster_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+    "source_metadata_screened": 3151208
+  },
+  "input_file_sha256": {
+    "val": {
+      "uniform_tree": "84b64eba3f10e8ff823b61a90f24ea0acffb0e4c75a3915fccd5dad08872b57f",
+      "adapted_tree": "0363a3988f012bafe409215318f61c9c2a98a478e1d38fc714ebcfd30fb0c3bc",
+      "small_quarter": "d071b5fc70f22341cde02d0fd6d90a209648477ba1b2acfe55415c3aa0249b54",
+      "networks": "1f5614e55c42f561b608cad38c6c03b8931345c84631f4bb6ebf88a0114e9218",
+      "pair": "efeeac674a2b901e59e13c9071c2e7784c6ff3c28595a3efda60e3e6bee16fed"
+    },
+    "test": {
+      "uniform_tree": "32de4c2d7e399eb87b66e9b18c567ba0ddd3bd6e0ebb2e3e9fbd7a28205a4a60",
+      "adapted_tree": "d40025502ac54dfa1aceae58430f8c808f0c930d7e10e2853557c87a6f23f40c",
+      "small_quarter": "7acc641c667b052982c5f09b0bc0a25cd13dd1e8510149bad0d4eb4b7cc5c40e",
+      "networks": "02773e07557b0cd411953f6dee6545bd28401c192a03fc60c082c0571fc90ee9",
+      "pair": "ad7cb3ccc4eb463221464703d8c9b23fe18949bb88d48b1978e1638cce2806b1"
+    }
+  },
+  "metrics": {
+    "small_quarter": {
+      "all": 0.37121344926394334,
+      "early": 0.36572837100175126,
+      "late": 0.37630443193734553,
+      "early_disjoint": 0.36604399391737896
+    },
+    "tree": {
+      "all": 0.36577212849217244,
+      "early": 0.35891530017007,
+      "late": 0.3712658449986603,
+      "early_disjoint": 0.35927988990811444
+    },
+    "networks": {
+      "all": 0.37182108370289296,
+      "early": 0.37225900319297256,
+      "late": 0.3719223964306949,
+      "early_disjoint": 0.3719814834763071
+    },
+    "pair": {
+      "all": 0.35052493791117906,
+      "early": 0.3472955852573585,
+      "late": 0.3524792298792218,
+      "early_disjoint": 0.3473118862261235
+    },
+    "quarter": {
+      "all": 0.3747139900073228,
+      "early": 0.36882266098436856,
+      "late": 0.37875327046505763,
+      "early_disjoint": 0.36889277653986763
+    },
+    "quarter_plus_pair": {
+      "all": 0.37387847285272224,
+      "early": 0.36885069691752004,
+      "late": 0.3788136139393403,
+      "early_disjoint": 0.36885824626567737
+    }
+  },
+  "paired": {
+    "quarter_minus_small_quarter": {
+      "all": {
+        "delta_ndcg": 0.0035005407433795176,
+        "cluster_bootstrap_ci95": [
+          0.0020042434989353233,
+          0.005037186992667395
+        ],
+        "better_feeds": 6069,
+        "worse_feeds": 5245
+      },
+      "early": {
+        "delta_ndcg": 0.0030942899826180417,
+        "cluster_bootstrap_ci95": [
+          -0.0007336181903146308,
+          0.0071567240357101585
+        ],
+        "better_feeds": 870,
+        "worse_feeds": 760
+      },
+      "late": {
+        "delta_ndcg": 0.0024488385277114276,
+        "cluster_bootstrap_ci95": [
+          -8.410754249470197e-05,
+          0.005065187187448103
+        ],
+        "better_feeds": 1979,
+        "worse_feeds": 1765
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.0028487826224895567,
+        "cluster_bootstrap_ci95": [
+          -0.0011432240001507119,
+          0.006827550315422298
+        ],
+        "better_feeds": 861,
+        "worse_feeds": 754
+      }
+    },
+    "quarter_minus_networks": {
+      "all": {
+        "delta_ndcg": 0.0028929063044299615,
+        "cluster_bootstrap_ci95": [
+          0.0010283874761214823,
+          0.004842775782212128
+        ],
+        "better_feeds": 6382,
+        "worse_feeds": 5613
+      },
+      "early": {
+        "delta_ndcg": -0.003436342208603921,
+        "cluster_bootstrap_ci95": [
+          -0.008487420814323627,
+          0.0017472505642304596
+        ],
+        "better_feeds": 920,
+        "worse_feeds": 820
+      },
+      "late": {
+        "delta_ndcg": 0.006830874034362623,
+        "cluster_bootstrap_ci95": [
+          0.0036752161634142225,
+          0.010046363043672043
+        ],
+        "better_feeds": 2095,
+        "worse_feeds": 1866
+      },
+      "early_disjoint": {
+        "delta_ndcg": -0.003088706936439389,
+        "cluster_bootstrap_ci95": [
+          -0.008516721380524582,
+          0.001880479298467541
+        ],
+        "better_feeds": 912,
+        "worse_feeds": 812
+      }
+    },
+    "quarter_minus_tree": {
+      "all": {
+        "delta_ndcg": 0.008941861515150388,
+        "cluster_bootstrap_ci95": [
+          0.007138139666262436,
+          0.01076420852542754
+        ],
+        "better_feeds": 6919,
+        "worse_feeds": 5070
+      },
+      "early": {
+        "delta_ndcg": 0.009907360814298423,
+        "cluster_bootstrap_ci95": [
+          0.005353594261170394,
+          0.014463698629623078
+        ],
+        "better_feeds": 980,
+        "worse_feeds": 737
+      },
+      "late": {
+        "delta_ndcg": 0.0074874254663970345,
+        "cluster_bootstrap_ci95": [
+          0.0044570800295785865,
+          0.010597611930549682
+        ],
+        "better_feeds": 2270,
+        "worse_feeds": 1676
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.009612886631753007,
+        "cluster_bootstrap_ci95": [
+          0.005130930782486325,
+          0.014231536682305802
+        ],
+        "better_feeds": 969,
+        "worse_feeds": 731
+      }
+    },
+    "quarter_plus_pair_minus_quarter": {
+      "all": {
+        "delta_ndcg": -0.0008355171546006297,
+        "cluster_bootstrap_ci95": [
+          -0.0020732105908465677,
+          0.00045975075700116253
+        ],
+        "better_feeds": 5548,
+        "worse_feeds": 5164
+      },
+      "early": {
+        "delta_ndcg": 2.8035933151457013e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0027080735385999638,
+          0.0029602619374495542
+        ],
+        "better_feeds": 833,
+        "worse_feeds": 715
+      },
+      "late": {
+        "delta_ndcg": 6.034347428193449e-05,
+        "cluster_bootstrap_ci95": [
+          -0.002317545057079355,
+          0.0024433606059832244
+        ],
+        "better_feeds": 1828,
+        "worse_feeds": 1679
+      },
+      "early_disjoint": {
+        "delta_ndcg": -3.4530274190348916e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0028615692704847353,
+          0.0028076775372411805
+        ],
+        "better_feeds": 824,
+        "worse_feeds": 709
+      }
+    },
+    "quarter_plus_pair_minus_networks": {
+      "all": {
+        "delta_ndcg": 0.002057389149829332,
+        "cluster_bootstrap_ci95": [
+          -7.927146010468275e-05,
+          0.004082510338610302
+        ],
+        "better_feeds": 6476,
+        "worse_feeds": 5772
+      },
+      "early": {
+        "delta_ndcg": -0.0034083062754524636,
+        "cluster_bootstrap_ci95": [
+          -0.008621742259060072,
+          0.0019940265689400954
+        ],
+        "better_feeds": 939,
+        "worse_feeds": 832
+      },
+      "late": {
+        "delta_ndcg": 0.006891217508644558,
+        "cluster_bootstrap_ci95": [
+          0.0034015901587612462,
+          0.010475925427547737
+        ],
+        "better_feeds": 2186,
+        "worse_feeds": 1874
+      },
+      "early_disjoint": {
+        "delta_ndcg": -0.003123237210629737,
+        "cluster_bootstrap_ci95": [
+          -0.008698198090177474,
+          0.002150099743538387
+        ],
+        "better_feeds": 933,
+        "worse_feeds": 823
+      }
+    },
+    "quarter_plus_pair_minus_small_quarter": {
+      "all": {
+        "delta_ndcg": 0.0026650235887788884,
+        "cluster_bootstrap_ci95": [
+          0.00101393787600968,
+          0.004179653221615933
+        ],
+        "better_feeds": 6179,
+        "worse_feeds": 5396
+      },
+      "early": {
+        "delta_ndcg": 0.0031223259157694984,
+        "cluster_bootstrap_ci95": [
+          -0.0009394260907744178,
+          0.007426069520289212
+        ],
+        "better_feeds": 901,
+        "worse_feeds": 767
+      },
+      "late": {
+        "delta_ndcg": 0.0025091820019933616,
+        "cluster_bootstrap_ci95": [
+          -0.0005022592189212785,
+          0.005462347699776425
+        ],
+        "better_feeds": 2054,
+        "worse_feeds": 1781
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.0028142523482992073,
+        "cluster_bootstrap_ci95": [
+          -0.0015178506794080618,
+          0.006995003051906465
+        ],
+        "better_feeds": 892,
+        "worse_feeds": 762
+      }
+    }
+  },
+  "protocol": "Equal quarter of per-feed standardized predictions from two source-only 16k LightGBM LambdaMART models and two source-only 64k E125 models; alternate = .75 * z(quarter) + .25 * z(raw 16k PairRanker). All weights fixed before 64k full validation. No target fitting.",
+  "next_scale_test": "64k quarter vs 16k quarter: all and late each improve by at least .002 and the all-feed paired 95% lower limit is positive. Inform GPU coordinator; need an available 2.25 GiB allocation, with at least 5 GiB physical VRAM free before initial admission.",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "next_scale_met": true,
+  "selected_on_clean_early": "quarter",
+  "submissions": {
+    "quarter": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_e125/scaled-65536-e4/with-global-trees/quarter-submission.parquet",
+      "rows": 2904806,
+      "sha256": "ad8247a234dfc9b602e7c2e44e19d0553bce1bbed7b504425e2b55abe9c07a21"
+    },
+    "quarter_plus_pair": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_e125/scaled-65536-e4/with-global-trees/quarter_plus_pair-submission.parquet",
+      "rows": 2904806,
+      "sha256": "d78dab957c86d750f96e08f2415027ede0c9b982707c8192e24651b17a67c5ae"
+    }
+  },
+  "modified_test_rankings": {
+    "top1_changed": 6915,
+    "top10_set_changed": 20105
+  }
+}

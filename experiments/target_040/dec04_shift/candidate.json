@@ -1,0 +1,472 @@
+{
+  "domain": {
+    "uniform": {
+      "oof_auc": 0.8556752237440121,
+      "train_feeds": 24576,
+      "test_feeds": 28595,
+      "train_candidate_draws": 393216,
+      "test_candidate_draws": 457520
+    },
+    "joint": {
+      "oof_auc": 0.7213796375667313,
+      "train_feeds": 24576,
+      "test_feeds": 28595,
+      "train_candidate_draws": 393216,
+      "test_candidate_draws": 457520
+    }
+  },
+  "rank": {
+    "uniform": {
+      "choice": [
+        "uniform",
+        "slate_z",
+        -0.075
+      ],
+      "early_grid": {
+        "('uniform', 'logodds', -0.3)": 0.36022101985327387,
+        "('uniform', 'logodds', -0.15)": 0.3625002462124873,
+        "('uniform', 'logodds', -0.075)": 0.3621748349593018,
+        "('uniform', 'logodds', -0.03)": 0.36224831008348896,
+        "('uniform', 'logodds', 0.0)": 0.3613218809369633,
+        "('uniform', 'logodds', 0.03)": 0.3607778037195196,
+        "('uniform', 'logodds', 0.075)": 0.3599952534907484,
+        "('uniform', 'logodds', 0.15)": 0.35867610925676696,
+        "('uniform', 'logodds', 0.3)": 0.35420270753442906,
+        "('uniform', 'slate_z', -0.3)": 0.35455960944781106,
+        "('uniform', 'slate_z', -0.15)": 0.36011401987810254,
+        "('uniform', 'slate_z', -0.075)": 0.3632344138807712,
+        "('uniform', 'slate_z', -0.03)": 0.36232310995240097,
+        "('uniform', 'slate_z', 0.0)": 0.3613218809369633,
+        "('uniform', 'slate_z', 0.03)": 0.3598976536798877,
+        "('uniform', 'slate_z', 0.075)": 0.35938913104656556,
+        "('uniform', 'slate_z', 0.15)": 0.3558637065657513,
+        "('uniform', 'slate_z', 0.3)": 0.3515208774459819,
+        "('joint', 'logodds', -0.3)": 0.3613516712757271,
+        "('joint', 'logodds', -0.15)": 0.36321212736093095,
+        "('joint', 'logodds', -0.075)": 0.36292477083048424,
+        "('joint', 'logodds', -0.03)": 0.3626541747201077,
+        "('joint', 'logodds', 0.0)": 0.3613218809369633,
+        "('joint', 'logodds', 0.03)": 0.3614202457174329,
+        "('joint', 'logodds', 0.075)": 0.36093120180856186,
+        "('joint', 'logodds', 0.15)": 0.3602268927849395,
+        "('joint', 'logodds', 0.3)": 0.3584024270178717,
+        "('joint', 'slate_z', -0.3)": 0.3539673975708488,
+        "('joint', 'slate_z', -0.15)": 0.3606593750607896,
+        "('joint', 'slate_z', -0.075)": 0.3627833773700768,
+        "('joint', 'slate_z', -0.03)": 0.36297256432308295,
+        "('joint', 'slate_z', 0.0)": 0.3613218809369633,
+        "('joint', 'slate_z', 0.03)": 0.3603659531879315,
+        "('joint', 'slate_z', 0.075)": 0.3595177252510759,
+        "('joint', 'slate_z', 0.15)": 0.3573485159691682,
+        "('joint', 'slate_z', 0.3)": 0.3517476617232515
+      },
+      "waves": {
+        "all": 0.36631671898969526,
+        "calibration": 0.36611484692363905,
+        "early": 0.36323441388077116,
+        "late": 0.36787918088228405,
+        "held": 0.3664823752244138
+      },
+      "control": {
+        "all": 0.3651168266264612,
+        "calibration": 0.3649462128949508,
+        "early": 0.3613218809369628,
+        "late": 0.3668610683753914,
+        "held": 0.36519528657159384
+      },
+      "temporal_late": 0.36787918088228405,
+      "control_temporal_late": 0.3668610683753914,
+      "vs_control": {
+        "all": {
+          "delta_ndcg": 0.0011998923632340246,
+          "cluster_bootstrap_ci95": [
+            0.0001661687157076344,
+            0.0022328309266358252
+          ],
+          "better_feeds": 4751,
+          "worse_feeds": 4774
+        },
+        "calibration": {
+          "delta_ndcg": 0.0011686340286869044,
+          "cluster_bootstrap_ci95": [
+            -0.00026978052342987996,
+            0.002601273490247105
+          ],
+          "better_feeds": 2490,
+          "worse_feeds": 2473
+        },
+        "early": {
+          "delta_ndcg": 0.0019125329438078884,
+          "cluster_bootstrap_ci95": [
+            -0.00043412234420944806,
+            0.004405734184902173
+          ],
+          "better_feeds": 679,
+          "worse_feeds": 717
+        },
+        "late": {
+          "delta_ndcg": 0.0010181125068927062,
+          "cluster_bootstrap_ci95": [
+            -0.0006994697226739062,
+            0.002799460468272192
+          ],
+          "better_feeds": 1579,
+          "worse_feeds": 1580
+        },
+        "held": {
+          "delta_ndcg": 0.0012870886528196705,
+          "cluster_bootstrap_ci95": [
+            -0.00013056851236958655,
+            0.002717153802905081
+          ],
+          "better_feeds": 2258,
+          "worse_feeds": 2297
+        }
+      },
+      "test": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_shift/candidate-uniform-submission.parquet",
+        "rows": 2904806,
+        "sha256": "02a3cdbc6c8bb2587f8530cd4c54e2610defb7bf1d072127084e3bbcb2a33650"
+      }
+    },
+    "source": {
+      "choice": [
+        "uniform",
+        "slate_z",
+        -0.03
+      ],
+      "early_grid": {
+        "('uniform', 'logodds', -0.3)": 0.36377037539697393,
+        "('uniform', 'logodds', -0.15)": 0.36622192025261596,
+        "('uniform', 'logodds', -0.075)": 0.3665838778580284,
+        "('uniform', 'logodds', -0.03)": 0.3667941599282896,
+        "('uniform', 'logodds', 0.0)": 0.36674298461238275,
+        "('uniform', 'logodds', 0.03)": 0.3655154732583207,
+        "('uniform', 'logodds', 0.075)": 0.364448135485419,
+        "('uniform', 'logodds', 0.15)": 0.36446770008936785,
+        "('uniform', 'logodds', 0.3)": 0.36157215144829824,
+        "('uniform', 'slate_z', -0.3)": 0.35927517053330865,
+        "('uniform', 'slate_z', -0.15)": 0.36441596428344586,
+        "('uniform', 'slate_z', -0.075)": 0.36665497617415116,
+        "('uniform', 'slate_z', -0.03)": 0.36726026345955815,
+        "('uniform', 'slate_z', 0.0)": 0.36674298461238275,
+        "('uniform', 'slate_z', 0.03)": 0.36488847865016766,
+        "('uniform', 'slate_z', 0.075)": 0.36495483759007985,
+        "('uniform', 'slate_z', 0.15)": 0.3619716377486638,
+        "('uniform', 'slate_z', 0.3)": 0.3582652039416254,
+        "('joint', 'logodds', -0.3)": 0.3647244583818961,
+        "('joint', 'logodds', -0.15)": 0.3654603900341805,
+        "('joint', 'logodds', -0.075)": 0.36626374462014677,
+        "('joint', 'logodds', -0.03)": 0.3670276340959342,
+        "('joint', 'logodds', 0.0)": 0.36674298461238275,
+        "('joint', 'logodds', 0.03)": 0.3661815532306773,
+        "('joint', 'logodds', 0.075)": 0.3660855710553185,
+        "('joint', 'logodds', 0.15)": 0.36524636014445633,
+        "('joint', 'logodds', 0.3)": 0.36422569903359353,
+        "('joint', 'slate_z', -0.3)": 0.3583480439242217,
+        "('joint', 'slate_z', -0.15)": 0.36491703501604406,
+        "('joint', 'slate_z', -0.075)": 0.36541108715003356,
+        "('joint', 'slate_z', -0.03)": 0.3662301430074945,
+        "('joint', 'slate_z', 0.0)": 0.36674298461238275,
+        "('joint', 'slate_z', 0.03)": 0.36584382378060576,
+        "('joint', 'slate_z', 0.075)": 0.3642009980947724,
+        "('joint', 'slate_z', 0.15)": 0.3635368139079789,
+        "('joint', 'slate_z', 0.3)": 0.35835757195936424
+      },
+      "waves": {
+        "all": 0.3695237906692038,
+        "calibration": 0.3695383113847975,
+        "early": 0.36726026345955826,
+        "late": 0.37038806787933287,
+        "held": 0.36944745343972113
+      },
+      "control": {
+        "all": 0.3693691019050121,
+        "calibration": 0.36956424482860406,
+        "early": 0.3667429846123832,
+        "late": 0.37003169429440425,
+        "held": 0.3690426913391534
+      },
+      "temporal_late": 0.37038806787933287,
+      "control_temporal_late": 0.37003169429440425,
+      "vs_control": {
+        "all": {
+          "delta_ndcg": 0.00015468876419158338,
+          "cluster_bootstrap_ci95": [
+            -0.00040815509317160416,
+            0.0007294274358303671
+          ],
+          "better_feeds": 3468,
+          "worse_feeds": 3557
+        },
+        "calibration": {
+          "delta_ndcg": -2.593344380745447e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0007824878915438149,
+            0.0007257860166597047
+          ],
+          "better_feeds": 1821,
+          "worse_feeds": 1881
+        },
+        "early": {
+          "delta_ndcg": 0.0005172788471754341,
+          "cluster_bootstrap_ci95": [
+            -0.0006794341912183835,
+            0.0019447136915114957
+          ],
+          "better_feeds": 477,
+          "worse_feeds": 506
+        },
+        "late": {
+          "delta_ndcg": 0.00035637358493042153,
+          "cluster_bootstrap_ci95": [
+            -0.0006001365110377706,
+            0.001336604993499231
+          ],
+          "better_feeds": 1167,
+          "worse_feeds": 1167
+        },
+        "held": {
+          "delta_ndcg": 0.0004047621005677661,
+          "cluster_bootstrap_ci95": [
+            -0.0003622825179976339,
+            0.0011626694462022226
+          ],
+          "better_feeds": 1644,
+          "worse_feeds": 1673
+        }
+      },
+      "test": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_shift/candidate-source-submission.parquet",
+        "rows": 2904806,
+        "sha256": "0adb81608f68702c174f40b7fe368d017ceb7010e4ecff7b27c7ec994f4dce77"
+      }
+    },
+    "strict": {
+      "choice": [
+        "uniform",
+        "logodds",
+        -0.03
+      ],
+      "early_grid": {
+        "('uniform', 'logodds', -0.3)": 0.37380935720236397,
+        "('uniform', 'logodds', -0.15)": 0.37647264304288774,
+        "('uniform', 'logodds', -0.075)": 0.37958667663886364,
+        "('uniform', 'logodds', -0.03)": 0.38035566053137576,
+        "('uniform', 'logodds', 0.0)": 0.379734911336957,
+        "('uniform', 'logodds', 0.03)": 0.3790525866520936,
+        "('uniform', 'logodds', 0.075)": 0.3773106065938431,
+        "('uniform', 'logodds', 0.15)": 0.3773961844487185,
+        "('uniform', 'logodds', 0.3)": 0.3733811829607718,
+        "('uniform', 'slate_z', -0.3)": 0.36884554424059035,
+        "('uniform', 'slate_z', -0.15)": 0.37632379997090865,
+        "('uniform', 'slate_z', -0.075)": 0.37840446495079716,
+        "('uniform', 'slate_z', -0.03)": 0.37960206700413474,
+        "('uniform', 'slate_z', 0.0)": 0.379734911336957,
+        "('uniform', 'slate_z', 0.03)": 0.37774626448335835,
+        "('uniform', 'slate_z', 0.075)": 0.37653082835133556,
+        "('uniform', 'slate_z', 0.15)": 0.3754764147694133,
+        "('uniform', 'slate_z', 0.3)": 0.36726600740127896,
+        "('joint', 'logodds', -0.3)": 0.3762838543672549,
+        "('joint', 'logodds', -0.15)": 0.37856762007872735,
+        "('joint', 'logodds', -0.075)": 0.3799551208257571,
+        "('joint', 'logodds', -0.03)": 0.38013030308206924,
+        "('joint', 'logodds', 0.0)": 0.379734911336957,
+        "('joint', 'logodds', 0.03)": 0.37942161323648804,
+        "('joint', 'logodds', 0.075)": 0.37776827252722933,
+        "('joint', 'logodds', 0.15)": 0.37736372952684905,
+        "('joint', 'logodds', 0.3)": 0.37498340679805303,
+        "('joint', 'slate_z', -0.3)": 0.36604437266203865,
+        "('joint', 'slate_z', -0.15)": 0.37454090598318057,
+        "('joint', 'slate_z', -0.075)": 0.378168050424137,
+        "('joint', 'slate_z', -0.03)": 0.37918613953022035,
+        "('joint', 'slate_z', 0.0)": 0.379734911336957,
+        "('joint', 'slate_z', 0.03)": 0.37741695164777145,
+        "('joint', 'slate_z', 0.075)": 0.3762849651539193,
+        "('joint', 'slate_z', 0.15)": 0.37309466111206396,
+        "('joint', 'slate_z', 0.3)": 0.3674226500666367
+      },
+      "waves": {
+        "all": 0.37984759592248607,
+        "calibration": 0.37980488222471975,
+        "early": 0.37998855264268594,
+        "late": 0.3799172558561592,
+        "held": 0.3799386967066383
+      },
+      "control": {
+        "all": 0.3797158019857565,
+        "calibration": 0.37967536332976415,
+        "early": 0.3791661890558621,
+        "late": 0.3800788351953225,
+        "held": 0.3798043780932036
+      },
+      "temporal_late": 0.38054151394206387,
+      "control_temporal_late": 0.3805844111309202,
+      "vs_control": {
+        "all": {
+          "delta_ndcg": 0.00013179393672930985,
+          "cluster_bootstrap_ci95": [
+            -0.00037434674135318073,
+            0.0005923212038029106
+          ],
+          "better_feeds": 2776,
+          "worse_feeds": 2838
+        },
+        "calibration": {
+          "delta_ndcg": 0.00012951889495478586,
+          "cluster_bootstrap_ci95": [
+            -0.0005029806464101463,
+            0.000811115309859096
+          ],
+          "better_feeds": 1442,
+          "worse_feeds": 1488
+        },
+        "early": {
+          "delta_ndcg": 0.0008223635868247552,
+          "cluster_bootstrap_ci95": [
+            -0.0005357702499642328,
+            0.0021202162119709836
+          ],
+          "better_feeds": 401,
+          "worse_feeds": 403
+        },
+        "late": {
+          "delta_ndcg": -0.00016157933916387295,
+          "cluster_bootstrap_ci95": [
+            -0.0010551929784690228,
+            0.0007120005988318335
+          ],
+          "better_feeds": 931,
+          "worse_feeds": 947
+        },
+        "held": {
+          "delta_ndcg": 0.00013431861343357946,
+          "cluster_bootstrap_ci95": [
+            -0.0005563834333585097,
+            0.0008712250314029711
+          ],
+          "better_feeds": 1332,
+          "worse_feeds": 1350
+        }
+      },
+      "test": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_shift/candidate-strict-submission.parquet",
+        "rows": 2904806,
+        "sha256": "7eb802445c4d18b85c77385d476a319d0dbd9784a80b4775effc92bed41e6a56"
+      }
+    },
+    "historical": {
+      "choice": [
+        "uniform",
+        "logodds",
+        0.0
+      ],
+      "early_grid": {
+        "('uniform', 'logodds', -0.3)": 0.3942745001866984,
+        "('uniform', 'logodds', -0.15)": 0.39536739050022024,
+        "('uniform', 'logodds', -0.075)": 0.39611183090842084,
+        "('uniform', 'logodds', -0.03)": 0.3972509021029833,
+        "('uniform', 'logodds', 0.0)": 0.397573925329761,
+        "('uniform', 'logodds', 0.03)": 0.39701158544962395,
+        "('uniform', 'logodds', 0.075)": 0.39707558666946235,
+        "('uniform', 'logodds', 0.15)": 0.3956080595251436,
+        "('uniform', 'logodds', 0.3)": 0.39355573045672304,
+        "('uniform', 'slate_z', -0.3)": 0.3906837148861486,
+        "('uniform', 'slate_z', -0.15)": 0.39487879569606765,
+        "('uniform', 'slate_z', -0.075)": 0.3956749546841925,
+        "('uniform', 'slate_z', -0.03)": 0.3965652832116516,
+        "('uniform', 'slate_z', 0.0)": 0.397573925329761,
+        "('uniform', 'slate_z', 0.03)": 0.3970756679284221,
+        "('uniform', 'slate_z', 0.075)": 0.39651022640875744,
+        "('uniform', 'slate_z', 0.15)": 0.39418472214427025,
+        "('uniform', 'slate_z', 0.3)": 0.38810886113997617,
+        "('joint', 'logodds', -0.3)": 0.3960695185496639,
+        "('joint', 'logodds', -0.15)": 0.3964942586774246,
+        "('joint', 'logodds', -0.075)": 0.3972801923410881,
+        "('joint', 'logodds', -0.03)": 0.3974958414825063,
+        "('joint', 'logodds', 0.0)": 0.397573925329761,
+        "('joint', 'logodds', 0.03)": 0.39742931964657424,
+        "('joint', 'logodds', 0.075)": 0.39670268764133465,
+        "('joint', 'logodds', 0.15)": 0.3967338968990698,
+        "('joint', 'logodds', 0.3)": 0.39539798542375426,
+        "('joint', 'slate_z', -0.3)": 0.3896853149278273,
+        "('joint', 'slate_z', -0.15)": 0.39554064341131123,
+        "('joint', 'slate_z', -0.075)": 0.3962144589011355,
+        "('joint', 'slate_z', -0.03)": 0.39692644860204784,
+        "('joint', 'slate_z', 0.0)": 0.397573925329761,
+        "('joint', 'slate_z', 0.03)": 0.39719870783384437,
+        "('joint', 'slate_z', 0.075)": 0.39585558077372496,
+        "('joint', 'slate_z', 0.15)": 0.3938303208457434,
+        "('joint', 'slate_z', 0.3)": 0.3872785504182393
+      },
+      "waves": {
+        "all": 0.39613839612526713,
+        "calibration": 0.3951403477074763,
+        "early": 0.397459490851955,
+        "late": 0.39712228888123374,
+        "held": 0.39722369453201595
+      },
+      "control": {
+        "all": 0.39613839612526713,
+        "calibration": 0.3951403477074763,
+        "early": 0.397459490851955,
+        "late": 0.39712228888123374,
+        "held": 0.39722369453201595
+      },
+      "temporal_late": 0.39655003306564734,
+      "control_temporal_late": 0.39655003306564734,
+      "vs_control": {
+        "all": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        },
+        "calibration": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        },
+        "early": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        },
+        "late": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        },
+        "held": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        }
+      },
+      "test": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_shift/candidate-historical-submission.parquet",
+        "rows": 2904806,
+        "sha256": "78ec43d445dd1b7afaba6864bcc515336d2bfc2c3d460c9fec6186f42d416ad3"
+      }
+    }
+  }
+}

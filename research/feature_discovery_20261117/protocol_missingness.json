@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "2026-11-17T16:48:21.432390+00:00",
+  "purpose": "Outcome-free structural missingness diagnostics, not evidence of ranking gain",
+  "features": [
+    "missing embedding rate for history source0 minus sources>0 withinfeed",
+    "missing embedding rate for history type1 minus types!=1 withinfeed"
+  ],
+  "population": [
+    "fullval",
+    "fulltest without targets"
+  ],
+  "tests": "For feeds containing both groups, mean withinfeed missing-rate difference; user-cluster bootstrap2000/signflip9999 and Holm acrossboth features in each population. Anonymous users cluster perfeed.",
+  "limitations": "Codes are anonymous; source0 means missing/unknown source. Missingness association does not show added predictive value because current NN already sees event codes and zero embeddings."
+}

@@ -1,0 +1,162 @@
+{
+  "training": {
+    "source_shards": 16,
+    "source_feeds_with_two_recorded_actions": 31810,
+    "source_feeds_with_two_nonmissing_vectors": 31810,
+    "source_max_timestamp": 1789851648,
+    "matched_pairs": 79495,
+    "median_gap_log_position_and_cosine": [
+      0.1541506798272585,
+      0.027345120906829834
+    ],
+    "train_pairs": 71462,
+    "heldout_pairs": 8033,
+    "heldout_users": 3079,
+    "heldout_correct_cosine": 0.5360388397858832,
+    "heldout_correct_coaction": 0.5305614340844018
+  },
+  "evaluation": {
+    "coefficients": {
+      "cosine_control": [
+        0.18624080038437577,
+        0.7695158778075816,
+        0.03850220938833889,
+        -0.2106981395563119,
+        -0.17411027447478994,
+        0.0055823181683516245,
+        -0.0022064996841795925
+      ],
+      "coaction": [
+        0.185955581204464,
+        0.7697691567966335,
+        0.038249184165583684,
+        -0.20895509066965054,
+        -0.17390488936316442,
+        0.006272831078308884,
+        -0.00238986662157445,
+        0.017791630586891174,
+        -0.02311142193268032
+      ]
+    },
+    "slices": {
+      "early": {
+        "supported_fraction": 0.9998764003836532,
+        "ndcg": {
+          "r02": 0.3786964730277443,
+          "cosine_control": 0.3784514154221231,
+          "coaction": 0.37814716645200847,
+          "blend05": 0.37873962020443525
+        },
+        "differences": {
+          "cosine_control_vs_r02": {
+            "delta_ndcg": -0.00024505760562113725,
+            "ci95": [
+              -0.002198749610222147,
+              0.0017741603019776017
+            ],
+            "p_signflip_two_sided": 0.80785,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 480,
+            "degraded_feeds": 493
+          },
+          "coaction_vs_r02": {
+            "delta_ndcg": -0.0005493065757358176,
+            "ci95": [
+              -0.0025729706515510557,
+              0.0014663368739795102
+            ],
+            "p_signflip_two_sided": 0.5908,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 510,
+            "degraded_feeds": 510
+          },
+          "coaction_vs_cosine_control": {
+            "delta_ndcg": -0.00030424897011468,
+            "ci95": [
+              -0.001423421881966587,
+              0.0007504990112366845
+            ],
+            "p_signflip_two_sided": 0.59065,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 328,
+            "degraded_feeds": 286
+          },
+          "blend05_vs_r02": {
+            "delta_ndcg": 4.314717669091744e-05,
+            "ci95": [
+              -0.002102382354005924,
+              0.002193356757226952
+            ],
+            "p_signflip_two_sided": 0.96715,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 558,
+            "degraded_feeds": 597
+          }
+        }
+      },
+      "late": {
+        "supported_fraction": 0.999863026803263,
+        "ndcg": {
+          "r02": 0.37923958770993094,
+          "cosine_control": 0.3790397299878532,
+          "coaction": 0.3792522501724802,
+          "blend05": 0.3786065781368853
+        },
+        "differences": {
+          "cosine_control_vs_r02": {
+            "delta_ndcg": -0.0001998577220777905,
+            "ci95": [
+              -0.0014929229220880824,
+              0.0011104003142249454
+            ],
+            "p_signflip_two_sided": 0.75525,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1129,
+            "degraded_feeds": 1176
+          },
+          "coaction_vs_r02": {
+            "delta_ndcg": 1.2662462549217087e-05,
+            "ci95": [
+              -0.001232080787794806,
+              0.0012813124150111406
+            ],
+            "p_signflip_two_sided": 0.98475,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1189,
+            "degraded_feeds": 1223
+          },
+          "coaction_vs_cosine_control": {
+            "delta_ndcg": 0.0002125201846270076,
+            "ci95": [
+              -0.00027640635710302964,
+              0.0007177140986647169
+            ],
+            "p_signflip_two_sided": 0.392,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 698,
+            "degraded_feeds": 676
+          },
+          "blend05_vs_r02": {
+            "delta_ndcg": -0.0006330095730456447,
+            "ci95": [
+              -0.0021609463395706684,
+              0.0008661734273559611
+            ],
+            "p_signflip_two_sided": 0.4026,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1330,
+            "degraded_feeds": 1407
+          }
+        }
+      }
+    }
+  }
+}

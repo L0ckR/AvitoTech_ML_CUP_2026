@@ -1,0 +1,7 @@
+{
+  "declared_after_primary_results": true,
+  "reason": "The two treatments showed small positive paired single-model deltas on both splits but replacing the original seed-666 ranking hurt late. Test exactly one additional low-weight recipe without training.",
+  "recipe": "Keep original independent seeds 42 and 2026 at 1/3 each. For the remaining third, original seed666 has half weight, pilot tail and history one quarter each. Rank aggregation uses per-feed score-descending/item-ID ascending ordinal ranks and resolves final ties by ascending item ID.",
+  "controls": "Compare the candidate to submitted r02 and weight-matched placebo substituting pilot control for both treatment arms; same old seed-666 half. Both chronological slices reused. No weight search.",
+  "decision": "Require the two-sided clustered sign-flip p<=.05 for each of the four positive contrasts, as well as positive paired bootstrap lower intervals. Interpret results as exploratory post-hoc, never confirm via the reused late split alone."
+}

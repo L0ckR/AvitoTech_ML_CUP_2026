@@ -1,0 +1,182 @@
+{
+  "sources": {
+    "graph256": {
+      "root": ".cache/target040/graph192-601",
+      "step": 256,
+      "weights_sha": "a48f4e7b2cbe2f2c0f1dd000f7d6810e30db88e6d8424fc2f8efd2cf22473d47",
+      "val_sha": "b9b896a571dd3aa58bd4c386662a81de08c5a2f7ae936950d10448fc89f99ab5"
+    },
+    "graph512": {
+      "root": ".cache/target040/graph192-601",
+      "step": 512,
+      "weights_sha": "3ad590c211a8a18051c4d0022328c2e43331cae8354fbf2d27291fedcf970de5",
+      "val_sha": "0768c639040f60792d8c4bbaf7ecd024ff5be813b4b2f4fdf7ddcc0906befdd7"
+    },
+    "graph544": {
+      "root": ".cache/target040/graph192-601",
+      "step": 544,
+      "weights_sha": "ddb9c74f1745083efe114c3f2a034c389107683bf246df847b3823bb219722e3",
+      "val_sha": "4a73db36a12729f9523bb6a8c8bc94cb23d71c6ed517705670f36b8a324b0da6"
+    },
+    "light": {
+      "root": ".cache/target040/light192-907",
+      "step": 512,
+      "weights_sha": "edb4292b638961df097bd4bde7d5532555782939ff9e485c05dc7c055f7ea41c",
+      "val_sha": "6332dacc7bd73a8efe3c9ec37e40c143707f0cd88c029b7c8c185aa01024f63f"
+    }
+  },
+  "r02_sha": "e928e4bb9df692d31523a06213ff2cffefda0e483c0b23ce0275de2fc7d8332e",
+  "issued_sha": "cba3ea669166abdb8fd8b4c226e96dd83cfe4ebbbb791c9058bc023f31a570f8",
+  "parent_sha": "b0297dba34bca325b4cd0f5dc261e3c5269c0647672f7063c8ee64d89ae768ae",
+  "max_inverted_graph_rms_error": 9.251900656703782e-08,
+  "holdout_train_feeds": 13362,
+  "holdout_test_feeds": 15178,
+  "held_days": [
+    20724,
+    20725
+  ],
+  "test_score_agreement": {
+    "old_graph": {
+      "feeds": 15178,
+      "mean_spearman": 0.9765963353068403,
+      "first_agreement": 0.7478587429173804,
+      "per_feed_rmse": 0.17465528778725037
+    },
+    "parent": {
+      "feeds": 15178,
+      "mean_spearman": 0.9592041957601144,
+      "first_agreement": 0.5996837528001054,
+      "per_feed_rmse": 0.2410867076773369
+    },
+    "issued": {
+      "feeds": 15178,
+      "mean_spearman": 0.9796174310137336,
+      "first_agreement": 0.7399525629200158,
+      "per_feed_rmse": 0.15764805545644606
+    }
+  },
+  "ridge": 0.01,
+  "input_columns": [
+    "graph256",
+    "graph512",
+    "graph544",
+    "light",
+    "r02"
+  ],
+  "targets": [
+    "old_graph",
+    "parent"
+  ],
+  "coefficients": [
+    [
+      0.3358328586350127,
+      0.05401763134576793
+    ],
+    [
+      0.23109254993790743,
+      0.06935837710006848
+    ],
+    [
+      0.2538042666262915,
+      0.1357799031968463
+    ],
+    [
+      0.14132949504794784,
+      0.053976302920912864
+    ],
+    [
+      0.035040602149364275,
+      0.6792175477710723
+    ]
+  ],
+  "validation_agreement": {
+    "old_graph": {
+      "available": {
+        "feeds": 14423,
+        "measured": 0.389491352147041,
+        "approximate": 0.38855274539859863,
+        "difference": -0.0009386067484424583,
+        "per_feed_rmse": 0.08277720948138059,
+        "exactly_equal": 0.2547320252374679,
+        "per_feed_correlation": 0.9410020675796046
+      },
+      "early": {
+        "feeds": 2069,
+        "measured": 0.3878861170251034,
+        "approximate": 0.386420156619863,
+        "difference": -0.0014659604052403553,
+        "per_feed_rmse": 0.07560712290548453,
+        "exactly_equal": 0.2513291445142581,
+        "per_feed_correlation": 0.9526992363875587
+      },
+      "late": {
+        "feeds": 4811,
+        "measured": 0.3913188176704379,
+        "approximate": 0.38953830339947954,
+        "difference": -0.0017805142709583655,
+        "per_feed_rmse": 0.08512399011920076,
+        "exactly_equal": 0.25607981708584493,
+        "per_feed_correlation": 0.937465824773818
+      }
+    },
+    "parent": {
+      "available": {
+        "feeds": 6880,
+        "measured": 0.3833965533729906,
+        "approximate": 0.3864617335799209,
+        "difference": 0.0030651802069303186,
+        "per_feed_rmse": 0.11548338012925281,
+        "exactly_equal": 0.1943313953488372,
+        "per_feed_correlation": 0.8861373662832234
+      },
+      "early": {
+        "feeds": 2069,
+        "measured": 0.3839448249693464,
+        "approximate": 0.3854460441803285,
+        "difference": 0.001501219210982183,
+        "per_feed_rmse": 0.11461318493125651,
+        "exactly_equal": 0.19478008699855,
+        "per_feed_correlation": 0.8927293951134126
+      },
+      "late": {
+        "feeds": 4811,
+        "measured": 0.38316076581679437,
+        "approximate": 0.3868985370236451,
+        "difference": 0.003737771206850645,
+        "per_feed_rmse": 0.11585560306424124,
+        "exactly_equal": 0.1941384327582623,
+        "per_feed_correlation": 0.8831518375871243
+      }
+    },
+    "issued": {
+      "available": {
+        "feeds": 6880,
+        "measured": 0.39110157222820896,
+        "approximate": 0.3883608575524129,
+        "difference": -0.0027407146757960042,
+        "per_feed_rmse": 0.08406216122163282,
+        "exactly_equal": 0.25392441860465115,
+        "per_feed_correlation": 0.9404814823942205
+      },
+      "early": {
+        "feeds": 2069,
+        "measured": 0.39080576133831907,
+        "approximate": 0.386930856201347,
+        "difference": -0.003874905136972124,
+        "per_feed_rmse": 0.08330996047565212,
+        "exactly_equal": 0.24794586756887385,
+        "per_feed_correlation": 0.9440688216118247
+      },
+      "late": {
+        "feeds": 4811,
+        "measured": 0.39122878751217943,
+        "approximate": 0.3889758383870327,
+        "difference": -0.0022529491251467855,
+        "per_feed_rmse": 0.08438358792889396,
+        "exactly_equal": 0.25649553107462064,
+        "per_feed_correlation": 0.9388743963778187
+      }
+    }
+  },
+  "target_origin": "Earlier public submission scores on unlabeled test slates. Validation labels used only to evaluate the approximation."
+}

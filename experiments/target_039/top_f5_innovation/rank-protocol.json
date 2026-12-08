@@ -1,0 +1,7 @@
+{
+  "question": "Does an item's deviation from its expected f5 add usable signal for replacing first place on short feeds?",
+  "proposal": "Fixed top three from OOF or held r02, CatBoost and production LightGBM. Exclude the current r02 leader. Compare one exchange or keep the order. All arms use the same inference eligibility: <=50 candidates and at least one historical observation among the proposed pair.",
+  "arms": "All candidates use the common original proposal features and both current f4/f5. The past arm adds the causal historical state. Innovation adds the deviation from the production-only f5 forecast to that state. The matched extra-column control permutes deviations within split, category and lag bins, keeping support fixed.",
+  "fit": "All 7533 eligible earlier randomized feeds, dropping known held users. Regression of binary target difference, 64 iterations, identical LightGBM settings, inverse IDCG and number of proposals per feed. Use predicted expected discounted gain above zero at inference. No width threshold fitted on held data.",
+  "evaluation": "Sliced exact full NDCG on 2069 and 4811 official evaluation feeds, entire short-feed contribution overall and all shorter feeds only. Compare innovation vs past, shuffled and incumbent. Report known-label bound for swaps with one or both historical f5 observations. Purely offline."
+}

@@ -1,0 +1,147 @@
+{
+  "state": "completed",
+  "metrics": {
+    "tuning": {
+      "single_interleaved_vs_sequential": {
+        "baseline_ndcg": 0.37617539969296093,
+        "candidate_ndcg": 0.37691662980193785,
+        "delta_ndcg": 0.0007412301089769137,
+        "ci95": [
+          -0.0016890028874587781,
+          0.0031687545601918102
+        ],
+        "p_signflip_two_sided": 0.548,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 709,
+        "degraded_feeds": 672
+      },
+      "ensemble_interleaved_vs_sequential": {
+        "baseline_ndcg": 0.3798985915689381,
+        "candidate_ndcg": 0.3801810065829743,
+        "delta_ndcg": 0.0002824150140361377,
+        "ci95": [
+          -0.001015215102496504,
+          0.00165853327963039
+        ],
+        "p_signflip_two_sided": 0.688,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 479,
+        "degraded_feeds": 434
+      },
+      "ensemble_interleaved_vs_r02": {
+        "baseline_ndcg": 0.3786964730277443,
+        "candidate_ndcg": 0.3801810065829743,
+        "delta_ndcg": 0.0014845335552300433,
+        "ci95": [
+          -0.00031430701072802535,
+          0.003343569289486824
+        ],
+        "p_signflip_two_sided": 0.10775,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 605,
+        "degraded_feeds": 560
+      },
+      "ensemble_interleaved_vs_sid_51_119": {
+        "baseline_ndcg": 0.37880390188504537,
+        "candidate_ndcg": 0.3801810065829743,
+        "delta_ndcg": 0.001377104697928976,
+        "ci95": [
+          -0.00019568017728177674,
+          0.003034485231887133
+        ],
+        "p_signflip_two_sided": 0.0956,
+        "feeds": 2069,
+        "user_clusters": 2066,
+        "improved_feeds": 546,
+        "degraded_feeds": 524
+      }
+    },
+    "late": {
+      "single_interleaved_vs_sequential": {
+        "baseline_ndcg": 0.3780689874969046,
+        "candidate_ndcg": 0.37855411547399037,
+        "delta_ndcg": 0.000485127977085697,
+        "ci95": [
+          -0.0010498731328475416,
+          0.001948843651049534
+        ],
+        "p_signflip_two_sided": 0.5201,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 1552,
+        "degraded_feeds": 1561
+      },
+      "ensemble_interleaved_vs_sequential": {
+        "baseline_ndcg": 0.3794868680619871,
+        "candidate_ndcg": 0.3797623319691742,
+        "delta_ndcg": 0.00027546390718700763,
+        "ci95": [
+          -0.0006397926822124662,
+          0.0011894403000455558
+        ],
+        "p_signflip_two_sided": 0.5488,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 1000,
+        "degraded_feeds": 1060
+      },
+      "ensemble_interleaved_vs_r02": {
+        "baseline_ndcg": 0.37923958770993094,
+        "candidate_ndcg": 0.3797623319691742,
+        "delta_ndcg": 0.0005227442592431844,
+        "ci95": [
+          -0.0007963579075084922,
+          0.0018353493225435231
+        ],
+        "p_signflip_two_sided": 0.4429,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 1441,
+        "degraded_feeds": 1308
+      },
+      "ensemble_interleaved_vs_sid_51_119": {
+        "baseline_ndcg": 0.37992989190798493,
+        "candidate_ndcg": 0.3797623319691742,
+        "delta_ndcg": -0.00016755993881083169,
+        "ci95": [
+          -0.0013572019460319853,
+          0.0010255117544844144
+        ],
+        "p_signflip_two_sided": 0.784,
+        "feeds": 4811,
+        "user_clusters": 4809,
+        "improved_feeds": 1288,
+        "degraded_feeds": 1201
+      }
+    }
+  },
+  "provenance": {
+    "sequential": {
+      "run.json": "679976119bf8a590371602e3c5f2cddf4399e5ba3e51b9975cb4bbff7e8de199",
+      "model.pt": "a5fa5e7b85f91b74b6c36ac40ff3a8b0e46dbb688651dcbfd1969b8f92702199",
+      "validation_predictions.parquet": "816da8bd23f62587ca8a833b9aba31f74a753493d0c731aff581fe2ff8e3c011",
+      "submission.parquet": "ceba6113db53f6e1fb26e4c673298ddf37437b8499dcebaea704048d083ec3ce"
+    },
+    "interleaved": {
+      "run.json": "d88a16c75f2cb338abd3433d19e404fade4bacb6fef648c8545ffa65897c1547",
+      "model.pt": "ae4585ae28e88d6632238778829a55fffd51e72ede5e19a6052a4de501642286",
+      "validation_predictions.parquet": "da0987a1518e9c81716f2e5c1e028721812b8f732fd52b45e5d2760c46527c73",
+      "submission.parquet": "4b2a641c46d9e8d6e3d03a1beb84c99d1a82e7161c5d230f14607f50110aa819"
+    }
+  },
+  "test": {
+    "sequential": {
+      "file": "submission-joint-pilot-sequential.parquet",
+      "sha256": "514c405c81f74e98193f8b63ea3c58bb1bd9ac394fde5aa626b48b0e296450f2"
+    },
+    "interleaved": {
+      "file": "submission-joint-pilot-interleaved.parquet",
+      "sha256": "cd3bd9e79035e6c80fab7d2d66ab877641d3f11000a68ff53312465f9a0c1889"
+    }
+  },
+  "reference_sid_sha256": "0953d5718f4a86e760a01ea275368552b693b37b302fa6e26447cde7e87bc9e4",
+  "comparison": "Fixed final checkpoints. Each new member receives 25%; each archived r02 member receives 25%."
+}

@@ -1,0 +1,32 @@
+{
+  "state": "passed",
+  "polars_version": "1.35.2",
+  "synthetic_all512": {
+    "state": "passed",
+    "parts": 512,
+    "feeds": 512,
+    "candidates": 514,
+    "keys": [
+      "feed_id",
+      "item_id",
+      "pos"
+    ],
+    "repeated_feed_item_rows_preserved": 1
+  },
+  "rejections": {
+    "changed_pos": "Prepared keys/positions do not match raw candidates in part-00000.parquet",
+    "duplicate_triple": "Ambiguous prepared (feed_id,item_id,pos) in part-00000.parquet",
+    "negative_pos": "Missing/invalid prepared candidate position in part-00000.parquet"
+  },
+  "training_run": false,
+  "kaggle_neural_sha256": "edb74aced5ca0c7e6dcc64a0174f5fa7a94e51827b633126adbb4cdc58106e92",
+  "static_review": {
+    "preflight_before_seed_children": true,
+    "raw_prepared_exact_composite_key_coverage": true,
+    "global_raw_feed_uniqueness": true,
+    "owned_new_session_process_groups_only": true,
+    "stop_flag_serialized_with_child_launch_and_replacement": true,
+    "pending_seeds_cancelled_after_failure": true,
+    "campaign_completed_only_after_all_seeds_and_ensemble": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "sample_snapshots": 24,
+  "sample_events": 4351,
+  "batch_snapshots": 4,
+  "batch_tokens": 599,
+  "sample_distinct_ids": 2869,
+  "sample_learned_id_slots": 354,
+  "positive_fe_positions": 4135,
+  "positive_new_positions": 4298,
+  "targets_match_slow_reference": true,
+  "encoders": {
+    "v3": {
+      "dense_parameters": 7999873,
+      "id_dim": 64,
+      "id_bias": false,
+      "fe_loss": 6.627999782562256,
+      "new_loss": 5.833539962768555,
+      "supervised_per_head": [
+        128,
+        128
+      ],
+      "shared_negatives": 256,
+      "both_head_gradients": [
+        11.71098804473877,
+        5.8537516593933105
+      ],
+      "sparse_gradient": 0.026648957282304764,
+      "max_changes": [
+        3.337860107421875e-06,
+        3.337860107421875e-06,
+        3.3330172300338745e-05
+      ],
+      "unchanged_prefix_max_abs_error": 0.0,
+      "changed_suffix_max_abs_error": 3.199711322784424
+    },
+    "v4": {
+      "dense_parameters": 8024449,
+      "id_dim": 128,
+      "id_bias": true,
+      "fe_loss": 6.459670066833496,
+      "new_loss": 6.055256366729736,
+      "supervised_per_head": [
+        128,
+        128
+      ],
+      "shared_negatives": 256,
+      "both_head_gradients": [
+        7.3508195877075195,
+        4.878454685211182
+      ],
+      "sparse_gradient": 0.020177623257040977,
+      "max_changes": [
+        3.337860107421875e-06,
+        3.337860107421875e-06,
+        3.3328309655189514e-05
+      ],
+      "unchanged_prefix_max_abs_error": 0.0,
+      "changed_suffix_max_abs_error": 3.4399967193603516
+    }
+  },
+  "source_blobs": {
+    "seqenc.py": "a071b6eed2c9ad8aec8d001b9d8fef460dd0908d",
+    "train.py": "66e8070809d430e5176976fa84ed54245f48022f",
+    "build_corpus.py": "c9eae1af0e16657623775f0a4db6e7c85305ece3",
+    "build_multi_targets.py": "d5f5a8b7a84e875fe13528654c427412ef7a1178"
+  },
+  "threads": 1,
+  "device": "cpu",
+  "differences": "24-sequence micro-corpus, inference-time native train history vectors, frequency slots and noise priors internal to the micro-corpus; 256 shared negatives and 128 supervised positions/head on four donor sequences"
+}

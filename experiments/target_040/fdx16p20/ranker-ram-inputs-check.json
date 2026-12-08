@@ -1,0 +1,136 @@
+{
+  "train_feeds": 3151208,
+  "train_candidates": 246745836,
+  "full_packed_bytes": 13817766816,
+  "stored_dtype": "float16",
+  "source_numeric_dtype": "float32",
+  "item_embedding_dtype": "int8",
+  "columns": [
+    "seq_cv_invd20",
+    "seq_cv_pop",
+    "seq_cv_norm",
+    "it_hist_all_luo",
+    "it_hist_et1_luo",
+    "it_hist_et2_luo",
+    "it_hist_et3_luo",
+    "it_hist_et4_luo",
+    "ctx_nd_hcent",
+    "ctx_nd_knn_f1",
+    "ctx_nd_knn_h",
+    "ctx_nd_knn_h_dev",
+    "ctx_nd_knn_u",
+    "ctx_nd_knn_u_dev",
+    "ctx_nd_max",
+    "ctx_nd_top5h",
+    "ctx_nd_top5u",
+    "ctx_nd_ucent",
+    "ctx_hn_top1w",
+    "ctx_hn_rrw",
+    "ctx_hn_bestrk",
+    "ctx_hn_margin",
+    "ctx_hn_soft05",
+    "ctx_hn_e1_rrw",
+    "ctx_hs_mutual",
+    "ctx_hs_k128",
+    "ctx_hs_e1",
+    "ctx_hs_t10"
+  ],
+  "sample_batches": [
+    {
+      "feeds": 4,
+      "padded_candidates": 1216,
+      "history_width": 256
+    },
+    {
+      "feeds": 44,
+      "padded_candidates": 1408,
+      "history_width": 256
+    },
+    {
+      "feeds": 20,
+      "padded_candidates": 4480,
+      "history_width": 256
+    },
+    {
+      "feeds": 14,
+      "padded_candidates": 3136,
+      "history_width": 256
+    },
+    {
+      "feeds": 75,
+      "padded_candidates": 6000,
+      "history_width": 256
+    },
+    {
+      "feeds": 128,
+      "padded_candidates": 4096,
+      "history_width": 256
+    },
+    {
+      "feeds": 1,
+      "padded_candidates": 256,
+      "history_width": 128
+    },
+    {
+      "feeds": 32,
+      "padded_candidates": 8192,
+      "history_width": 256
+    },
+    {
+      "feeds": 32,
+      "padded_candidates": 4608,
+      "history_width": 256
+    }
+  ],
+  "byte_identical_batch_fields": [
+    "candidate_category",
+    "candidate_embedding",
+    "candidate_mask",
+    "candidate_no_embedding",
+    "candidate_numeric",
+    "candidate_row",
+    "candidate_unit",
+    "domain_mix",
+    "feed_index",
+    "feed_size",
+    "history_category",
+    "history_event_source",
+    "history_event_type",
+    "history_has_embedding",
+    "history_length",
+    "history_mask",
+    "history_unit",
+    "inputs",
+    "is_anonymous",
+    "position",
+    "target",
+    "user_embedding",
+    "user_unit"
+  ],
+  "packed_inputs_sample_sha256": "f0f31d32d34f9b3f9e8ef9b36fa94490a308291ba4139f52018a77698914a1ec",
+  "cpu_warm_median_ms": {
+    "old_dense": 1.0853309941012412,
+    "packed_dense": 0.05898298695683479,
+    "old_batch": 3.0022550199646503,
+    "packed_batch": 2.4731570156291127
+  },
+  "observed_io": {
+    "slice_pack": {
+      "read_bytes": 119279616,
+      "major_faults": 30
+    },
+    "old_dense": {
+      "read_bytes": 0,
+      "major_faults": 0
+    },
+    "packed_dense": {
+      "read_bytes": 0,
+      "major_faults": 0
+    }
+  },
+  "dense_file_backings_per_gather": {
+    "old": 28,
+    "packed": 0
+  },
+  "timing_scope": "Warm CPU gather on slices in three train windows. No GPU or training timing."
+}

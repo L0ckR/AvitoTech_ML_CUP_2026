@@ -1,0 +1,1353 @@
+{
+  "val_feeds": 14423,
+  "forward_timefit_feeds": 7492,
+  "early_feeds": 2069,
+  "late_feeds": 4811,
+  "numerical_features": 16,
+  "market_features": 12,
+  "priors": 23,
+  "interactions": 6,
+  "num_outer_folds": 5,
+  "experiments": {
+    "fdx-priors": {
+      "source": "fdx-priors",
+      "frozen_scores_sha256": "2503b3022fc3560b92e773a44d15b6954e2cbb8a50c424ff1f9192b7ea3dcbff",
+      "selection": "outer held buyers excluded from both inner early tuning and final fit; independent early-selected forward model for late",
+      "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "arms": {
+        "priors": {
+          "forward_config": {
+            "ndcg": 0.3954237046223858,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.39975920695022465,
+              "alpha": 0.4,
+              "ridge": 0.2
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.39295593509067983,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.39456563105123166,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3919182943894562,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3960265512152078,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3954237046223851,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.0013964888308595133,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.39657322480762874,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.0005009176546269481,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3950467771821472,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": -0.00012486570004970767,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3961092447585695,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 3.6937605567724386e-05,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-val-sha256": "5d3b94d3eeb1512d8f67390f9e7f5b9e81ca5d4784c37bd3fdc9104c87ade5e7",
+          "temporal-val-sha256": "64447bd6fcc61e27e8df42149713ab5949b44ca9bd853f860b131a0888147522",
+          "test-sha256": "9bcc7f07663d705373a15013402ba69aac54c408ccd8826d7c6364bf60e71c18"
+        },
+        "priors_numeric": {
+          "forward_config": {
+            "ndcg": 0.39505304907318917,
+            "alpha": 0.4,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3997425819628097,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.39406389549050086,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3940646576670573,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.392863438935366,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3954409633895546,
+              "alpha": 0.4,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3950530490731893,
+            "delta_vs_priors": -0.00037065554919662243,
+            "delta_vs_raw": 0.0010258332816628912,
+            "ci95_vs_priors": [
+              -0.0020370287750874757,
+              0.00134480541332587
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3960638765741255,
+            "delta_vs_priors": -0.0005093482335036951,
+            "delta_vs_raw": -8.430578876747071e-06,
+            "ci95_vs_priors": [
+              -0.0015795486546686369,
+              0.0005593696637499516
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3955259430693004,
+            "delta_vs_priors": 0.00047916588715320933,
+            "delta_vs_raw": 0.0003543001871035016,
+            "ci95_vs_priors": [
+              -0.00014043705420815694,
+              0.0011096480181596756
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.39656403002080415,
+            "delta_vs_priors": 0.0004547852622344667,
+            "delta_vs_raw": 0.0004917228678021909,
+            "ci95_vs_priors": [
+              -0.0006497382210758669,
+              0.0015776140721963244
+            ]
+          },
+          "oof-val-sha256": "98595c168b5a8bd0d84bb0965631f17e302241e135912c13dfeaf271591b3f28",
+          "temporal-val-sha256": "ced77ccb723623c782c7be0355150cc21c42485c45d2a51d514112532374c58f",
+          "test-sha256": "a6f829dbdc0aab9c36ecafd4f16d50e97aa07ec686231815326755e1e6aa6988"
+        },
+        "priors_market": {
+          "forward_config": {
+            "ndcg": 0.39514167794704796,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3999860839814913,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.39287797905411187,
+              "alpha": 0.4,
+              "ridge": 0.2
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3945533309526837,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3918275291807274,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3962128731098562,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3951416779470479,
+            "delta_vs_priors": -0.00028202667533784294,
+            "delta_vs_raw": 0.0011144621555216707,
+            "ci95_vs_priors": [
+              -0.0009688193489617384,
+              0.00043158032150354485
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3962283944055378,
+            "delta_vs_priors": -0.00034483040209079037,
+            "delta_vs_raw": 0.00015608725253615755,
+            "ci95_vs_priors": [
+              -0.0008588692668784561,
+              0.00016664744719092344
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.39510736346599123,
+            "delta_vs_priors": 6.058628384393198e-05,
+            "delta_vs_raw": -6.427941620577573e-05,
+            "ci95_vs_priors": [
+              -0.0003760805790296779,
+              0.0004704366835447867
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3959099493251787,
+            "delta_vs_priors": -0.00019929543339104925,
+            "delta_vs_raw": -0.00016235782782332485,
+            "ci95_vs_priors": [
+              -0.0008058468802527217,
+              0.00043456296103922085
+            ]
+          },
+          "oof-val-sha256": "e353120e0b44f8d7060fbf2abcb55ae42126a932a690c00a23607ab089591e8f",
+          "temporal-val-sha256": "51a548beba94b90def0e6e46bba520eca17a34a69ad766d8d61a8b69964721ce",
+          "test-sha256": "cd03ccb3dc9d7e78934ca9913926cc6ed1c47a00249e2c44c61f0cd1afeb3b8e"
+        },
+        "joint": {
+          "forward_config": {
+            "ndcg": 0.39493226588142394,
+            "alpha": 0.4,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3995000113894667,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.3937159447412236,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.39405969387940176,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.39246287103191696,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.39557815708724126,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3949322658814235,
+            "delta_vs_priors": -0.0004914387409618104,
+            "delta_vs_raw": 0.000905050089897703,
+            "ci95_vs_priors": [
+              -0.002246814006236212,
+              0.001320862190235544
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3960711030006091,
+            "delta_vs_priors": -0.000502121807020113,
+            "delta_vs_raw": -1.2041523931647418e-06,
+            "ci95_vs_priors": [
+              -0.0016933764154665948,
+              0.0006598990556474134
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3953586938533287,
+            "delta_vs_priors": 0.00031191667118142026,
+            "delta_vs_raw": 0.00018705097113171258,
+            "ci95_vs_priors": [
+              -0.00028778604247603495,
+              0.000973757256384798
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.39602825079336823,
+            "delta_vs_priors": -8.099396520184754e-05,
+            "delta_vs_raw": -4.405635963412321e-05,
+            "ci95_vs_priors": [
+              -0.0012151458385237165,
+              0.0011015250644507576
+            ]
+          },
+          "oof-val-sha256": "b61a33afdd69aa0f53d43295239dcc47adec7adbd3fbd0c9e5014cdfffb15b58",
+          "temporal-val-sha256": "9c15054bf2ecc94947a42c33d4aa402937e746cc75e2191e25814b6d2f662a82",
+          "test-sha256": "3b069ba0652b427107d15b3c2eb58e6bd70150ee2f0479b29e699547d5b32664"
+        }
+      },
+      "prediction_directory": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_catalog/nested/fdx-priors"
+    },
+    "previous20": {
+      "source": "previous20",
+      "frozen_scores_sha256": "af6a7df06c08a79f2bfd80bf98bc63e3dfdb43fdd0c89b25e3f96487555f40bb",
+      "selection": "outer held buyers excluded from both inner early tuning and final fit; independent early-selected forward model for late",
+      "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "arms": {
+        "priors": {
+          "forward_config": {
+            "ndcg": 0.3872305791574314,
+            "alpha": 1.0,
+            "ridge": 0.2
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3909629392083027,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.386189342412387,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3852074247397911,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3857677333803492,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3868017427361353,
+              "alpha": 1.0,
+              "ridge": 0.2
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.38723057915743125,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.001192973022965671,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3895210967576858,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": -0.0013433058645576017,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3879581165502641,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": -0.0003234736225653812,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3896329933910287,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": -0.0012314092312158732,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-val-sha256": "f1efae323bd97d729297a576c5e52816faefd2fb39a4063ccefaf16fac3a584c",
+          "temporal-val-sha256": "58d220f21d45e586b1ddfcb6acdf1bfe2c1f58c55c11a857868db633cc652086",
+          "test-sha256": "9901df59f6fb342f75d3842bcd7fe49e16699147864e9f53a59adca855b012b0"
+        },
+        "priors_numeric": {
+          "forward_config": {
+            "ndcg": 0.38869151933560947,
+            "alpha": 1.0,
+            "ridge": 0.2
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3924768981511454,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.38877444339605743,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3863546526589039,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3882049083406098,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3881062472991614,
+              "alpha": 1.0,
+              "ridge": 0.2
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3886915193356096,
+            "delta_vs_priors": 0.0014609401781780632,
+            "delta_vs_raw": 0.002653913201143734,
+            "ci95_vs_priors": [
+              -0.00046898619550689676,
+              0.003406224772945703
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3892420964450004,
+            "delta_vs_priors": -0.00027900031268539516,
+            "delta_vs_raw": -0.0016223061772429968,
+            "ci95_vs_priors": [
+              -0.001890619539065636,
+              0.0012943211928379958
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3886945493135023,
+            "delta_vs_priors": 0.0007364327632380428,
+            "delta_vs_raw": 0.00041295914067266163,
+            "ci95_vs_priors": [
+              -9.510977082592237e-05,
+              0.0015629729094288629
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.38958970431469114,
+            "delta_vs_priors": -4.328907633656969e-05,
+            "delta_vs_raw": -0.001274698307552443,
+            "ci95_vs_priors": [
+              -0.001548802233711655,
+              0.0014295063540057035
+            ]
+          },
+          "oof-val-sha256": "3299b0f02783b57d70ba2d72ce89fb66cb76d3a085c7a897564837d9bd5cf6db",
+          "temporal-val-sha256": "a5baaf22ff47d4b0c4f008becb735c27772e0cd445a949c7e4a27040368a0dfa",
+          "test-sha256": "e28d51c65fc52b8fec4276236c94b9d4f637b55b452276b3ebda4c7990e1081a"
+        },
+        "priors_market": {
+          "forward_config": {
+            "ndcg": 0.38714808259716194,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3910155307480867,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.3867801787785707,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3851433057093269,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3861003019589658,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3876213781605873,
+              "alpha": 1.0,
+              "ridge": 0.2
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.38714808259716144,
+            "delta_vs_priors": -8.249656026944876e-05,
+            "delta_vs_raw": 0.0011104764626962223,
+            "ci95_vs_priors": [
+              -0.0013436308302127243,
+              0.0012887432053846964
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3900981597371939,
+            "delta_vs_priors": 0.0005770629795081544,
+            "delta_vs_raw": -0.0007662428850494472,
+            "ci95_vs_priors": [
+              -0.00040684795185385935,
+              0.0015222363523248437
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3882711604398456,
+            "delta_vs_priors": 0.0003130438895814741,
+            "delta_vs_raw": -1.042973298390695e-05,
+            "ci95_vs_priors": [
+              -0.0001133070859690092,
+              0.000726230297101347
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.38994181711000103,
+            "delta_vs_priors": 0.0003088237189739262,
+            "delta_vs_raw": -0.000922585512241947,
+            "ci95_vs_priors": [
+              -0.0004480892219129225,
+              0.001108872816633706
+            ]
+          },
+          "oof-val-sha256": "065880bd5a9cbaef01112dd9c6097bdeaaf9d618ca5e53ac2f038f683be1aca1",
+          "temporal-val-sha256": "a448264a227d8793b40d5e63451b97d208cb9bc396f038ab5a15b95b6778404c",
+          "test-sha256": "6d0150835d6947ce4df094ef06f0262be59e881fd54b277e7428bdb0c75f4e02"
+        },
+        "joint": {
+          "forward_config": {
+            "ndcg": 0.388482636729281,
+            "alpha": 1.0,
+            "ridge": 0.2
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3913378861898179,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.3875667885328785,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.38584294487568366,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3873522239804266,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.389272704102844,
+              "alpha": 1.0,
+              "ridge": 0.2
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.38848263672928146,
+            "delta_vs_priors": 0.0012520575718496356,
+            "delta_vs_raw": 0.0024450305948153063,
+            "ci95_vs_priors": [
+              -0.0008433361506389548,
+              0.003311292272402872
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.38943640065082236,
+            "delta_vs_priors": -8.469610686336027e-05,
+            "delta_vs_raw": -0.001428001971420962,
+            "ci95_vs_priors": [
+              -0.0017070515514017658,
+              0.0014475243573069264
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3883048590933717,
+            "delta_vs_priors": 0.0003467425431076287,
+            "delta_vs_raw": 2.3268920542247702e-05,
+            "ci95_vs_priors": [
+              -0.0004988892465435219,
+              0.0011397196387122799
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3895650248839323,
+            "delta_vs_priors": -6.796850709571122e-05,
+            "delta_vs_raw": -0.0012993777383115844,
+            "ci95_vs_priors": [
+              -0.0015022764439636292,
+              0.0014268953359834649
+            ]
+          },
+          "oof-val-sha256": "b9f3c9cf1099dfe7d67434b54f90e0c021ea9376219c389770bcfd20dd5a0d29",
+          "temporal-val-sha256": "d19567a7bddae387a345d7bc4322430377849149b150c3bcb982c3f060d70954",
+          "test-sha256": "78d440c2d0b1a4e336fdc3a7eb29148bdeb34c070ac627dfb7ac05c3463cb6d1"
+        }
+      },
+      "prediction_directory": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_catalog/nested/previous20"
+    },
+    "strict-e125": {
+      "source": "strict-e125",
+      "frozen_scores_sha256": "7608e47b6bef1ca576aec8df585a77c8fdf51159b367fa5579a940f274d7dd66",
+      "selection": "outer held buyers excluded from both inner early tuning and final fit; independent early-selected forward model for late",
+      "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "arms": {
+        "priors": {
+          "forward_config": {
+            "ndcg": 0.3710472712387186,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.37302211487630005,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.3709842640444349,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3673864517184054,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3739131231746885,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.37262052076282276,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.37104727123871917,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.003968879175486467,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3740952594728665,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.0034730242232125542,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3731652531152474,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.002178116213530608,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3733889299668656,
+            "delta_vs_priors": 0.0,
+            "delta_vs_raw": 0.0027666947172126513,
+            "ci95_vs_priors": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-val-sha256": "b3fad906a095ad1ccd34ac885c64b72583f78e837cdeed9c111ec8ebf1e89c0e",
+          "temporal-val-sha256": "949c64a7a70094c051009592d2f974a05f0f41a3872e3f388eb31b1e84736036",
+          "test-sha256": "f3c498c4f423e6ed635d982f1787fdd66ae0ce9699daa0f697db43fe188864d7"
+        },
+        "priors_numeric": {
+          "forward_config": {
+            "ndcg": 0.3712995341112953,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.37371259928046835,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.37130377171316004,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3697759365755773,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3739230988423575,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3743222343365464,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3712995341112948,
+            "delta_vs_priors": 0.0002522628725766952,
+            "delta_vs_raw": 0.0042211420480631635,
+            "ci95_vs_priors": [
+              -0.0015316787292509741,
+              0.0020947120371987045
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.37302940284739255,
+            "delta_vs_priors": -0.001065856625472914,
+            "delta_vs_raw": 0.00240716759773964,
+            "ci95_vs_priors": [
+              -0.0024832529831793977,
+              0.0003842905507022447
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3730870984505602,
+            "delta_vs_priors": -7.815466468738219e-05,
+            "delta_vs_raw": 0.0020999615488432257,
+            "ci95_vs_priors": [
+              -0.0008166120194611556,
+              0.0006983037211045812
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3739601831127509,
+            "delta_vs_priors": 0.0005712531458843282,
+            "delta_vs_raw": 0.003337947863096979,
+            "ci95_vs_priors": [
+              -0.0007706530999720289,
+              0.001907963174347702
+            ]
+          },
+          "oof-val-sha256": "706725d1e177c260067b0d765edec5984113c6228be3f3241b2e4107e38c41fd",
+          "temporal-val-sha256": "6d2cc782223bc8727f9529f16a1d967d6ea3c6b304424ea0d3a21ae0121ab74a",
+          "test-sha256": "4bb74444ce89cdc1c68c58487dcead70579b50445918963c437ff664b47f9760"
+        },
+        "priors_market": {
+          "forward_config": {
+            "ndcg": 0.3713689330980025,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3733487087581444,
+              "alpha": 0.15,
+              "ridge": 0.2
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.37186189800544966,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3690844971479003,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.37315299429139376,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.37274757887153687,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.3713689330980021,
+            "delta_vs_priors": 0.00032166185928396185,
+            "delta_vs_raw": 0.00429054103477043,
+            "ci95_vs_priors": [
+              -0.0016008872283213727,
+              0.002284544459783968
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.374156572533972,
+            "delta_vs_priors": 6.131306110510595e-05,
+            "delta_vs_raw": 0.0035343372843176604,
+            "ci95_vs_priors": [
+              -0.0011421023003137997,
+              0.0013069502713757763
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3732897340475097,
+            "delta_vs_priors": 0.0001244809322620756,
+            "delta_vs_raw": 0.002302597145792683,
+            "ci95_vs_priors": [
+              -0.0005497821193817925,
+              0.0008137810300759859
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.37500735038396954,
+            "delta_vs_priors": 0.001618420417102641,
+            "delta_vs_raw": 0.004385115134315292,
+            "ci95_vs_priors": [
+              0.00039022608862842955,
+              0.002827655635560811
+            ]
+          },
+          "oof-val-sha256": "46515eccf070b45ee114116575d0138361e47b0c2398aebd70b7648bf399b825",
+          "temporal-val-sha256": "4acd8f0b25b0524d068645046b645327dee4aff3e16f4431f79fdcc0b764e14c",
+          "test-sha256": "9e037c8e92670ca70508b27ccee22c846ddeba991d8065367c13d63e21fc6627"
+        },
+        "joint": {
+          "forward_config": {
+            "ndcg": 0.37164830066368904,
+            "alpha": 1.0,
+            "ridge": 1.0
+          },
+          "folds": [
+            {
+              "fold": 0,
+              "held": 2886,
+              "inner": 1631,
+              "ndcg": 0.3739140429812651,
+              "alpha": 0.4,
+              "ridge": 1.0
+            },
+            {
+              "fold": 1,
+              "held": 2885,
+              "inner": 1647,
+              "ndcg": 0.3718346473330563,
+              "alpha": 1.0,
+              "ridge": 1.0
+            },
+            {
+              "fold": 2,
+              "held": 2886,
+              "inner": 1643,
+              "ndcg": 0.3690770201253639,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 3,
+              "held": 2884,
+              "inner": 1645,
+              "ndcg": 0.3738651687504727,
+              "alpha": 1.0,
+              "ridge": 0.2
+            },
+            {
+              "fold": 4,
+              "held": 2882,
+              "inner": 1646,
+              "ndcg": 0.3727157128494633,
+              "alpha": 1.0,
+              "ridge": 1.0
+            }
+          ],
+          "temporal-early": {
+            "ndcg": 0.37164830066368904,
+            "delta_vs_priors": 0.0006010294249704132,
+            "delta_vs_raw": 0.0045699086004568805,
+            "ci95_vs_priors": [
+              -0.0017697025618585108,
+              0.0029787810473820716
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.3732279890744005,
+            "delta_vs_priors": -0.0008672703984661666,
+            "delta_vs_raw": 0.002605753824746388,
+            "ci95_vs_priors": [
+              -0.0024963585966194016,
+              0.0007328548462532792
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3736132114149859,
+            "delta_vs_priors": 0.00044795829973833976,
+            "delta_vs_raw": 0.0026260745132689473,
+            "ci95_vs_priors": [
+              -0.0005210777272905955,
+              0.001389318953268001
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.3747539534140381,
+            "delta_vs_priors": 0.001365023447171047,
+            "delta_vs_raw": 0.004131718164383698,
+            "ci95_vs_priors": [
+              -0.0003529970966409072,
+              0.0029478549776581716
+            ]
+          },
+          "oof-val-sha256": "54bba5c9328a755e05671876cede57a6173dd44cb032864338734123bb9cb6c1",
+          "temporal-val-sha256": "f5f6e48f1c80f2aa0d3592c594d9a080141b8cdc898a4a2885cb56a9c16362ad",
+          "test-sha256": "6f4a1cd78a7be4ab7061f3cdc1896f3537f6b857812b7647acc2e0f4fadb31e0"
+        }
+      },
+      "prediction_directory": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_catalog/nested/strict-e125"
+    },
+    "original-fdx-listwise": {
+      "optimizer": "existing dec04_signal.fit.fit L-BFGS, fixed ridge 0.006; source-only FDX; fit period only for every outer training; alpha selected excluding outer buyers",
+      "organizer_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+      "arms": {
+        "priors": {
+          "folds": [
+            {
+              "fold": -1,
+              "fit": 7492,
+              "tune": 2069,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.3940272157915262,
+                "0.25": 0.3948686022707782,
+                "0.5": 0.3943695260198635,
+                "1.0": 0.3934111603764856,
+                "2.0": 0.39336444226100464
+              }
+            },
+            {
+              "fold": 0,
+              "fit": 5995,
+              "tune": 1644,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.3992596685430873,
+                "0.25": 0.3997522495479057,
+                "0.5": 0.3995111830375919,
+                "1.0": 0.397853208488838,
+                "2.0": 0.39670873855371486
+              }
+            },
+            {
+              "fold": 1,
+              "fit": 5978,
+              "tune": 1659,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.39268634266873115,
+                "0.25": 0.39320374125461705,
+                "0.5": 0.3924510165319764,
+                "1.0": 0.39123079736688393,
+                "2.0": 0.39016904063329966
+              }
+            },
+            {
+              "fold": 2,
+              "fit": 5977,
+              "tune": 1657,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.3931550805438808,
+                "0.25": 0.3935527384211286,
+                "0.5": 0.39273604990959504,
+                "1.0": 0.3924245452573429,
+                "2.0": 0.3915437562467496
+              }
+            },
+            {
+              "fold": 3,
+              "fit": 6036,
+              "tune": 1656,
+              "alpha": 2.0,
+              "grid": {
+                "0.0": 0.39040001623834664,
+                "0.25": 0.391213016320605,
+                "0.5": 0.39139103285466015,
+                "1.0": 0.3907108473365352,
+                "2.0": 0.3915051842022338
+              }
+            },
+            {
+              "fold": 4,
+              "fit": 5982,
+              "tune": 1660,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.39467428010030026,
+                "0.25": 0.3958113252392353,
+                "0.5": 0.39536656011601756,
+                "1.0": 0.39479211523482277,
+                "2.0": 0.3935741095804574
+              }
+            }
+          ],
+          "oof-early": {
+            "ndcg": 0.3919426135489302,
+            "delta_vs_priors": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.39658980117087683,
+            "delta_vs_priors": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.3951808003408672,
+            "delta_vs_priors": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "temporal-early": {
+            "ndcg": 0.3948686022707779,
+            "delta_vs_priors": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.39692396110786643,
+            "delta_vs_priors": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "oof-val-sha256": "c4d2a8fb0be90282a7f6ae81e9346c25d8eb937973e4419105ed8e19042d0a9e",
+          "temporal-val-sha256": "3407f25aa5364016616328a331f4244800f5a3c96d88c20546d524dfad0fae69",
+          "test-sha256": "aa3b6767ac82da8bc8e359b5f3cccd40e4a2f05856a0d6f5a1a5a6f05f9fe269"
+        },
+        "joint": {
+          "folds": [
+            {
+              "fold": -1,
+              "fit": 7492,
+              "tune": 2069,
+              "alpha": 0.5,
+              "grid": {
+                "0.0": 0.3940272157915262,
+                "0.25": 0.39403912201605545,
+                "0.5": 0.3943939825723632,
+                "1.0": 0.39363928616757954,
+                "2.0": 0.39108935603791395
+              }
+            },
+            {
+              "fold": 0,
+              "fit": 5995,
+              "tune": 1644,
+              "alpha": 0.0,
+              "grid": {
+                "0.0": 0.3992596685430873,
+                "0.25": 0.3987983631711728,
+                "0.5": 0.39916467553603363,
+                "1.0": 0.3988263964991562,
+                "2.0": 0.39365729018939527
+              }
+            },
+            {
+              "fold": 1,
+              "fit": 5978,
+              "tune": 1659,
+              "alpha": 0.25,
+              "grid": {
+                "0.0": 0.39268634266873115,
+                "0.25": 0.39296542539982515,
+                "0.5": 0.3927674029722919,
+                "1.0": 0.3904529647446946,
+                "2.0": 0.38791543882086205
+              }
+            },
+            {
+              "fold": 2,
+              "fit": 5977,
+              "tune": 1657,
+              "alpha": 0.5,
+              "grid": {
+                "0.0": 0.3931550805438808,
+                "0.25": 0.3933133855122583,
+                "0.5": 0.39413724104917747,
+                "1.0": 0.39211965784347935,
+                "2.0": 0.38951531739942885
+              }
+            },
+            {
+              "fold": 3,
+              "fit": 6036,
+              "tune": 1656,
+              "alpha": 1.0,
+              "grid": {
+                "0.0": 0.39040001623834664,
+                "0.25": 0.3911662748876767,
+                "0.5": 0.3914246021756228,
+                "1.0": 0.3923642892426257,
+                "2.0": 0.3902868055251778
+              }
+            },
+            {
+              "fold": 4,
+              "fit": 5982,
+              "tune": 1660,
+              "alpha": 1.0,
+              "grid": {
+                "0.0": 0.39467428010030026,
+                "0.25": 0.3945491748374304,
+                "0.5": 0.3955710903220428,
+                "1.0": 0.3963414958185877,
+                "2.0": 0.39210739545744294
+              }
+            }
+          ],
+          "oof-early": {
+            "ndcg": 0.3920168016257622,
+            "delta_vs_priors": 7.418807683128274e-05,
+            "ci95": [
+              -0.0022282720182735583,
+              0.0023238753612385503
+            ]
+          },
+          "oof-late": {
+            "ndcg": 0.39602153537815843,
+            "delta_vs_priors": -0.0005682657927191852,
+            "ci95": [
+              -0.0022712468386533293,
+              0.0012022875087402934
+            ]
+          },
+          "oof-all": {
+            "ndcg": 0.39501494920959157,
+            "delta_vs_priors": -0.00016585113127524082,
+            "ci95": [
+              -0.001115678574320524,
+              0.0007866334182442565
+            ]
+          },
+          "temporal-early": {
+            "ndcg": 0.3943939825723636,
+            "delta_vs_priors": -0.0004746196984149099,
+            "ci95": [
+              -0.002535133797300105,
+              0.0014181155846805904
+            ]
+          },
+          "temporal-late": {
+            "ndcg": 0.39672280540126875,
+            "delta_vs_priors": -0.00020115570659771278,
+            "ci95": [
+              -0.001517400416654386,
+              0.0010808249010170923
+            ]
+          },
+          "oof-val-sha256": "047e2cad3d537a87e3a2b5e99c72eee0dd55833d19ee3d785ee1b46977eaf081",
+          "temporal-val-sha256": "e2f83eef1957f110e91672e2a73053e96f9f20f8befc54a31cc585fd28bfee0d",
+          "test-sha256": "350f0c324201f629029d1a26466bf072456d0cd2e7d90b6d05117179081471e9"
+        }
+      },
+      "prediction_directory": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_catalog/nested-original-fdx"
+    }
+  }
+}

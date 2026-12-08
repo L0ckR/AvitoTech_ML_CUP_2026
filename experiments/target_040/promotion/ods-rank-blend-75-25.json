@@ -1,0 +1,39 @@
+{
+  "file": "submission-blend-lambdamart75-swa51225.parquet",
+  "sha256": "94e04ca98b4bfd547fbaca6424d1a1eccdb8b67096dc1db983739ac00632389d",
+  "weights": {
+    "swa512": 0.25,
+    "lambdamart": 0.75
+  },
+  "parents": [
+    {
+      "file": "submission-graph-mean-pool-512.parquet",
+      "sha256": "cba3ea669166abdb8fd8b4c226e96dd83cfe4ebbbb791c9058bc023f31a570f8",
+      "public_ndcg": "0.3805165794007989"
+    },
+    {
+      "file": "submission-lambdamart-testmix-graph512-student64.parquet",
+      "sha256": "d5399184d8892b4de5835f4983e7dd7903d382369aeb0da556faa9c458ba63ca",
+      "public_ndcg": "0.38384596840327095"
+    }
+  ],
+  "rows": 2904806,
+  "feeds": 28595,
+  "test_differences": {
+    "swa512": {
+      "first_changed": 9093,
+      "any_rank_changed": 27993,
+      "mean_top10_overlap": 0.8603217345689808
+    },
+    "lambdamart": {
+      "first_changed": 1119,
+      "any_rank_changed": 23936,
+      "mean_top10_overlap": 0.9620912746983739
+    }
+  },
+  "integer_rank_replay": true,
+  "template_order_verified": true,
+  "local_ndcg": null,
+  "public_ndcg": null,
+  "evaluation": "Candidate-level validation scores of the issued SWA512 file are unavailable."
+}

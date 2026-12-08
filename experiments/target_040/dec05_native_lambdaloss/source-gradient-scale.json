@@ -1,0 +1,48 @@
+{
+  "scope": "unrepeated 7492 forward fit feeds, frozen source inference logits without dropout",
+  "weights_sha256": "16a2aae5a60a7a746e71a88644dba26deffc7aa479653b92a81ab8b12825dce2",
+  "score_sha256": "99008c106403e75c65945df60b76938182c97e2c0d756454a3b76efadf8760ee",
+  "fit_sha256": "804a3db91233f70a09c510290f823b271dacccbbaea2f0845d11171d20656275",
+  "groups": {
+    "all": {
+      "feeds": 7492,
+      "mean_grad_l1": {
+        "ce": 0.029374482459515613,
+        "scaled_lambda": 0.01849788893645162,
+        "hybrid": 0.026111182286830383
+      },
+      "weighted_lambda_to_ce_l1_contribution": 0.26988276978076925,
+      "median_lambda_to_ce_l1": 0.4695281831052829
+    },
+    "M<=32": {
+      "feeds": 2289,
+      "mean_grad_l1": {
+        "ce": 0.027164431111795548,
+        "scaled_lambda": 0.03076776145475681,
+        "hybrid": 0.0282443838628731
+      },
+      "weighted_lambda_to_ce_l1_contribution": 0.48542093248123486,
+      "median_lambda_to_ce_l1": 0.9813144004357366
+    },
+    "33<=M<=128": {
+      "feeds": 3027,
+      "mean_grad_l1": {
+        "ce": 0.030057599407127402,
+        "scaled_lambda": 0.016184351689501594,
+        "hybrid": 0.02589562509183966
+      },
+      "weighted_lambda_to_ce_l1_contribution": 0.2307619657219658,
+      "median_lambda_to_ce_l1": 0.44234655959296926
+    },
+    "M>128": {
+      "feeds": 2176,
+      "mean_grad_l1": {
+        "ce": 0.03074902866103693,
+        "scaled_lambda": 0.008809166074373102,
+        "hybrid": 0.024167061524732556
+      },
+      "weighted_lambda_to_ce_l1_contribution": 0.12277971218651595,
+      "median_lambda_to_ce_l1": 0.23990749615757456
+    }
+  }
+}

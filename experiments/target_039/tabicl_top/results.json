@@ -1,0 +1,207 @@
+{
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "versions": {
+    "tabicl": "2.2.0",
+    "torch": "2.8.0+cu128",
+    "scikit-learn": "1.7.2"
+  },
+  "features": [
+    "embedding_cosine",
+    "history_cosine_max",
+    "history_cosine_mean",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "feed_category_count",
+    "f1_feed_rank",
+    "f2_feed_rank",
+    "f3_feed_rank",
+    "f4_feed_rank",
+    "f5_feed_rank",
+    "f1_feed_diff",
+    "f2_feed_diff",
+    "f3_feed_diff",
+    "f4_feed_diff",
+    "f5_feed_diff",
+    "r02_seed666_rank",
+    "r02_seed42_rank",
+    "r02_seed2026_rank",
+    "item_norm",
+    "r02_mean_rank",
+    "gap_from_first",
+    "feed_size",
+    "shortlist_position"
+  ],
+  "fit_feeds": 1600,
+  "fit_candidates": 8000,
+  "shortlist": 5,
+  "fit_positive_fraction": 0.12275,
+  "seed": 846,
+  "score_artifact_sha256": {
+    "fit-666": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+    "fit-42": "13a2dddb170f6b08d299b09f56be4ca75f9562338284fb6b5aee02bace8db2d1",
+    "fit-2026": "8c412960e8494468b5fc6d2255f22cd71c33c11b05e6ecdd916f9e79217cd08d",
+    "holdout-666": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+    "holdout-42": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+    "holdout-2026": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325"
+  },
+  "evaluation": {
+    "early": {
+      "short_feeds": 844,
+      "ndcg": {
+        "r02": 0.5016207589254611,
+        "boost": 0.477151644384569,
+        "tabicl": 0.48899058483291014
+      },
+      "comparisons": {
+        "tabicl_vs_r02": {
+          "delta_ndcg": -0.01263017409255091,
+          "ci95": [
+            -0.021506336665903462,
+            -0.0042194888078199815
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 102,
+          "degraded_feeds": 124,
+          "whole_slice_delta_ndcg": -0.005152183148435461
+        },
+        "tabicl_vs_boost": {
+          "delta_ndcg": 0.011838940448341195,
+          "ci95": [
+            0.00048378053599921415,
+            0.023352053581329548
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 181,
+          "degraded_feeds": 134,
+          "whole_slice_delta_ndcg": 0.004829417949927486
+        },
+        "boost_vs_r02": {
+          "delta_ndcg": -0.024469114540892106,
+          "ci95": [
+            -0.03729964947925918,
+            -0.011380389796307096
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 844,
+          "feeds": 844,
+          "improved_feeds": 133,
+          "degraded_feeds": 195,
+          "whole_slice_delta_ndcg": -0.009981601098362948
+        }
+      },
+      "shortlist_diagnostics": {
+        "r02": {
+          "head_positive_rate": 0.20853080568720378,
+          "balanced_within_shortlist_pair_accuracy": 0.6051255230125523,
+          "pair_informative_feeds": 478
+        },
+        "boost": {
+          "head_positive_rate": 0.15639810426540285,
+          "balanced_within_shortlist_pair_accuracy": 0.5545676429567644,
+          "pair_informative_feeds": 478
+        },
+        "tabicl": {
+          "head_positive_rate": 0.17654028436018956,
+          "balanced_within_shortlist_pair_accuracy": 0.5822873082287308,
+          "pair_informative_feeds": 478
+        }
+      },
+      "binary_diagnostics": {
+        "boost": {
+          "log_loss": 0.3918293802716579,
+          "roc_auc": 0.585911463367485
+        },
+        "tabicl": {
+          "log_loss": 0.36465463022534667,
+          "roc_auc": 0.6313713512468587
+        }
+      }
+    },
+    "late": {
+      "short_feeds": 2015,
+      "ndcg": {
+        "r02": 0.4865571063439169,
+        "boost": 0.4676284963423028,
+        "tabicl": 0.4814250811390044
+      },
+      "comparisons": {
+        "tabicl_vs_r02": {
+          "delta_ndcg": -0.005132025204912546,
+          "ci95": [
+            -0.011088952261576013,
+            0.0009525410380836549
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 233,
+          "degraded_feeds": 252,
+          "whole_slice_delta_ndcg": -0.002149455578444976
+        },
+        "tabicl_vs_boost": {
+          "delta_ndcg": 0.013796584796701603,
+          "ci95": [
+            0.0068709478771335885,
+            0.020713720475519195
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 389,
+          "degraded_feeds": 291,
+          "whole_slice_delta_ndcg": 0.005778449047049205
+        },
+        "boost_vs_r02": {
+          "delta_ndcg": -0.018928610001614152,
+          "ci95": [
+            -0.027129137969508034,
+            -0.010967440225396847
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2015,
+          "feeds": 2015,
+          "improved_feeds": 300,
+          "degraded_feeds": 434,
+          "whole_slice_delta_ndcg": -0.007927904625494182
+        }
+      },
+      "shortlist_diagnostics": {
+        "r02": {
+          "head_positive_rate": 0.17220843672456576,
+          "balanced_within_shortlist_pair_accuracy": 0.5945103406326033,
+          "pair_informative_feeds": 1096
+        },
+        "boost": {
+          "head_positive_rate": 0.13746898263027296,
+          "balanced_within_shortlist_pair_accuracy": 0.5424270072992701,
+          "pair_informative_feeds": 1096
+        },
+        "tabicl": {
+          "head_positive_rate": 0.16327543424317617,
+          "balanced_within_shortlist_pair_accuracy": 0.5813564476885644,
+          "pair_informative_feeds": 1096
+        }
+      },
+      "binary_diagnostics": {
+        "boost": {
+          "log_loss": 0.37802490047389603,
+          "roc_auc": 0.5877771187251225
+        },
+        "tabicl": {
+          "log_loss": 0.3508548982000864,
+          "roc_auc": 0.632901023774663
+        }
+      }
+    }
+  }
+}

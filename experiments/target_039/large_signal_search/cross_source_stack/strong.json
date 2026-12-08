@@ -1,0 +1,151 @@
+{
+  "split": "val",
+  "file": "/tmp/avito-cross-source-stack/strong-val.parquet",
+  "sha256": "b474de02e4bc808a6dcb23250b7fc28c986337a0766aebb06e57cc1b3f1aa048",
+  "rows": 1389971,
+  "feeds": 14423,
+  "columns": [
+    "feed_id",
+    "item_id",
+    "r02_source",
+    "catboost_source",
+    "organizer16_sensitivity",
+    "hstu_source",
+    "softmax_source",
+    "hstu_noaux_source"
+  ],
+  "primary_columns": [
+    "r02_source",
+    "catboost_source",
+    "hstu_source"
+  ],
+  "source_buyer_overlap": {
+    "r02_source": {
+      "train_feeds": 3151208,
+      "validation_known_users": 4369,
+      "validation_known_feeds": 7156,
+      "test_known_users": 8262,
+      "test_known_feeds": 13341,
+      "anonymous_source_feeds": 123904
+    },
+    "hstu_family": {
+      "train_feeds": 3144052,
+      "validation_known_users": 0,
+      "validation_known_feeds": 0,
+      "test_known_users": 8208,
+      "test_known_feeds": 13218,
+      "anonymous_source_feeds": 123904
+    },
+    "catboost_source": {
+      "train_feeds": 3144046,
+      "validation_known_users": 0,
+      "validation_known_feeds": 0,
+      "test_known_users": 8208,
+      "test_known_feeds": 13218,
+      "anonymous_source_feeds": 123904
+    },
+    "organizer16_sensitivity": {
+      "train_feeds": 98444,
+      "validation_known_users": 227,
+      "validation_known_feeds": 229,
+      "test_known_users": 431,
+      "test_known_feeds": 442,
+      "anonymous_source_feeds": 3882
+    }
+  },
+  "sensitivity": [
+    "softmax_source",
+    "hstu_noaux_source",
+    "organizer16_sensitivity"
+  ],
+  "r02": {
+    "42": {
+      "checkpoint": "/tmp/avito-fulltrain/results/train-r02/seed-42/pretrained.pt",
+      "checkpoint_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+      "scores_sha256": "8bcc9f33884eea08bef722ea5ace014ca84f84aba81287ef01a872cee1b146e1",
+      "training_sha256": "e0dbc6790cb1f097ab428df32299125da5a1ffb62d1076232b2de95f940b130a"
+    },
+    "666": {
+      "checkpoint": "/tmp/avito-fulltrain/results/train-r02/seed-666/pretrained.pt",
+      "checkpoint_sha256": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+      "scores_sha256": "a5e9943383a83b9464eb9a0c06d9f986f44cb724a38381d56d4a491b71fe8961",
+      "training_sha256": "d5e47485117e110ce5d0f33464d84314c49ec4819d6a12dd347d3da168f6e76a"
+    },
+    "2026": {
+      "checkpoint": "/tmp/avito-fulltrain/results/train-r02/seed-2026/pretrained.pt",
+      "checkpoint_sha256": "cb9b1c3d4cbeb6010918bc3519e3a9bb36f52bd657c4127c3fa8c1dfa5f878dd",
+      "scores_sha256": "a5d37f7ff73d6cee13181d784fa07c860dc3feea10714570c24c59a2870fd75b",
+      "training_sha256": "06bb112beb045326ad87ad59f0a7488c951c12cf87abfc9e1668934ceecb318f"
+    }
+  },
+  "r02_aggregation": "arithmetic mean of float32 native candidate logits at epoch 0, before randomized fine-tuning; same 512 production shards and exactly one pretraining epoch for all seeds; full r02 production did not exclude every official identity. No randomized target gradients.",
+  "boost": {
+    "full512": {
+      "checkpoint": "/tmp/avito-all-shards-boost/gpu-all512/ranker.cbm",
+      "checkpoint_sha256": "6aa6ad7527e05dd3c63eced4f7f9c2413030b2f2ae0c8399705ca3b343648315",
+      "source_feeds": 3144046,
+      "training_rows": 24657359,
+      "recipe": "QuerySoftMax on one observed positive and up to 7 negatives sampled per full source feed; fixed 128 trees, 60 input features",
+      "hyperparameters": {
+        "iterations": 128,
+        "depth": 6,
+        "learning_rate": 0.15,
+        "loss_function": "QuerySoftMax",
+        "l2_leaf_reg": 12.0,
+        "border_count": 32,
+        "random_seed": 666,
+        "task_type": "GPU",
+        "devices": "0",
+        "thread_count": 2,
+        "boosting_type": "Plain",
+        "bootstrap_type": "Bernoulli",
+        "subsample": 0.6,
+        "random_strength": 0.6,
+        "gpu_ram_part": 0.78,
+        "data_partition": "DocParallel",
+        "allow_writing_files": true,
+        "metric_period": 16,
+        "verbose": 16,
+        "train_dir": "/tmp/avito-all-shards-boost/gpu-all512/fit"
+      },
+      "selection": "Fixed 128-step full-source fit; no validation eval_set. Recipe developed in earlier investigations on the same competition.",
+      "organizer_exact_implementation": false
+    },
+    "organizer16": {
+      "checkpoint": "/tmp/avito-ml-cup-2026/main-train-r01/baseline.cbm",
+      "checkpoint_sha256": "b62fa557f958c393d62bb89ee27362ed558c7da7d3265d7e865defce99815d8c",
+      "source_shards": 16,
+      "fit_source": "production train only",
+      "features": 9,
+      "trees": 40,
+      "early_stopping": "official early wave NDCG@30 selected the tree count; sensitivity only"
+    }
+  },
+  "hstu": {
+    "hstu": {
+      "checkpoint": "/tmp/avito-sequential-transducer/weights/512/hstu-42-source.pt",
+      "checkpoint_sha256": "5ed5785255d13e590be851e59d407e6b398a8a4191b08f384975949df9aa60cc",
+      "scores_sha256": "93ffa4ffbbdd19421a167fba6331578db16c5a95622eadb383eb97d7a6c20c78",
+      "seed": 42,
+      "source_shards": 512
+    },
+    "softmax": {
+      "checkpoint": "/tmp/avito-sequential-transducer/weights/512/softmax-42-source.pt",
+      "checkpoint_sha256": "9d452760118809c45500506dc3d6a48a742518ed19a59d69ee6b4d4842cd2711",
+      "scores_sha256": "e36665752e4bff4773dda4deeecf0983634993d90a12a829604f3cf6758c31db",
+      "seed": 42,
+      "source_shards": 512
+    },
+    "hstu_noaux": {
+      "checkpoint": "/tmp/avito-sequential-transducer/weights/512/hstu_noaux-42-source.pt",
+      "checkpoint_sha256": "6a24fc006b95a221112c5f0776f569b0812eef80928415cecc76fd8156a13326",
+      "scores_sha256": "3c8390dd4a9f8b3642e5064c54b5f90ea34c5bd83aa5bf65a4025dbcfb11178e",
+      "seed": 42,
+      "source_shards": 512
+    }
+  },
+  "hstu_receipt_sha256": "77fabeb9e868c3470666e20f3312dc6b8567123b1ab3f4cc5b6a0da2de0425d4",
+  "hstu_procedure": "One complete source epoch (512 production shards), seed 42, 3,144,052 source feeds excluding known val buyers. 8,208 known test buyers had previous production impressions. Source checkpoints exported before any target fine-tuning. Structural choices were previously evaluated on these periods.",
+  "fit_label_note": "Only the explicitly labelled organizer16 sensitivity selected its tree count against the official early evaluation interval. All experiments reuse an already studied leaderboard/validation environment.",
+  "test_reproduction": "python -m experiments.target_039.large_signal_search.cross_source_stack.strong test (uses all six frozen channels on canonical test keys)."
+}

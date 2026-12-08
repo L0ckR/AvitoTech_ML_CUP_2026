@@ -1,0 +1,10 @@
+{
+  "id": "set-cross-context-039-unbounded",
+  "base": "protocol.json",
+  "status": "Corrective experiment registered after observing that the bounded pilot could not move rank 1",
+  "change": "Remove the residual tanh and the 0.35 coefficient in both arms, keeping zero initialization",
+  "fixed": "Same full features, context donors, splits, shuffle, optimizer, residual L2, six epochs, anchor and direct score",
+  "primary": "True context vs deranged context NDCG on both fixed waves",
+  "secondary": "NDCG vs r02 and changed top-1 coverage in both waves and the existing short subgroup",
+  "selection": "No cap or hyperparameter search; do not overwrite original bounded outputs"
+}

@@ -1,0 +1,6 @@
+{
+  "diagnostic": "The cross-user contrast can be solved by stable user interests. Test whether independent contexts from the same feed contain enough temporal information to identify which of two real events occurred next.",
+  "sources": "same prespecified train sample and randomized late sample as first protocol; no candidates, user embedding or labels",
+  "events": "Take fixed slots 0 and 64 in newest-first history. Require known distinct IDs with nonzero vectors and the same nonzero category. Separate contexts are slots 1..48 and 65..112. Exclude both target IDs. Remove all items shared across the two windows to prevent association from repeats and deduplicate within each window. Use first eight distinct nonzero item vectors of each remaining context; skip if fewer than eight. One eligible feed per known user, lowest eligible feed_id. Evaluate symmetric cosine matching, 50% chance, exact two-sided binomial test and Wilson 95% intervals.",
+  "interpretation": "Both contexts are from the same user's supplied history. The older context predates the newer event. Context of the newer event is later than the older target. Pairing is a diagnostic of changing interests. Each individual context only uses events older than its own target."
+}

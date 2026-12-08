@@ -1,0 +1,79 @@
+{
+  "base": {
+    "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+    "global_panel_feeds": 630241,
+    "total_train": 3151208,
+    "source_fidx_sha256": {
+      "uniform": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+      "adapted": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e"
+    },
+    "arm_train_feeds": 16384,
+    "union_labeled_feeds": 32768,
+    "policy_fit_feeds": 32768,
+    "policy_fit_plus_union": 65220,
+    "global_screen_rows": 3151208,
+    "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+    "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+    "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+    "seed": 512590,
+    "epochs": 4,
+    "optimizer_batch": 64,
+    "microbatch": 32
+  },
+  "seed": 512812,
+  "matching": "8 candidates by half-day; start from 16,384 frozen rows; target the original 16k marginal histogram jointly with upper bounds on remaining strata. Matched arms are exclusive, additional rows exclude tree-offset calibration.",
+  "stages": {
+    "65536": {
+      "arms": {
+        "uniform": {
+          "fidx_sha256": "c14cb6346898aef387d3858fa6deb36cdd8d0e3d55823e4766d9e575db48b604",
+          "feeds": 65536,
+          "candidates": 4839330,
+          "candidate_exposures_per_epoch": 3863064,
+          "mean_random_probability": 0.2983839511871338,
+          "supervised_plus_policy_fit": 97610
+        },
+        "adapted": {
+          "fidx_sha256": "735bb59ac827c5db571f8ec3db0d950d5624875136f27ed9456349cd142c7ee3",
+          "feeds": 65536,
+          "candidates": 4842120,
+          "candidate_exposures_per_epoch": 3865616,
+          "mean_random_probability": 0.700793981552124,
+          "supervised_plus_policy_fit": 97614
+        }
+      },
+      "supervised_union": 131072,
+      "union_with_policy_fit": 162456,
+      "union_with_policy_fit_and_tree_calibration": 166517,
+      "matched_nonempty_strata": 897,
+      "length_time_histogram_sha256": "e6921e32d4031d9fffee75e9915a4412fae85edb6ad472c58eb85b8778d4cb73",
+      "optimizer_steps_one_epoch": 1024
+    },
+    "98304": {
+      "arms": {
+        "uniform": {
+          "fidx_sha256": "060b8059f630cc1ebba660f094c05f808fb0957df290a29472fa222b49f8e891",
+          "feeds": 98304,
+          "candidates": 7240083,
+          "candidate_exposures_per_epoch": 5784558,
+          "mean_random_probability": 0.2973700761795044,
+          "supervised_plus_policy_fit": 130061
+        },
+        "adapted": {
+          "fidx_sha256": "3012e5500553d379662df04e8e6c3c8dccb65fa6704ea435394c584fc9832b14",
+          "feeds": 98304,
+          "candidates": 7244487,
+          "candidate_exposures_per_epoch": 5788796,
+          "mean_random_probability": 0.6998000144958496,
+          "supervised_plus_policy_fit": 130045
+        }
+      },
+      "supervised_union": 196608,
+      "union_with_policy_fit": 227338,
+      "union_with_policy_fit_and_tree_calibration": 231399,
+      "matched_nonempty_strata": 897,
+      "length_time_histogram_sha256": "2582190dae65c1bbc8db071fcfaa236c36b641938d34d9e7464e4cb30164c95f",
+      "optimizer_steps_one_epoch": 1536
+    }
+  }
+}

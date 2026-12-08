@@ -1,0 +1,88 @@
+{
+  "objective": "Equal weight per complete feed. Attainable [minimum, maximum] over arbitrary nonempty binary labels; negatives first in tied scores. Changed-order diagnostics break ties by ascending item_id.",
+  "frozen_action": "Apply the respective stored production coefficient once to the native logit, on weekends only. Unknown topics get zero. Cast back to float32.",
+  "weights": {
+    "coefficient_sha256": "a067331993e09649ecdfeedd87233290a2433011923b21fae4840fdc0951086c",
+    "source_match_pairs": 137204,
+    "opposite_winners": 62827,
+    "max_absolute_replay_error": {
+      "real": 0.0,
+      "shuffle": 0.0
+    }
+  },
+  "baseline_and_test": {
+    "archive_sha256": "442ca90aec0cf03ea906cec5a29a2ce6e98f97021ad0d3e9e19bd1c9134938ac",
+    "bit_exact_all_test_rows_reconstructed": 2904806,
+    "public_input_fields_replayed_from_raw": [
+      "feed_id",
+      "item_id",
+      "category_id",
+      "item_id__embedding_idx",
+      "timestamp"
+    ],
+    "public_feeds": 8580,
+    "public_candidates": 888896,
+    "public_uncoded_candidates": 121,
+    "public_cutoff": {
+      "timestamp": 1790497920,
+      "moscow": "2026-09-27T11:32:00+03:00",
+      "target_fraction": 0.3,
+      "nearest_complete_prefix_sizes": [
+        8562,
+        8580,
+        8595
+      ],
+      "whole_rounded_timestamp_groups": true
+    },
+    "public_roster_sha256": "17017bdbbd9e651f0e175ed8e9176790dd53ae26ff2bc90370e470618073ef3e",
+    "topic_definition": "category_id * 64 + first_code",
+    "score_precision": "native float32 values from the archived two-bank release",
+    "max_candidates": 300
+  },
+  "public": {
+    "real": {
+      "delta_full_ndcg_exact": [
+        -0.08970745850895827,
+        0.09002479080595349
+      ],
+      "conservative_outer_bounds": [
+        -0.08970745850895827,
+        0.09002479080595349
+      ],
+      "feeds_changed_order": 8069,
+      "candidates_changed_rank": 662193,
+      "feeds_changed_first": 758,
+      "feeds_changed_any_rank_in_first_ten": 6437,
+      "feeds_changed_first_ten_set": 3484,
+      "total_entries_replaced_in_first_ten": 4648,
+      "disputed_tie_feeds": 5,
+      "disputed_tie_items": 10,
+      "tied_blocks_before": 3,
+      "tied_blocks_after": 3,
+      "candidates_nonzero_increment": 888775,
+      "exhaustive_short_actual_feeds": 12
+    },
+    "shuffle": {
+      "delta_full_ndcg_exact": [
+        -0.08798905200120825,
+        0.09052281767684198
+      ],
+      "conservative_outer_bounds": [
+        -0.08798905200120825,
+        0.09052300634337646
+      ],
+      "feeds_changed_order": 8057,
+      "candidates_changed_rank": 656973,
+      "feeds_changed_first": 773,
+      "feeds_changed_any_rank_in_first_ten": 6477,
+      "feeds_changed_first_ten_set": 3506,
+      "total_entries_replaced_in_first_ten": 4543,
+      "disputed_tie_feeds": 2,
+      "disputed_tie_items": 4,
+      "tied_blocks_before": 3,
+      "tied_blocks_after": 1,
+      "candidates_nonzero_increment": 888775,
+      "exhaustive_short_actual_feeds": 12
+    }
+  }
+}

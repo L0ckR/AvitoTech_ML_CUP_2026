@@ -1,0 +1,202 @@
+{
+  "position_cap": 300,
+  "position_semantics": "uniform zero-based slots given retained candidate count",
+  "probability_link": "sigmoid of feed-centered latent score and centered slot offsets, plus shared intercept",
+  "calibration": {
+    "fit_feeds": 7543,
+    "positive_rate": 0.015797768772990033,
+    "intercept": -4.61863905368092
+  },
+  "checkpoint_sha256": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+  "holdout_candidates": 662210,
+  "additive_arm_exact_rank_parity": true,
+  "interaction_rank_changes": {
+    "source": {
+      "candidate_ranks_changed": 386030,
+      "feeds_with_rank_change": 6211
+    },
+    "adapted": {
+      "candidate_ranks_changed": 312877,
+      "feeds_with_rank_change": 5802
+    }
+  },
+  "evaluation": {
+    "tuning": {
+      "means": {
+        "r02": 0.3786964730277443,
+        "source_offset_direct": 0.3697373432580084,
+        "source_offset_direct_blend25": 0.3787950082812883,
+        "source_offset_marginal": 0.3697373432580084,
+        "source_offset_marginal_blend25": 0.3787950082812883,
+        "adapted_offset_direct": 0.37478540122562004,
+        "adapted_offset_direct_blend25": 0.3794398771117785,
+        "adapted_offset_marginal": 0.37478540122562004,
+        "adapted_offset_marginal_blend25": 0.3794398771117785,
+        "source_interaction_direct": 0.36940207445952655,
+        "source_interaction_direct_blend25": 0.37792565830124464,
+        "source_interaction_marginal": 0.3701570436002491,
+        "source_interaction_marginal_blend25": 0.37932266502036854,
+        "adapted_interaction_direct": 0.3747348658028837,
+        "adapted_interaction_direct_blend25": 0.37950713547381665,
+        "adapted_interaction_marginal": 0.37592150636862753,
+        "adapted_interaction_marginal_blend25": 0.3796472827575235
+      },
+      "paired": {
+        "adapted_interaction_marginal_blend25_vs_adapted_interaction_direct_blend25": {
+          "delta_ndcg": 0.00014014728370683632,
+          "ci95": [
+            -0.00027236095624290856,
+            0.0006576603583855709
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 187,
+          "degraded_feeds": 174
+        },
+        "adapted_interaction_marginal_vs_adapted_interaction_direct": {
+          "delta_ndcg": 0.0011866405657438614,
+          "ci95": [
+            -0.00012206729810898401,
+            0.0025627054978913533
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 392,
+          "degraded_feeds": 368
+        },
+        "adapted_interaction_marginal_blend25_vs_adapted_offset_direct_blend25": {
+          "delta_ndcg": 0.00020740564574497496,
+          "ci95": [
+            -0.00018733237537666453,
+            0.0007000173789994784
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 188,
+          "degraded_feeds": 178
+        },
+        "adapted_interaction_marginal_blend25_vs_r02": {
+          "delta_ndcg": 0.0009508097297791934,
+          "ci95": [
+            -0.00018694393027023453,
+            0.0021818128246024826
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 595,
+          "degraded_feeds": 534
+        },
+        "source_interaction_marginal_vs_source_interaction_direct": {
+          "delta_ndcg": 0.0007549691407224748,
+          "ci95": [
+            -0.0009439113555782564,
+            0.002458184311098245
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 573,
+          "degraded_feeds": 432
+        }
+      }
+    },
+    "late": {
+      "means": {
+        "r02": 0.37923958770993094,
+        "source_offset_direct": 0.3713496539874758,
+        "source_offset_direct_blend25": 0.3794757834609942,
+        "source_offset_marginal": 0.3713496539874758,
+        "source_offset_marginal_blend25": 0.3794757834609942,
+        "adapted_offset_direct": 0.37717240020848786,
+        "adapted_offset_direct_blend25": 0.37960127502772123,
+        "adapted_offset_marginal": 0.37717240020848786,
+        "adapted_offset_marginal_blend25": 0.37960127502772123,
+        "source_interaction_direct": 0.36739880106627965,
+        "source_interaction_direct_blend25": 0.3792527995904453,
+        "source_interaction_marginal": 0.37022526515742565,
+        "source_interaction_marginal_blend25": 0.3794101682832574,
+        "adapted_interaction_direct": 0.3771932745354332,
+        "adapted_interaction_direct_blend25": 0.3795308428893815,
+        "adapted_interaction_marginal": 0.3776052199093063,
+        "adapted_interaction_marginal_blend25": 0.3793670108211209
+      },
+      "paired": {
+        "adapted_interaction_marginal_blend25_vs_adapted_interaction_direct_blend25": {
+          "delta_ndcg": -0.0001638320682605907,
+          "ci95": [
+            -0.0005267384335062792,
+            0.00016389310895834527
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 394,
+          "degraded_feeds": 472
+        },
+        "adapted_interaction_marginal_vs_adapted_interaction_direct": {
+          "delta_ndcg": 0.0004119453738730781,
+          "ci95": [
+            -0.0003488451581906166,
+            0.0011718383754700295
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 866,
+          "degraded_feeds": 842
+        },
+        "adapted_interaction_marginal_blend25_vs_adapted_offset_direct_blend25": {
+          "delta_ndcg": -0.00023426420660029338,
+          "ci95": [
+            -0.0006048550971939427,
+            9.376927178415158e-05
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 390,
+          "degraded_feeds": 457
+        },
+        "adapted_interaction_marginal_blend25_vs_r02": {
+          "delta_ndcg": 0.0001274231111899551,
+          "ci95": [
+            -0.0007376856517883912,
+            0.0009725763840642398
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1334,
+          "degraded_feeds": 1238
+        },
+        "source_interaction_marginal_vs_source_interaction_direct": {
+          "delta_ndcg": 0.0028264640911459297,
+          "ci95": [
+            0.0017042677313865349,
+            0.003969197672006827
+          ],
+          "samples": 5000,
+          "seed": 666,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 1342,
+          "degraded_feeds": 936
+        }
+      }
+    }
+  },
+  "runtime_seconds": 12.704517164995195
+}

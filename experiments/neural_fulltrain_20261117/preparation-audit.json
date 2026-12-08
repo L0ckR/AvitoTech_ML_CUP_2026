@@ -1,0 +1,272 @@
+{
+  "state": "passed",
+  "checked_at_utc": "2026-11-17T18:36:33.262902+00:00",
+  "scope": "Independent audit of downloaded small manifests, fixed package sources, official ZIP directory, and local numerical/hash reconstruction of all nine prior tables. No Kaggle calls or large downloads.",
+  "splits": {
+    "train": {
+      "shards": 512,
+      "feeds": 3151208,
+      "candidates": 246745836,
+      "feature_rows": 246745836,
+      "feature_bytes": 17667448786,
+      "timestamp_min": 1788642048,
+      "timestamp_max": 1789851648
+    },
+    "val": {
+      "shards": 64,
+      "feeds": 14423,
+      "candidates": 1389971,
+      "feature_rows": 1389971,
+      "feature_bytes": 100694853,
+      "timestamp_min": 1790024448,
+      "timestamp_max": 1790283648
+    },
+    "test": {
+      "shards": 64,
+      "feeds": 28595,
+      "candidates": 2904806,
+      "feature_rows": 2904806,
+      "feature_bytes": 196972999,
+      "timestamp_min": 1790370048,
+      "timestamp_max": 1790715520
+    }
+  },
+  "checks": [
+    {
+      "check": "producer_completed",
+      "passed": true
+    },
+    {
+      "check": "train_complete_unique_shards",
+      "passed": true
+    },
+    {
+      "check": "train_exact_counts",
+      "passed": true
+    },
+    {
+      "check": "train_features_cover_all_rows",
+      "passed": true
+    },
+    {
+      "check": "train_timestamps_aggregate_correctly",
+      "passed": true
+    },
+    {
+      "check": "train_embedding_size_matches_official_shape",
+      "passed": true
+    },
+    {
+      "check": "val_complete_unique_shards",
+      "passed": true
+    },
+    {
+      "check": "val_exact_counts",
+      "passed": true
+    },
+    {
+      "check": "val_features_cover_all_rows",
+      "passed": true
+    },
+    {
+      "check": "val_timestamps_aggregate_correctly",
+      "passed": true
+    },
+    {
+      "check": "val_embedding_size_matches_official_shape",
+      "passed": true
+    },
+    {
+      "check": "test_complete_unique_shards",
+      "passed": true
+    },
+    {
+      "check": "test_exact_counts",
+      "passed": true
+    },
+    {
+      "check": "test_features_cover_all_rows",
+      "passed": true
+    },
+    {
+      "check": "test_timestamps_aggregate_correctly",
+      "passed": true
+    },
+    {
+      "check": "test_embedding_size_matches_official_shape",
+      "passed": true
+    },
+    {
+      "check": "all647_raw_members_present_once",
+      "passed": true
+    },
+    {
+      "check": "all_raw_member_sizes_and_crcs_match_official_zip_directory",
+      "passed": true
+    },
+    {
+      "check": "archive_identity_matches_cache_and_plan",
+      "passed": true
+    },
+    {
+      "check": "strict_temporal_separation",
+      "passed": true
+    },
+    {
+      "check": "fixed_val_protocol_total",
+      "passed": true
+    },
+    {
+      "check": "prepare-r01_script_matches_submitted_receipt",
+      "passed": true
+    },
+    {
+      "check": "prepare-r01_private_version_pinned_inputs",
+      "passed": true
+    },
+    {
+      "check": "prepare-r01_data_source_hashes_match",
+      "passed": true
+    },
+    {
+      "check": "prepare-r01_feature_manifest_matches",
+      "passed": true
+    },
+    {
+      "check": "prepare-r01_seed_and_epoch_protocol_matches",
+      "passed": true
+    },
+    {
+      "check": "train-r01_script_matches_submitted_receipt",
+      "passed": true
+    },
+    {
+      "check": "train-r01_private_version_pinned_inputs",
+      "passed": true
+    },
+    {
+      "check": "train-r01_data_source_hashes_match",
+      "passed": true
+    },
+    {
+      "check": "train-r01_feature_manifest_matches",
+      "passed": true
+    },
+    {
+      "check": "train-r01_seed_and_epoch_protocol_matches",
+      "passed": true
+    },
+    {
+      "check": "exact33_neural_features_no_labels_ids_time_or_position",
+      "passed": true
+    },
+    {
+      "check": "prior_map_identical_in_both_manifests",
+      "passed": true
+    },
+    {
+      "check": "exact_eight_prior_sources_and_overrides",
+      "passed": true
+    },
+    {
+      "check": "nine_unique_safe_prior_paths",
+      "passed": true
+    },
+    {
+      "check": "default_uses_all_eight_sources",
+      "passed": true
+    },
+    {
+      "check": "each_override_excludes_exactly_its_own_shard",
+      "passed": true
+    },
+    {
+      "check": "default_prior_matches_release_numerically",
+      "passed": true
+    },
+    {
+      "check": "remote_default_prior_fingerprint_matches_local_reconstruction",
+      "passed": true
+    },
+    {
+      "check": "all_eight_remote_oof_fingerprints_match_local_reconstruction",
+      "passed": true
+    },
+    {
+      "check": "derived_output_within20GiB",
+      "passed": true
+    }
+  ],
+  "mismatches": [],
+  "packages": {
+    "prepare-r01": {
+      "id": "locker222/avito-neural-full-prep-20261117",
+      "script_sha256": "f66cbb820646efd28dcff2960e52e453119453d08b2207400d4026276c025666",
+      "kernel_sources": [
+        "locker222/avito-full-archive-20261117/1"
+      ]
+    },
+    "train-r01": {
+      "id": "locker222/avito-neural-full-seeds-20261117",
+      "script_sha256": "cbab5961f65584e9cde523ca5d586b8cc456636eb189889e6be21eff8e8c51da",
+      "kernel_sources": [
+        "locker222/avito-full-archive-20261117/1",
+        "locker222/avito-neural-full-prep-20261117/1"
+      ]
+    }
+  },
+  "producer_source_sha256": {
+    "neural_prepare.py": "610dd373e0337c00fc4e7f604c00ae876b34acad1d79a115ba56b88d804e440e",
+    "features.py": "6c869de8546da1c16bf30197cb4c2c77fbd58c44ad76f239feb395ef268ff8d6",
+    "item_priors.py": "e441da1789f90a590b2eb79760aa3864dff054c3145a65581f3babf10df0eafe"
+  },
+  "official_zip_member_metadata_sha256": "332ed49ce6199b102c56a95b96abc97129f97de96734267e11dd05b0171e225e",
+  "prior_sources": [
+    0,
+    32,
+    129,
+    174,
+    277,
+    280,
+    387,
+    450
+  ],
+  "default_prior_rows": 7832290,
+  "all_nine_prior_hashes_match_independent_reconstruction": true,
+  "default_prior_values_equal_release_exactly": true,
+  "derived_output_bytes": 19333280229,
+  "copied_artifacts": {
+    "preparation.json": {
+      "path": "preparation/preparation.json",
+      "sha256": "3b4dfa6917fd60212e9d509c54d9ee0237959374a8429ad1961ba32dd224dea7",
+      "bytes": 345718
+    },
+    "prior-map.json": {
+      "path": "preparation/prior-map.json",
+      "sha256": "42b7c0fdc2eaaac6636bd6dfab9b2e029992b90a81bcad1aba08acc91d250a49",
+      "bytes": 9797
+    },
+    "feature-manifest.json": {
+      "path": "preparation/feature-manifest.json",
+      "sha256": "3a57457f42f0c831bf9144f48d9df7eab697b17fcd57793064a9e2ea20258440",
+      "bytes": 2082
+    },
+    "prior-default-verification.json": {
+      "path": "preparation/prior-default-verification.json",
+      "sha256": "01abcd07ff2dbb4dbadf1df67e6c69bd7e4670bc3ae1537521161ec114f8fe70",
+      "bytes": 456
+    },
+    "prior-oof-verification.json": {
+      "path": "preparation/prior-oof-verification.json",
+      "sha256": "86d212d14ac8a92b5a2f39bebf7ee3b1cfd4facc801c1c48a265222c14d69059",
+      "bytes": 6669
+    }
+  },
+  "limitations": [
+    "Feature Parquet payloads were not downloaded in this audit; feature row counts are producer-reported and matched against raw split totals, with producer source hashes verified.",
+    "Raw member CRC/size declarations were compared against independently cached official ZIP central-directory metadata; raw payload extraction was verified by the producer."
+  ],
+  "temporary_files_removed": [
+    "/tmp/avito-fulltrain-prior-check/item_priors-polars135.parquet"
+  ]
+}

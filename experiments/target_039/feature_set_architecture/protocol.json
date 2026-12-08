@@ -1,0 +1,15 @@
+{
+  "id": "set-cross-context-039",
+  "data": "Official full randomized validation, fit through 1790110848; evaluate the fixed subsequent 2069 and 4811 feed slices",
+  "base_inputs": ["three user-OOF r02 scores and CatBoost OOF on fit", "frozen corresponding archived scorers on evaluation", "production-only LightGBM", "all official numeric candidate features", "recent, category, event and age history interaction summaries", "frozen 128D production representation"],
+  "treatment": "Nested Set encoder receives 24 rank-quantile samples from the same slate, pools mean/max and learned two attention heads, and crosses the pooled context with every candidate",
+  "control": "Same candidate inputs and identical architecture; context comes from a label-free deterministic derangement within time split, slate-size and history-length bins. Fit donors also stay inside the same upstream user-OOF fold.",
+  "seed": 666,
+  "epochs": 6,
+  "batch_size": 48,
+  "loss": "ListNet plus 0.02 times mean squared bounded residual",
+  "absolute_residual_cap": 0.35,
+  "selection": "Fixed final epoch, direct ranking, no selection or blending",
+  "primary": "True context vs deranged context on full-list NDCG, both fixed chronological evaluation waves",
+  "secondary": "Each vs exact r02, both loss/upper-list hit metrics and short-slate subgroup"
+}

@@ -1,0 +1,93 @@
+{
+  "selection": "Secondary after inspection of the constituent metrics, no fitted weights. Each of the two E125 and two LambdaMART receives 0.25 after within-slate z-score. Two-network control uses exactly the published predictions.",
+  "metrics": {
+    "tree_equal": {
+      "all": 0.36577212849217244,
+      "late": 0.3712658449986603,
+      "early_disjoint": 0.35927988990811444
+    },
+    "e125_equal": {
+      "all": 0.361210714965029,
+      "late": 0.3625586869236351,
+      "early_disjoint": 0.3588972758804004
+    },
+    "quarter": {
+      "all": 0.37121344926394334,
+      "late": 0.37630443193734553,
+      "early_disjoint": 0.36604399391737896
+    },
+    "previous_pair": {
+      "all": 0.36889854262297317,
+      "late": 0.37188423354806627,
+      "early_disjoint": 0.36580697078217866
+    }
+  },
+  "paired": {
+    "quarter_minus_e125_equal": {
+      "all": {
+        "delta_ndcg": 0.010002734298914392,
+        "cluster_bootstrap_ci95": [
+          0.00806890680166256,
+          0.011937965195131642
+        ],
+        "better_feeds": 7029,
+        "worse_feeds": 5093
+      },
+      "late": {
+        "delta_ndcg": 0.013745745013711414,
+        "cluster_bootstrap_ci95": [
+          0.01029476639926653,
+          0.01725099307860262
+        ],
+        "better_feeds": 2348,
+        "worse_feeds": 1673
+      }
+    },
+    "quarter_minus_tree_equal": {
+      "all": {
+        "delta_ndcg": 0.0054413207717708715,
+        "cluster_bootstrap_ci95": [
+          0.0036618261269947693,
+          0.007315627651029849
+        ],
+        "better_feeds": 6508,
+        "worse_feeds": 5479
+      },
+      "late": {
+        "delta_ndcg": 0.005038586938685608,
+        "cluster_bootstrap_ci95": [
+          0.0019552868411273987,
+          0.00808858267685199
+        ],
+        "better_feeds": 2148,
+        "worse_feeds": 1791
+      }
+    },
+    "quarter_minus_previous_pair": {
+      "all": {
+        "delta_ndcg": 0.002314906640970013,
+        "cluster_bootstrap_ci95": [
+          0.0007724917821026652,
+          0.003922083834879117
+        ],
+        "better_feeds": 5965,
+        "worse_feeds": 5500
+      },
+      "late": {
+        "delta_ndcg": 0.004420198389279962,
+        "cluster_bootstrap_ci95": [
+          0.001636547884783524,
+          0.007212813007529303
+        ],
+        "better_feeds": 2007,
+        "worse_feeds": 1789
+      }
+    }
+  },
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_panel/global-four-quarter-submission.parquet",
+    "rows": 2904806,
+    "sha256": "d4eec117229a17cb78d2e6bd7f0aef9ff28709c78500bcf41d03e579cc8ac464"
+  }
+}

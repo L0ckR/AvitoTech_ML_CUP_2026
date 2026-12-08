@@ -1,0 +1,60 @@
+{
+  "shards": 62,
+  "sample_modulus": 23,
+  "max_entries_per_user": 16,
+  "fit_end_exclusive_utc": "2026-09-12T00:00:00+00:00",
+  "hold_start_inclusive_utc": "2026-09-17T00:00:00+00:00",
+  "fit": {
+    "users": 5718,
+    "candidates": 86747,
+    "positive": 7058
+  },
+  "hold": {
+    "users": 983,
+    "candidates": 14952,
+    "positive": 1209
+  },
+  "history_placebo_changed": 0.7572899946495452,
+  "target_placebo_changed": 0.1450885909599179,
+  "models": {
+    "untyped": {
+      "loss": 0.26524859251642374,
+      "auc": 0.6757486343750788
+    },
+    "action": {
+      "loss": 0.26188217334046454,
+      "auc": 0.6963961260494628
+    },
+    "history-placebo": {
+      "loss": 0.26334077793766286,
+      "auc": 0.6899073425574894
+    },
+    "target-placebo": {
+      "loss": 0.2796937976621474,
+      "auc": 0.5485009979063257
+    }
+  },
+  "paired": {
+    "untyped": {
+      "log_loss_gain": 0.0033664191759592227,
+      "user_bootstrap_ci95": [
+        0.0016966005461809205,
+        0.005098314245384538
+      ]
+    },
+    "history-placebo": {
+      "log_loss_gain": 0.0014586045971983048,
+      "user_bootstrap_ci95": [
+        0.00029175090950119193,
+        0.002712670611788115
+      ]
+    },
+    "target-placebo": {
+      "log_loss_gain": 0.01781162432168287,
+      "user_bootstrap_ci95": [
+        0.014450211339605204,
+        0.02145739443106659
+      ]
+    }
+  }
+}

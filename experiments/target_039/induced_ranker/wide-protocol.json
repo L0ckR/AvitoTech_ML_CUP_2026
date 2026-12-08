@@ -1,0 +1,10 @@
+{
+  "scope": "Fixed from-scratch local production-volume screen, one induced architecture and seed",
+  "production_parts": [2, 21, 79, 99, 118, 126, 188, 191, 194, 222, 256, 306, 455, 496, 509, 510],
+  "production": "65,536 unique feeds, first 4,096 per shard after sorting by seed-666 Polars hash of feed_id. Includes all 16,384 feeds in the prior four-shard induced fit.",
+  "training": "One continuous production AdamW across the 16 streamed shards, 2048 updates batch32, same ListNet, FP32, LR 0.0005 model and 0.01 position bias with norm clip 1.0. Source shards visited in seeded order, shape-bucketed within each shard.",
+  "randomized_fit": "Exactly the pinned same 2,048 early randomized feeds. Normalizer, feed order, 64-step FP32 ListNet and LR 0.0001 match the previous run.",
+  "checkpoint": "Fixed endpoint. No early stopping, parameter selection or additional seeds.",
+  "validation": "Verify raw predictions and their hashes against the previous 4k dense/induced and 16k induced. All 2,069 early and 4,811 late feeds, archival r02 and official incumbent SID.",
+  "limits": "Production count, number of distinct shards, update count and source scheduling change. CPU with at most 7 threads. No remote launch, test predictions or submission."
+}

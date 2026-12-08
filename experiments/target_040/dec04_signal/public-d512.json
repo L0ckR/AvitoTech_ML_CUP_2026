@@ -1,0 +1,88 @@
+{
+  "external_public_source": "https://www.kaggle.com/code/rovshanaliev/aviton2c-d512?scriptVersionId=376879607",
+  "kernel_id": 148847235,
+  "version_id": 376879607,
+  "version_number": 5,
+  "notebook_license": "Apache-2.0, verified in public notebook viewer footer. No separate file license in output metadata.",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "neighbor_versions": "Kaggle versions 1 to 4 contain no val/test score NPYs. Author has only this public notebook under rovshanaliev and an aviton1a feature builder under alievrovshan.",
+  "is_private": false,
+  "training": "Full train, 3 epochs, EMA checkpoints monitored every 1500 optimizer steps using the complete official validation. All val labels used for checkpoint selection; no val gradients.",
+  "original_files": {
+    "val": {
+      "sha256": "7771ec0fd58e259c44b244b8e78c6ce3140f1704abb01177c881d7799d62f9c3",
+      "rows": 1389971,
+      "feeds": 14423,
+      "filename": "val_scores_d512_e3_s1_odsmetric_plr0.5_haug0.1-0.3_drop0.1_tf_uxc_henc4.npy"
+    },
+    "test": {
+      "sha256": "df7f3dfedab0713f39dfe012c10c075a54c42cbde1a67af3e0fbc7cb8e6cc4d0",
+      "rows": 2904806,
+      "feeds": 28595,
+      "filename": "test_scores_d512_e3_s1_odsmetric_plr0.5_haug0.1-0.3_drop0.1_tf_uxc_henc4.npy"
+    }
+  },
+  "prior_files_comparison": {
+    "E155": {
+      "both_keysets_identical": true,
+      "ordered_candidate_list_identical": false,
+      "same_first": 14501,
+      "feeds": 28595
+    },
+    "E125b": {
+      "both_keysets_identical": true,
+      "ordered_candidate_list_identical": false,
+      "same_first": 12869,
+      "feeds": 28595
+    }
+  },
+  "validation": {
+    "official": {
+      "rows": 1389971,
+      "groups": 14423,
+      "positives": 21983,
+      "ndcg": 0.3803006703112329,
+      "ndcg_at_10": 0.25677879864811765,
+      "ndcg_at_30": 0.32448917045235137,
+      "groups_without_positives": 0,
+      "independent_numpy_check": "passed"
+    },
+    "early": 0.3767302891486186,
+    "late": 0.3825872125174635,
+    "scorer_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec"
+  },
+  "test_npy_and_parquet_bitwise_match": true,
+  "blends": {
+    "full_fdx": {
+      "early_screen": {
+        "0.0": 0.3940272157915262,
+        "0.05": 0.39439023010551255,
+        "0.1": 0.39467668476445067,
+        "0.2": 0.3955647818222628,
+        "0.35": 0.39401244947996056,
+        "0.5": 0.39075763770086636
+      },
+      "selected": 0.2,
+      "all": 0.39584650653968156,
+      "delta": 0.0006748636574846655,
+      "late": 0.39673098359847375,
+      "late_delta": 0.0006586764454760836
+    },
+    "stack": {
+      "early_screen": {
+        "0.0": 0.39487491436410166,
+        "0.05": 0.39398860660471374,
+        "0.1": 0.39532565585148316,
+        "0.2": 0.3955667542311248,
+        "0.35": 0.3937156461390336,
+        "0.5": 0.3915665436058696
+      },
+      "selected": 0.2,
+      "all": 0.39642164567295224,
+      "delta": 0.0006635520787680678,
+      "late": 0.3964399024014558,
+      "late_delta": -0.0004063229174362977
+    }
+  },
+  "parquet_sha256": "0c8884d0ba6a52f5d4b93aee1f67049f1433a5bc2cca0b5a2e79e9cc60004411"
+}

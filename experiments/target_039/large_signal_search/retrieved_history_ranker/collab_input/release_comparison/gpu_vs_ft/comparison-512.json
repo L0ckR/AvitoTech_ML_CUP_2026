@@ -1,0 +1,98 @@
+{
+  "step": 512,
+  "member": "666",
+  "weight": 0.625,
+  "original_candidate_sha": "8587388ae76a1165a3073d4c0c8f1403f7c784f6de5ed1dc8a00b2827ccc018c",
+  "ft200_test_sha": "2570ff35f58fd69cf5db296898d8483c30dafb5fdcf54faa2aa30174d26b3894",
+  "ft200_external_forecasts": {
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/42-val.parquet": "ee37d1c2be0c31c49d2d28869df74c1ffffd6f66c6bb91fa6686b5539c0c543f",
+    "/tmp/avito-retrieved-history-ranker/grouped-adaptation/temporal/666-val.parquet": "a7cdd55637952416fb8281764e76eeeff697e71bd4def7334cff616c533418f8"
+  },
+  "measured_winner_on_calibration": {
+    "pool": {
+      "weight": 0.875,
+      "calibration": 0.3769083587706766,
+      "input_sha": "b59cddb6049e98b00505c9021e703a1d7c90e717ac6a91f5cd67e668fe607a23"
+    },
+    "42": {
+      "weight": 0.625,
+      "calibration": 0.3759121254349821,
+      "input_sha": "d08f16b13ab895348687d32b902b55cd0c8ec21698baeb6196f9dc60ac018173"
+    },
+    "666": {
+      "weight": 0.625,
+      "calibration": 0.37699568893899565,
+      "input_sha": "b4bd9443a58a971f8fbfb5280fb0c4c0c2dcf71676424fc32a16d1431e26aa68"
+    }
+  },
+  "all_registered_waves": {
+    "pool": {
+      "cal": 0.3769083587706766,
+      "early": 0.38716878438166885,
+      "late": 0.38950781129350703
+    },
+    "42": {
+      "cal": 0.3759121254349822,
+      "early": 0.38855700652346503,
+      "late": 0.38952399579167507
+    },
+    "666": {
+      "cal": 0.3769956889389965,
+      "early": 0.38839513711079504,
+      "late": 0.39021100985196816
+    }
+  },
+  "graph_lineage": {
+    "members": [
+      {
+        "seed": 42,
+        "step": 512,
+        "milestone_sha": "9300a79e56d55b0337772d4e0f2381310f65359a3463502c017b86b59de935d2",
+        "source_at_64_sha": "b3481170f79cc4f5f06fc2330538f80ceebe0ffbb186d9557ee73b713d85a1d7"
+      },
+      {
+        "seed": 666,
+        "step": 512,
+        "milestone_sha": "38f3301168045f9cc53cc2dd613136c66a8be9cdc7e3799450991468d1de842c",
+        "source_at_64_sha": "3ec1513d522853d961ea04a4ef6a685bc5e7eecfb0278cbba3e9343786bde64a"
+      }
+    ],
+    "budget_and_architecture_sha": "cd8e086422ea7edd6805965ec1ee95c0dd6200852098032f5fcc16502af4ab85",
+    "graph_steps": 24791,
+    "seed_weights": [
+      0.5,
+      0.5
+    ]
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "candidate": 0.38839513711079504,
+      "ft200": 0.3906701305476351,
+      "delta": -0.002274993436840828,
+      "top1_helped": 35,
+      "top1_hurt": 51,
+      "top1_changed": 614,
+      "feeds_helped": 827,
+      "feeds_hurt": 771
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "candidate": 0.39021100985196816,
+      "ft200": 0.39059215521221996,
+      "delta": -0.0003811453602508938,
+      "top1_helped": 104,
+      "top1_hurt": 116,
+      "top1_changed": 1382,
+      "feeds_helped": 1852,
+      "feeds_hurt": 1837
+    }
+  },
+  "registered_milestone_file": null,
+  "checked_selected_member_test": null,
+  "registered_older_reference_gate": false,
+  "beats_temporal_ft_on_both": false,
+  "supports_submission": false
+}

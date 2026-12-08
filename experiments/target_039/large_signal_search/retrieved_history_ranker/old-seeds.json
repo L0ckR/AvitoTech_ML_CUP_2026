@@ -1,0 +1,550 @@
+{
+  "pretrained": {
+    "inputs": {
+      "42": {
+        "input": "/tmp/avito-cross-seed-latents-039/seed42-keys.parquet",
+        "file_sha256": "8bcc9f33884eea08bef722ea5ace014ca84f84aba81287ef01a872cee1b146e1",
+        "checkpoint": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+        "selected_epoch": null
+      },
+      "666": {
+        "input": "/tmp/avito-observation-neural-039/validation.parquet",
+        "file_sha256": "a5e9943383a83b9464eb9a0c06d9f986f44cb724a38381d56d4a491b71fe8961",
+        "checkpoint": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+        "selected_epoch": null
+      },
+      "2026": {
+        "input": "/tmp/avito-cross-source-stack/r02-pretrained-2026-val.parquet",
+        "file_sha256": "a5d37f7ff73d6cee13181d784fa07c860dc3feea10714570c24c59a2870fd75b",
+        "checkpoint": "cb9b1c3d4cbeb6010918bc3519e3a9bb36f52bd657c4127c3fa8c1dfa5f878dd",
+        "selected_epoch": null
+      }
+    },
+    "early": {
+      "single": {
+        "42": 0.3716040470192943,
+        "666": 0.3748976229243957,
+        "2026": 0.37321473761702395
+      },
+      "mean_within_feed_score_corr": {
+        "42+666": 0.9519278679109063,
+        "42+2026": 0.9562122171108286,
+        "666+2026": 0.9504725119084374
+      },
+      "z": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3749282923578346,
+              "delta_to_mean_members": 0.0016774573859895973,
+              "feeds_helped": 752,
+              "feeds_hurt": 1020
+            },
+            "42+2026": {
+              "ndcg": 0.37483183768443007,
+              "delta_to_mean_members": 0.0024224453662710544,
+              "feeds_helped": 788,
+              "feeds_hurt": 975
+            },
+            "666+2026": {
+              "ndcg": 0.37531803106766065,
+              "delta_to_mean_members": 0.0012618507969508583,
+              "feeds_helped": 774,
+              "feeds_hurt": 1008
+            }
+          },
+          "mean_ndcg": 0.3750260537033085,
+          "mean_gain_vs_same_single_members": 0.0017872511830705029
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3749124205854549,
+              "delta_to_mean_members": 0.0016736180652169113,
+              "feeds_helped": 785,
+              "feeds_hurt": 1097
+            }
+          },
+          "mean_ndcg": 0.3749124205854549,
+          "mean_gain_vs_same_single_members": 0.0016736180652169113
+        }
+      },
+      "rank": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3746932361675423,
+              "delta_to_mean_members": 0.0014424011956973143,
+              "feeds_helped": 739,
+              "feeds_hurt": 1037
+            },
+            "42+2026": {
+              "ndcg": 0.3753983764385306,
+              "delta_to_mean_members": 0.0029889841203715258,
+              "feeds_helped": 758,
+              "feeds_hurt": 1001
+            },
+            "666+2026": {
+              "ndcg": 0.374251637023843,
+              "delta_to_mean_members": 0.0001954567531331417,
+              "feeds_helped": 713,
+              "feeds_hurt": 1077
+            }
+          },
+          "mean_ndcg": 0.374781083209972,
+          "mean_gain_vs_same_single_members": 0.0015422806897339937
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3749438968325298,
+              "delta_to_mean_members": 0.0017050943122919023,
+              "feeds_helped": 746,
+              "feeds_hurt": 1137
+            }
+          },
+          "mean_ndcg": 0.3749438968325298,
+          "mean_gain_vs_same_single_members": 0.0017050943122919023
+        }
+      },
+      "rank_unresolved": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.366910575131628,
+              "delta_to_mean_members": -0.006340259840216977,
+              "feeds_helped": 545,
+              "feeds_hurt": 1231
+            },
+            "42+2026": {
+              "ndcg": 0.3663683064301851,
+              "delta_to_mean_members": -0.0060410858879739494,
+              "feeds_helped": 559,
+              "feeds_hurt": 1202
+            },
+            "666+2026": {
+              "ndcg": 0.3661799430797296,
+              "delta_to_mean_members": -0.007876237190980238,
+              "feeds_helped": 533,
+              "feeds_hurt": 1259
+            }
+          },
+          "mean_ndcg": 0.3664862748805142,
+          "mean_gain_vs_same_single_members": -0.006752527639723721
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3718654743150737,
+              "delta_to_mean_members": -0.0013733282051641865,
+              "feeds_helped": 662,
+              "feeds_hurt": 1222
+            }
+          },
+          "mean_ndcg": 0.3718654743150737,
+          "mean_gain_vs_same_single_members": -0.0013733282051641865
+        }
+      }
+    },
+    "late": {
+      "single": {
+        "42": 0.37576112259560296,
+        "666": 0.3766201472426084,
+        "2026": 0.373930510781407
+      },
+      "mean_within_feed_score_corr": {
+        "42+666": 0.9530126667617754,
+        "42+2026": 0.9577835850931274,
+        "666+2026": 0.950830065445186
+      },
+      "z": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.37813814682702757,
+              "delta_to_mean_members": 0.0019475119079219152,
+              "feeds_helped": 1775,
+              "feeds_hurt": 2288
+            },
+            "42+2026": {
+              "ndcg": 0.37683204358220274,
+              "delta_to_mean_members": 0.0019862268936977475,
+              "feeds_helped": 1769,
+              "feeds_hurt": 2310
+            },
+            "666+2026": {
+              "ndcg": 0.37711556381804073,
+              "delta_to_mean_members": 0.0018402348060330715,
+              "feeds_helped": 1743,
+              "feeds_hurt": 2396
+            }
+          },
+          "mean_ndcg": 0.37736191807575703,
+          "mean_gain_vs_same_single_members": 0.001924657869217578
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3781458700900178,
+              "delta_to_mean_members": 0.002708609883478343,
+              "feeds_helped": 1825,
+              "feeds_hurt": 2541
+            }
+          },
+          "mean_ndcg": 0.3781458700900178,
+          "mean_gain_vs_same_single_members": 0.002708609883478343
+        }
+      },
+      "rank": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3778302755650316,
+              "delta_to_mean_members": 0.001639640645925983,
+              "feeds_helped": 1715,
+              "feeds_hurt": 2354
+            },
+            "42+2026": {
+              "ndcg": 0.37672889746091,
+              "delta_to_mean_members": 0.0018830807724049654,
+              "feeds_helped": 1687,
+              "feeds_hurt": 2395
+            },
+            "666+2026": {
+              "ndcg": 0.3767668981356951,
+              "delta_to_mean_members": 0.0014915691236873864,
+              "feeds_helped": 1646,
+              "feeds_hurt": 2491
+            }
+          },
+          "mean_ndcg": 0.37710869038721223,
+          "mean_gain_vs_same_single_members": 0.0016714301806727782
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.37743698110669927,
+              "delta_to_mean_members": 0.001999720900159835,
+              "feeds_helped": 1771,
+              "feeds_hurt": 2592
+            }
+          },
+          "mean_ndcg": 0.37743698110669927,
+          "mean_gain_vs_same_single_members": 0.001999720900159835
+        }
+      },
+      "rank_unresolved": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3689439683780529,
+              "delta_to_mean_members": -0.0072466665410527795,
+              "feeds_helped": 1247,
+              "feeds_hurt": 2834
+            },
+            "42+2026": {
+              "ndcg": 0.3672945147508435,
+              "delta_to_mean_members": -0.007551301937661546,
+              "feeds_helped": 1225,
+              "feeds_hurt": 2858
+            },
+            "666+2026": {
+              "ndcg": 0.36774395878353183,
+              "delta_to_mean_members": -0.007531370228475889,
+              "feeds_helped": 1218,
+              "feeds_hurt": 2936
+            }
+          },
+          "mean_ndcg": 0.36799414730414276,
+          "mean_gain_vs_same_single_members": -0.007443112902396738
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.37470860298344905,
+              "delta_to_mean_members": -0.0007286572230903875,
+              "feeds_helped": 1562,
+              "feeds_hurt": 2800
+            }
+          },
+          "mean_ndcg": 0.37470860298344905,
+          "mean_gain_vs_same_single_members": -0.0007286572230903875
+        }
+      }
+    }
+  },
+  "adapted": {
+    "inputs": {
+      "42": {
+        "input": "/tmp/avito-fulltrain/results/train-r02/seed-42/validation_predictions.parquet",
+        "file_sha256": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+        "checkpoint": "5328b3c02655eb52920ec2b47141665abf60cbc17a446831f562566a381d8d1e",
+        "selected_epoch": 4
+      },
+      "666": {
+        "input": "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet",
+        "file_sha256": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+        "checkpoint": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+        "selected_epoch": 5
+      },
+      "2026": {
+        "input": "/tmp/avito-fulltrain/results/train-r02/seed-2026/validation_predictions.parquet",
+        "file_sha256": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325",
+        "checkpoint": "bfa96332840c464e7785ee5d6315be9fbd7cc1816c7496e8abad33bfa023d24a",
+        "selected_epoch": 3
+      }
+    },
+    "early": {
+      "single": {
+        "42": 0.37639124729428225,
+        "666": 0.3780214089434554,
+        "2026": 0.37654417328088063
+      },
+      "mean_within_feed_score_corr": {
+        "42+666": 0.9542809766633328,
+        "42+2026": 0.956375709949544,
+        "666+2026": 0.953052096366521
+      },
+      "z": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.37855761234076574,
+              "delta_to_mean_members": 0.0013512842218969718,
+              "feeds_helped": 768,
+              "feeds_hurt": 987
+            },
+            "42+2026": {
+              "ndcg": 0.37684095335373663,
+              "delta_to_mean_members": 0.00037324306615518115,
+              "feeds_helped": 762,
+              "feeds_hurt": 983
+            },
+            "666+2026": {
+              "ndcg": 0.3789084379597644,
+              "delta_to_mean_members": 0.0016256468475964216,
+              "feeds_helped": 769,
+              "feeds_hurt": 999
+            }
+          },
+          "mean_ndcg": 0.3781023345514223,
+          "mean_gain_vs_same_single_members": 0.0011167247118828586
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.37822728390520705,
+              "delta_to_mean_members": 0.001241674065667676,
+              "feeds_helped": 784,
+              "feeds_hurt": 1082
+            }
+          },
+          "mean_ndcg": 0.37822728390520705,
+          "mean_gain_vs_same_single_members": 0.001241674065667676
+        }
+      },
+      "rank": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3787570281986126,
+              "delta_to_mean_members": 0.001550700079743864,
+              "feeds_helped": 731,
+              "feeds_hurt": 1030
+            },
+            "42+2026": {
+              "ndcg": 0.3769742701745275,
+              "delta_to_mean_members": 0.0005065598869460357,
+              "feeds_helped": 764,
+              "feeds_hurt": 991
+            },
+            "666+2026": {
+              "ndcg": 0.3780848834084105,
+              "delta_to_mean_members": 0.0008020922962424672,
+              "feeds_helped": 734,
+              "feeds_hurt": 1037
+            }
+          },
+          "mean_ndcg": 0.37793872726051686,
+          "mean_gain_vs_same_single_members": 0.0009531174209774557
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3793164996150082,
+              "delta_to_mean_members": 0.002330889775468787,
+              "feeds_helped": 784,
+              "feeds_hurt": 1082
+            }
+          },
+          "mean_ndcg": 0.3793164996150082,
+          "mean_gain_vs_same_single_members": 0.002330889775468787
+        }
+      },
+      "rank_unresolved": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.37098553212935986,
+              "delta_to_mean_members": -0.0062207959895089,
+              "feeds_helped": 526,
+              "feeds_hurt": 1238
+            },
+            "42+2026": {
+              "ndcg": 0.3694787790795498,
+              "delta_to_mean_members": -0.006988931208031689,
+              "feeds_helped": 542,
+              "feeds_hurt": 1215
+            },
+            "666+2026": {
+              "ndcg": 0.3687857687897504,
+              "delta_to_mean_members": -0.008497022322417619,
+              "feeds_helped": 531,
+              "feeds_hurt": 1244
+            }
+          },
+          "mean_ndcg": 0.36975002666622,
+          "mean_gain_vs_same_single_members": -0.007235583173319403
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.37614157619466093,
+              "delta_to_mean_members": -0.0008440336448784404,
+              "feeds_helped": 686,
+              "feeds_hurt": 1179
+            }
+          },
+          "mean_ndcg": 0.37614157619466093,
+          "mean_gain_vs_same_single_members": -0.0008440336448784404
+        }
+      }
+    },
+    "late": {
+      "single": {
+        "42": 0.3771704816349717,
+        "666": 0.3783800381533639,
+        "2026": 0.3773107427242544
+      },
+      "mean_within_feed_score_corr": {
+        "42+666": 0.9545228669519736,
+        "42+2026": 0.9577120885639141,
+        "666+2026": 0.9526362364980799
+      },
+      "z": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.37883367547831154,
+              "delta_to_mean_members": 0.0010584155841437664,
+              "feeds_helped": 1735,
+              "feeds_hurt": 2294
+            },
+            "42+2026": {
+              "ndcg": 0.37865671614011026,
+              "delta_to_mean_members": 0.0014161039604972015,
+              "feeds_helped": 1767,
+              "feeds_hurt": 2224
+            },
+            "666+2026": {
+              "ndcg": 0.37879280082800626,
+              "delta_to_mean_members": 0.0009474103891971595,
+              "feeds_helped": 1798,
+              "feeds_hurt": 2292
+            }
+          },
+          "mean_ndcg": 0.37876106414880933,
+          "mean_gain_vs_same_single_members": 0.001140643311279376
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3788728290798955,
+              "delta_to_mean_members": 0.0012524082423655616,
+              "feeds_helped": 1834,
+              "feeds_hurt": 2492
+            }
+          },
+          "mean_ndcg": 0.3788728290798955,
+          "mean_gain_vs_same_single_members": 0.0012524082423655616
+        }
+      },
+      "rank": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.378541344230674,
+              "delta_to_mean_members": 0.0007660843365062091,
+              "feeds_helped": 1664,
+              "feeds_hurt": 2381
+            },
+            "42+2026": {
+              "ndcg": 0.3788559894164353,
+              "delta_to_mean_members": 0.001615377236822237,
+              "feeds_helped": 1715,
+              "feeds_hurt": 2286
+            },
+            "666+2026": {
+              "ndcg": 0.37895726874861296,
+              "delta_to_mean_members": 0.0011118783098038225,
+              "feeds_helped": 1748,
+              "feeds_hurt": 2337
+            }
+          },
+          "mean_ndcg": 0.37878486746524076,
+          "mean_gain_vs_same_single_members": 0.001164446627710756
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.37901348373477306,
+              "delta_to_mean_members": 0.0013930628972430483,
+              "feeds_helped": 1774,
+              "feeds_hurt": 2552
+            }
+          },
+          "mean_ndcg": 0.37901348373477306,
+          "mean_gain_vs_same_single_members": 0.0013930628972430483
+        }
+      },
+      "rank_unresolved": {
+        "2": {
+          "subsets": {
+            "42+666": {
+              "ndcg": 0.3700122339724701,
+              "delta_to_mean_members": -0.007763025921697722,
+              "feeds_helped": 1186,
+              "feeds_hurt": 2865
+            },
+            "42+2026": {
+              "ndcg": 0.3704035968160136,
+              "delta_to_mean_members": -0.0068370153635994215,
+              "feeds_helped": 1255,
+              "feeds_hurt": 2755
+            },
+            "666+2026": {
+              "ndcg": 0.37124223953518815,
+              "delta_to_mean_members": -0.006603150903621019,
+              "feeds_helped": 1297,
+              "feeds_hurt": 2804
+            }
+          },
+          "mean_ndcg": 0.3705526901078906,
+          "mean_gain_vs_same_single_members": -0.007067730729639387
+        },
+        "3": {
+          "subsets": {
+            "42+666+2026": {
+              "ndcg": 0.3760396568681827,
+              "delta_to_mean_members": -0.0015807639693472728,
+              "feeds_helped": 1560,
+              "feeds_hurt": 2768
+            }
+          },
+          "mean_ndcg": 0.3760396568681827,
+          "mean_gain_vs_same_single_members": -0.0015807639693472728
+        }
+      }
+    }
+  }
+}

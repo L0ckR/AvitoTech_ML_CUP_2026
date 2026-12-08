@@ -1,0 +1,255 @@
+{
+  "state": "completed",
+  "no_models_trained": true,
+  "new_test_submissions_generated": false,
+  "rule": "Positive delta on both slices, then Holm across all 10 recipes applied to max(two-sided tune p, two-sided late p).",
+  "recipes": [
+    {
+      "family": "conditional_blend",
+      "recipe": "low_nn_margin_tree25",
+      "p_replication_max": 0.635,
+      "both_positive": false,
+      "tune_delta": -0.00036154517661062175,
+      "late_delta": 0.00084964995259607,
+      "tune_ci95": [
+        -0.0019019516794243233,
+        0.00103881112522944
+      ],
+      "late_ci95": [
+        -6.345374634061293e-05,
+        0.001801496539899301
+      ],
+      "source": "feature_discovery_20261117/direct_statistics.csv",
+      "source_sha256": "7ca99a09a5e663b2ebda7826a835a878ffbcc352f5b5d3ece16af8cfe8f24d01",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "conditional_blend",
+      "recipe": "low_known_history_tree25",
+      "p_replication_max": 0.5831,
+      "both_positive": true,
+      "tune_delta": 0.00041995070725006097,
+      "late_delta": 0.00025328681065047446,
+      "tune_ci95": [
+        -0.0011443757117513705,
+        0.0018809435955936848
+      ],
+      "late_ci95": [
+        -0.0006177069406138816,
+        0.0011474627772072794
+      ],
+      "source": "feature_discovery_20261117/direct_statistics.csv",
+      "source_sha256": "7ca99a09a5e663b2ebda7826a835a878ffbcc352f5b5d3ece16af8cfe8f24d01",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "conditional_blend",
+      "recipe": "high_category_turnover_tree25",
+      "p_replication_max": 0.6155,
+      "both_positive": false,
+      "tune_delta": -0.0004661009692416632,
+      "late_delta": 0.00019741447978349207,
+      "tune_ci95": [
+        -0.0016820108784234861,
+        0.0006531453262356254
+      ],
+      "late_ci95": [
+        -0.0006003177881671098,
+        0.0009670256071009945
+      ],
+      "source": "feature_discovery_20261117/direct_statistics.csv",
+      "source_sha256": "7ca99a09a5e663b2ebda7826a835a878ffbcc352f5b5d3ece16af8cfe8f24d01",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "conditional_blend",
+      "recipe": "near_tie_tree_swaps",
+      "p_replication_max": 0.6337,
+      "both_positive": true,
+      "tune_delta": 0.00042802738621740716,
+      "late_delta": 0.0013897496058500073,
+      "tune_ci95": [
+        -0.0012909082778071665,
+        0.002106425162084021
+      ],
+      "late_ci95": [
+        0.00022860848550415125,
+        0.0025707586056660874
+      ],
+      "source": "feature_discovery_20261117/direct_statistics.csv",
+      "source_sha256": "7ca99a09a5e663b2ebda7826a835a878ffbcc352f5b5d3ece16af8cfe8f24d01",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "expanded_prior",
+      "recipe": "expanded_log_engagement_w025",
+      "p_replication_max": 0.791020897910209,
+      "both_positive": false,
+      "tune_delta": -0.002400583499894342,
+      "late_delta": -0.00011479708911379068,
+      "tune_ci95": [
+        -0.0039715239729171525,
+        -0.0009632737785800944
+      ],
+      "late_ci95": [
+        -0.0009686590259713024,
+        0.0007491113141748924
+      ],
+      "source": "prior_expansion_20261117/statistics.csv",
+      "source_sha256": "bd7533c7b5f9bb2fce0e30beaa4a5a2016afd3984251d274d6e8d1fff1c435cc",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "expanded_prior",
+      "recipe": "expanded_log_engagement_w050",
+      "p_replication_max": 0.0715928407159284,
+      "both_positive": false,
+      "tune_delta": -0.0036659596491895523,
+      "late_delta": -0.0012515124220648511,
+      "tune_ci95": [
+        -0.006169462018389783,
+        -0.0012537313774521057
+      ],
+      "late_ci95": [
+        -0.0025634271271257865,
+        0.00011373508036078338
+      ],
+      "source": "prior_expansion_20261117/statistics.csv",
+      "source_sha256": "bd7533c7b5f9bb2fce0e30beaa4a5a2016afd3984251d274d6e8d1fff1c435cc",
+      "p_global_holm_10": 0.7159284071592841,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "expanded_prior",
+      "recipe": "log_engagement_delta_w025",
+      "p_replication_max": 0.3895610438956104,
+      "both_positive": false,
+      "tune_delta": -0.0017909280294665605,
+      "late_delta": -0.0003681131859605172,
+      "tune_ci95": [
+        -0.0033244906341050972,
+        -0.000406285530430931
+      ],
+      "late_ci95": [
+        -0.0012146176061842598,
+        0.0004826819211503377
+      ],
+      "source": "prior_expansion_20261117/statistics.csv",
+      "source_sha256": "bd7533c7b5f9bb2fce0e30beaa4a5a2016afd3984251d274d6e8d1fff1c435cc",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "expanded_prior",
+      "recipe": "log_engagement_delta_w050",
+      "p_replication_max": 0.0745925407459254,
+      "both_positive": false,
+      "tune_delta": -0.002964618779064503,
+      "late_delta": -0.0012856435868964517,
+      "tune_ci95": [
+        -0.0054732383934684116,
+        -0.0006191397629304899
+      ],
+      "late_ci95": [
+        -0.0026823834212281582,
+        0.00015238016682574913
+      ],
+      "source": "prior_expansion_20261117/statistics.csv",
+      "source_sha256": "bd7533c7b5f9bb2fce0e30beaa4a5a2016afd3984251d274d6e8d1fff1c435cc",
+      "p_global_holm_10": 0.7159284071592841,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "embedding_recovery",
+      "recipe": "recover_history_vectors",
+      "p_replication_max": 0.34365,
+      "both_positive": false,
+      "tune_delta": -0.00019186099185010763,
+      "late_delta": -6.086062974828162e-05,
+      "tune_ci95": [
+        -0.0005944459604368756,
+        1.9032408600944312e-05
+      ],
+      "late_ci95": [
+        -0.00018138562836019601,
+        1.6189256509078383e-05
+      ],
+      "source": "feature_discovery_20261117/recovery_statistics.csv",
+      "source_sha256": "4359fdb3b95e680231415c34d79b93c032b2202ca7d2ec1641a3d7cd4d59b395",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    },
+    {
+      "family": "embedding_recovery",
+      "recipe": "recover_history_vectors_and_numeric",
+      "p_replication_max": 0.8794,
+      "both_positive": false,
+      "tune_delta": -0.0002886412868484113,
+      "late_delta": 1.5249790850777482e-05,
+      "tune_ci95": [
+        -0.0007265215415313358,
+        -3.284509324774118e-05
+      ],
+      "late_ci95": [
+        -0.00017057438649233968,
+        0.00022033310126767943
+      ],
+      "source": "feature_discovery_20261117/recovery_statistics.csv",
+      "source_sha256": "4359fdb3b95e680231415c34d79b93c032b2202ca7d2ec1641a3d7cd4d59b395",
+      "p_global_holm_10": 1.0,
+      "passes_replicated_positive_effect_rule": false
+    }
+  ],
+  "supported_improvements": [],
+  "interpretation": "No ranking improvement met the screening rule. Structural missingness facts are separately supported; they are not NDCG-gain claims.",
+  "hypotheses_for_user_selection": [
+    {
+      "id": "local_tree_refinement",
+      "status": "unconfirmed_optional",
+      "evidence": "Near-tie local swaps: positive on both slices, but tune uncertainty and global multiplicity prevent confirmation. Highest-priority optional follow-up among measured ideas.",
+      "training": "Requires user selection before learning a reranker or gate; avoid training on reused evaluation labels."
+    },
+    {
+      "id": "missing_aware_history",
+      "status": "structural_evidence_only",
+      "evidence": "Missing embedding patterns replicate across val/test and event codes. Direct past-vector replacement failed to improve both slices. Current NN already sees zero vectors and event codes.",
+      "training": "Only consider explicit missing token/recovery-aware retraining after user selection; no demonstrated gain yet."
+    },
+    {
+      "id": "expanded_past_item_priors",
+      "status": "fixed_corrections_rejected",
+      "evidence": "Past item coverage grows with 64 shards, but all four fixed engagement corrections lose on both slices.",
+      "training": "Adding expanded priors as learned features remains untested; not prioritized before user selection."
+    },
+    {
+      "id": "item_adjacency_graph",
+      "status": "reject_current_form",
+      "evidence": "Only34/662210 evaluated candidate rows have nonzero graph feature with current16-shard history graph."
+    },
+    {
+      "id": "category_transition_and_history_counts",
+      "status": "no_replicated_new_signal",
+      "evidence": "No novel feature in19-family screen replicates with same-sign corrected association; related category/event counts already failed earlier trained ablations."
+    }
+  ],
+  "limitations": [
+    "All labeled slices reused; protocols were frozen within an adaptive research campaign, not before the whole campaign.",
+    "Holm does not repair historical validation reuse.",
+    "Sign-flip p and bootstrap intervals are approximate finite-sample uncertainty diagnostics.",
+    "A failed fixed input intervention or score correction does not determine the effect of a future retrained model."
+  ],
+  "artifacts": {
+    "direct": "direct_results.json",
+    "recovery": "recovery_results.json",
+    "priors": "../prior_expansion_20261117/results.json",
+    "exploratory_residuals": "exploratory_residuals.json",
+    "inventory": "data_inventory.json",
+    "numerical_audit": "audit_corrections.json",
+    "negative_controls": "negative_controls_v2.json"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "segment": "Randomized feeds of size 5 through 50 inclusive",
+  "pool": "Frozen union of the top three items from r02, CatBoost and LightGBM; compare the r02 winner to every distinct challenger.",
+  "input_pairs_sha256": "2ef31b216a8735294179721fff885b4675eaf69959b7867b6d118ef3ecf58ff5",
+  "feeds_fit_early_late": [3116, 844, 2015],
+  "primary": "signal",
+  "models": {
+    "signal": "All pairs inside the frozen training pools. Learn preference from discordant binary competition labels for jointly displayed products. Use three r02 seed scores, CatBoost, LightGBM, the r02 rank and the frozen seed-666 model score before randomized adaptation.",
+    "control": "All pairs with the same loss and training folds, omit the pre-adaptation score and its ranks.",
+    "star": "Same candidate features as signal, restrict training pairs to original r02 leader versus challenger."
+  },
+  "predictor": "Separate symmetric logistic model for the probability of different labels and transitive Bradley-Terry item utility for preference conditional on distinct labels. Estimate signed preference as P(different) * (2 * P(challenger wins given different) - 1). Equal total weight per feed within each loss. Fixed L2=0.01, training-only scaling. No DIN features or history action-type proxy.",
+  "calibration": "Predictions for each fit feed come from one of five folds holding out its user group. Held waves use frozen heads trained on all 3116 fit feeds.",
+  "primary_gate": "Check every frozen challenger. At most one swap per feed, maximizing signed preference times its known rank-discount gap. Swap only if this maximum is strictly positive and exceeds the 90th percentile of fit OOF feed maxima. Freeze a threshold per model. Lower challenger item_id breaks ties.",
+  "primary_metrics": ["Fraction of correct signs on all (leader, challenger) pairs with different contest labels vs always picking r02, tied sign counts 0.5", "Fraction of correct challenger choices among feeds with negative r02 and a positive challenger, benchmark highest remaining r02 rank", "Full-feed NDCG change vs r02 and top-1 fixed/spoiled, counting all short feeds on each time slice"],
+  "diagnostics": "Realized outcomes by fixed OOF confidence bins. Top tenth without positivity condition and any positive score are descriptive only. Compare primary with each control on the same feeds.",
+  "uncertainty": "Paired cluster bootstrap by user or anonymous feed, 5000 draws. Both held slices already inspected in earlier experiments; no refitting or threshold selection on either slice.",
+  "criterion": "Report separately whether point estimates are positive on both slices, and whether 95% intervals establish positive gain on both. Report control contrasts and coverage, irrespective of outcome."
+}

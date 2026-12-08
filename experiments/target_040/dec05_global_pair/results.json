@@ -1,0 +1,241 @@
+{
+  "fit": {
+    "protocol": {
+      "matched": {
+        "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+        "global_panel_feeds": 630241,
+        "total_train": 3151208,
+        "source_fidx_sha256": {
+          "uniform": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+          "adapted": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e"
+        },
+        "arm_train_feeds": 16384,
+        "union_labeled_feeds": 32768,
+        "policy_fit_feeds": 32768,
+        "policy_fit_plus_union": 65220,
+        "global_screen_rows": 3151208,
+        "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+        "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "seed": 512590,
+        "epochs": 4,
+        "optimizer_batch": 64,
+        "microbatch": 32
+      },
+      "source_sha256": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e",
+      "pair_archive": "b4a79e879460a0072b6f11d67a0d4dbc1af93defba9677d74db26b5151093659",
+      "architecture": {
+        "width": 128,
+        "heads": 4,
+        "layers": 1,
+        "dropout": 0.1,
+        "p": 4,
+        "dp": 32,
+        "d": 16,
+        "pool_heads": 2,
+        "ctx_layers": 0,
+        "twin": true,
+        "cat_head": false,
+        "explore": false,
+        "aux_pos": true
+      },
+      "optimizer_batch": 64,
+      "micro_start": 8,
+      "epochs": 4,
+      "history": 128,
+      "context": "log1p(original M), log1p(original H), before cap or history truncation",
+      "candidate_cap_train": 128,
+      "cap_and_batch_order": "identical shared functions and epoch seeds to global adapted E125",
+      "rank_precise_head": "same FP32 final evaluation linear as E125",
+      "allocator_max_bytes": 2415919104
+    },
+    "steps": 1024,
+    "initial": "2b51a4214b5b13ca0b8040fe3e13a40b664ba7eae587385f55f6255f2f209ad0",
+    "cap_sha256": [
+      "8e1f56def956ba9fdf04c83cd383ed049c3001f844a7a420211ec8f6f9c18882",
+      "993f67b0837dd2396af7bd5e4dd420a17785c468dde91d07ed31b96f331acd3c",
+      "561cb533339bdfd48da5d10aca20f140f0320602bc55c5bad29bc3abebf82c1f",
+      "e22081e6b88d479e851633533d9916e3a8a7cb833c2e86cbb9932b183c01820f"
+    ],
+    "micro": 8,
+    "epoch_seconds": [
+      87.449,
+      81.065,
+      93.255,
+      118.642
+    ],
+    "max_reserved": 111149056
+  },
+  "metrics": {
+    "E125": {
+      "all": 0.35588464342633574,
+      "early": 0.3515705110697888,
+      "late": 0.3570632667252382,
+      "early_disjoint": 0.3519599742127354
+    },
+    "pair": {
+      "all": 0.35052493791117906,
+      "early": 0.3472955852573585,
+      "late": 0.3524792298792218,
+      "early_disjoint": 0.3473118862261235
+    },
+    "half": {
+      "all": 0.36153366985650676,
+      "early": 0.3587258192488102,
+      "late": 0.3637774809710091,
+      "early_disjoint": 0.3587454276741832
+    }
+  },
+  "paired": {
+    "pair_vs_E125": {
+      "all": {
+        "delta_ndcg": -0.005359705515157231,
+        "cluster_bootstrap_ci95": [
+          -0.008429690074897812,
+          -0.002458677283070797
+        ],
+        "better_feeds": 6547,
+        "worse_feeds": 6762
+      },
+      "early": {
+        "delta_ndcg": -0.004274925812430784,
+        "cluster_bootstrap_ci95": [
+          -0.011924229236770044,
+          0.003148175882987829
+        ],
+        "better_feeds": 975,
+        "worse_feeds": 940
+      },
+      "late": {
+        "delta_ndcg": -0.004584036846015473,
+        "cluster_bootstrap_ci95": [
+          -0.00972026848723572,
+          0.0006800556101695009
+        ],
+        "better_feeds": 2187,
+        "worse_feeds": 2218
+      },
+      "early_disjoint": {
+        "delta_ndcg": -0.004648087986612414,
+        "cluster_bootstrap_ci95": [
+          -0.01247020063099576,
+          0.0033139992404898266
+        ],
+        "better_feeds": 967,
+        "worse_feeds": 931
+      }
+    },
+    "half_vs_E125": {
+      "all": {
+        "delta_ndcg": 0.005649026430170491,
+        "cluster_bootstrap_ci95": [
+          0.0036103395546516043,
+          0.0077527018796874365
+        ],
+        "better_feeds": 6899,
+        "worse_feeds": 5454
+      },
+      "early": {
+        "delta_ndcg": 0.0071553081790198415,
+        "cluster_bootstrap_ci95": [
+          0.0016108536346893093,
+          0.012789773823303653
+        ],
+        "better_feeds": 1027,
+        "worse_feeds": 774
+      },
+      "late": {
+        "delta_ndcg": 0.006714214245771219,
+        "cluster_bootstrap_ci95": [
+          0.0031586826860217944,
+          0.010216008510869172
+        ],
+        "better_feeds": 2323,
+        "worse_feeds": 1755
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.006785453461446289,
+        "cluster_bootstrap_ci95": [
+          0.001127271615281143,
+          0.012098662327010951
+        ],
+        "better_feeds": 1019,
+        "worse_feeds": 765
+      }
+    },
+    "half_vs_pair": {
+      "all": {
+        "delta_ndcg": 0.011008731945327723,
+        "cluster_bootstrap_ci95": [
+          0.00895447843058686,
+          0.01307253560226546
+        ],
+        "better_feeds": 7134,
+        "worse_feeds": 5308
+      },
+      "early": {
+        "delta_ndcg": 0.011430233991450624,
+        "cluster_bootstrap_ci95": [
+          0.006039548077874622,
+          0.016865944778958083
+        ],
+        "better_feeds": 1002,
+        "worse_feeds": 785
+      },
+      "late": {
+        "delta_ndcg": 0.011298251091786692,
+        "cluster_bootstrap_ci95": [
+          0.007824774894300683,
+          0.015083677047123947
+        ],
+        "better_feeds": 2365,
+        "worse_feeds": 1769
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.011433541448058705,
+        "cluster_bootstrap_ci95": [
+          0.00582662493655923,
+          0.01690525302936753
+        ],
+        "better_feeds": 994,
+        "worse_feeds": 779
+      }
+    }
+  },
+  "submissions": {
+    "pair": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_pair/submission-pair.parquet",
+      "rows": 2904806,
+      "sha256": "6ea1a2c6448e2889c884526fa7f4c9293a7fd31f582c6f521d0f120e8feb2ae0"
+    },
+    "half": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_pair/submission-half.parquet",
+      "rows": 2904806,
+      "sha256": "23120fda04cb999f67e2fbcb0561a1afa87956111d05e57fcfa9a3ca43859c4e"
+    }
+  },
+  "prediction_receipts": {
+    "val": {
+      "rows": 1389971,
+      "feeds": 14423,
+      "max_original_M": 299,
+      "micro": 8,
+      "sha256": "b54fd77e4db03708c52401bc6effe71ba8b0bfa1d7e039d480c12895948d6bd8",
+      "reserved": 119537664
+    },
+    "test": {
+      "rows": 2904806,
+      "feeds": 28595,
+      "max_original_M": 300,
+      "micro": 8,
+      "sha256": "9ae5c2cb32087ad6e45a95b045508a33113e0c934d1a69a313d043d52f6efc77",
+      "reserved": 119537664
+    }
+  },
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "modified_test_rankings": {
+    "top1_changed": 15427,
+    "top10_set_changed": 24514
+  },
+  "mixture": "Preregistered .5*z(PairRanker, depth 128) + .5*z(E125 adapted, depth 256). Both trained from scratch on the same adapted 16,384 feeds. No val labels for model fitting or for choosing an epoch or blend weight."
+}

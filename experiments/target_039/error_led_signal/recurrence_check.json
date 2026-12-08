@@ -1,0 +1,247 @@
+{
+  "question": "Separated bouts vs a single burst among old-only candidates with at least two distinct old matches, cosine >=0.85, no match among most recent 32",
+  "eligibility": "all original rank positions, history capped at 256; recurrence requires >=8 intermediate event positions between consecutive old matches",
+  "exposure_adjustment": "exact old match count and within-feed rank decile in both designs; across-feeds also size and history bins; within-feed fixes history, length and list context exactly",
+  "history_length_bin_bounds": [
+    65,
+    97,
+    129,
+    193,
+    256
+  ],
+  "feed_size_bin_bounds": [
+    21,
+    51,
+    120,
+    250
+  ],
+  "interpretation": "mechanism diagnostic of frozen policy; informative strata contain both exposures and outcomes. Comparisons are observational.",
+  "waves": {
+    "early": {
+      "across_feeds": {
+        "exact_strata_variables": [
+          "old_n85",
+          "r02_decile",
+          "history_length_bin",
+          "feed_size_bin"
+        ],
+        "all_eligible": [
+          {
+            "group": "one_burst",
+            "candidates": 4477,
+            "positives": 84
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 13605,
+            "positives": 256
+          }
+        ],
+        "common_support": [
+          {
+            "group": "one_burst",
+            "candidates": 4089,
+            "positives": 75
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 9903,
+            "positives": 164
+          }
+        ],
+        "informative_support": [
+          {
+            "group": "one_burst",
+            "candidates": 1532,
+            "positives": 75
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 3912,
+            "positives": 164
+          }
+        ],
+        "total_feeds": 1629,
+        "common_support_feeds": 1502,
+        "informative_feeds": 1175,
+        "informative_strata": 185,
+        "multiple_bouts_observed_in_informative_strata": 164,
+        "multiple_bouts_equal_odds_expected_in_informative_strata": 170.33107848161356,
+        "common_mantel_haenszel_or": 0.8610429093871376,
+        "ci95_user_cluster_bootstrap": [
+          0.6343813977104876,
+          1.2199714145295828
+        ],
+        "valid_draws": 2000
+      },
+      "within_feed": {
+        "exact_strata_variables": [
+          "old_n85",
+          "r02_decile",
+          "feed_id"
+        ],
+        "all_eligible": [
+          {
+            "group": "one_burst",
+            "candidates": 4477,
+            "positives": 84
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 13605,
+            "positives": 256
+          }
+        ],
+        "common_support": [
+          {
+            "group": "one_burst",
+            "candidates": 892,
+            "positives": 21
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 992,
+            "positives": 14
+          }
+        ],
+        "informative_support": [
+          {
+            "group": "one_burst",
+            "candidates": 47,
+            "positives": 21
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 51,
+            "positives": 14
+          }
+        ],
+        "total_feeds": 1629,
+        "common_support_feeds": 422,
+        "informative_feeds": 33,
+        "informative_strata": 34,
+        "multiple_bouts_observed_in_informative_strata": 14,
+        "multiple_bouts_equal_odds_expected_in_informative_strata": 17.49047619047619,
+        "common_mantel_haenszel_or": 0.6114497747150809,
+        "ci95_user_cluster_bootstrap": [
+          0.27419577917200966,
+          1.292881484567475
+        ],
+        "valid_draws": 2000
+      }
+    },
+    "late": {
+      "across_feeds": {
+        "exact_strata_variables": [
+          "old_n85",
+          "r02_decile",
+          "history_length_bin",
+          "feed_size_bin"
+        ],
+        "all_eligible": [
+          {
+            "group": "one_burst",
+            "candidates": 10037,
+            "positives": 163
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 31360,
+            "positives": 638
+          }
+        ],
+        "common_support": [
+          {
+            "group": "one_burst",
+            "candidates": 9607,
+            "positives": 152
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 25742,
+            "positives": 481
+          }
+        ],
+        "informative_support": [
+          {
+            "group": "one_burst",
+            "candidates": 5257,
+            "positives": 152
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 14537,
+            "positives": 481
+          }
+        ],
+        "total_feeds": 3779,
+        "common_support_feeds": 3571,
+        "informative_feeds": 3091,
+        "informative_strata": 395,
+        "multiple_bouts_observed_in_informative_strata": 481,
+        "multiple_bouts_equal_odds_expected_in_informative_strata": 458.79527523714216,
+        "common_mantel_haenszel_or": 1.2445908952253302,
+        "ci95_user_cluster_bootstrap": [
+          1.023851486599168,
+          1.535855777693409
+        ],
+        "valid_draws": 2000
+      },
+      "within_feed": {
+        "exact_strata_variables": [
+          "old_n85",
+          "r02_decile",
+          "feed_id"
+        ],
+        "all_eligible": [
+          {
+            "group": "one_burst",
+            "candidates": 10037,
+            "positives": 163
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 31360,
+            "positives": 638
+          }
+        ],
+        "common_support": [
+          {
+            "group": "one_burst",
+            "candidates": 2218,
+            "positives": 22
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 2487,
+            "positives": 23
+          }
+        ],
+        "informative_support": [
+          {
+            "group": "one_burst",
+            "candidates": 58,
+            "positives": 22
+          },
+          {
+            "group": "separated_bouts",
+            "candidates": 68,
+            "positives": 23
+          }
+        ],
+        "total_feeds": 3779,
+        "common_support_feeds": 952,
+        "informative_feeds": 45,
+        "informative_strata": 45,
+        "multiple_bouts_observed_in_informative_strata": 23,
+        "multiple_bouts_equal_odds_expected_in_informative_strata": 23.433333333333334,
+        "common_mantel_haenszel_or": 0.9613670133729567,
+        "ci95_user_cluster_bootstrap": [
+          0.5104544287356029,
+          1.822322509358364
+        ],
+        "valid_draws": 2000
+      }
+    }
+  }
+}

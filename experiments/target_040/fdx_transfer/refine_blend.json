@@ -1,0 +1,56 @@
+{
+  "early_grid": {
+    "0.0": 0.38903051953750956,
+    "0.125": 0.388400869352871,
+    "0.25": 0.3883550346099871,
+    "0.375": 0.3891226473726081,
+    "0.5": 0.38958096660145725
+  },
+  "selected_weight": 0.5,
+  "selection_wave": "early",
+  "val_teacher_sha256": {
+    "baseline": "bfd5d1f5e05273170c7681c30a87d692646ecf59b7ab6333fec54a0db653fa43",
+    "teacher": "50cadfe8ebb37e3a3b26e8a30adedaea035338643824f75652571132508dcca8"
+  },
+  "temporal_recipe_sha256": "fd911a8cef26137797c838feab7c706791df0269ecfc79c4f1d1847131e9adae",
+  "promotion_rule": "Positive temporal delta on both waves, followed by positive five-fold delta.",
+  "temporal": {
+    "early": {
+      "tree_ndcg": 0.38903051953750956,
+      "mixed_ndcg": 0.38958096660145725,
+      "feeds": 2069,
+      "delta_ndcg": 0.0005504470639476657,
+      "cluster_bootstrap_ci95": [
+        -0.002440453992419835,
+        0.003621773246274186
+      ],
+      "better_feeds": 738,
+      "worse_feeds": 698
+    },
+    "late": {
+      "tree_ndcg": 0.3936268827881292,
+      "mixed_ndcg": 0.39244531875248995,
+      "feeds": 4811,
+      "delta_ndcg": -0.0011815640356392428,
+      "cluster_bootstrap_ci95": [
+        -0.003291756842463399,
+        0.000899621113628524
+      ],
+      "better_feeds": 1669,
+      "worse_feeds": 1525
+    },
+    "held": {
+      "tree_ndcg": 0.3922446334326739,
+      "mixed_ndcg": 0.3915839314559076,
+      "feeds": 6880,
+      "delta_ndcg": -0.0006607019767663774,
+      "cluster_bootstrap_ci95": [
+        -0.002341628040315376,
+        0.000965373795364439
+      ],
+      "better_feeds": 2407,
+      "worse_feeds": 2223
+    }
+  },
+  "promoted": false
+}

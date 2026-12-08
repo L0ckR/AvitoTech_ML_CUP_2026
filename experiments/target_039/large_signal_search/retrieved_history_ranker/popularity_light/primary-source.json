@@ -1,0 +1,340 @@
+{
+  "commit": "aeb69b77d3c23fc5ce05d126a0899a65fe4e7027",
+  "model": "C3 hard-label; not the later distilled FD16P20",
+  "issued": {
+    "members": 28,
+    "composition": {
+      "G3": 20,
+      "pop1": 8
+    },
+    "pop1_seeds": [
+      951,
+      952,
+      953,
+      954,
+      955,
+      956,
+      957,
+      958
+    ],
+    "pop1_width": 128,
+    "hidden_head_count": 4,
+    "base_epochs": 10,
+    "training": "hard click labels, 30,000 train holdout, 98,350 optimizer updates per seed",
+    "population_weights": "equal weight per member inside each of the two branches (8/28 pop1); final 0.5*z(FT pool)+0.5*z(train-only pool)",
+    "ft": "n2c_pre_v3, 4 epochs, 5 user folds, 3 FT seeds per fold, extra LR multiplier 10",
+    "competition_file": "cand_Q2a8_ftbag3_memeq.parquet",
+    "public": 0.393454,
+    "official_val": 0.40101,
+    "attribution": "Best file of the click-label generation. Attribution caveat: the message that reported the score named the file with 4 popularity-light rankers; we read it as this file because that one had already scored 0.393205.",
+    "author_file_sha256": "ed3dbeabe47162e676df0e36d4bac254247b813922e2db29ebeb81dd11488d55",
+    "public_g3": 0.39282,
+    "public_c3_vs_g3_rounded": 0.000634
+  },
+  "source_trunk": {
+    "dropped": [
+      "seq_cv_invd20",
+      "seq_cv_pop",
+      "seq_cv_norm",
+      "it_hist_all_luo",
+      "it_hist_et1_luo",
+      "it_hist_et2_luo",
+      "it_hist_et3_luo",
+      "it_hist_et4_luo"
+    ],
+    "remaining_ctx": [
+      {
+        "file": "ctx_nd_hcent",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_knn_f1",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_knn_h",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_knn_h_dev",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_knn_u",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_knn_u_dev",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_max",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_top5h",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_top5u",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_nd_ucent",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_top1w",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_rrw",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_bestrk",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_margin",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_soft05",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hn_e1_rrw",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hs_mutual",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hs_k128",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hs_e1",
+        "scaling": "clip_10"
+      },
+      {
+        "file": "ctx_hs_t10",
+        "scaling": "clip_10"
+      }
+    ],
+    "remaining_encoder": [
+      {
+        "file": "pre2_fe_z",
+        "scaling": "clip_5"
+      },
+      {
+        "file": "pre2_new_z",
+        "scaling": "clip_5"
+      },
+      {
+        "file": "pre2_fe_s",
+        "scaling": "clip_10",
+        "rank_and_z": true,
+        "keep_raw": false
+      },
+      {
+        "file": "pre2_new_s",
+        "scaling": "clip_10",
+        "rank_and_z": true,
+        "keep_raw": false
+      },
+      {
+        "file": "pre2_hmax32",
+        "scaling": "clip_10",
+        "rank_and_z": true,
+        "keep_raw": false
+      },
+      {
+        "file": "pre2_fe",
+        "scaling": "presence"
+      }
+    ],
+    "added": {
+      "file": "xp_imp_c50",
+      "scaling": "clip_10"
+    },
+    "constants": "All item-to-history embeddings, attention and retrieval remain active; 27 stored inputs total; dense width 93. xp_imp_c50 is a single raw-value channel, with no rank or z channel.",
+    "transform": "log1p(min(float32(n),50)); float32 storage before loader clip_10, which does not change the finite interval [0,3.931825637817383]. Package loader converts the scaled inputs to float16.",
+    "count_definition": "n counts occurrences of item_id among every raw train candidate impression across all buyers, including anonymous and repeated buyers, without using target, prior history or position. Train events on day d see only Moscow calendar days strictly before d. All of val/test sees all train impressions, and only train. First Moscow day and absent item have 0."
+  },
+  "source_finetune": {
+    "extras_total": 42,
+    "original_pop1_trunk_unchanged": true,
+    "raw_pop_inputs_restored": [
+      "seq_cv_invd20",
+      "seq_cv_pop",
+      "it_hist_all_luo",
+      "it_hist_et1_luo",
+      "it_hist_et2_luo",
+      "it_hist_et3_luo",
+      "it_hist_et4_luo"
+    ],
+    "derived_pop_inputs_restored": [
+      "it_hist_all_luo_rk",
+      "it_hist_all_luo_zsl",
+      "it_hist_all_luo_gap",
+      "it_hist_et5_luo",
+      "it_hist_et6_luo",
+      "it_hist_et7_luo",
+      "it_hist_et8_luo",
+      "it_hist_et9_luo",
+      "it_hist_et10_luo",
+      "seq_cv_invd20_rk"
+    ],
+    "separate_alternative": "n2c_pre_v3_nopop would drop these 17 from 42; actual C3 uses full n2c_pre_v3.",
+    "retained_context": "10 of the original ctx_nd_* appear again in FT, plus centrality, 3 seq history-sim scores and 11 trajectory/pretrained variables, in addition to the 17 population inputs."
+  },
+  "local": {
+    "base_inputs": [
+      "nearest_other_cosine",
+      "nearest_other_cosine_z",
+      "near90_fraction",
+      "near95_log_count",
+      "near98_fraction",
+      "near95_user_cosine_advantage",
+      "near95_f1_advantage",
+      "near95_f4_advantage",
+      "near95_recent_cosine_advantage",
+      "same_category_near95_fraction",
+      "win_fraction_8",
+      "soft_competition_8",
+      "near_best_fraction_8",
+      "win_fraction_32",
+      "soft_competition_32",
+      "near_best_fraction_32",
+      "win_fraction_all",
+      "soft_competition_all",
+      "near_best_fraction_all",
+      "recent_minus_prior_category_share",
+      "recent_minus_prior_similarity",
+      "recent_category_share_z",
+      "win_fraction_32_z",
+      "recent_minus_older_soft_competition"
+    ],
+    "current_graph_channels": [
+      "population_history_buyers",
+      "population_shown_buyers",
+      "population_history_to_shown",
+      "population_history_rank",
+      "population_shown_rank",
+      "population_history_to_shown_rank",
+      "population_covisits_degree_1_4",
+      "population_covisits_degree_5_32",
+      "population_covisits_degree_33plus",
+      "population_any_covisit"
+    ],
+    "current_graph_approximation": "First two popularity channels are distinct, previously seen other buyers per item over protected train donors; temporal 6-hour bins, excludes official buyers and anonymous donors. Raw impressions count all train candidate occurrences, including those excluded by the graph. Other graph scores encode demand/exposure log-ratio, within-slate ranks, degree-grouped overlap with 32 recent events; none implements xp_imp_c50.",
+    "eight_native_families": {
+      "api": "train_collab.probe_data.original(split,part); train_collab.export.read_part(part) for train",
+      "columns": [
+        "seq_cv_invd20",
+        "seq_cv_pop",
+        "seq_cv_norm",
+        "luo_count_total",
+        "luo_count_type1",
+        "luo_count_type2",
+        "luo_count_type3",
+        "luo_count_type4"
+      ],
+      "alignment": "Semantic analogues for all eight full-trunk author inputs, none retained in pop1. These use earlier train-only donors, latest eligible snapshot per other known buyer; source windows and exclusion differ from author LUO across train/val/test and co-visits from prior official snapshots.",
+      "coverage": {
+        "train_parts": 512,
+        "train_candidates": 246745836,
+        "val_parts": 64,
+        "test_parts": 64
+      }
+    },
+    "personal_context": "Base graph inputs extras.NAMES provide 24 own candidate-competition/history variables. In v9_stream.data the 20 upstream ctx kernels are available on our raw inputs, subject to our vector missingness and float16 transport.",
+    "trajectory": "trajectory_extras has 3 local next-item cosine/z/present scores on val/test. These are not the 6 author two-objective pre2 channels. Replacing graph channels alone keeps a different core and previously learned weights.",
+    "old_archives": "neural_prepare.py default item priors count only eight donor shards; population_shown_buyers counts unique other buyers; performance_audit/past-exposures is based on other buyers/official exposures; segment_gap/count-segments.parquet stores only the max train impressions over labelled positives by val feed. These do not supply the exact full train-day per-candidate column.",
+    "exact_current_api": {
+      "read": "popularity_light.exposure.read(split,part) -> 1D native-order uint8 min(50,n); apply np.log1p(raw.astype(np.float32)) and model clip_10 at input",
+      "ready": "popularity_light.exposure.ready(split,part) looks for atomic parquet + manifest for that single shard",
+      "sha": "popularity_light.exposure.sha(split,part) validates native IDs/times and stored file, returns byte SHA of decompressed uint8",
+      "metadata": "popularity_light.exposure.metadata(split,part)",
+      "disk_bytes": 140884175,
+      "rss_mib": 1582.34765625,
+      "total_registry_file": "exposure-full.json",
+      "total_registry_sha256": "616fd820fbc4d39152c4c1400c09f081d5b78a1f16fe2ce69a52a2619459a38c",
+      "independent_proof": "exposure-proof.json",
+      "independent_proof_sha256": "632240a042ca98760f433076dcf7a87ad86effd42fa283c6043a64897ca73598",
+      "raw_source_comparisons": 1830,
+      "checked_all_occurrences_of_sampled_items": 135225,
+      "zero_and_cap_counts_match_upstream_for_all_640_shards_aggregated_by_split": true,
+      "source_tar_calendar": "source timestamp is int64 before (ts+10800)//86400. All real source IDs and timestamps are non-null. Upstream cap_and_log alone propagates NaN; raw counts are integers."
+    }
+  },
+  "sources": {
+    "avito_ranker/features/exposure.py": {
+      "git_blob": "bdfd3928f088c4be5ef023aebc7713dd7eaf1408",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/avito_ranker/features/exposure.py"
+    },
+    "avito_ranker/data/flatten.py": {
+      "git_blob": "78207b71434500c8f4f7a51462ee01794b015c65",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/avito_ranker/data/flatten.py"
+    },
+    "avito_ranker/data/loader.py": {
+      "git_blob": "1c494ec509b5d67f6a2b115eab2addd09bc8bf5d",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/avito_ranker/data/loader.py"
+    },
+    "avito_ranker/features/names.py": {
+      "git_blob": "19684e1970dd2044ca0c4462a9471f2ee16de8d4",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/avito_ranker/features/names.py"
+    },
+    "avito_ranker/model/inputs.py": {
+      "git_blob": "dc1216e48b130aca7a8d5d2a636b8ba11e78adda",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/avito_ranker/model/inputs.py"
+    },
+    "configs/recipes/model_popularity_light_narrow.toml": {
+      "git_blob": "da65528d85fa94e15719f70e2ce3629dd7703ea9",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/configs/recipes/model_popularity_light_narrow.toml"
+    },
+    "configs/recipes/teacher_hard_label_popularity_light.toml": {
+      "git_blob": "9531dc01a3697086d4798b878c075dae1da5210b",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/configs/recipes/teacher_hard_label_popularity_light.toml"
+    },
+    "lab/nn_x/abl/pop1/build_xp_imp_c50.py": {
+      "git_blob": "4dcfa3c6f9c0d514b8750f0de3b1a5140422ac68",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/abl/pop1/build_xp_imp_c50.py"
+    },
+    "lab/nn_x/abl/pop1/out/xp_imp_c50_parity.json": {
+      "git_blob": "058400a838d76c8b58b2436763eee20d6d3905b6",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/abl/pop1/out/xp_imp_c50_parity.json"
+    },
+    "lab/nn_x/abl/logs/abl_e10_pop1_s951.json": {
+      "git_blob": "523854219b30ee9013e4f0c592793383c0305dda",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/abl/logs/abl_e10_pop1_s951.json"
+    },
+    "lab/nn_x/abl/logs/abl_e10_pop1_s951_n2cpv3s3_ft.json": {
+      "git_blob": "f801a77975b08a2adabd75ba48b0b9f9e8b426f2",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/abl/logs/abl_e10_pop1_s951_n2cpv3s3_ft.json"
+    },
+    "lab/nn_x/abl/popfree/finetune.py": {
+      "git_blob": "a77c777fd40b93e8870f05bb01eafd532514275e",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/lab/nn_x/abl/popfree/finetune.py"
+    },
+    "experiments/popularity-views/results/pop1_8_members_result.txt": {
+      "git_blob": "e171fc6f8e5874ff3db7f8ee40a8ada290373789",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/experiments/popularity-views/results/pop1_8_members_result.txt"
+    },
+    "experiments/fine-tune/results/three_seeds_result.txt": {
+      "git_blob": "157db2061c2783d8e628a71bbe98696ff4b51a3e",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/experiments/fine-tune/results/three_seeds_result.txt"
+    },
+    "docs/figures/data/public_scores.csv": {
+      "git_blob": "260bb27f95c8c8d35b6a777fadfaf10ded30d596",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/docs/figures/data/public_scores.csv"
+    },
+    "docs/03-solution.md": {
+      "git_blob": "0fd99c2ab620ee114b0272c5da1f033c3c1ca572",
+      "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/docs/03-solution.md"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "global_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+  "global_screened_metadata": 3151208,
+  "global_panel": 630241,
+  "pilot": 32768,
+  "pilot_sha256": "a7e7f4c3f8db360beb2e801a6de3efc9ee308c42b2b70a2c16e65b7844dbaeaf",
+  "arms": {
+    "uniform": {
+      "feeds": 160000,
+      "length_bins": [
+        22256,
+        17681,
+        18391,
+        23135,
+        22408,
+        18354,
+        17652,
+        11276,
+        8847
+      ],
+      "source_fidx_sha256": "b774fc23c8dd696f18a7cf75ac26e68c5c322f40b3650cb96c39996121036da3",
+      "E125_sha256": "060b8059f630cc1ebba660f094c05f808fb0957df290a29472fa222b49f8e891",
+      "tree_sha256": "c14cb6346898aef387d3858fa6deb36cdd8d0e3d55823e4766d9e575db48b604",
+      "candidates": 12523871,
+      "mean_p_random": 0.3106634020805359,
+      "rows_p_ge_0.8": 15691,
+      "known_eval_buyers": 0
+    },
+    "adapted": {
+      "feeds": 160000,
+      "length_bins": [
+        22256,
+        17681,
+        18391,
+        23135,
+        22408,
+        18354,
+        17652,
+        11276,
+        8847
+      ],
+      "source_fidx_sha256": "c808444d943bd026267f4065a1336e0edc47eac20f0fc8c7f0c28da8e82dd849",
+      "E125_sha256": "3012e5500553d379662df04e8e6c3c8dccb65fa6704ea435394c584fc9832b14",
+      "tree_sha256": "735bb59ac827c5db571f8ec3db0d950d5624875136f27ed9456349cd142c7ee3",
+      "candidates": 12522307,
+      "mean_p_random": 0.7050496339797974,
+      "rows_p_ge_0.8": 77426,
+      "known_eval_buyers": 0
+    }
+  },
+  "cross_arm_overlap": 8261,
+  "fdx_supervised_union": 311739,
+  "fdx_supervised_sha256": "ef2d070d975f7945cd53ebd440111a1cd4fae0794852cad9e448ab50b15b67dc",
+  "fdx_and_selection_union": 341241,
+  "tree_offsets": 4096,
+  "history_donors": 65536,
+  "previous_quarter_union": 284088,
+  "supervised_and_tree_offsets": 311739,
+  "donors_also_in_supervised_or_offsets": 23406,
+  "ensemble_union": 379439,
+  "ensemble_union_sha256": "a9058c0c82dd3ab5eb991e57ecfe9fedaca0676b15b9c48186fef6e106d0789e",
+  "ensemble_fraction": 0.12041064886862435,
+  "protocol": "Two 20-ctx FDX rankers from scratch, identical initialization and optimizer seed 4519, width 192, five epochs, exam offset estimated separately within each draw. FDX = fixed mean of source weights after epochs 3, 4 and 5, followed by per-feed logit standardization. Ensemble fixed before any new FDX results: 25% of each FDX plus 50% of the existing frozen history64 + E125-96k fixed-epoch4 quarter. Raw and early source checkpoints are diagnostic only."
+}

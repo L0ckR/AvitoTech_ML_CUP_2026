@@ -1,0 +1,137 @@
+{
+  "source": {
+    "dictionary": "/tmp/avito-f2-entity/refined.npz",
+    "hash": "07ab2a01a21776bf80ae724ce2669d25df1540077ad0edd5ea9b22d9684c8325",
+    "known_groups": 366,
+    "shards": 128,
+    "buyers": 709894,
+    "buyer_group_measurements": 4185562,
+    "buyers_with_comparisons": 618847,
+    "unordered_edges_effective_n_ge_20": 15891,
+    "training_latest_time": 1789851648,
+    "first_val": 1790024448
+  },
+  "history_permutation_changed": 0.740342709208679,
+  "reconstruction": {
+    "early": {
+      "different_groups": {
+        "feeds": 1724,
+        "group_cells": 9518,
+        "rmse": {
+          "group_prior": 0.24550940672776703,
+          "buyer_mean": 0.2816602711675145,
+          "exposure": 0.29189276250143376,
+          "category": 0.2836760758650329,
+          "pair_distance": 0.2933554124895368,
+          "pair_correlation": 0.2763471151742249,
+          "pair_affine": 0.2417006755609296,
+          "kernel": 0.23538623484664878
+        }
+      },
+      "other_f2_shuffled": {
+        "feeds": 1724,
+        "group_cells": 9518,
+        "rmse": {
+          "group_prior": 0.24550940672776703,
+          "buyer_mean": 0.2816602713284974,
+          "exposure": 0.3080895633036062,
+          "category": 0.2853842062658042,
+          "pair_distance": 0.3089578755857476,
+          "pair_correlation": 0.295301013406685,
+          "pair_affine": 0.24294993771804263,
+          "kernel": 0.24434202405670555
+        }
+      },
+      "exclude_identical_values": {
+        "feeds": 1722,
+        "group_cells": 9514,
+        "rmse": {
+          "group_prior": 0.24528629403768862,
+          "buyer_mean": 0.282493520401979,
+          "exposure": 0.2927389201309095,
+          "category": 0.28435640378017474,
+          "pair_distance": 0.2943105393018668,
+          "pair_correlation": 0.2774432233156823,
+          "pair_affine": 0.24206946824950734,
+          "kernel": 0.23601928091747834
+        }
+      }
+    },
+    "late": {
+      "different_groups": {
+        "feeds": 3970,
+        "group_cells": 21705,
+        "rmse": {
+          "group_prior": 0.24755259287908743,
+          "buyer_mean": 0.28226405338563415,
+          "exposure": 0.2947870565751067,
+          "category": 0.28484130274693004,
+          "pair_distance": 0.2930818170392378,
+          "pair_correlation": 0.2794259839317794,
+          "pair_affine": 0.2432599739501362,
+          "kernel": 0.23793654517542281
+        }
+      },
+      "other_f2_shuffled": {
+        "feeds": 3970,
+        "group_cells": 21705,
+        "rmse": {
+          "group_prior": 0.24755259287908743,
+          "buyer_mean": 0.28226405334148824,
+          "exposure": 0.3086766671136397,
+          "category": 0.28701296017295597,
+          "pair_distance": 0.3114890691325726,
+          "pair_correlation": 0.29824777125057,
+          "pair_affine": 0.24560963273624714,
+          "kernel": 0.24768865043192076
+        }
+      },
+      "exclude_identical_values": {
+        "feeds": 3965,
+        "group_cells": 21695,
+        "rmse": {
+          "group_prior": 0.2475287699090165,
+          "buyer_mean": 0.28305002916231525,
+          "exposure": 0.2956462027728512,
+          "category": 0.28547399450070987,
+          "pair_distance": 0.29457665925099885,
+          "pair_correlation": 0.28079765864467976,
+          "pair_affine": 0.24439681606245148,
+          "kernel": 0.2388183735751583
+        }
+      }
+    }
+  },
+  "ranking": {
+    "early": {
+      "ndcg": {
+        "incumbent": 0.37999996367008193,
+        "common": 0.37987858226642607,
+        "imputed": 0.37993842620101426,
+        "own": 0.37985851239160784,
+        "shuffled": 0.3797045974048451
+      },
+      "own_minus_incumbent": -0.00014145127847409178,
+      "own_minus_shuffled": 0.00015391498676275983,
+      "own_minus_imputed": -7.991380940641779e-05,
+      "zero_f2_supported": 1982,
+      "zero_candidates": 30253,
+      "zero_positive_supported": 34
+    },
+    "late": {
+      "ndcg": {
+        "incumbent": 0.38059048279388674,
+        "common": 0.3807144449154279,
+        "imputed": 0.38062263684456843,
+        "own": 0.3806255782405036,
+        "shuffled": 0.3804046815066435
+      },
+      "own_minus_incumbent": 3.509544661683961e-05,
+      "own_minus_shuffled": 0.00022089673386005426,
+      "own_minus_imputed": 2.94139593515208e-06,
+      "zero_f2_supported": 4324,
+      "zero_candidates": 69807,
+      "zero_positive_supported": 64
+    }
+  }
+}

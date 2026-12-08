@@ -1,0 +1,200 @@
+{
+  "books_sha256": "a4aea6cc15f01ffd8d5b12da16634e3ccd524c09b0d9b87718c562644e2024d0",
+  "source_parts": [
+    "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+  ],
+  "all16": {
+    "training_rows": 7690055,
+    "known_vector_training_rows": 7689782,
+    "splits": {
+      "tuning": {
+        "feeds": 2069,
+        "ndcg": {
+          "prefix": 0.3770927027167698,
+          "coarse": 0.3764742504736028,
+          "suffix": 0.3771331552165471,
+          "r02": 0.3786964730277443
+        },
+        "candidate_known_code_share": 0.9998764003836532,
+        "unseen_item_share": 0.769719082791967,
+        "unseen_item_positive_share": 0.744,
+        "known_category_frequency_prefix_on_unseen": 0.9986190329376702,
+        "known_category_frequency_prefix_on_unseen_positives": 0.9995698924731182,
+        "comparisons": {
+          "r02": {
+            "delta_ndcg": -0.0016037703109744793,
+            "ci95": [
+              -0.003847868434702891,
+              0.0006077188585042323
+            ],
+            "p_signflip_two_sided": 0.16605,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 495,
+            "degraded_feeds": 516
+          },
+          "coarse": {
+            "delta_ndcg": 0.0006184522431670702,
+            "ci95": [
+              -0.001706680669941873,
+              0.0028508445254684716
+            ],
+            "p_signflip_two_sided": 0.59865,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 531,
+            "degraded_feeds": 462
+          },
+          "suffix": {
+            "delta_ndcg": -4.045249977732552e-05,
+            "ci95": [
+              -0.0023362609378123973,
+              0.0023175523827952886
+            ],
+            "p_signflip_two_sided": 0.97245,
+            "feeds": 2069,
+            "user_clusters": 2066,
+            "improved_feeds": 488,
+            "degraded_feeds": 511
+          }
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": {
+          "prefix": 0.377206946617446,
+          "coarse": 0.37786976800130345,
+          "suffix": 0.3782485563920076,
+          "r02": 0.37923958770993094
+        },
+        "candidate_known_code_share": 0.999863026803263,
+        "unseen_item_share": 0.7739181291635503,
+        "unseen_item_positive_share": 0.7530226871349002,
+        "known_category_frequency_prefix_on_unseen": 0.9987582839596695,
+        "known_category_frequency_prefix_on_unseen_positives": 0.9992783691141981,
+        "comparisons": {
+          "r02": {
+            "delta_ndcg": -0.0020326410924848917,
+            "ci95": [
+              -0.0035172166117318983,
+              -0.0005121050229466548
+            ],
+            "p_signflip_two_sided": 0.00765,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1112,
+            "degraded_feeds": 1161
+          },
+          "coarse": {
+            "delta_ndcg": -0.000662821383857382,
+            "ci95": [
+              -0.0020069743740689884,
+              0.0007036427816222594
+            ],
+            "p_signflip_two_sided": 0.33875,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1118,
+            "degraded_feeds": 1097
+          },
+          "suffix": {
+            "delta_ndcg": -0.0010416097745615243,
+            "ci95": [
+              -0.002554247812331635,
+              0.0005281710370910981
+            ],
+            "p_signflip_two_sided": 0.1798,
+            "feeds": 4811,
+            "user_clusters": 4809,
+            "improved_feeds": 1102,
+            "degraded_feeds": 1142
+          }
+        }
+      }
+    },
+    "replicability_positive_p": 1.0
+  },
+  "even": {
+    "training_rows": 3841537,
+    "known_vector_training_rows": 3841397,
+    "splits": {
+      "tuning": {
+        "feeds": 2069,
+        "ndcg": {
+          "prefix": 0.3764675040101052,
+          "coarse": 0.3765049707500815,
+          "suffix": 0.37765069464744827,
+          "r02": 0.3786964730277443
+        },
+        "candidate_known_code_share": 0.9998764003836532,
+        "unseen_item_share": 0.8379955108619342,
+        "unseen_item_positive_share": 0.82048,
+        "known_category_frequency_prefix_on_unseen": 0.9978347827113004,
+        "known_category_frequency_prefix_on_unseen_positives": 0.999219968798752
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": {
+          "prefix": 0.37718305287914405,
+          "coarse": 0.37809702024523895,
+          "suffix": 0.37768850145371297,
+          "r02": 0.37923958770993094
+        },
+        "candidate_known_code_share": 0.999863026803263,
+        "unseen_item_share": 0.842443862731115,
+        "unseen_item_positive_share": 0.8243445184078251,
+        "known_category_frequency_prefix_on_unseen": 0.9979843964932112,
+        "known_category_frequency_prefix_on_unseen_positives": 0.9983520105471325
+      }
+    }
+  },
+  "odd": {
+    "training_rows": 3848518,
+    "known_vector_training_rows": 3848385,
+    "splits": {
+      "tuning": {
+        "feeds": 2069,
+        "ndcg": {
+          "prefix": 0.3775870233604249,
+          "coarse": 0.3784411205956919,
+          "suffix": 0.37491431761360183,
+          "r02": 0.3786964730277443
+        },
+        "candidate_known_code_share": 0.9998764003836532,
+        "unseen_item_share": 0.8407147024215637,
+        "unseen_item_positive_share": 0.8192,
+        "known_category_frequency_prefix_on_unseen": 0.9977888596161084,
+        "known_category_frequency_prefix_on_unseen_positives": 0.9984375
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": {
+          "prefix": 0.37819309359006903,
+          "coarse": 0.37702622814705394,
+          "suffix": 0.3785058968216711,
+          "r02": 0.37923958770993094
+        },
+        "candidate_known_code_share": 0.999863026803263,
+        "unseen_item_share": 0.8420177238968222,
+        "unseen_item_positive_share": 0.8282842005162342,
+        "known_category_frequency_prefix_on_unseen": 0.9980995711124481,
+        "known_category_frequency_prefix_on_unseen_positives": 0.9990159094636707
+      }
+    }
+  }
+}

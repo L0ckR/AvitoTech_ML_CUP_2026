@@ -1,0 +1,215 @@
+{
+  "scope": "Exploratory fixed overlap partitions on the previously measured late suffix",
+  "contrast": "full 12,027 minus old 7,543; mean per-feed NDCG across two readout seeds",
+  "definitions": {
+    "user_seen": "known user_id in the extra 4,484 randomized fit feeds",
+    "item_seen": "any candidate item_id present in those extra feeds, independent of labels"
+  },
+  "global_delta_ndcg": 0.004024570326787485,
+  "results": {
+    "user_seen": {
+      "absent_from_added_period": {
+        "delta_ndcg": 0.004024841204170543,
+        "ci95": [
+          0.0009942897937443278,
+          0.007051958518880195
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2395,
+        "feeds": 2395,
+        "improved_feeds": 1119,
+        "degraded_feeds": 1002,
+        "contribution_to_all_suffix": 0.004023161387307366
+      },
+      "present_in_added_period": {
+        "delta_ndcg": 0.003375818994363622,
+        "ci95": null,
+        "feeds": 1,
+        "contribution_to_all_suffix": 1.408939480118373e-06
+      }
+    },
+    "item_seen": {
+      "absent_from_added_period": {
+        "delta_ndcg": 0.00595002527726043,
+        "ci95": [
+          -0.004827626974331444,
+          0.017054142408222336
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 278,
+        "feeds": 278,
+        "improved_feeds": 96,
+        "degraded_feeds": 86,
+        "contribution_to_all_suffix": 0.0006903618643899831
+      },
+      "present_in_added_period": {
+        "delta_ndcg": 0.0037718430008991566,
+        "ci95": [
+          0.0006548467083114757,
+          0.0068705488548716775
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 2118,
+        "feeds": 2118,
+        "improved_feeds": 1024,
+        "degraded_feeds": 916,
+        "contribution_to_all_suffix": 0.0033342084623975013
+      }
+    }
+  },
+  "descriptive_segments": {
+    "length_up_to_50": {
+      "feeds": 947,
+      "vs_control": {
+        "delta_ndcg": 0.004908711881361847,
+        "ci95": [
+          -0.00101154190323934,
+          0.010867316334670567
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 947,
+        "feeds": 947,
+        "improved_feeds": 368,
+        "degraded_feeds": 356
+      },
+      "vs_r02": {
+        "delta_ndcg": -0.0013042505301988816,
+        "ci95": [
+          -0.009159749892753756,
+          0.006614351957081189
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 947,
+        "feeds": 947,
+        "improved_feeds": 389,
+        "degraded_feeds": 371
+      },
+      "contribution_to_all_suffix": 0.0019401294455966898
+    },
+    "length_51_119": {
+      "feeds": 641,
+      "vs_control": {
+        "delta_ndcg": 0.004388229534018175,
+        "ci95": [
+          -0.0013903052681542986,
+          0.010100682176865368
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 641,
+        "feeds": 641,
+        "improved_feeds": 331,
+        "degraded_feeds": 273
+      },
+      "vs_r02": {
+        "delta_ndcg": -0.007199937602462855,
+        "ci95": [
+          -0.014769523654195368,
+          3.5530918078316414e-05
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 641,
+        "feeds": 641,
+        "improved_feeds": 304,
+        "degraded_feeds": 300
+      },
+      "contribution_to_all_suffix": 0.001173979604050772
+    },
+    "length_120_plus": {
+      "feeds": 808,
+      "vs_control": {
+        "delta_ndcg": 0.0026998331931033345,
+        "ci95": [
+          -0.0006845298770123741,
+          0.006037769944394844
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 808,
+        "feeds": 808,
+        "improved_feeds": 421,
+        "degraded_feeds": 373
+      },
+      "vs_r02": {
+        "delta_ndcg": -0.0006477625512492627,
+        "ci95": [
+          -0.005965723454023871,
+          0.004520827215227116
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 808,
+        "feeds": 808,
+        "improved_feeds": 417,
+        "degraded_feeds": 380
+      },
+      "contribution_to_all_suffix": 0.0009104612771400226
+    },
+    "single_positive": {
+      "feeds": 1784,
+      "vs_control": {
+        "delta_ndcg": 0.0036890173246048245,
+        "ci95": [
+          -9.941900016636752e-05,
+          0.007585867551782426
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 1784,
+        "feeds": 1784,
+        "improved_feeds": 796,
+        "degraded_feeds": 720
+      },
+      "vs_r02": {
+        "delta_ndcg": -0.002517151837347491,
+        "ci95": [
+          -0.007532020758070689,
+          0.0025269891644432332
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 1784,
+        "feeds": 1784,
+        "improved_feeds": 799,
+        "degraded_feeds": 755
+      },
+      "contribution_to_all_suffix": 0.0027467474570513385
+    },
+    "multiple_positives": {
+      "feeds": 612,
+      "vs_control": {
+        "delta_ndcg": 0.005002718293934326,
+        "ci95": [
+          0.00045762795809260395,
+          0.009682824939257826
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 612,
+        "feeds": 612,
+        "improved_feeds": 324,
+        "degraded_feeds": 282
+      },
+      "vs_r02": {
+        "delta_ndcg": -0.003076925684409334,
+        "ci95": [
+          -0.009088943654961913,
+          0.0032171173511825035
+        ],
+        "samples": 5000,
+        "seed": 20261117,
+        "user_clusters": 612,
+        "feeds": 612,
+        "improved_feeds": 311,
+        "degraded_feeds": 296
+      },
+      "contribution_to_all_suffix": 0.0012778228697361469
+    }
+  }
+}

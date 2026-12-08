@@ -1,0 +1,149 @@
+{
+  "device": "cpu",
+  "step": 2,
+  "weight": 0.2,
+  "control": "v9-cpu-two23",
+  "issued_sha": "cba3ea669166abdb8fd8b4c226e96dd83cfe4ebbbb791c9058bc023f31a570f8",
+  "full_inputs": {
+    "ckpt_sha": "af48428e2e2453ce2093b5de131deacb468b508a2b09f29fad900ed778818eb3",
+    "pred_sha": "0783426168369f4600f97ceba5ff23f7768a190c70d991b78fd2885071f602fe",
+    "rows": 1389971,
+    "split": "val"
+  },
+  "light_inputs": {
+    "pred_sha": "378bbea8bedec3bf320623028bc60ff9ca000d82185edc6f5295e7d625544ecb",
+    "ckpt_sha": "e3cb1c580b0f4bbd9b97b299cc31e16cf0bfcc057616d4f18c2ed0a70bf81878",
+    "rows": 1389971,
+    "split": "val",
+    "blocks": {
+      "0": "a95020627fea1e0d15cbb88e513704bfff390323425ad9a4039c444a3c091117",
+      "8": "b3e904890b82fe5cfd2226335845db30ebe8f6a46a3ccf74581a5983a630b936",
+      "16": "6fb58dfec1d3304a6b2cc1d0858e88d9aa678ef653eb93c26ff51c0805980938",
+      "24": "07dac667d17c0d69cfa48d381285ca9e249713e092dfc0dff4e96e610c0bd3f4",
+      "32": "1023028f77257ef677d0b6bddee7a429270ca464c3a07cd3160bd130e8aa5cfa",
+      "40": "81bf8d74e58789e364a837f671939773fcadd927956e25a4a26f89c221e40129",
+      "48": "46af11085c0e67c2a95db62339a61bdcd16ce17d596c2a6ccb7fc6c36fdfd732",
+      "56": "b90f666397ff80bb5f304a7389735461c688da470d25936c01a72a134b95c1a5"
+    }
+  },
+  "validation_sha": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+  "source_only_official_all_14423": {
+    "full": 0.32877663867334317,
+    "light": 0.3177970773219117
+  },
+  "waves": {
+    "cal": {
+      "feeds": 2524,
+      "candidates": 261151,
+      "ndcg": {
+        "full": 0.3262890179536395,
+        "light": 0.31136498079413005,
+        "swa512": 0.3755675238276386,
+        "plus_full": 0.37167881792908486,
+        "plus_light": 0.3693468551592344
+      },
+      "paired": {
+        "light-vs-full": {
+          "delta": -0.01492403715950873,
+          "top1_helped": 48,
+          "top1_hurt": 74,
+          "top1_changed": 1117,
+          "feeds_helped": 1130,
+          "feeds_hurt": 1058
+        },
+        "plus_light-vs-swa512": {
+          "delta": -0.006220668668404279,
+          "top1_helped": 64,
+          "top1_hurt": 75,
+          "top1_changed": 999,
+          "feeds_helped": 939,
+          "feeds_hurt": 1093
+        },
+        "plus_light-vs-plus_full": {
+          "delta": -0.0023319627698504624,
+          "top1_helped": 32,
+          "top1_hurt": 42,
+          "top1_changed": 542,
+          "feeds_helped": 940,
+          "feeds_hurt": 783
+        }
+      }
+    },
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "ndcg": {
+        "full": 0.32021421526666144,
+        "light": 0.31065111692439185,
+        "swa512": 0.39080576133831924,
+        "plus_full": 0.38268993308213123,
+        "plus_light": 0.3807607531390265
+      },
+      "paired": {
+        "light-vs-full": {
+          "delta": -0.009563098342269356,
+          "top1_helped": 31,
+          "top1_hurt": 56,
+          "top1_changed": 889,
+          "feeds_helped": 941,
+          "feeds_hurt": 834
+        },
+        "plus_light-vs-swa512": {
+          "delta": -0.010045008199293493,
+          "top1_helped": 49,
+          "top1_hurt": 76,
+          "top1_changed": 787,
+          "feeds_helped": 731,
+          "feeds_hurt": 923
+        },
+        "plus_light-vs-plus_full": {
+          "delta": -0.0019291799431055254,
+          "top1_helped": 26,
+          "top1_hurt": 36,
+          "top1_changed": 427,
+          "feeds_helped": 735,
+          "feeds_hurt": 585
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "ndcg": {
+        "full": 0.3284742912652035,
+        "light": 0.3195438193490163,
+        "swa512": 0.39122878751218293,
+        "plus_full": 0.38427269347406223,
+        "plus_light": 0.3854979251050675
+      },
+      "paired": {
+        "light-vs-full": {
+          "delta": -0.00893047191618692,
+          "top1_helped": 88,
+          "top1_hurt": 125,
+          "top1_changed": 2034,
+          "feeds_helped": 2173,
+          "feeds_hurt": 1910
+        },
+        "plus_light-vs-swa512": {
+          "delta": -0.005730862407115478,
+          "top1_helped": 135,
+          "top1_hurt": 159,
+          "top1_changed": 1820,
+          "feeds_helped": 1757,
+          "feeds_hurt": 2105
+        },
+        "plus_light-vs-plus_full": {
+          "delta": 0.0012252316310042645,
+          "top1_helped": 80,
+          "top1_hurt": 71,
+          "top1_changed": 990,
+          "feeds_helped": 1725,
+          "feeds_hurt": 1375
+        }
+      }
+    }
+  },
+  "eligible": false,
+  "public": null
+}

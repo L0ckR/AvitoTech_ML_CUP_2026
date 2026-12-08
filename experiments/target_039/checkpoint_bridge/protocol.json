@@ -1,0 +1,14 @@
+{
+  "id": "r02-p-r-midpoint-666",
+  "seed": 666,
+  "weight_coefficient_R": 0.5,
+  "parents": ["original r02 seed-666/pretrained.pt", "same-seed original seed-666/model.pt"],
+  "mathematics": "Average corresponding floating tensors in FP64 and store in their original dtype; require all evaluation config/normalization and nonfloating tensors to agree",
+  "comparators": ["P", "R", "0.5 raw P + 0.5 raw R"],
+  "data": "Actual raw official validation, after original fit only; evaluate 2069 early and 4811 late full-list NDCG",
+  "inference": "CPU FP32 on the same features and normalization. Reuse the audited CPU P cache after replaying a subset, alongside actual R and midpoint inference. Archive R logits remain an independent parity reference.",
+  "ensemble": "Replace seed666 by each fixed score, retain archived seed42 and seed2026, equally average ranks through original r02 rules",
+  "selection": "Single fixed coefficient, no selection over seeds, scales or waves",
+  "method": "Paired bootstrap by user",
+  "test_predictions": false
+}

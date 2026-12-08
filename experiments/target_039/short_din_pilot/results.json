@@ -1,0 +1,951 @@
+{
+  "seeds": [
+    42,
+    666
+  ],
+  "head": {
+    "objective": "multiclass",
+    "num_class": 3,
+    "learning_rate": 0.05,
+    "num_leaves": 12,
+    "min_data_in_leaf": 192,
+    "lambda_l2": 10,
+    "verbosity": -1,
+    "force_col_wise": true,
+    "deterministic": true,
+    "seed": 666,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 1.0
+  },
+  "rounds": 64,
+  "input": {
+    "short_feeds": [
+      3116,
+      844,
+      2015
+    ],
+    "pairs": 24256,
+    "unique_candidates_for_encoding": 30231,
+    "pairs_sha256": "2ef31b216a8735294179721fff885b4675eaf69959b7867b6d118ef3ecf58ff5",
+    "keys_sha256": "afbcefb27e0d98510182620cd465a93dbb3f92610c8fd504957f8f07e9e9b151"
+  },
+  "specification": {
+    "common_history_fields": [
+      "hc_category",
+      "hc_length",
+      "hc_query_vector_present",
+      "hc_any_count",
+      "hc_any_mean_cosine",
+      "hc_any_max_cosine",
+      "hc_category_count",
+      "hc_category_mean_cosine",
+      "hc_category_max_cosine",
+      "hc_recent8_count",
+      "hc_recent8_mean_cosine",
+      "hc_recent8_max_cosine",
+      "hc_category_recent8_count",
+      "hc_category_recent8_mean_cosine",
+      "hc_category_recent8_max_cosine",
+      "hc_repeat_count",
+      "hc_repeat_mean_cosine",
+      "hc_repeat_max_cosine",
+      "hc_any_type1_count",
+      "hc_any_type1_mean_cosine",
+      "hc_any_type1_max_cosine",
+      "hc_any_type_above1_count",
+      "hc_any_type_above1_mean_cosine",
+      "hc_any_type_above1_max_cosine",
+      "hc_any_type_transition_count",
+      "hc_any_type_transition_mean_cosine",
+      "hc_any_type_transition_max_cosine",
+      "hc_any_source_transition_count",
+      "hc_any_source_transition_mean_cosine",
+      "hc_any_source_transition_max_cosine",
+      "hc_category_type1_count",
+      "hc_category_type1_mean_cosine",
+      "hc_category_type1_max_cosine",
+      "hc_category_type_above1_count",
+      "hc_category_type_above1_mean_cosine",
+      "hc_category_type_above1_max_cosine",
+      "hc_category_type_transition_count",
+      "hc_category_type_transition_mean_cosine",
+      "hc_category_type_transition_max_cosine",
+      "hc_category_source_transition_count",
+      "hc_category_source_transition_mean_cosine",
+      "hc_category_source_transition_max_cosine",
+      "hc_query_vector_00",
+      "hc_query_vector_01",
+      "hc_query_vector_02",
+      "hc_query_vector_03",
+      "hc_query_vector_04",
+      "hc_query_vector_05",
+      "hc_query_vector_06",
+      "hc_query_vector_07",
+      "hc_query_vector_08",
+      "hc_query_vector_09",
+      "hc_query_vector_10",
+      "hc_query_vector_11",
+      "hc_query_vector_12",
+      "hc_query_vector_13",
+      "hc_query_vector_14",
+      "hc_query_vector_15",
+      "hc_type_rate_4",
+      "hc_type_rate_16",
+      "hc_type_rate_32",
+      "hc_source_rate_4",
+      "hc_source_rate_16",
+      "hc_source_rate_32",
+      "hc_category_type_rate"
+    ],
+    "common_history_sha256": "3d9f6e592216035403c14c6174d6bc2e3dbf94448fe0caa32475bf0a3afb0213",
+    "evaluation_sha256": "14f051a871129a6ededdb2523ce277aeab688d06928b6512351bf02f352f40b5",
+    "head": {
+      "objective": "multiclass",
+      "num_class": 3,
+      "learning_rate": 0.05,
+      "num_leaves": 12,
+      "min_data_in_leaf": 192,
+      "lambda_l2": 10,
+      "verbosity": -1,
+      "force_col_wise": true,
+      "deterministic": true,
+      "seed": 666,
+      "feature_fraction": 1.0,
+      "bagging_fraction": 1.0
+    },
+    "rounds": 64,
+    "seeds": [
+      42,
+      666
+    ],
+    "unsupported_pair_prediction": "all arms use the common head prediction",
+    "seed_ensemble": "mean expected signed label difference before one swap per feed"
+  },
+  "common_pair_features": 281,
+  "eligible": {
+    "0": {
+      "all_pairs": 12704,
+      "supported_pairs": 12185,
+      "feeds_with_supported_pairs": 2992
+    },
+    "1": {
+      "all_pairs": 3442,
+      "supported_pairs": 3300,
+      "feeds_with_supported_pairs": 814
+    },
+    "2": {
+      "all_pairs": 8110,
+      "supported_pairs": 7860,
+      "feeds_with_supported_pairs": 1957
+    }
+  },
+  "per_feed_sha256": "704b8ead5e56e348342f34daaf9290e94c37a88e28337e691a69dace55b3fb37",
+  "results": {
+    "42": {
+      "prediction_sha256": "111181faf1170a573352e3d02a204f61b42e85f8a6177cea882fa68ab7999b26",
+      "splits": {
+        "early": {
+          "feeds": 844,
+          "r02_ndcg": 0.5016207589254611,
+          "r02_positive_top": 176,
+          "arms": {
+            "base": {
+              "exchanges": 335,
+              "fixed": 26,
+              "spoiled": 51,
+              "positive_top": 151,
+              "positive_top_fraction": 0.17890995260663506,
+              "ndcg": 0.48919421236789673,
+              "vs_r02": {
+                "delta_ndcg": -0.012426546557564259,
+                "ci95": [
+                  -0.020504891571827263,
+                  -0.004111169821239195
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 26,
+                "degraded_feeds": 51
+              }
+            },
+            "real_scalar": {
+              "exchanges": 334,
+              "fixed": 31,
+              "spoiled": 47,
+              "positive_top": 160,
+              "positive_top_fraction": 0.1895734597156398,
+              "ndcg": 0.493880160883818,
+              "vs_r02": {
+                "delta_ndcg": -0.007740598041643111,
+                "ci95": [
+                  -0.015640363851505856,
+                  0.00015762300459870756
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 31,
+                "degraded_feeds": 47
+              }
+            },
+            "real_vector": {
+              "exchanges": 336,
+              "fixed": 31,
+              "spoiled": 54,
+              "positive_top": 153,
+              "positive_top_fraction": 0.18127962085308058,
+              "ndcg": 0.4910784824906629,
+              "vs_r02": {
+                "delta_ndcg": -0.010542276434798208,
+                "ci95": [
+                  -0.018790974793920234,
+                  -0.002232136934854416
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 31,
+                "degraded_feeds": 54
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 342,
+              "fixed": 30,
+              "spoiled": 53,
+              "positive_top": 153,
+              "positive_top_fraction": 0.18127962085308058,
+              "ndcg": 0.4907106485173494,
+              "vs_r02": {
+                "delta_ndcg": -0.010910110408111587,
+                "ci95": [
+                  -0.019114755924967104,
+                  -0.0027390551875731066
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 30,
+                "degraded_feeds": 53
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.0018842701227660492,
+              "ci95": [
+                -0.003432606050837783,
+                0.007159454324505958
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 19,
+              "degraded_feeds": 17
+            },
+            "real_scalar": {
+              "delta_ndcg": -0.002801678393155097,
+              "ci95": [
+                -0.008061897922893255,
+                0.00236259991678512
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 14,
+              "degraded_feeds": 22
+            },
+            "shuffled_vector": {
+              "delta_ndcg": 0.0003678339733133779,
+              "ci95": [
+                -0.004232095936924088,
+                0.004979349015072792
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 16,
+              "degraded_feeds": 17
+            }
+          }
+        },
+        "late": {
+          "feeds": 2015,
+          "r02_ndcg": 0.4865571063439169,
+          "r02_positive_top": 347,
+          "arms": {
+            "base": {
+              "exchanges": 851,
+              "fixed": 87,
+              "spoiled": 104,
+              "positive_top": 330,
+              "positive_top_fraction": 0.16377171215880892,
+              "ndcg": 0.4829178097256353,
+              "vs_r02": {
+                "delta_ndcg": -0.0036392966182816453,
+                "ci95": [
+                  -0.008949495645790659,
+                  0.0017282291721996646
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 87,
+                "degraded_feeds": 104
+              }
+            },
+            "real_scalar": {
+              "exchanges": 857,
+              "fixed": 93,
+              "spoiled": 107,
+              "positive_top": 333,
+              "positive_top_fraction": 0.16526054590570718,
+              "ndcg": 0.48348262023344524,
+              "vs_r02": {
+                "delta_ndcg": -0.003074486110471662,
+                "ci95": [
+                  -0.008608805323074196,
+                  0.0023987607208761264
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 93,
+                "degraded_feeds": 107
+              }
+            },
+            "real_vector": {
+              "exchanges": 853,
+              "fixed": 98,
+              "spoiled": 100,
+              "positive_top": 345,
+              "positive_top_fraction": 0.17121588089330025,
+              "ndcg": 0.48603865080311653,
+              "vs_r02": {
+                "delta_ndcg": -0.0005184555408004412,
+                "ci95": [
+                  -0.006011283825552947,
+                  0.005076018127520081
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 98,
+                "degraded_feeds": 100
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 829,
+              "fixed": 99,
+              "spoiled": 106,
+              "positive_top": 340,
+              "positive_top_fraction": 0.1687344913151365,
+              "ndcg": 0.48534091587748085,
+              "vs_r02": {
+                "delta_ndcg": -0.0012161904664360797,
+                "ci95": [
+                  -0.006704038463561727,
+                  0.004298001065960763
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 99,
+                "degraded_feeds": 106
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.0031208410774812034,
+              "ci95": [
+                -5.7470294374345745e-05,
+                0.006421055254152272
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 48,
+              "degraded_feeds": 31
+            },
+            "real_scalar": {
+              "delta_ndcg": 0.0025560305696712203,
+              "ci95": [
+                -0.0006448949756316121,
+                0.005830302598659532
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 47,
+              "degraded_feeds": 33
+            },
+            "shuffled_vector": {
+              "delta_ndcg": 0.0006977349256356383,
+              "ci95": [
+                -0.002967427932301402,
+                0.00447215401944688
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 53,
+              "degraded_feeds": 51
+            }
+          }
+        }
+      }
+    },
+    "666": {
+      "prediction_sha256": "f2a0e3d54cf220efd14d9ab14f0021fb77be8127e9f0ec35011f7b81b062ed96",
+      "splits": {
+        "early": {
+          "feeds": 844,
+          "r02_ndcg": 0.5016207589254611,
+          "r02_positive_top": 176,
+          "arms": {
+            "base": {
+              "exchanges": 335,
+              "fixed": 26,
+              "spoiled": 51,
+              "positive_top": 151,
+              "positive_top_fraction": 0.17890995260663506,
+              "ndcg": 0.48919421236789673,
+              "vs_r02": {
+                "delta_ndcg": -0.012426546557564259,
+                "ci95": [
+                  -0.020504891571827263,
+                  -0.004111169821239195
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 26,
+                "degraded_feeds": 51
+              }
+            },
+            "real_scalar": {
+              "exchanges": 333,
+              "fixed": 30,
+              "spoiled": 49,
+              "positive_top": 157,
+              "positive_top_fraction": 0.18601895734597157,
+              "ndcg": 0.4927923750052101,
+              "vs_r02": {
+                "delta_ndcg": -0.008828383920250912,
+                "ci95": [
+                  -0.017047528369501908,
+                  -0.000526273308932262
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 30,
+                "degraded_feeds": 49
+              }
+            },
+            "real_vector": {
+              "exchanges": 336,
+              "fixed": 32,
+              "spoiled": 43,
+              "positive_top": 165,
+              "positive_top_fraction": 0.19549763033175355,
+              "ndcg": 0.4967719739431175,
+              "vs_r02": {
+                "delta_ndcg": -0.004848784982343539,
+                "ci95": [
+                  -0.012894547599052692,
+                  0.0031848768376544507
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 32,
+                "degraded_feeds": 43
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 350,
+              "fixed": 26,
+              "spoiled": 55,
+              "positive_top": 147,
+              "positive_top_fraction": 0.17417061611374407,
+              "ndcg": 0.48766152476525954,
+              "vs_r02": {
+                "delta_ndcg": -0.013959234160201478,
+                "ci95": [
+                  -0.022204656670857616,
+                  -0.005634438456158083
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 26,
+                "degraded_feeds": 55
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.007577761575220719,
+              "ci95": [
+                0.0019952813868204943,
+                0.013305785753200445
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 25,
+              "degraded_feeds": 9
+            },
+            "real_scalar": {
+              "delta_ndcg": 0.0039795989379073715,
+              "ci95": [
+                -0.0009924313600823355,
+                0.009205678168075188
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 20,
+              "degraded_feeds": 11
+            },
+            "shuffled_vector": {
+              "delta_ndcg": 0.009110449177857936,
+              "ci95": [
+                0.002882122390383096,
+                0.015483878953623395
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 32,
+              "degraded_feeds": 14
+            }
+          }
+        },
+        "late": {
+          "feeds": 2015,
+          "r02_ndcg": 0.4865571063439169,
+          "r02_positive_top": 347,
+          "arms": {
+            "base": {
+              "exchanges": 851,
+              "fixed": 87,
+              "spoiled": 104,
+              "positive_top": 330,
+              "positive_top_fraction": 0.16377171215880892,
+              "ndcg": 0.4829178097256353,
+              "vs_r02": {
+                "delta_ndcg": -0.0036392966182816453,
+                "ci95": [
+                  -0.008949495645790659,
+                  0.0017282291721996646
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 87,
+                "degraded_feeds": 104
+              }
+            },
+            "real_scalar": {
+              "exchanges": 858,
+              "fixed": 95,
+              "spoiled": 107,
+              "positive_top": 335,
+              "positive_top_fraction": 0.1662531017369727,
+              "ndcg": 0.4837745004188949,
+              "vs_r02": {
+                "delta_ndcg": -0.002782605925021993,
+                "ci95": [
+                  -0.008424863766526824,
+                  0.0027823416043878386
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 95,
+                "degraded_feeds": 107
+              }
+            },
+            "real_vector": {
+              "exchanges": 854,
+              "fixed": 100,
+              "spoiled": 111,
+              "positive_top": 336,
+              "positive_top_fraction": 0.16674937965260547,
+              "ndcg": 0.4838097132336472,
+              "vs_r02": {
+                "delta_ndcg": -0.0027473931102697568,
+                "ci95": [
+                  -0.008491720324838574,
+                  0.0029559849295920926
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 100,
+                "degraded_feeds": 111
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 842,
+              "fixed": 105,
+              "spoiled": 104,
+              "positive_top": 348,
+              "positive_top_fraction": 0.17270471464019851,
+              "ndcg": 0.48650300280251685,
+              "vs_r02": {
+                "delta_ndcg": -5.410354140007258e-05,
+                "ci95": [
+                  -0.005622853730016572,
+                  0.005415067114946499
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 105,
+                "degraded_feeds": 104
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.0008919035080118887,
+              "ci95": [
+                -0.00267059837125348,
+                0.004574195273557161
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 49,
+              "degraded_feeds": 52
+            },
+            "real_scalar": {
+              "delta_ndcg": 3.5212814752236965e-05,
+              "ci95": [
+                -0.003621135228977903,
+                0.003740139889860816
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 46,
+              "degraded_feeds": 53
+            },
+            "shuffled_vector": {
+              "delta_ndcg": -0.002693289568869684,
+              "ci95": [
+                -0.006628404950836947,
+                0.0012125344213033387
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 44,
+              "degraded_feeds": 66
+            }
+          }
+        }
+      }
+    },
+    "mean": {
+      "splits": {
+        "early": {
+          "feeds": 844,
+          "r02_ndcg": 0.5016207589254611,
+          "r02_positive_top": 176,
+          "arms": {
+            "base": {
+              "exchanges": 335,
+              "fixed": 26,
+              "spoiled": 51,
+              "positive_top": 151,
+              "positive_top_fraction": 0.17890995260663506,
+              "ndcg": 0.48919421236789673,
+              "vs_r02": {
+                "delta_ndcg": -0.012426546557564259,
+                "ci95": [
+                  -0.020504891571827263,
+                  -0.004111169821239195
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 26,
+                "degraded_feeds": 51
+              }
+            },
+            "real_scalar": {
+              "exchanges": 333,
+              "fixed": 30,
+              "spoiled": 48,
+              "positive_top": 158,
+              "positive_top_fraction": 0.1872037914691943,
+              "ndcg": 0.49316370247945607,
+              "vs_r02": {
+                "delta_ndcg": -0.00845705644600503,
+                "ci95": [
+                  -0.01669557319008185,
+                  -0.00028088234118674795
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 30,
+                "degraded_feeds": 48
+              }
+            },
+            "real_vector": {
+              "exchanges": 330,
+              "fixed": 26,
+              "spoiled": 51,
+              "positive_top": 151,
+              "positive_top_fraction": 0.17890995260663506,
+              "ndcg": 0.48949149885244453,
+              "vs_r02": {
+                "delta_ndcg": -0.012129260073016459,
+                "ci95": [
+                  -0.019931749394608074,
+                  -0.004467454229991311
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 26,
+                "degraded_feeds": 51
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 340,
+              "fixed": 28,
+              "spoiled": 52,
+              "positive_top": 152,
+              "positive_top_fraction": 0.18009478672985782,
+              "ndcg": 0.49035444337172995,
+              "vs_r02": {
+                "delta_ndcg": -0.011266315553731133,
+                "ci95": [
+                  -0.01926981972228954,
+                  -0.0031358138058174482
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 844,
+                "feeds": 844,
+                "improved_feeds": 28,
+                "degraded_feeds": 52
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.00029728648454779914,
+              "ci95": [
+                -0.003704102348438085,
+                0.004100168465347538
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 14,
+              "degraded_feeds": 10
+            },
+            "real_scalar": {
+              "delta_ndcg": -0.0036722036270114273,
+              "ci95": [
+                -0.008242206910635971,
+                0.00047596220495152626
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 10,
+              "degraded_feeds": 16
+            },
+            "shuffled_vector": {
+              "delta_ndcg": -0.0008629445192853245,
+              "ci95": [
+                -0.00530182197614812,
+                0.0033582900023285105
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 844,
+              "feeds": 844,
+              "improved_feeds": 14,
+              "degraded_feeds": 14
+            }
+          }
+        },
+        "late": {
+          "feeds": 2015,
+          "r02_ndcg": 0.4865571063439169,
+          "r02_positive_top": 347,
+          "arms": {
+            "base": {
+              "exchanges": 851,
+              "fixed": 87,
+              "spoiled": 104,
+              "positive_top": 330,
+              "positive_top_fraction": 0.16377171215880892,
+              "ndcg": 0.4829178097256353,
+              "vs_r02": {
+                "delta_ndcg": -0.0036392966182816453,
+                "ci95": [
+                  -0.008949495645790659,
+                  0.0017282291721996646
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 87,
+                "degraded_feeds": 104
+              }
+            },
+            "real_scalar": {
+              "exchanges": 851,
+              "fixed": 90,
+              "spoiled": 107,
+              "positive_top": 330,
+              "positive_top_fraction": 0.16377171215880892,
+              "ndcg": 0.4830141486982279,
+              "vs_r02": {
+                "delta_ndcg": -0.003542957645689045,
+                "ci95": [
+                  -0.009072997741688722,
+                  0.0018459890113729672
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 90,
+                "degraded_feeds": 107
+              }
+            },
+            "real_vector": {
+              "exchanges": 842,
+              "fixed": 94,
+              "spoiled": 102,
+              "positive_top": 339,
+              "positive_top_fraction": 0.16823821339950373,
+              "ndcg": 0.4843886278267037,
+              "vs_r02": {
+                "delta_ndcg": -0.0021684785172132125,
+                "ci95": [
+                  -0.007747781209150069,
+                  0.003329040714875656
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 94,
+                "degraded_feeds": 102
+              }
+            },
+            "shuffled_vector": {
+              "exchanges": 832,
+              "fixed": 97,
+              "spoiled": 106,
+              "positive_top": 338,
+              "positive_top_fraction": 0.16774193548387098,
+              "ndcg": 0.48448698262098683,
+              "vs_r02": {
+                "delta_ndcg": -0.002070123722930085,
+                "ci95": [
+                  -0.007493340462698223,
+                  0.0033368915169436444
+                ],
+                "samples": 5000,
+                "seed": 20261117,
+                "user_clusters": 2015,
+                "feeds": 2015,
+                "improved_feeds": 97,
+                "degraded_feeds": 106
+              }
+            }
+          },
+          "real_vector_vs": {
+            "base": {
+              "delta_ndcg": 0.0014708181010684319,
+              "ci95": [
+                -0.0016366604650853468,
+                0.004667511412456534
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 37,
+              "degraded_feeds": 31
+            },
+            "real_scalar": {
+              "delta_ndcg": 0.0013744791284758323,
+              "ci95": [
+                -0.001759158189193706,
+                0.004621489939429737
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 34,
+              "degraded_feeds": 30
+            },
+            "shuffled_vector": {
+              "delta_ndcg": -9.835479428312811e-05,
+              "ci95": [
+                -0.0033845432503263914,
+                0.00329241470498523
+              ],
+              "samples": 5000,
+              "seed": 20261117,
+              "user_clusters": 2015,
+              "feeds": 2015,
+              "improved_feeds": 38,
+              "degraded_feeds": 45
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "protocol": {
+    "source_snapshots": 24576,
+    "distinct_buyers": 12288,
+    "known_eval_buyer_overlap": 0,
+    "budget_common20": 630241,
+    "actual_feeds_supplied_examples": 5203,
+    "click_choices": 9473,
+    "historical_open_choices": 8996,
+    "open_positive_fraction_confirmed_click": 0.9065140062249889,
+    "skipped_shuffle_collisions": 71,
+    "cutoff_timestamp": 1789264640.0,
+    "split_crossing_rows": 10878,
+    "negatives_per_choice": 7,
+    "history_event_gap": 2,
+    "max_prior_events": 32,
+    "source_pair_sha256": "d4cf3016f2e3c4e6405a53e4437bdc024b31e2f5c82eb4914642f4d56df3a24d"
+  },
+  "fit": {
+    "optimizer_steps": 600,
+    "paired_primary_rows_sha256": "c7f5a3501b31cec906fea0e0e5fd5f2f154b094a1c7b86a5564bc72cefe2f9cb",
+    "paired_augmented_rows_sha256": "11f84f993b32e2867a01531bb017a1b6b6430a7374851d1254a9a4cf79e932aa",
+    "train_clicks": 6523,
+    "train_confirmed_opens": 6218,
+    "train_buyers": 3530,
+    "later_held_buyers": 1673,
+    "max_training_witness_time": 1789264512,
+    "min_held_offer_time": 1789264640,
+    "rank": 24,
+    "frobenius_delta": {
+      "cosine": 0.0,
+      "click": 13.200663566589355,
+      "shuffled": 17.640501022338867,
+      "open": 12.100943565368652
+    },
+    "half_batch": 96
+  },
+  "held_source": {
+    "cosine": 0.33847833204556116,
+    "click": 0.32424933871808514,
+    "shuffled": 0.2951709364141571,
+    "open": 0.3266341253020656,
+    "paired_open_minus_click": {
+      "delta_ndcg": 0.0023847865839804806,
+      "cluster_bootstrap_ci95": [
+        -0.002224165389552817,
+        0.006966112000548933
+      ],
+      "better_feeds": 790,
+      "worse_feeds": 741
+    },
+    "paired_open_minus_shuffled": {
+      "delta_ndcg": 0.031463188887908576,
+      "cluster_bootstrap_ci95": [
+        0.02364155378031677,
+        0.039243008018325344
+      ],
+      "better_feeds": 976,
+      "worse_feeds": 665
+    },
+    "full_slates": 1673,
+    "rows": 173775
+  },
+  "early_selection": {
+    "strict_cohort": {
+      "early_levels": {
+        "cosine": 0.38634700793634363,
+        "click": 0.38634700793634363,
+        "shuffled": 0.38634700793634363,
+        "open": 0.38634700793634363
+      },
+      "forward_rules": {
+        "cosine": [
+          "cosine",
+          "direct",
+          0.0
+        ],
+        "click": [
+          "click",
+          "direct",
+          0.0
+        ],
+        "shuffled": [
+          "shuffled",
+          "direct",
+          0.0
+        ],
+        "open": [
+          "open",
+          "direct",
+          0.0
+        ]
+      },
+      "fold_rules": {
+        "cosine": [
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ]
+        ],
+        "click": [
+          [
+            "click",
+            "direct",
+            0.0
+          ],
+          [
+            "click",
+            "direct",
+            0.0
+          ],
+          [
+            "click",
+            "direct",
+            0.0
+          ],
+          [
+            "click",
+            "direct",
+            0.0
+          ],
+          [
+            "click",
+            "direct",
+            0.0
+          ]
+        ],
+        "shuffled": [
+          [
+            "shuffled",
+            "direct",
+            0.0
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.0
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.0
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.0
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.0
+          ]
+        ],
+        "open": [
+          [
+            "open",
+            "direct",
+            0.0
+          ],
+          [
+            "open",
+            "direct",
+            0.0
+          ],
+          [
+            "open",
+            "direct",
+            0.0
+          ],
+          [
+            "open",
+            "direct",
+            0.0
+          ],
+          [
+            "open",
+            "direct",
+            0.0
+          ]
+        ]
+      },
+      "early_winner": "cosine",
+      "control": "cosine",
+      "passed": false,
+      "anchor_sha256": {
+        "temporal": "2d6b1dddb205c8983de6bca292e09cb0eb34507a2543598d6fcd2f707572ce4b",
+        "oof": "966a184b31acf7db6e790430bbef0f2db22771debebca9e177d4651a0c59fd06",
+        "test": "87b6e5678aa5d1ca66c34533599fcef55dafcf04cc9f8c5c3de5564ca3a9e5a5"
+      },
+      "open_minus_control_early": {
+        "delta_ndcg": 0.0,
+        "cluster_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "better_feeds": 0,
+        "worse_feeds": 0
+      }
+    },
+    "historical": {
+      "early_levels": {
+        "cosine": 0.3962165691034357,
+        "click": 0.396595811931183,
+        "shuffled": 0.39646351709338273,
+        "open": 0.3968848289819539
+      },
+      "forward_rules": {
+        "cosine": [
+          "cosine",
+          "direct",
+          0.0
+        ],
+        "click": [
+          "click",
+          "cosine",
+          0.0625
+        ],
+        "shuffled": [
+          "shuffled",
+          "direct",
+          0.03125
+        ],
+        "open": [
+          "open",
+          "cosine",
+          0.25
+        ]
+      },
+      "fold_rules": {
+        "cosine": [
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ],
+          [
+            "cosine",
+            "direct",
+            0.0
+          ]
+        ],
+        "click": [
+          [
+            "click",
+            "cosine",
+            0.0625
+          ],
+          [
+            "click",
+            "cosine",
+            0.25
+          ],
+          [
+            "click",
+            "cosine",
+            0.0625
+          ],
+          [
+            "click",
+            "cosine",
+            0.0625
+          ],
+          [
+            "click",
+            "cosine",
+            0.125
+          ]
+        ],
+        "shuffled": [
+          [
+            "shuffled",
+            "direct",
+            0.03125
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.03125
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.03125
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.03125
+          ],
+          [
+            "shuffled",
+            "direct",
+            0.03125
+          ]
+        ],
+        "open": [
+          [
+            "open",
+            "direct",
+            0.125
+          ],
+          [
+            "open",
+            "cosine",
+            0.125
+          ],
+          [
+            "open",
+            "cosine",
+            0.125
+          ],
+          [
+            "open",
+            "cosine",
+            0.25
+          ],
+          [
+            "open",
+            "cosine",
+            0.25
+          ]
+        ]
+      },
+      "early_winner": "open",
+      "control": "click",
+      "passed": true,
+      "anchor_sha256": {
+        "temporal": "39d4d4b27f759d4bed153d98bbee2d33da45132588709acc6d744efb783e165a",
+        "oof": "682f5b1a26b84f9143e9ab179ef20361bd7d3b48c9d853feeff5a4d68ab64d43",
+        "test": "a97fdb1a8af04f53705d7b79b6e550972aecb4f46416d74d4bb97c7393591df6"
+      },
+      "open_minus_control_early": {
+        "delta_ndcg": 0.00028901705077097345,
+        "cluster_bootstrap_ci95": [
+          -0.0010844948456858107,
+          0.0016428479725851786
+        ],
+        "better_feeds": 544,
+        "worse_feeds": 602
+      }
+    }
+  },
+  "eligible_forward": 2052,
+  "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "solo": {
+    "cosine": {
+      "all": 0.3465700697671419,
+      "early": 0.3437179997850434,
+      "late": 0.34926032405119184
+    },
+    "click": {
+      "all": 0.33165508048408365,
+      "early": 0.33015759551643026,
+      "late": 0.3291590977798824
+    },
+    "shuffled": {
+      "all": 0.297724963128734,
+      "early": 0.29529372181500935,
+      "late": 0.30004610061519105
+    },
+    "open": {
+      "all": 0.3331728044436701,
+      "early": 0.3324407285532499,
+      "late": 0.3319944633421952
+    }
+  },
+  "solo_open_minus": {
+    "cosine": {
+      "all": {
+        "delta_ndcg": -0.013397265323472006,
+        "cluster_bootstrap_ci95": [
+          -0.01609724981789712,
+          -0.010736053296196845
+        ],
+        "better_feeds": 5599,
+        "worse_feeds": 7125
+      },
+      "early": {
+        "delta_ndcg": -0.011277271231792943,
+        "cluster_bootstrap_ci95": [
+          -0.01819981250114128,
+          -0.004482876895849288
+        ],
+        "better_feeds": 830,
+        "worse_feeds": 1016
+      },
+      "late": {
+        "delta_ndcg": -0.017265860708996612,
+        "cluster_bootstrap_ci95": [
+          -0.02187055044613676,
+          -0.01274674159863107
+        ],
+        "better_feeds": 1800,
+        "worse_feeds": 2423
+      }
+    },
+    "click": {
+      "all": {
+        "delta_ndcg": 0.0015177239595862767,
+        "cluster_bootstrap_ci95": [
+          -0.00014747447074237016,
+          0.0031915426568408264
+        ],
+        "better_feeds": 5838,
+        "worse_feeds": 5572
+      },
+      "early": {
+        "delta_ndcg": 0.0022831330368203078,
+        "cluster_bootstrap_ci95": [
+          -0.002092518410786052,
+          0.0070034856794437975
+        ],
+        "better_feeds": 850,
+        "worse_feeds": 823
+      },
+      "late": {
+        "delta_ndcg": 0.002835365562315008,
+        "cluster_bootstrap_ci95": [
+          0.00024584628439984436,
+          0.005264404068575205
+        ],
+        "better_feeds": 1996,
+        "worse_feeds": 1807
+      }
+    },
+    "shuffled": {
+      "all": {
+        "delta_ndcg": 0.03544784131493573,
+        "cluster_bootstrap_ci95": [
+          0.03240899978058405,
+          0.03839573953158396
+        ],
+        "better_feeds": 8451,
+        "worse_feeds": 4882
+      },
+      "early": {
+        "delta_ndcg": 0.03714700673824101,
+        "cluster_bootstrap_ci95": [
+          0.02866888699872082,
+          0.044945117765432925
+        ],
+        "better_feeds": 1222,
+        "worse_feeds": 715
+      },
+      "late": {
+        "delta_ndcg": 0.03194836272700528,
+        "cluster_bootstrap_ci95": [
+          0.027056151710311015,
+          0.0370796590934102
+        ],
+        "better_feeds": 2803,
+        "worse_feeds": 1629
+      }
+    }
+  },
+  "ensembles": {
+    "strict_cohort": {
+      "cosine": {
+        "oof": {
+          "ndcg": 0.3859589147382455,
+          "baseline": 0.3859589147382455,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "late": {
+          "ndcg": 0.38779654964630467,
+          "baseline": 0.38779654964630467,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        }
+      },
+      "click": {
+        "oof": {
+          "ndcg": 0.3859589147382455,
+          "baseline": 0.3859589147382455,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "late": {
+          "ndcg": 0.38779654964630467,
+          "baseline": 0.38779654964630467,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        }
+      },
+      "shuffled": {
+        "oof": {
+          "ndcg": 0.3859589147382455,
+          "baseline": 0.3859589147382455,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "late": {
+          "ndcg": 0.38779654964630467,
+          "baseline": 0.38779654964630467,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        }
+      },
+      "open": {
+        "oof": {
+          "ndcg": 0.3859589147382455,
+          "baseline": 0.3859589147382455,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "late": {
+          "ndcg": 0.38779654964630467,
+          "baseline": 0.38779654964630467,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "vs_click": {
+          "oof": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          },
+          "late": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "vs_shuffled": {
+          "oof": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          },
+          "late": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        }
+      }
+    },
+    "historical": {
+      "cosine": {
+        "oof": {
+          "ndcg": 0.3964476498421285,
+          "baseline": 0.3964476498421285,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        },
+        "late": {
+          "ndcg": 0.3974481423590525,
+          "baseline": 0.3974481423590525,
+          "paired": {
+            "delta_ndcg": 0.0,
+            "cluster_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "better_feeds": 0,
+            "worse_feeds": 0
+          }
+        }
+      },
+      "click": {
+        "oof": {
+          "ndcg": 0.3964718303703131,
+          "baseline": 0.3964476498421285,
+          "paired": {
+            "delta_ndcg": 2.418052818460626e-05,
+            "cluster_bootstrap_ci95": [
+              -0.0003414055965970889,
+              0.0004011646877257824
+            ],
+            "better_feeds": 3020,
+            "worse_feeds": 3118
+          }
+        },
+        "late": {
+          "ndcg": 0.39698947071068075,
+          "baseline": 0.3974481423590525,
+          "paired": {
+            "delta_ndcg": -0.00045867164837176336,
+            "cluster_bootstrap_ci95": [
+              -0.0008800832906334276,
+              -6.816340179830714e-05
+            ],
+            "better_feeds": 835,
+            "worse_feeds": 870
+          }
+        }
+      },
+      "shuffled": {
+        "oof": {
+          "ndcg": 0.3961700488596244,
+          "baseline": 0.3964476498421285,
+          "paired": {
+            "delta_ndcg": -0.00027760098250410604,
+            "cluster_bootstrap_ci95": [
+              -0.0004983718924047263,
+              -5.16739089861437e-05
+            ],
+            "better_feeds": 2668,
+            "worse_feeds": 2776
+          }
+        },
+        "late": {
+          "ndcg": 0.39715081757170156,
+          "baseline": 0.3974481423590525,
+          "paired": {
+            "delta_ndcg": -0.00029732478735090796,
+            "cluster_bootstrap_ci95": [
+              -0.000661069889318221,
+              5.768160698720525e-05
+            ],
+            "better_feeds": 864,
+            "worse_feeds": 899
+          }
+        }
+      },
+      "open": {
+        "oof": {
+          "ndcg": 0.39584333855164744,
+          "baseline": 0.3964476498421285,
+          "paired": {
+            "delta_ndcg": -0.0006043112904811122,
+            "cluster_bootstrap_ci95": [
+              -0.0011762520525180828,
+              -2.0134833283456292e-05
+            ],
+            "better_feeds": 3778,
+            "worse_feeds": 3990
+          }
+        },
+        "late": {
+          "ndcg": 0.3951857833289026,
+          "baseline": 0.3974481423590525,
+          "paired": {
+            "delta_ndcg": -0.0022623590301498807,
+            "cluster_bootstrap_ci95": [
+              -0.003378500359648675,
+              -0.0011929615689027417
+            ],
+            "better_feeds": 1349,
+            "worse_feeds": 1474
+          }
+        },
+        "vs_click": {
+          "oof": {
+            "delta_ndcg": -0.0006284918186657185,
+            "cluster_bootstrap_ci95": [
+              -0.0011429319040243795,
+              -0.00013849580320289317
+            ],
+            "better_feeds": 3528,
+            "worse_feeds": 3706
+          },
+          "late": {
+            "delta_ndcg": -0.0018036873817781167,
+            "cluster_bootstrap_ci95": [
+              -0.002834033841414891,
+              -0.0008341970951121277
+            ],
+            "better_feeds": 1261,
+            "worse_feeds": 1382
+          }
+        },
+        "vs_shuffled": {
+          "oof": {
+            "delta_ndcg": -0.00032671030797700617,
+            "cluster_bootstrap_ci95": [
+              -0.0008843657564635599,
+              0.00023113906958345106
+            ],
+            "better_feeds": 3829,
+            "worse_feeds": 3984
+          },
+          "late": {
+            "delta_ndcg": -0.001965034242798972,
+            "cluster_bootstrap_ci95": [
+              -0.0031006284742871454,
+              -0.000936403674455044
+            ],
+            "better_feeds": 1344,
+            "worse_feeds": 1448
+          }
+        }
+      }
+    }
+  },
+  "files": {
+    "historical": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_open_geometry/submission-historical.parquet",
+      "rows": 2904806,
+      "sha256": "52a91e6e9c7870d9230b669478d8b61683120774a7ff8573b0f06fce0c2e87f7"
+    }
+  }
+}

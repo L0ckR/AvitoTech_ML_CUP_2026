@@ -1,0 +1,306 @@
+{
+  "seed": 401653,
+  "metric_sha256": "2f8932bad9e500ca7b27cc39e023151609c96e54ebf422cc1cc05a2f3aa27406",
+  "protected_base_sha256": "090ccf28bb601ca1760f581911cdabcda87f8d8a388f2fc57d0d0fa67392484c",
+  "judge_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "calibration": {
+    "real": {
+      "weight": 0.0625,
+      "ndcg_grid": [
+        0.36537320340111124,
+        0.3660082977501547,
+        0.36711602455285797,
+        0.3670820438093738,
+        0.3668782947857484,
+        0.35852002751872564,
+        0.3397772052739212,
+        0.32346412205782704
+      ],
+      "within_slate_sd": 0.1687231000302197
+    },
+    "sham": {
+      "weight": 0.03125,
+      "ndcg_grid": [
+        0.36537320340111124,
+        0.3656940863221305,
+        0.36527574341081687,
+        0.3644439779647548,
+        0.3613772402663512,
+        0.35098839636805734,
+        0.32974960403560793,
+        0.31020357648743835
+      ],
+      "within_slate_sd": 0.10747202170271615
+    }
+  },
+  "grid": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "scores": {
+        "base": 0.3836177174603258,
+        "cosine": 0.3397012080711091,
+        "real": 0.38153742792008566,
+        "real_fixed": 0.3779509221981523,
+        "real_alone": 0.33890027059306604,
+        "sham": 0.3819240439747933,
+        "sham_fixed": 0.37911474433996717,
+        "sham_alone": 0.340060434384387,
+        "sham_real_weight": 0.38038152056936747
+      },
+      "comparisons": {
+        "real_vs_base": {
+          "delta": -0.0020802895402401134,
+          "top1_helped": 13,
+          "top1_hurt": 23,
+          "top1_changed": 245,
+          "feeds_helped": 595,
+          "feeds_hurt": 677,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 459,
+          "deep_to_top30": 32,
+          "top30_to_deep": 41,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": -0.0016936734855325342,
+          "top1_helped": 6,
+          "top1_hurt": 14,
+          "top1_changed": 114,
+          "feeds_helped": 522,
+          "feeds_hurt": 503,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 425,
+          "deep_to_top30": 23,
+          "top30_to_deep": 18,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": -0.00038661605470757934,
+          "top1_helped": 15,
+          "top1_hurt": 17,
+          "top1_changed": 260,
+          "feeds_helped": 618,
+          "feeds_hurt": 702,
+          "deep_positives_before": 1106,
+          "deep_rise_any": 480,
+          "deep_to_top30": 33,
+          "top30_to_deep": 47,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": 0.0011559073507181926,
+          "top1_helped": 25,
+          "top1_hurt": 20,
+          "top1_changed": 331,
+          "feeds_helped": 665,
+          "feeds_hurt": 747,
+          "deep_positives_before": 1117,
+          "deep_rise_any": 520,
+          "deep_to_top30": 51,
+          "top30_to_deep": 54,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_fixed_vs_base": {
+          "delta": -0.005666795262173499,
+          "top1_helped": 21,
+          "top1_hurt": 43,
+          "top1_changed": 471,
+          "feeds_helped": 666,
+          "feeds_hurt": 823,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 494,
+          "deep_to_top30": 63,
+          "top30_to_deep": 65,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_fixed_vs_base": {
+          "delta": -0.004502973120358664,
+          "top1_helped": 28,
+          "top1_hurt": 43,
+          "top1_changed": 454,
+          "feeds_helped": 723,
+          "feeds_hurt": 779,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 524,
+          "deep_to_top30": 56,
+          "top30_to_deep": 64,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_alone_vs_cosine": {
+          "delta": -0.0008009374780430685,
+          "top1_helped": 44,
+          "top1_hurt": 48,
+          "top1_changed": 1030,
+          "feeds_helped": 874,
+          "feeds_hurt": 892,
+          "deep_positives_before": 1290,
+          "deep_rise_any": 701,
+          "deep_to_top30": 153,
+          "top30_to_deep": 136,
+          "deep_to_top10": 15,
+          "top10_to_deep": 11
+        },
+        "real_alone_vs_sham_alone": {
+          "delta": -0.0011601637913209962,
+          "top1_helped": 60,
+          "top1_hurt": 60,
+          "top1_changed": 1146,
+          "feeds_helped": 917,
+          "feeds_hurt": 890,
+          "deep_positives_before": 1296,
+          "deep_rise_any": 722,
+          "deep_to_top30": 171,
+          "top30_to_deep": 148,
+          "deep_to_top10": 18,
+          "top10_to_deep": 12
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "scores": {
+        "base": 0.3829634213681394,
+        "cosine": 0.3450114773418417,
+        "real": 0.38270582316315566,
+        "real_fixed": 0.3812139486367502,
+        "real_alone": 0.3460618639255191,
+        "sham": 0.38226026954114745,
+        "sham_fixed": 0.37999217757777215,
+        "sham_alone": 0.34033079930721255,
+        "sham_real_weight": 0.38018470476174676
+      },
+      "comparisons": {
+        "real_vs_base": {
+          "delta": -0.00025759820498378293,
+          "top1_helped": 37,
+          "top1_hurt": 38,
+          "top1_changed": 551,
+          "feeds_helped": 1350,
+          "feeds_hurt": 1471,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 1049,
+          "deep_to_top30": 63,
+          "top30_to_deep": 80,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_vs_base": {
+          "delta": -0.0007031518269919755,
+          "top1_helped": 20,
+          "top1_hurt": 20,
+          "top1_changed": 279,
+          "feeds_helped": 1122,
+          "feeds_hurt": 1169,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 927,
+          "deep_to_top30": 40,
+          "top30_to_deep": 33,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham": {
+          "delta": 0.00044555362200819263,
+          "top1_helped": 39,
+          "top1_hurt": 40,
+          "top1_changed": 587,
+          "feeds_helped": 1451,
+          "feeds_hurt": 1476,
+          "deep_positives_before": 2554,
+          "deep_rise_any": 1090,
+          "deep_to_top30": 69,
+          "top30_to_deep": 93,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "real_vs_sham_real_weight": {
+          "delta": 0.0025211184014088494,
+          "top1_helped": 65,
+          "top1_hurt": 43,
+          "top1_changed": 757,
+          "feeds_helped": 1608,
+          "feeds_hurt": 1545,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 1177,
+          "deep_to_top30": 99,
+          "top30_to_deep": 116,
+          "deep_to_top10": 0,
+          "top10_to_deep": 2
+        },
+        "real_fixed_vs_base": {
+          "delta": -0.0017494727313891918,
+          "top1_helped": 67,
+          "top1_hurt": 71,
+          "top1_changed": 1003,
+          "feeds_helped": 1568,
+          "feeds_hurt": 1795,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 1135,
+          "deep_to_top30": 118,
+          "top30_to_deep": 144,
+          "deep_to_top10": 3,
+          "top10_to_deep": 0
+        },
+        "sham_fixed_vs_base": {
+          "delta": -0.002971243790367221,
+          "top1_helped": 68,
+          "top1_hurt": 85,
+          "top1_changed": 1005,
+          "feeds_helped": 1639,
+          "feeds_hurt": 1805,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 1187,
+          "deep_to_top30": 107,
+          "top30_to_deep": 151,
+          "deep_to_top10": 1,
+          "top10_to_deep": 0
+        },
+        "real_alone_vs_cosine": {
+          "delta": 0.0010503865836774353,
+          "top1_helped": 157,
+          "top1_hurt": 148,
+          "top1_changed": 2398,
+          "feeds_helped": 2010,
+          "feeds_hurt": 2058,
+          "deep_positives_before": 3011,
+          "deep_rise_any": 1556,
+          "deep_to_top30": 344,
+          "top30_to_deep": 314,
+          "deep_to_top10": 21,
+          "top10_to_deep": 26
+        },
+        "real_alone_vs_sham_alone": {
+          "delta": 0.005731064618306517,
+          "top1_helped": 174,
+          "top1_hurt": 150,
+          "top1_changed": 2662,
+          "feeds_helped": 2166,
+          "feeds_hurt": 1950,
+          "deep_positives_before": 3004,
+          "deep_rise_any": 1690,
+          "deep_to_top30": 384,
+          "top30_to_deep": 361,
+          "deep_to_top10": 32,
+          "top10_to_deep": 31
+        }
+      }
+    }
+  }
+}

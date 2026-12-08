@@ -1,0 +1,73 @@
+{
+  "control": "Within-slate uniform permutation of numeric pos before risk-set generation.",
+  "fixed_recipe": [
+    300,
+    "hybrid",
+    0.5
+  ],
+  "seed": 11634,
+  "waves": {
+    "shuffled_positions": {
+      "all": 0.36999543099719084,
+      "calibration": 0.3690013279000444,
+      "early": 0.3662972848246752,
+      "late": 0.3731186863682997,
+      "held": 0.37106730849129665
+    },
+    "actual_positions": {
+      "all": 0.3704751175839054,
+      "calibration": 0.36843033921309915,
+      "early": 0.36597709960634917,
+      "late": 0.37557314277341636,
+      "held": 0.3726873559547119
+    }
+  },
+  "paired_actual_minus_shuffled": {
+    "all": {
+      "delta_ndcg": 0.000479686586714455,
+      "cluster_bootstrap_ci95": [
+        -0.0006416000807306541,
+        0.0016761241773527225
+      ],
+      "better_feeds": 4952,
+      "worse_feeds": 4947
+    },
+    "calibration": {
+      "delta_ndcg": -0.0005709886869450133,
+      "cluster_bootstrap_ci95": [
+        -0.0020563604359172495,
+        0.0009846876398728382
+      ],
+      "better_feeds": 2587,
+      "worse_feeds": 2611
+    },
+    "early": {
+      "delta_ndcg": -0.00032018521832671083,
+      "cluster_bootstrap_ci95": [
+        -0.003333832766786547,
+        0.002493072985195689
+      ],
+      "better_feeds": 700,
+      "worse_feeds": 735
+    },
+    "late": {
+      "delta_ndcg": 0.0024544564051165374,
+      "cluster_bootstrap_ci95": [
+        0.00033160316637542594,
+        0.004681854987410741
+      ],
+      "better_feeds": 1662,
+      "worse_feeds": 1598
+    },
+    "held": {
+      "delta_ndcg": 0.001620047463415363,
+      "cluster_bootstrap_ci95": [
+        1.736883745846153e-05,
+        0.0033274010130823037
+      ],
+      "better_feeds": 2362,
+      "worse_feeds": 2333
+    }
+  },
+  "scorer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec"
+}

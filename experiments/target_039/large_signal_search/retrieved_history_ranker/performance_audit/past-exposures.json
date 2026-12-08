@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "distinct_buyer_item": 4089713,
+    "observed_rows": 4090052,
+    "prior_self_subtracted": 267,
+    "distinct_buyers": 40956
+  },
+  "meta_val": {
+    "distinct_buyer_item": 1320109,
+    "observed_rows": 1320156,
+    "prior_self_subtracted": 92,
+    "distinct_buyers": 13740
+  },
+  "width_seconds": 21600,
+  "val_all": {
+    "feeds": 14423,
+    "total": 1389971,
+    "old": 902901,
+    "fresh": 119387,
+    "fresh2": 28955,
+    "fresh5": 2653,
+    "fresh10": 284,
+    "new": 31580,
+    "union": 934481,
+    "added_vs_val": 0,
+    "additional_buyer_vs_val": 0,
+    "known_prior_vals": 119387,
+    "mean_fresh": 0.12342559664913873,
+    "max_fresh": 24,
+    "feeds_with_fresh": 11808,
+    "feeds_with_new": 8428
+  },
+  "val_early": {
+    "feeds": 2069,
+    "total": 202266,
+    "old": 125547,
+    "fresh": 21514,
+    "fresh2": 5361,
+    "fresh5": 457,
+    "fresh10": 38,
+    "new": 5293,
+    "union": 130840,
+    "added_vs_val": 0,
+    "additional_buyer_vs_val": 0,
+    "known_prior_vals": 21514,
+    "mean_fresh": 0.15262575024967123,
+    "max_fresh": 20,
+    "feeds_with_fresh": 1931,
+    "feeds_with_new": 1450
+  },
+  "val_late": {
+    "feeds": 4811,
+    "total": 459944,
+    "old": 277926,
+    "fresh": 61173,
+    "fresh2": 17180,
+    "fresh5": 1848,
+    "fresh10": 213,
+    "new": 16676,
+    "union": 294602,
+    "added_vs_val": 0,
+    "additional_buyer_vs_val": 0,
+    "known_prior_vals": 61173,
+    "mean_fresh": 0.20466404605778094,
+    "max_fresh": 24,
+    "feeds_with_fresh": 4504,
+    "feeds_with_new": 3567
+  },
+  "test_all": {
+    "feeds": 28595,
+    "total": 2904806,
+    "old": 1550518,
+    "fresh": 679423,
+    "fresh2": 271843,
+    "fresh5": 54223,
+    "fresh10": 11507,
+    "new": 247133,
+    "union": 1797651,
+    "added_vs_val": 324206,
+    "additional_buyer_vs_val": 458654,
+    "known_prior_vals": 355217,
+    "mean_fresh": 0.4804630670688507,
+    "max_fresh": 68,
+    "feeds_with_fresh": 27928,
+    "feeds_with_new": 25676
+  },
+  "val_test_overlap_time": {
+    "val_last": 12,
+    "test_first": 16
+  },
+  "brute_force": {
+    "val_queries": 200,
+    "sample_seed": 46802,
+    "selection": "100 random with an earlier other buyer and 100 random without; rescanned original native arrays for all matching rows and enumerated donors with strict slot cutoff",
+    "matched": 200
+  },
+  "contrast_graph200": {
+    "base": "issued graph lastpool 200",
+    "prediction_sha": "129d71de70a60412847627dcb4f3b152f5e744ed431395dfa2c856e58653a37e",
+    "feature": "log1p prior independent buyers shown item in completed 6h val/test slots",
+    "fit": "one 2-column within-feed listwise MLE on 2524 calibration feeds; base-only positive scale preserves all ranks",
+    "fitted": {
+      "base": 0.8628710483069081,
+      "fresh": 0.037325525535253326,
+      "slope": 0.04325736227735537
+    },
+    "ci": "paired normal 95% by feed",
+    "scores": {
+      "cal": {
+        "feeds": 2524,
+        "ndcg": 0.3733354075508052,
+        "delta": 0.000529395952122237,
+        "interval": [
+          -9.369736792467814e-05,
+          0.001152489272169152
+        ],
+        "helped": 4,
+        "hurt": 0,
+        "all_positives": 3802,
+        "fresh_positives": 328,
+        "new_positives": 48
+      },
+      "early": {
+        "feeds": 2069,
+        "ndcg": 0.39063302718660786,
+        "delta": -5.24377077608337e-05,
+        "interval": [
+          -0.0008966226984163257,
+          0.0007917472828946583
+        ],
+        "helped": 2,
+        "hurt": 2,
+        "all_positives": 3125,
+        "fresh_positives": 338,
+        "new_positives": 57
+      },
+      "late": {
+        "feeds": 4811,
+        "ndcg": 0.39001837983954224,
+        "delta": -9.64532981939661e-05,
+        "interval": [
+          -0.0005726135158594319,
+          0.0003797069194714997
+        ],
+        "helped": 5,
+        "hurt": 7,
+        "all_positives": 7361,
+        "fresh_positives": 945,
+        "new_positives": 219
+      }
+    }
+  },
+  "source": {
+    "url": "https://github.com/hivaze/avito-personal-ranking-2026/blob/aeb69b77d3c23fc5ce05d126a0899a65fe4e7027/docs/03-solution.md",
+    "fields": "seq_cv_invd20, seq_cv_pop, seq_cv_norm, it_hist_all_luo, it_hist_et1_luo..it_hist_et4_luo",
+    "cost_of_dropping_8_validation": 0.0023,
+    "cost_of_dropping_8_holdout": 0.0074,
+    "public_delta_popularity_light_weight_0_2": 0.000523
+  },
+  "conventions": {
+    "unit": "candidate occurrences across feeds",
+    "old": "strictly older known train donor from full 512-shard project population shown graph (held buyers excluded)",
+    "fresh": "earlier val/test impression of exact item from a known different buyer; one vote per buyer-item; six-hour UTC slots must be complete; no global or per-feed targets read for counts",
+    "new": "has fresh support but no old support",
+    "positives": "used only to calibrate the one coefficient on 2524 preceding feeds and calculate metric on held waves",
+    "coverage_code": "/tmp/avito-past-exposure-coverage.py",
+    "readout_code": "/tmp/avito-past-exposure-check.py"
+  }
+}

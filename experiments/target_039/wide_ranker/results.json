@@ -1,0 +1,2676 @@
+{
+  "state": "scored_width_pilot",
+  "seeds": [
+    666,
+    42
+  ],
+  "held_feeds": 6880,
+  "held_candidates": 662210,
+  "evaluation_primary": "late wide_R_vs_narrow_R direct",
+  "sid_gate": [
+    51,
+    119
+  ],
+  "entrant_rank_weight": 0.25,
+  "source_sha256": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "sid": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce",
+    "/tmp/avito-fulltrain/results/train-r02/seed-42/validation_predictions.parquet": "959057fa50c0e71348ebcfc9c3f98fb82ec51dff5e04687641d27cb3396e2c2d",
+    "/tmp/avito-fulltrain/results/train-r02/seed-2026/validation_predictions.parquet": "d9b974b5281ed2fafa06999f28ef37eedb9684eff3b8c0afef433623f73b7325",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-666/validation_predictions.parquet": "4351a11629334eb53deca566e207a6bf6fc47ccd950f9516f05ca9d574ace7b6",
+    "/tmp/avito-fulltrain/sid-next-results/sid-next/runs/behavioral/seed-42/validation_predictions.parquet": "5e5a4ba9a0278d4bf3e2a3140fe443d8ed311ecdc7ac9f2d3d41d2e7c6170b55",
+    "narrow_init_666": "ae4b705240aa980d324e891986f3f9dfb983ff7fb3764c5df60cd310874e0243",
+    "narrow_P_666": "1a4de7cc360c1fa37d68fa2438d926692053a8608325f819883b00f11debaa47",
+    "narrow_R_666": "a994df4aef47ce23c3722eb86eb23ba4e587a86c019f82e54005116e6ebb6318",
+    "wide_init_666": "98f0ba9fe31cb93226656578686f239864a9ff5ccb23416dd4d5b9e71308e654",
+    "wide_P_666": "f35c328ef24317a1ed87a955f4dbe255b9cd858815feb4a7449a7a285979f578",
+    "wide_R_666": "2e7707ab077c7ae4afcf769e31f6b6946af1c0e671d7d0defc74d089e17b559c",
+    "narrow_init_42": "5657d54499d359bd1d1dac4ce310d4bd6e92ddb2b03a3b7a47898b377f4dbb53",
+    "narrow_P_42": "9325c721e72c1a9679182f643bef38740dc2beee03e2e307520c6d12e723d61f",
+    "narrow_R_42": "10266b4971a8b56eb0c1f132b52d7c62d5a51d2a87cd9ac33e9b0bffd9871ef4",
+    "wide_init_42": "631d1d057766dada6e87ee9f4e37e09ebce2bf465b953c1a66297f73d0f030b7",
+    "wide_P_42": "c2c54166bd308f0baeb6ab231d456ace528aa3f90df920e5146380d7821cfb01",
+    "wide_R_42": "635d6a8682a5ff8388bb0ed30feedd498138f2460516a110bfaa83ff01db2ea3"
+  },
+  "initial": {
+    "666": {
+      "max_abs_logit_difference": 7.510185241699219e-06,
+      "different_candidate_ranks": 22,
+      "candidates": 662210,
+      "feeds": 6880
+    },
+    "42": {
+      "max_abs_logit_difference": 5.304813385009766e-06,
+      "different_candidate_ranks": 24,
+      "candidates": 662210,
+      "feeds": 6880
+    }
+  },
+  "training_receipts": {
+    "execution_sha256": "20b135e221c3fd91a3c0131ad81c3ab64faa951552faf4e5076a7e917ffe3c29",
+    "build_sha256": "9bd783c08da88ed16a416d9c5cd6e490a18bbbbd96dea1982e2ec669f391262f",
+    "widths": {
+      "narrow": 128,
+      "wide": 256
+    },
+    "parameters": {
+      "narrow": 723457,
+      "wide": 2429953
+    },
+    "seeds": {
+      "666": {
+        "completed_sha256": "435d731ffd4c885272622eac014e3ed8330565f9fe2318cbb9a85d383d3aeccc",
+        "source_sha256": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3",
+        "initial": {
+          "max_abs_logit_difference": 7.510185241699219e-06,
+          "different_candidate_ranks": 22,
+          "feeds": 6880,
+          "candidates": 662210
+        },
+        "production": {
+          "updates": 1024,
+          "overflow_retries": 0,
+          "feed_visits": 65536,
+          "unique_feeds": 65536,
+          "schedule_sha256": "ad3fe0b1e9aa9c29c1ed4df84efc1887488f98ec426730530619da8f4c3e6357",
+          "optimizer_steps": {
+            "narrow": 1024,
+            "wide": 1024
+          },
+          "mean_listnet": {
+            "narrow": 3.595819028792903,
+            "wide": 3.594626801321283
+          },
+          "position_frozen": true,
+          "max_batch_shape": {
+            "feeds": 64,
+            "candidates": 295,
+            "history": 256
+          },
+          "candidate_visits": 5111548,
+          "positive_visits": 85560
+        },
+        "randomized": {
+          "updates": 236,
+          "overflow_retries": 0,
+          "epochs": [
+            {
+              "epoch": 1,
+              "updates": 118,
+              "learning_rate": 0.0001,
+              "mean_listnet": {
+                "narrow": 3.8166784149105264,
+                "wide": 3.8142251725924217
+              }
+            },
+            {
+              "epoch": 2,
+              "updates": 118,
+              "learning_rate": 9.94459753267812e-05,
+              "mean_listnet": {
+                "narrow": 3.8040430262937384,
+                "wide": 3.7973460767228726
+              }
+            }
+          ],
+          "fit_feeds": 7533,
+          "feed_visits": 15066,
+          "schedule_sha256": "91d358fc08aa1b8dd7479505d22609f3b90e38ac4af822df7c1d7cde5f8143a3",
+          "epoch_schedule_sha256": [
+            "aaaff8abb39181e5b8fe8692b80460780ce279ca03f9467c0f44a674e702fb82",
+            "94f79f37772d2229c7b555bd82252b4c5e94019156f26df16dae4eaf1637199e"
+          ]
+        }
+      },
+      "42": {
+        "completed_sha256": "eb4a3e119a0dc232f968785aacc213b4879dfe19f2a71f0b3f2f29dc117e29d2",
+        "source_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+        "initial": {
+          "max_abs_logit_difference": 5.304813385009766e-06,
+          "different_candidate_ranks": 24,
+          "feeds": 6880,
+          "candidates": 662210
+        },
+        "production": {
+          "updates": 1024,
+          "overflow_retries": 0,
+          "feed_visits": 65536,
+          "unique_feeds": 65536,
+          "schedule_sha256": "5fd07503bba5a5c2555bfaccf0f57a493843aa8b79137006a77adeaea7363dd4",
+          "optimizer_steps": {
+            "narrow": 1024,
+            "wide": 1024
+          },
+          "mean_listnet": {
+            "narrow": 3.5981289064511657,
+            "wide": 3.596957540139556
+          },
+          "position_frozen": true,
+          "max_batch_shape": {
+            "feeds": 64,
+            "candidates": 295,
+            "history": 256
+          },
+          "candidate_visits": 5111548,
+          "positive_visits": 85560
+        },
+        "randomized": {
+          "updates": 236,
+          "overflow_retries": 0,
+          "epochs": [
+            {
+              "epoch": 1,
+              "updates": 118,
+              "learning_rate": 0.0001,
+              "mean_listnet": {
+                "narrow": 3.815962995513011,
+                "wide": 3.8136546086456815
+              }
+            },
+            {
+              "epoch": 2,
+              "updates": 118,
+              "learning_rate": 9.94459753267812e-05,
+              "mean_listnet": {
+                "narrow": 3.8031297679674827,
+                "wide": 3.796318112793615
+              }
+            }
+          ],
+          "fit_feeds": 7533,
+          "feed_visits": 15066,
+          "schedule_sha256": "2ae439ad13c651a2e33f1fa4c9aaf92390c612443439f65c2250d05a5aa0a788",
+          "epoch_schedule_sha256": [
+            "795725479746cce5812a7208072d7cd8c28bbaa81bf9ff8da818d69741fce76d",
+            "6d9427c35005ed0e582015f2ee3c11c4601026fbb9fdca9a13f412f5ee34b73a"
+          ]
+        }
+      }
+    }
+  },
+  "validation": {
+    "early": {
+      "feeds": 2069,
+      "sid_active_feeds": 586,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "sid": 0.37880390188504537,
+        "narrow_init_666": 0.3748981084453366,
+        "narrow_P_666": 0.3748743998015661,
+        "narrow_R_666": 0.3767831442521471,
+        "wide_init_666": 0.3748981084453366,
+        "wide_P_666": 0.37397291939001714,
+        "wide_R_666": 0.3764853000515618,
+        "narrow_init_42": 0.37160718822235117,
+        "narrow_P_42": 0.37415026904863197,
+        "narrow_R_42": 0.3755600168887732,
+        "wide_init_42": 0.37160718822235117,
+        "wide_P_42": 0.37440416387484726,
+        "wide_R_42": 0.3767963193280119,
+        "narrow_init": 0.37401391832134906,
+        "preserve_sid_narrow_init": 0.37799344019477954,
+        "wide_init": 0.37401391832134906,
+        "preserve_sid_wide_init": 0.37799344019477954,
+        "narrow_P": 0.3761618699541164,
+        "preserve_sid_narrow_P": 0.37823103065961267,
+        "wide_P": 0.37533238837070937,
+        "preserve_sid_wide_P": 0.3782568362137408,
+        "narrow_R": 0.3765380074771445,
+        "preserve_sid_narrow_R": 0.3787205620747281,
+        "wide_R": 0.37804623892635736,
+        "preserve_sid_wide_R": 0.37868046691296214
+      },
+      "top1": {
+        "r02": 0.1179313678105365,
+        "sid": 0.11841469308844853,
+        "narrow_init_666": 0.11261478975350411,
+        "narrow_P_666": 0.11454809086515225,
+        "narrow_R_666": 0.11551474142097631,
+        "wide_init_666": 0.11261478975350411,
+        "wide_P_666": 0.11213146447559208,
+        "wide_R_666": 0.11213146447559208,
+        "narrow_init_42": 0.10439826002899952,
+        "narrow_P_42": 0.10681488641855968,
+        "narrow_R_42": 0.10923151280811987,
+        "wide_init_42": 0.10439826002899952,
+        "wide_P_42": 0.10874818753020783,
+        "wide_R_42": 0.11164813919768003,
+        "narrow_init": 0.10923151280811987,
+        "preserve_sid_narrow_init": 0.1179313678105365,
+        "wide_init": 0.10923151280811987,
+        "preserve_sid_wide_init": 0.1179313678105365,
+        "narrow_P": 0.11406476558724021,
+        "preserve_sid_narrow_P": 0.11744804253262446,
+        "wide_P": 0.11309811503141615,
+        "preserve_sid_wide_P": 0.11744804253262446,
+        "narrow_R": 0.11309811503141615,
+        "preserve_sid_narrow_R": 0.1179313678105365,
+        "wide_R": 0.11503141614306428,
+        "preserve_sid_wide_R": 0.1179313678105365
+      },
+      "contrasts": {
+        "wide_init_vs_narrow_init_666": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_P_vs_narrow_P_666": {
+          "ndcg": {
+            "delta_ndcg": -0.0009014804115488773,
+            "ci95": [
+              -0.0027048674065968965,
+              0.000844359605721253
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 575,
+            "degraded_feeds": 555
+          },
+          "top1": {
+            "ci95": [
+              -0.006773101112723754,
+              0.0019333011116481392
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 8,
+            "degraded_feeds": 13,
+            "delta_accuracy": -0.002416626389560174
+          }
+        },
+        "wide_R_vs_narrow_R_666": {
+          "ndcg": {
+            "delta_ndcg": -0.0002978442005853288,
+            "ci95": [
+              -0.0024737218237520647,
+              0.001911198381084118
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 584,
+            "degraded_feeds": 608
+          },
+          "top1": {
+            "ci95": [
+              -0.008708272859216255,
+              0.0019342359767891683
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 13,
+            "degraded_feeds": 20,
+            "delta_accuracy": -0.0033832769453842437
+          }
+        },
+        "wide_init_vs_narrow_init_42": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_P_vs_narrow_P_42": {
+          "ndcg": {
+            "delta_ndcg": 0.0002538948262152699,
+            "ci95": [
+              -0.0011808697919596484,
+              0.001700275322754619
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 558,
+            "degraded_feeds": 537
+          },
+          "top1": {
+            "ci95": [
+              -0.0019305019305019305,
+              0.005799903334944417
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 10,
+            "degraded_feeds": 6,
+            "delta_accuracy": 0.0019333011116481392
+          }
+        },
+        "wide_R_vs_narrow_R_42": {
+          "ndcg": {
+            "delta_ndcg": 0.0012363024392386542,
+            "ci95": [
+              -0.00045613307705818715,
+              0.0029833118911591003
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 605,
+            "degraded_feeds": 564
+          },
+          "top1": {
+            "ci95": [
+              -0.001931434089811685,
+              0.006766553890768487
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 12,
+            "degraded_feeds": 7,
+            "delta_accuracy": 0.002416626389560174
+          }
+        },
+        "narrow_init_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.004682554706395235,
+            "ci95": [
+              -0.008657579896128467,
+              -0.0008959407296872116
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 772,
+            "degraded_feeds": 877
+          },
+          "top1": {
+            "ci95": [
+              -0.01741654571843251,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 33,
+            "degraded_feeds": 51,
+            "delta_accuracy": -0.008699855002416627
+          }
+        },
+        "preserve_sid_narrow_init_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.0008104616902657775,
+            "ci95": [
+              -0.0017119764103048164,
+              -1.943561403711664e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 357,
+            "degraded_feeds": 374
+          },
+          "top1": {
+            "ci95": [
+              -0.002898550724637681,
+              0.0014506769825918763
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 3,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "wide_init_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.004682554706395235,
+            "ci95": [
+              -0.008657579896128467,
+              -0.0008959407296872116
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 772,
+            "degraded_feeds": 877
+          },
+          "top1": {
+            "ci95": [
+              -0.01741654571843251,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 33,
+            "degraded_feeds": 51,
+            "delta_accuracy": -0.008699855002416627
+          }
+        },
+        "preserve_sid_wide_init_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.0008104616902657775,
+            "ci95": [
+              -0.0017119764103048164,
+              -1.943561403711664e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 357,
+            "degraded_feeds": 374
+          },
+          "top1": {
+            "ci95": [
+              -0.002898550724637681,
+              0.0014506769825918763
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 3,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "wide_init_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "preserve_sid_wide_init_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "narrow_P_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.00253460307362793,
+            "ci95": [
+              -0.006582404015835198,
+              0.0012718413528187548
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 809,
+            "degraded_feeds": 822
+          },
+          "top1": {
+            "ci95": [
+              -0.013037180106228875,
+              0.004833311208191662
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 39,
+            "degraded_feeds": 47,
+            "delta_accuracy": -0.0038666022232962784
+          }
+        },
+        "preserve_sid_narrow_P_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.0005728712254326911,
+            "ci95": [
+              -0.0014255241906428412,
+              0.0001829780404506741
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 348,
+            "degraded_feeds": 334
+          },
+          "top1": {
+            "ci95": [
+              -0.0029013539651837525,
+              0.000966183574879227
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 1,
+            "degraded_feeds": 3,
+            "delta_accuracy": -0.0009666505558240696
+          }
+        },
+        "wide_P_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0033640846570349315,
+            "ci95": [
+              -0.007457770173524651,
+              0.0005288717749370823
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 817,
+            "degraded_feeds": 817
+          },
+          "top1": {
+            "ci95": [
+              -0.01401643305944901,
+              0.004347826086956522
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 40,
+            "degraded_feeds": 50,
+            "delta_accuracy": -0.004833252779120348
+          }
+        },
+        "preserve_sid_wide_P_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.0005470656713045336,
+            "ci95": [
+              -0.0015771409271481292,
+              0.00038343263185363204
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 359,
+            "degraded_feeds": 328
+          },
+          "top1": {
+            "ci95": [
+              -0.0033832769453842437,
+              0.0014485755673587638
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 4,
+            "delta_accuracy": -0.0009666505558240696
+          }
+        },
+        "wide_P_vs_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": -0.0008294815834070006,
+            "ci95": [
+              -0.0026423967010306662,
+              0.0009134062151352084
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 537,
+            "degraded_feeds": 566
+          },
+          "top1": {
+            "ci95": [
+              -0.005788781856075633,
+              0.003388189738625363
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 11,
+            "degraded_feeds": 13,
+            "delta_accuracy": -0.0009666505558240696
+          }
+        },
+        "preserve_sid_wide_P_vs_preserve_sid_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": 2.580555412815755e-05,
+            "ci95": [
+              -0.0005735632441118778,
+              0.0006482145193753698
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 228,
+            "degraded_feeds": 195
+          },
+          "top1": {
+            "ci95": [
+              -0.0014499758337361043,
+              0.0014499758337361043
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 1,
+            "degraded_feeds": 1,
+            "delta_accuracy": 0.0
+          }
+        },
+        "narrow_R_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0021584655505998236,
+            "ci95": [
+              -0.005018509611841513,
+              0.0005980594399717118
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 717,
+            "degraded_feeds": 709
+          },
+          "top1": {
+            "ci95": [
+              -0.011594342992834178,
+              0.0014506945282738136
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 18,
+            "degraded_feeds": 28,
+            "delta_accuracy": -0.004833252779120348
+          }
+        },
+        "preserve_sid_narrow_R_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -8.333981031728763e-05,
+            "ci95": [
+              -0.0005626405283171966,
+              0.0002856635257776459
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 235,
+            "degraded_feeds": 249
+          },
+          "top1": {
+            "ci95": [
+              -0.001451378809869376,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 1,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "wide_R_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0006502341013869343,
+            "ci95": [
+              -0.003545095985874449,
+              0.0021132347503214394
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 713,
+            "degraded_feeds": 702
+          },
+          "top1": {
+            "ci95": [
+              -0.01012560595793479,
+              0.003864734299516908
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 22,
+            "degraded_feeds": 28,
+            "delta_accuracy": -0.0028999516674722086
+          }
+        },
+        "preserve_sid_wide_R_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.00012343497208320425,
+            "ci95": [
+              -0.0006002131455306606,
+              0.00024383849635244126
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 258,
+            "degraded_feeds": 236
+          },
+          "top1": {
+            "ci95": [
+              -0.001451378809869376,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 1,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "wide_R_vs_narrow_R": {
+          "ndcg": {
+            "delta_ndcg": 0.0015082314492128896,
+            "ci95": [
+              -0.00044991067604022665,
+              0.003729925533939073
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 630,
+            "degraded_feeds": 591
+          },
+          "top1": {
+            "ci95": [
+              -0.003381642512077295,
+              0.00725689404934688
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 18,
+            "degraded_feeds": 14,
+            "delta_accuracy": 0.0019333011116481392
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_narrow_R": {
+          "ndcg": {
+            "delta_ndcg": -4.009516176591663e-05,
+            "ci95": [
+              -0.0003056651224206145,
+              0.0002265351598539485
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 203,
+            "degraded_feeds": 202
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "narrow_P_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0021479516327673046,
+            "ci95": [
+              -0.0007733282685668235,
+              0.005175754179884885
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 790,
+            "degraded_feeds": 676
+          },
+          "top1": {
+            "ci95": [
+              -0.0024177949709864605,
+              0.012088974854932301
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 34,
+            "degraded_feeds": 24,
+            "delta_accuracy": 0.004833252779120348
+          }
+        },
+        "preserve_sid_narrow_P_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.00023759046483308647,
+            "ci95": [
+              -0.0004937354390379944,
+              0.0009651208360295584
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 310,
+            "degraded_feeds": 294
+          },
+          "top1": {
+            "ci95": [
+              -0.0024142926122646064,
+              0.0009675858732462506
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 1,
+            "degraded_feeds": 2,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "narrow_R_vs_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0003761375230281069,
+            "ci95": [
+              -0.0031496547749530796,
+              0.003974588697044496
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 781,
+            "degraded_feeds": 755
+          },
+          "top1": {
+            "ci95": [
+              -0.009183291295564158,
+              0.007246376811594203
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 37,
+            "degraded_feeds": 39,
+            "delta_accuracy": -0.0009666505558240696
+          }
+        },
+        "preserve_sid_narrow_R_vs_preserve_sid_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0004895314151154034,
+            "ci95": [
+              -0.00017046290665006386,
+              0.0012473537993781638
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 317,
+            "degraded_feeds": 322
+          },
+          "top1": {
+            "ci95": [
+              -0.0009675858732462506,
+              0.0019480047949736036
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 1,
+            "delta_accuracy": 0.0004833252779120348
+          }
+        },
+        "narrow_R_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.002524089155795412,
+            "ci95": [
+              -0.000993377597214578,
+              0.006125722259624646
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 851,
+            "degraded_feeds": 763
+          },
+          "top1": {
+            "ci95": [
+              -0.004828585224529213,
+              0.012094823415578132
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 42,
+            "degraded_feeds": 34,
+            "delta_accuracy": 0.0038666022232962784
+          }
+        },
+        "preserve_sid_narrow_R_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0007271218799484898,
+            "ci95": [
+              6.357469293834187e-06,
+              0.0015326531461844683
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 369,
+            "degraded_feeds": 344
+          },
+          "top1": {
+            "ci95": [
+              -0.0019333011116481392,
+              0.0019342359767891683
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 2,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_P_vs_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0013184700493603036,
+            "ci95": [
+              -0.0019300165873619435,
+              0.004682078641928865
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 811,
+            "degraded_feeds": 716
+          },
+          "top1": {
+            "ci95": [
+              -0.004345779186698298,
+              0.012077294685990338
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 39,
+            "degraded_feeds": 31,
+            "delta_accuracy": 0.0038666022232962784
+          }
+        },
+        "preserve_sid_wide_P_vs_preserve_sid_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.00026339601896124403,
+            "ci95": [
+              -0.0006365584289740831,
+              0.0011652639731783143
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 333,
+            "degraded_feeds": 316
+          },
+          "top1": {
+            "ci95": [
+              -0.0028971511347175277,
+              0.001451378809869376
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 3,
+            "delta_accuracy": -0.0004833252779120348
+          }
+        },
+        "wide_R_vs_wide_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0027138505556479962,
+            "ci95": [
+              -0.0011512135083795116,
+              0.006653139913498325
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 812,
+            "degraded_feeds": 796
+          },
+          "top1": {
+            "ci95": [
+              -0.006773101112723754,
+              0.010638297872340425
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 44,
+            "degraded_feeds": 40,
+            "delta_accuracy": 0.0019333011116481392
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_wide_P": {
+          "ndcg": {
+            "delta_ndcg": 0.00042363069922132926,
+            "ci95": [
+              -0.0004316329341211818,
+              0.0013804626291619387
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 329,
+            "degraded_feeds": 338
+          },
+          "top1": {
+            "ci95": [
+              -0.001451378809869376,
+              0.0024189939542274743
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 3,
+            "degraded_feeds": 2,
+            "delta_accuracy": 0.0004833252779120348
+          }
+        },
+        "wide_R_vs_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0040323206050083,
+            "ci95": [
+              3.57183993118695e-05,
+              0.0080853599227411
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 866,
+            "degraded_feeds": 784
+          },
+          "top1": {
+            "ci95": [
+              -0.0033849538993055654,
+              0.014983083615273078
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 52,
+            "degraded_feeds": 40,
+            "delta_accuracy": 0.005799903334944417
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0006870267181825733,
+            "ci95": [
+              -6.902562089448915e-05,
+              0.0015250676503590131
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 377,
+            "degraded_feeds": 350
+          },
+          "top1": {
+            "ci95": [
+              -0.0019333011116481392,
+              0.0019342359767891683
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 2,
+            "degraded_feeds": 2,
+            "delta_accuracy": 0.0
+          }
+        },
+        "width_differential_P_over_init": {
+          "ndcg": {
+            "delta_ndcg": -0.0008294815834070006,
+            "ci95": [
+              -0.0026423967010306662,
+              0.0009134062151352084
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 537,
+            "degraded_feeds": 566
+          },
+          "top1": {
+            "ci95": [
+              -0.005788781856075633,
+              0.003388189738625363
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 11,
+            "degraded_feeds": 13,
+            "delta_accuracy": -0.0009666505558240696
+          }
+        },
+        "preserve_sid_width_differential_P_over_init": {
+          "ndcg": {
+            "delta_ndcg": 2.580555412815755e-05,
+            "ci95": [
+              -0.0005735632441118778,
+              0.0006482145193753698
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 228,
+            "degraded_feeds": 195
+          },
+          "top1": {
+            "ci95": [
+              -0.0014499758337361043,
+              0.0014499758337361043
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 1,
+            "degraded_feeds": 1,
+            "delta_accuracy": 0.0
+          }
+        },
+        "width_differential_R_over_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0023377130326198902,
+            "ci95": [
+              -0.00019241725172836904,
+              0.00501740003982975
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 764,
+            "degraded_feeds": 704
+          },
+          "top1": {
+            "ci95": [
+              -0.0038666022232962784,
+              0.010144927536231883
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 27,
+            "degraded_feeds": 22,
+            "delta_accuracy": 0.0028999516674722086
+          }
+        },
+        "preserve_sid_width_differential_R_over_P": {
+          "ndcg": {
+            "delta_ndcg": -6.590071589407414e-05,
+            "ci95": [
+              -0.000748825325325813,
+              0.0005869590760532478
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 284,
+            "degraded_feeds": 294
+          },
+          "top1": {
+            "ci95": [
+              -0.0014499758337361043,
+              0.0014499758337361043
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 1,
+            "degraded_feeds": 1,
+            "delta_accuracy": 0.0
+          }
+        },
+        "width_differential_R_over_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0015082314492128896,
+            "ci95": [
+              -0.0004499106760402265,
+              0.0037299255339390733
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 630,
+            "degraded_feeds": 591
+          },
+          "top1": {
+            "ci95": [
+              -0.003381642512077295,
+              0.00725689404934688
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 18,
+            "degraded_feeds": 14,
+            "delta_accuracy": 0.0019333011116481392
+          }
+        },
+        "preserve_sid_width_differential_R_over_init": {
+          "ndcg": {
+            "delta_ndcg": -4.009516176591663e-05,
+            "ci95": [
+              -0.0003056651224206145,
+              0.0002265351598539485
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 203,
+            "degraded_feeds": 202
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 2066,
+            "feeds": 2069,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "sid_active_feeds": 1309,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "sid": 0.37992989190798493,
+        "narrow_init_666": 0.3766248399796472,
+        "narrow_P_666": 0.3792894058655478,
+        "narrow_R_666": 0.37897446844215876,
+        "wide_init_666": 0.3766248399796472,
+        "wide_P_666": 0.3780233402602538,
+        "wide_R_666": 0.3791926360905598,
+        "narrow_init_42": 0.37575337808816,
+        "narrow_P_42": 0.3757816832179682,
+        "narrow_R_42": 0.3786709243112835,
+        "wide_init_42": 0.37575337808816,
+        "wide_P_42": 0.37624072464350294,
+        "wide_R_42": 0.3776494661345341,
+        "narrow_init": 0.37697205916118526,
+        "preserve_sid_narrow_init": 0.3803151799388941,
+        "wide_init": 0.37697205916118526,
+        "preserve_sid_wide_init": 0.3803151799388941,
+        "narrow_P": 0.3780011657832835,
+        "preserve_sid_narrow_P": 0.3800978457495824,
+        "wide_P": 0.3773543147153621,
+        "preserve_sid_wide_P": 0.3801456695200014,
+        "narrow_R": 0.3785333358399132,
+        "preserve_sid_narrow_R": 0.37993690001163216,
+        "wide_R": 0.37848360535389847,
+        "preserve_sid_wide_R": 0.37978992622273877
+      },
+      "top1": {
+        "r02": 0.10725420910413636,
+        "sid": 0.10954063604240283,
+        "narrow_init_666": 0.10559135314903347,
+        "narrow_P_666": 0.10995635003117855,
+        "narrow_R_666": 0.10663063812097277,
+        "wide_init_666": 0.10559135314903347,
+        "wide_P_666": 0.1064227811265849,
+        "wide_R_666": 0.10974849303679068,
+        "narrow_init_42": 0.10475992517148203,
+        "narrow_P_42": 0.10268135522760341,
+        "narrow_R_42": 0.10538349615464561,
+        "wide_init_42": 0.10475992517148203,
+        "wide_P_42": 0.10351278320515485,
+        "wide_R_42": 0.10205778424443983,
+        "narrow_init": 0.10538349615464561,
+        "preserve_sid_narrow_init": 0.10954063604240283,
+        "wide_init": 0.10538349615464561,
+        "preserve_sid_wide_init": 0.10954063604240283,
+        "narrow_P": 0.10496778216586988,
+        "preserve_sid_narrow_P": 0.1091249220536271,
+        "wide_P": 0.10392849719393057,
+        "preserve_sid_wide_P": 0.10974849303679068,
+        "narrow_R": 0.10496778216586988,
+        "preserve_sid_narrow_R": 0.10933277904801497,
+        "wide_R": 0.10746206609852421,
+        "preserve_sid_wide_R": 0.1091249220536271
+      },
+      "contrasts": {
+        "wide_init_vs_narrow_init_666": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_P_vs_narrow_P_666": {
+          "ndcg": {
+            "delta_ndcg": -0.0012660656052940287,
+            "ci95": [
+              -0.0024458946571154533,
+              -7.151509362045676e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1231,
+            "degraded_feeds": 1305
+          },
+          "top1": {
+            "ci95": [
+              -0.0066514238204115565,
+              -0.0004157139887757223
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 20,
+            "degraded_feeds": 37,
+            "delta_accuracy": -0.0035335689045936395
+          }
+        },
+        "wide_R_vs_narrow_R_666": {
+          "ndcg": {
+            "delta_ndcg": 0.00021816764840106893,
+            "ci95": [
+              -0.0010155559259955962,
+              0.001450995648803754
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1327,
+            "degraded_feeds": 1422
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.006238303181534623
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 38,
+            "degraded_feeds": 23,
+            "delta_accuracy": 0.0031178549158179174
+          }
+        },
+        "wide_init_vs_narrow_init_42": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_P_vs_narrow_P_42": {
+          "ndcg": {
+            "delta_ndcg": 0.00045904142553477233,
+            "ci95": [
+              -0.000527259405396536,
+              0.0014556723598277122
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1306,
+            "degraded_feeds": 1212
+          },
+          "top1": {
+            "ci95": [
+              -0.0016628559551028891,
+              0.0033270950301517986
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 22,
+            "degraded_feeds": 18,
+            "delta_accuracy": 0.0008314279775514446
+          }
+        },
+        "wide_R_vs_narrow_R_42": {
+          "ndcg": {
+            "delta_ndcg": -0.0010214581767494307,
+            "ci95": [
+              -0.0023231347931318403,
+              0.00022216524092821623
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1323,
+            "degraded_feeds": 1374
+          },
+          "top1": {
+            "ci95": [
+              -0.0066514238204115565,
+              -0.00020781379883624273
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 24,
+            "degraded_feeds": 40,
+            "delta_accuracy": -0.0033257119102057782
+          }
+        },
+        "narrow_init_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0022675285487457376,
+            "ci95": [
+              -0.004933267382834659,
+              0.0003920968904799235
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1737,
+            "degraded_feeds": 2039
+          },
+          "top1": {
+            "ci95": [
+              -0.007484446392743337,
+              0.004156275976724855
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 103,
+            "degraded_feeds": 112,
+            "delta_accuracy": -0.0018707129494907504
+          }
+        },
+        "preserve_sid_narrow_init_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": 0.0003852880309090969,
+            "ci95": [
+              -0.0001984352109015306,
+              0.0010002448157746696
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 818,
+            "degraded_feeds": 818
+          },
+          "top1": {
+            "ci95": [
+              -0.0016625103906899418,
+              0.0016632016632016633
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 8,
+            "degraded_feeds": 8,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_init_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0022675285487457376,
+            "ci95": [
+              -0.004933267382834659,
+              0.0003920968904799235
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1737,
+            "degraded_feeds": 2039
+          },
+          "top1": {
+            "ci95": [
+              -0.007484446392743337,
+              0.004156275976724855
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 103,
+            "degraded_feeds": 112,
+            "delta_accuracy": -0.0018707129494907504
+          }
+        },
+        "preserve_sid_wide_init_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": 0.0003852880309090969,
+            "ci95": [
+              -0.0001984352109015306,
+              0.0010002448157746696
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 818,
+            "degraded_feeds": 818
+          },
+          "top1": {
+            "ci95": [
+              -0.0016625103906899418,
+              0.0016632016632016633
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 8,
+            "degraded_feeds": 8,
+            "delta_accuracy": 0.0
+          }
+        },
+        "wide_init_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "preserve_sid_wide_init_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0
+          },
+          "top1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 0,
+            "degraded_feeds": 0,
+            "delta_accuracy": 0.0
+          }
+        },
+        "narrow_P_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0012384219266474918,
+            "ci95": [
+              -0.003985324096635388,
+              0.00145020015613616
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1808,
+            "degraded_feeds": 1954
+          },
+          "top1": {
+            "ci95": [
+              -0.008322759022760019,
+              0.0037422037422037424
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 107,
+            "degraded_feeds": 118,
+            "delta_accuracy": -0.0022864269382664726
+          }
+        },
+        "preserve_sid_narrow_P_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": 0.00016795384159739072,
+            "ci95": [
+              -0.0003415112879688809,
+              0.0006927104105267793
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 795,
+            "degraded_feeds": 777
+          },
+          "top1": {
+            "ci95": [
+              -0.0018703339085252987,
+              0.0010390689941812137
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 5,
+            "degraded_feeds": 7,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "wide_P_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0018852729945688458,
+            "ci95": [
+              -0.0047041105486796235,
+              0.0009136893600100869
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1835,
+            "degraded_feeds": 1943
+          },
+          "top1": {
+            "ci95": [
+              -0.009769329512106482,
+              0.0031185031185031187
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 115,
+            "degraded_feeds": 131,
+            "delta_accuracy": -0.0033257119102057782
+          }
+        },
+        "preserve_sid_wide_P_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": 0.00021577761201642238,
+            "ci95": [
+              -0.00036001204586822555,
+              0.0007835861584052444
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 818,
+            "degraded_feeds": 773
+          },
+          "top1": {
+            "ci95": [
+              -0.0012476606363069245,
+              0.0016635475150758993
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 8,
+            "degraded_feeds": 7,
+            "delta_accuracy": 0.00020785699438786114
+          }
+        },
+        "wide_P_vs_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": -0.0006468510679213542,
+            "ci95": [
+              -0.0018527964285211908,
+              0.0005977041957072838
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1248,
+            "degraded_feeds": 1321
+          },
+          "top1": {
+            "ci95": [
+              -0.0041571398877572234,
+              0.0020781379883624274
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 26,
+            "degraded_feeds": 31,
+            "delta_accuracy": -0.0010392849719393059
+          }
+        },
+        "preserve_sid_wide_P_vs_preserve_sid_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": 4.782377041903168e-05,
+            "ci95": [
+              -0.0003105084169519213,
+              0.0003863754566034692
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 502,
+            "degraded_feeds": 518
+          },
+          "top1": {
+            "ci95": [
+              -0.0004157139887757223,
+              0.0016632016632016633
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 5,
+            "degraded_feeds": 2,
+            "delta_accuracy": 0.0006235709831635835
+          }
+        },
+        "narrow_R_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0007062518700177179,
+            "ci95": [
+              -0.0026813647205898438,
+              0.0012290328213896862
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1674,
+            "degraded_feeds": 1665
+          },
+          "top1": {
+            "ci95": [
+              -0.007067137809187279,
+              0.0022873778332293615
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 63,
+            "degraded_feeds": 74,
+            "delta_accuracy": -0.0022864269382664726
+          }
+        },
+        "preserve_sid_narrow_R_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": 7.008103647187138e-06,
+            "ci95": [
+              -0.00026293468453308136,
+              0.00031608345632569375
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 604,
+            "degraded_feeds": 568
+          },
+          "top1": {
+            "ci95": [
+              -0.0010390689941812137,
+              0.00041580257737462977
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1,
+            "degraded_feeds": 2,
+            "delta_accuracy": -0.00020785699438786114
+          }
+        },
+        "wide_R_vs_r02": {
+          "ndcg": {
+            "delta_ndcg": -0.0007559823560325335,
+            "ci95": [
+              -0.00279173644796054,
+              0.001200489898011046
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1665,
+            "degraded_feeds": 1710
+          },
+          "top1": {
+            "ci95": [
+              -0.004572853876532945,
+              0.004987531172069825
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 72,
+            "degraded_feeds": 71,
+            "delta_accuracy": 0.00020785699438786114
+          }
+        },
+        "preserve_sid_wide_R_vs_sid": {
+          "ndcg": {
+            "delta_ndcg": -0.00013996568524622882,
+            "ci95": [
+              -0.00038043040280195625,
+              8.020746249119324e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 597,
+            "degraded_feeds": 603
+          },
+          "top1": {
+            "ci95": [
+              -0.0012474012474012475,
+              0.00041562759767248546
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1,
+            "degraded_feeds": 3,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "wide_R_vs_narrow_R": {
+          "ndcg": {
+            "delta_ndcg": -4.9730486014815246e-05,
+            "ci95": [
+              -0.0014574375658477651,
+              0.0013372064240000268
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1332,
+            "degraded_feeds": 1437
+          },
+          "top1": {
+            "ci95": [
+              -0.0010392849719393059,
+              0.005822416302765648
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 43,
+            "degraded_feeds": 31,
+            "delta_accuracy": 0.002494283932654334
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_narrow_R": {
+          "ndcg": {
+            "delta_ndcg": -0.00014697378889341593,
+            "ci95": [
+              -0.000384496659442045,
+              5.007195580053761e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 470,
+            "degraded_feeds": 508
+          },
+          "top1": {
+            "ci95": [
+              -0.0010390689941812137,
+              0.0004158004158004158
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1,
+            "degraded_feeds": 2,
+            "delta_accuracy": -0.00020785699438786114
+          }
+        },
+        "narrow_P_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0010291066220982454,
+            "ci95": [
+              -0.0009192989132800302,
+              0.0029519666117510924
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1758,
+            "degraded_feeds": 1602
+          },
+          "top1": {
+            "ci95": [
+              -0.004988567865308668,
+              0.004365904365904366
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 67,
+            "degraded_feeds": 69,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "preserve_sid_narrow_P_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": -0.0002173341893117062,
+            "ci95": [
+              -0.0007495160155198099,
+              0.00030127650283566434
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 707,
+            "degraded_feeds": 687
+          },
+          "top1": {
+            "ci95": [
+              -0.0018707129494907504,
+              0.0010390689941812137
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 5,
+            "degraded_feeds": 7,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "narrow_R_vs_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": 0.000532170056629774,
+            "ci95": [
+              -0.0015544721380106655,
+              0.002635923190515301
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1851,
+            "degraded_feeds": 1671
+          },
+          "top1": {
+            "ci95": [
+              -0.00519537196812583,
+              0.0047826991058432106
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 75,
+            "degraded_feeds": 75,
+            "delta_accuracy": 0.0
+          }
+        },
+        "preserve_sid_narrow_R_vs_preserve_sid_narrow_P": {
+          "ndcg": {
+            "delta_ndcg": -0.0001609457379502036,
+            "ci95": [
+              -0.0005968164531504932,
+              0.00027567895895006856
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 738,
+            "degraded_feeds": 746
+          },
+          "top1": {
+            "ci95": [
+              -0.0010392849719393059,
+              0.001454998960715028
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 5,
+            "degraded_feeds": 4,
+            "delta_accuracy": 0.00020785699438786114
+          }
+        },
+        "narrow_R_vs_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": 0.0015612766787280194,
+            "ci95": [
+              -0.0007448786027531282,
+              0.0038660818443879306
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 2002,
+            "degraded_feeds": 1682
+          },
+          "top1": {
+            "ci95": [
+              -0.0056144728633811605,
+              0.004985459077690071
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 88,
+            "degraded_feeds": 90,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "preserve_sid_narrow_R_vs_preserve_sid_narrow_init": {
+          "ndcg": {
+            "delta_ndcg": -0.00037827992726190975,
+            "ci95": [
+              -0.0009222803048996398,
+              0.0001355582073496616
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 808,
+            "degraded_feeds": 797
+          },
+          "top1": {
+            "ci95": [
+              -0.0016632016632016633,
+              0.001247141966327167
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 6,
+            "degraded_feeds": 7,
+            "delta_accuracy": -0.00020785699438786114
+          }
+        },
+        "wide_P_vs_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.000382255554176891,
+            "ci95": [
+              -0.0018528498301687236,
+              0.0025210112235149345
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1827,
+            "degraded_feeds": 1680
+          },
+          "top1": {
+            "ci95": [
+              -0.006859280814799418,
+              0.003949282893369362
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 83,
+            "degraded_feeds": 90,
+            "delta_accuracy": -0.001454998960715028
+          }
+        },
+        "preserve_sid_wide_P_vs_preserve_sid_wide_init": {
+          "ndcg": {
+            "delta_ndcg": -0.0001695104188926745,
+            "ci95": [
+              -0.0007545682369816248,
+              0.0003814200238533845
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 756,
+            "degraded_feeds": 750
+          },
+          "top1": {
+            "ci95": [
+              -0.0014543943486391025,
+              0.0016635475150758993
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 8,
+            "degraded_feeds": 7,
+            "delta_accuracy": 0.00020785699438786114
+          }
+        },
+        "wide_R_vs_wide_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0011292906385363128,
+            "ci95": [
+              -0.0012660395619164904,
+              0.003471692208993877
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1894,
+            "degraded_feeds": 1750
+          },
+          "top1": {
+            "ci95": [
+              -0.0018703241895261845,
+              0.008731808731808732
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 98,
+            "degraded_feeds": 81,
+            "delta_accuracy": 0.0035335689045936395
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_wide_P": {
+          "ndcg": {
+            "delta_ndcg": -0.00035574329726265123,
+            "ci95": [
+              -0.0008906015462388347,
+              0.00016965228475552158
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 745,
+            "degraded_feeds": 802
+          },
+          "top1": {
+            "ci95": [
+              -0.0022854768335757326,
+              0.001038637307852098
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 6,
+            "degraded_feeds": 9,
+            "delta_accuracy": -0.0006235709831635835
+          }
+        },
+        "wide_R_vs_wide_init": {
+          "ndcg": {
+            "delta_ndcg": 0.001511546192713204,
+            "ci95": [
+              -0.001090107825958196,
+              0.004095548872950866
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1991,
+            "degraded_feeds": 1779
+          },
+          "top1": {
+            "ci95": [
+              -0.003540159287353248,
+              0.007896924355777223
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 109,
+            "degraded_feeds": 99,
+            "delta_accuracy": 0.0020785699438786117
+          }
+        },
+        "preserve_sid_wide_R_vs_preserve_sid_wide_init": {
+          "ndcg": {
+            "delta_ndcg": -0.0005252537161553257,
+            "ci95": [
+              -0.0011062055055248534,
+              4.1951384304259075e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 818,
+            "degraded_feeds": 841
+          },
+          "top1": {
+            "ci95": [
+              -0.002079002079002079,
+              0.0012468827930174563
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 7,
+            "degraded_feeds": 9,
+            "delta_accuracy": -0.0004157139887757223
+          }
+        },
+        "width_differential_P_over_init": {
+          "ndcg": {
+            "delta_ndcg": -0.0006468510679213542,
+            "ci95": [
+              -0.0018527964285211908,
+              0.0005977041957072838
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1248,
+            "degraded_feeds": 1321
+          },
+          "top1": {
+            "ci95": [
+              -0.0041571398877572234,
+              0.0020781379883624274
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 26,
+            "degraded_feeds": 31,
+            "delta_accuracy": -0.0010392849719393059
+          }
+        },
+        "preserve_sid_width_differential_P_over_init": {
+          "ndcg": {
+            "delta_ndcg": 4.782377041903168e-05,
+            "ci95": [
+              -0.0003105084169519213,
+              0.0003863754566034692
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 502,
+            "degraded_feeds": 518
+          },
+          "top1": {
+            "ci95": [
+              -0.0004157139887757223,
+              0.0016632016632016633
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 5,
+            "degraded_feeds": 2,
+            "delta_accuracy": 0.0006235709831635835
+          }
+        },
+        "width_differential_R_over_P": {
+          "ndcg": {
+            "delta_ndcg": 0.0005971205819065389,
+            "ci95": [
+              -0.0011486694178547317,
+              0.002367553328491567
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1680,
+            "degraded_feeds": 1651
+          },
+          "top1": {
+            "ci95": [
+              -0.0008314279775514446,
+              0.008104738154613466
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 67,
+            "degraded_feeds": 51,
+            "delta_accuracy": 0.0035335689045936395
+          }
+        },
+        "preserve_sid_width_differential_R_over_P": {
+          "ndcg": {
+            "delta_ndcg": -0.00019479755931244767,
+            "ci95": [
+              -0.0006198930147224893,
+              0.00022444392994787435
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 686,
+            "degraded_feeds": 687
+          },
+          "top1": {
+            "ci95": [
+              -0.002079434393844874,
+              0.0004158004158004158
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 3,
+            "degraded_feeds": 7,
+            "delta_accuracy": -0.0008314279775514446
+          }
+        },
+        "width_differential_R_over_init": {
+          "ndcg": {
+            "delta_ndcg": -4.973048601481529e-05,
+            "ci95": [
+              -0.0014574375658477651,
+              0.0013372064240000266
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1332,
+            "degraded_feeds": 1437
+          },
+          "top1": {
+            "ci95": [
+              -0.0010392849719393059,
+              0.005822416302765648
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 43,
+            "degraded_feeds": 31,
+            "delta_accuracy": 0.002494283932654334
+          }
+        },
+        "preserve_sid_width_differential_R_over_init": {
+          "ndcg": {
+            "delta_ndcg": -0.00014697378889341593,
+            "ci95": [
+              -0.000384496659442045,
+              5.007195580053761e-05
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 470,
+            "degraded_feeds": 508
+          },
+          "top1": {
+            "ci95": [
+              -0.0010390689941812137,
+              0.0004158004158004158
+            ],
+            "samples": 5000,
+            "seed": 20261117,
+            "user_clusters": 4809,
+            "feeds": 4811,
+            "improved_feeds": 1,
+            "degraded_feeds": 2,
+            "delta_accuracy": -0.00020785699438786114
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Early and late chronological cohorts have been inspected in previous experiments.",
+    "User-cluster bootstrap holds the two training seeds fixed.",
+    "Width and the optimization dynamics of the expanded parameterization change together."
+  ],
+  "per_feed_sha256": "a16e57169e1fb3c2f9f3fd0ce8ff4fbb01f2fcc08f54b1395c17f57b50763b6d"
+}

@@ -1,0 +1,39 @@
+{
+  "file": "submission-blend-publicbest50-neural50.parquet",
+  "sha256": "f115d35388f11c2b74f15ede6d521c658b211383e7e7930d29516c0a4b3a63fe",
+  "weights": {
+    "neural": 0.5,
+    "public_best": 0.5
+  },
+  "parents": [
+    {
+      "file": "submission-mixture-graph512-student64.parquet",
+      "sha256": "eabf6ef81e33ca9b657a3d832537000db2587e2113843800817c57a4ea4e182d",
+      "public_ndcg": "0.38378316887312736"
+    },
+    {
+      "file": "submission-blend-lambdamart75-swa51225.parquet",
+      "sha256": "94e04ca98b4bfd547fbaca6424d1a1eccdb8b67096dc1db983739ac00632389d",
+      "public_ndcg": "0.3838635431888098"
+    }
+  ],
+  "rows": 2904806,
+  "feeds": 28595,
+  "test_differences": {
+    "neural": {
+      "first_changed": 1451,
+      "any_rank_changed": 25223,
+      "mean_top10_overlap": 0.9723168386081483
+    },
+    "public_best": {
+      "first_changed": 129,
+      "any_rank_changed": 21267,
+      "mean_top10_overlap": 0.9858366847350936
+    }
+  },
+  "integer_rank_replay": true,
+  "template_order_verified": true,
+  "local_ndcg": null,
+  "public_ndcg": null,
+  "evaluation": "Candidate-level validation scores of the issued SWA512 file are unavailable."
+}

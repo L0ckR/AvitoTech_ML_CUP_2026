@@ -1,0 +1,194 @@
+{
+  "application": "Insert the same frozen production challenger at 10 only when predicted gain exceeds predicted shift cost.",
+  "metric": "Full-list NDCG over every held feed. Signs count net gains versus r02 with tolerance 1e-14.",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidate_rows": 202266,
+      "eligible_feeds": 1600,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "always_insert": 0.37885315710346684,
+        "gate": 0.37870531036549887
+      },
+      "contrasts": {
+        "gate_vs_r02": {
+          "delta_ndcg": 8.83733775463536e-06,
+          "ci95": [
+            -7.642780882025744e-05,
+            0.0001047696942701357
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 18,
+          "degraded_feeds": 41
+        },
+        "gate_vs_always_insert": {
+          "delta_ndcg": -0.00014784673796792153,
+          "ci95": [
+            -0.00045914493196733526,
+            0.00013076971926220514
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 326,
+          "degraded_feeds": 44
+        },
+        "always_insert_vs_r02": {
+          "delta_ndcg": 0.0001566840757225569,
+          "ci95": [
+            -0.0001337206117689815,
+            0.00048310484426817034
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 62,
+          "degraded_feeds": 367
+        }
+      },
+      "accepted": {
+        "feeds": 314,
+        "helped": 18,
+        "hurt": 41,
+        "neutral": 255,
+        "challenger_gain_over_all_feeds": 0.00013936082258657486,
+        "shift_cost_over_all_feeds": 0.00013052348483193947,
+        "net_over_all_feeds": 8.837337754635356e-06,
+        "positive_deltas_over_all_feeds": 0.00013936082258657486,
+        "negative_deltas_over_all_feeds": -0.00013052348483193947,
+        "mean_predicted_gain_if_inserted": 0.0009849568591556803,
+        "mean_predicted_cost_if_inserted": 0.0008927314990610668,
+        "mean_realized_gain_if_inserted": 0.0009182724265338324,
+        "mean_realized_cost_if_inserted": 0.0008600416882716013
+      },
+      "skipped_eligible_if_inserted": {
+        "feeds": 1286,
+        "helped": 44,
+        "hurt": 326,
+        "neutral": 916,
+        "challenger_gain_over_all_feeds": 0.0007819195390050056,
+        "shift_cost_over_all_feeds": 0.0006340728010370842,
+        "net_over_all_feeds": 0.0001478467379679215,
+        "positive_deltas_over_all_feeds": 0.0007714404017051047,
+        "negative_deltas_over_all_feeds": -0.0006235936637371832,
+        "mean_predicted_gain_if_inserted": 0.000988205161480258,
+        "mean_predicted_cost_if_inserted": 0.0012720290435209191,
+        "mean_realized_gain_if_inserted": 0.0012580027419917237,
+        "mean_realized_cost_if_inserted": 0.0010201373447478437
+      },
+      "fixed_challenger_oracle": {
+        "useful_insertions_available": 62,
+        "delta_vs_r02_over_all_feeds": 0.0009108012242916795
+      },
+      "uniform_selection_at_same_count": {
+        "eligible_fraction_accepted": 0.19625,
+        "expected_delta_vs_r02_over_all_feeds": 3.074924986055179e-05,
+        "gate_minus_expected_uniform_selection": -2.191191210591643e-05
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidate_rows": 459944,
+      "eligible_feeds": 3603,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "always_insert": 0.3792095165110179,
+        "gate": 0.3791936987241006
+      },
+      "contrasts": {
+        "gate_vs_r02": {
+          "delta_ndcg": -4.588898583038936e-05,
+          "ci95": [
+            -0.00010356657944112166,
+            1.634235938803654e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 28,
+          "degraded_feeds": 113
+        },
+        "gate_vs_always_insert": {
+          "delta_ndcg": -1.5817786917363466e-05,
+          "ci95": [
+            -0.00022557015807032657,
+            0.00017433504176046752
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 814,
+          "degraded_feeds": 93
+        },
+        "always_insert_vs_r02": {
+          "delta_ndcg": -3.007119891302589e-05,
+          "ci95": [
+            -0.00023335431790223399,
+            0.00019095640220065483
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 121,
+          "degraded_feeds": 927
+        }
+      },
+      "accepted": {
+        "feeds": 715,
+        "helped": 28,
+        "hurt": 113,
+        "neutral": 574,
+        "challenger_gain_over_all_feeds": 0.00012168046768956023,
+        "shift_cost_over_all_feeds": 0.0001675694535199496,
+        "net_over_all_feeds": -4.5888985830389346e-05,
+        "positive_deltas_over_all_feeds": 0.00012072573863634245,
+        "negative_deltas_over_all_feeds": -0.0001666147244667318,
+        "mean_predicted_gain_if_inserted": 0.0010121274991847552,
+        "mean_predicted_cost_if_inserted": 0.0009149232379370392,
+        "mean_realized_gain_if_inserted": 0.0008187478742020619,
+        "mean_realized_cost_if_inserted": 0.0011275197774608078
+      },
+      "skipped_eligible_if_inserted": {
+        "feeds": 2888,
+        "helped": 93,
+        "hurt": 814,
+        "neutral": 1981,
+        "challenger_gain_over_all_feeds": 0.0007586373165394139,
+        "shift_cost_over_all_feeds": 0.0007428195296220503,
+        "net_over_all_feeds": 1.5817786917363453e-05,
+        "positive_deltas_over_all_feeds": 0.0007447218390592674,
+        "negative_deltas_over_all_feeds": -0.0007289040521419039,
+        "mean_predicted_gain_if_inserted": 0.0009904861986649318,
+        "mean_predicted_cost_if_inserted": 0.0012691173065432027,
+        "mean_realized_gain_if_inserted": 0.0012637825934456786,
+        "mean_realized_cost_if_inserted": 0.0012374323950871482
+      },
+      "fixed_challenger_oracle": {
+        "useful_insertions_available": 121,
+        "delta_vs_r02_over_all_feeds": 0.00086544757769561
+      },
+      "uniform_selection_at_same_count": {
+        "eligible_fraction_accepted": 0.19844573966139328,
+        "expected_delta_vs_r02_over_all_feeds": -5.967501310800308e-06,
+        "gate_minus_expected_uniform_selection": -3.9921484519589055e-05
+      }
+    }
+  },
+  "sha256": {
+    "r02": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+    "choices": "37f98fe1a7b3660110f5289e16a6f49513b56c6dad4dc2899130d92b90395bc6",
+    "always_insert": "19ec5e2665e7ac6891acf2db00802f63105da3c00057bd00eb43aecf3b8a7d06",
+    "decisions": "f0e891b50a86ef317aec55efc47bb2a4e7743f99e2c6b9314e9e64111a71ced6",
+    "per_feed": "28464bba5d31904893fd4b36f912d0d44f9b74f279411f7137031cdd7b5b3417",
+    "evaluator": "cdf9fbebcff98561d562e56ad891c95c0f909e40456250992fa7b4ca4f54c049"
+  }
+}

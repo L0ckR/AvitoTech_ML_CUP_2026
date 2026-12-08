@@ -1,0 +1,254 @@
+{
+  "readout": "nonzero row denotes a parameter row updated from zero; magnitude excludes numeric feature projection and does not establish impact on NDCG",
+  "magnitude_sample": "Every nineteenth chronological-evaluation candidate after sorting by feed and item, only eligible vectors",
+  "arms": {
+    "semantic": {
+      "production": {
+        "category.first_sid.weight": {
+          "active": 64,
+          "rows": 64,
+          "active_l2": {
+            "p10": 0.5763753592967987,
+            "median": 0.730981707572937,
+            "p90": 0.8768849730491638
+          },
+          "padding_l2": 0.0
+        },
+        "category.full_sid.weight": {
+          "active": 3340,
+          "rows": 4096,
+          "active_l2": {
+            "p10": 0.5831301271915436,
+            "median": 0.8023384511470795,
+            "p90": 1.0635908246040344
+          },
+          "padding_l2": 0.0
+        }
+      },
+      "final": {
+        "category.first_sid.weight": {
+          "active": 64,
+          "rows": 64,
+          "active_l2": {
+            "p10": 0.5762027084827424,
+            "median": 0.7333162128925323,
+            "p90": 0.8784660756587982
+          },
+          "padding_l2": 0.0
+        },
+        "category.full_sid.weight": {
+          "active": 3344,
+          "rows": 4096,
+          "active_l2": {
+            "p10": 0.582592660188675,
+            "median": 0.803728312253952,
+            "p90": 1.0661413311958314
+          },
+          "padding_l2": 0.0
+        }
+      },
+      "table_randomized_relative_change": {
+        "category.first_sid.weight": 0.01760176755487919,
+        "category.full_sid.weight": 0.015344706363976002
+      },
+      "relative_Frobenius_from_initial": {
+        "backbone": 0.028728122869788684,
+        "item": 0.07538388769447744,
+        "user": 0.07760393345180149,
+        "numeric": 0.04246753450645359,
+        "encoder": 0.08488700422122018,
+        "head": 0.07928745895092805
+      },
+      "magnitude": {
+        "eligible_slots": 34850,
+        "l2": {
+          "coarse": {
+            "p10": 0.5589393973350525,
+            "median": 0.7194378972053528,
+            "p90": 0.8737829327583313
+          },
+          "fine": {
+            "p10": 0.6481567621231079,
+            "median": 0.8046173453330994,
+            "p90": 1.0157558917999268
+          },
+          "sid_sum": {
+            "p10": 0.9473956823348999,
+            "median": 1.1552937030792236,
+            "p90": 1.4380357265472412
+          },
+          "category": {
+            "p10": 7.978944301605225,
+            "median": 8.354923248291016,
+            "p90": 9.50561237335205
+          },
+          "item_projection": {
+            "p10": 13.873684286190304,
+            "median": 16.086281931648184,
+            "p90": 18.70387815509109
+          },
+          "item_plus_category": {
+            "p10": 16.707660967466488,
+            "median": 18.83197390989496,
+            "p90": 21.202933876518166
+          }
+        },
+        "sid_l2_over_item_plus_category_l2": {
+          "p10": 0.04908292812561279,
+          "median": 0.061579070416479656,
+          "p90": 0.07773012151773634
+        }
+      },
+      "split": {
+        "tune": {
+          "all_candidate_slots": 202266,
+          "eligible": 202241,
+          "eligible_positives": 3124,
+          "observed_distinct_c1": 64,
+          "observed_distinct_pairs": 2738,
+          "shannon_effective_pairs": 1403.123594439847,
+          "pairs_for_90pct_slots": 1337,
+          "eligible_slots_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_positives_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_slots_with_pair_outside_matched_category_cdf_fraction": 0.020569518544706563
+        },
+        "late": {
+          "all_candidate_slots": 459944,
+          "eligible": 459881,
+          "eligible_positives": 7361,
+          "observed_distinct_c1": 64,
+          "observed_distinct_pairs": 2863,
+          "shannon_effective_pairs": 1441.1427895388194,
+          "pairs_for_90pct_slots": 1362,
+          "eligible_slots_with_nonzero_fine_row_fraction": 0.9999978255244292,
+          "eligible_positives_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_slots_with_pair_outside_matched_category_cdf_fraction": 0.020166086444101845
+        }
+      }
+    },
+    "random": {
+      "production": {
+        "category.first_sid.weight": {
+          "active": 64,
+          "rows": 64,
+          "active_l2": {
+            "p10": 0.5818916201591492,
+            "median": 0.6727103888988495,
+            "p90": 0.781676709651947
+          },
+          "padding_l2": 0.0
+        },
+        "category.full_sid.weight": {
+          "active": 2678,
+          "rows": 4096,
+          "active_l2": {
+            "p10": 0.6595513641834259,
+            "median": 0.8271526992321014,
+            "p90": 1.068670392036438
+          },
+          "padding_l2": 0.0
+        }
+      },
+      "final": {
+        "category.first_sid.weight": {
+          "active": 64,
+          "rows": 64,
+          "active_l2": {
+            "p10": 0.5817341327667236,
+            "median": 0.6663159728050232,
+            "p90": 0.7834018468856812
+          },
+          "padding_l2": 0.0
+        },
+        "category.full_sid.weight": {
+          "active": 2678,
+          "rows": 4096,
+          "active_l2": {
+            "p10": 0.6635036051273346,
+            "median": 0.8288552761077881,
+            "p90": 1.0743427991867065
+          },
+          "padding_l2": 0.0
+        }
+      },
+      "table_randomized_relative_change": {
+        "category.first_sid.weight": 0.06699308753013611,
+        "category.full_sid.weight": 0.0568259134888649
+      },
+      "relative_Frobenius_from_initial": {
+        "backbone": 0.03176638036955046,
+        "item": 0.08465166548954807,
+        "user": 0.08808080069949129,
+        "numeric": 0.04735154031938269,
+        "encoder": 0.09384559768164477,
+        "head": 0.08779038605255694
+      },
+      "magnitude": {
+        "eligible_slots": 34850,
+        "l2": {
+          "coarse": {
+            "p10": 0.5734042525291443,
+            "median": 0.665489912033081,
+            "p90": 0.7673261761665344
+          },
+          "fine": {
+            "p10": 0.6526495218276978,
+            "median": 0.7965784072875977,
+            "p90": 1.011090636253357
+          },
+          "sid_sum": {
+            "p10": 0.9335298538208008,
+            "median": 1.138751745223999,
+            "p90": 1.3432050943374634
+          },
+          "category": {
+            "p10": 7.973138809204102,
+            "median": 8.346586227416992,
+            "p90": 9.504389762878418
+          },
+          "item_projection": {
+            "p10": 13.928555273317299,
+            "median": 16.12707250342669,
+            "p90": 18.74146279776729
+          },
+          "item_plus_category": {
+            "p10": 16.74359167176786,
+            "median": 18.85892984879952,
+            "p90": 21.245835101436338
+          }
+        },
+        "sid_l2_over_item_plus_category_l2": {
+          "p10": 0.04820293645728701,
+          "median": 0.06003424429878986,
+          "p90": 0.07424264916020501
+        }
+      },
+      "split": {
+        "tune": {
+          "all_candidate_slots": 202266,
+          "eligible": 202241,
+          "eligible_positives": 3124,
+          "observed_distinct_c1": 64,
+          "observed_distinct_pairs": 2635,
+          "shannon_effective_pairs": 1479.267621308467,
+          "pairs_for_90pct_slots": 1385,
+          "eligible_slots_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_positives_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_slots_with_pair_outside_matched_category_cdf_fraction": 0.0
+        },
+        "late": {
+          "all_candidate_slots": 459944,
+          "eligible": 459881,
+          "eligible_positives": 7361,
+          "observed_distinct_c1": 64,
+          "observed_distinct_pairs": 2672,
+          "shannon_effective_pairs": 1499.6472102424636,
+          "pairs_for_90pct_slots": 1397,
+          "eligible_slots_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_positives_with_nonzero_fine_row_fraction": 1.0,
+          "eligible_slots_with_pair_outside_matched_category_cdf_fraction": 0.0
+        }
+      }
+    }
+  }
+}

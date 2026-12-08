@@ -1,0 +1,29 @@
+{
+  "seeds": [666, 42],
+  "widths": {"narrow": 128, "wide": 256},
+  "batch_size": 64,
+  "production": {
+    "source_shards": 62,
+    "common_feeds_per_seed": 65536,
+    "exposures_per_arm": 262144,
+    "distinct_feeds": {"diverse": 262144, "repeat": 65536},
+    "updates_per_arm": 4096,
+    "learning_rates": {"narrow": 0.0001, "wide": 0.000055},
+    "position_offset": "Frozen archived r02 position weights, shared within seed"
+  },
+  "randomized": {
+    "eligible_feeds": 7533,
+    "passes": 2,
+    "updates_per_checkpoint": 236,
+    "learning_rate_multipliers": {"narrow": 1.0, "wide": 0.55},
+    "phases": ["common", "diverse", "repeat"]
+  },
+  "evaluation": {
+    "primary": "(wide diverse minus wide repeat) minus (narrow diverse minus narrow repeat), after randomized adaptation on 4811 late feeds",
+    "secondary": ["early and individual seeds", "both diversity contrasts", "both width-recipe contrasts", "common prefix checkpoints before and after randomized adaptation", "25 percent late and early rank blends versus incumbent with exact SID preservation"],
+    "sid_preserved_candidate_counts": [51, 119],
+    "held_feeds": {"early": 2069, "late": 4811},
+    "held_candidates": 662210,
+    "test_predictions": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "r02-all-randomized-14423",
+  "training": {
+    "source": "All labeled randomized impressions in the original official validation archive",
+    "seeds": [666, 42, 2026],
+    "start": "Original train-r02 production-only pretrained.pt for each seed",
+    "unique_feeds_per_seed": 14423,
+    "candidate_rows_in_unique_feeds": 1389971,
+    "feed_visits_per_seed": 15104,
+    "steps_per_seed": 472,
+    "batch_size": 32,
+    "passes": [14423, 681],
+    "sampling": "Seed-specific uniform permutation of all feeds; append the first 681 of a fresh permutation",
+    "objective": "listnet",
+    "dtype": "float32",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "checkpoint": "After optimizer step 472",
+    "held_out_randomized_feeds": 0
+  },
+  "prediction": {
+    "template_rows": 2904806,
+    "template_feeds": 28595,
+    "sid_candidate_count_inclusive": [51, 119],
+    "sid_preserved_feeds": 7704,
+    "sid_selection": "Exact score from the publicly scored SID file for every candidate in selected feeds",
+    "other_feeds": "Equal mean of within-feed ranks of the three new seeds and ordinal reranking, via original r02 recipe",
+    "tie_break": "Ascending item_id",
+    "candidate_count": 1
+  }
+}

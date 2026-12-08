@@ -1,0 +1,8 @@
+{
+  "hypothesis": "More distinct production feeds at the same exposure budget may expand the candidate support of a second pass.",
+  "sources": "The 62 verified local raw production shards from the hindsight inventory and the official chronological randomized holdout. All production timestamps must precede the holdout. Remove production feeds belonging to known held users.",
+  "seed": 666,
+  "match": "Group by Moscow calendar day, exact candidate count, raw history length floored to 32-event bins, and exact label sum. Within each stratum sort by the seeded hash of feed ID and feed ID itself. Keep complete successive blocks of four. A uses all four. Each of four B draws repeats one member of each block four times.",
+  "diagnostic": "Report exact feed, candidate and positive-visit budgets, candidate category distance, unpadded quadratic attention-cell ratio, and held candidate support by previous impressions and actions. Compute oracle NDCG by placing positive rows first only within positions of newly supported candidates, with all other ranks fixed.",
+  "limits": "This is a no-training diagnostic. The official held labels are used only for metrics and oracles. All production feeds were eligible for the original 512-shard r02 pass. This measures breadth of additional exposure on the local sample. The training readout uses separate sampling strata and a separate budget."
+}

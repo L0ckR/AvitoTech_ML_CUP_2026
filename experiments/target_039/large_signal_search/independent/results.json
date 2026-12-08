@@ -1,0 +1,133 @@
+{
+  "features": "Within-category matched own-versus-donor preference in past-production f1/f2/f3 item profiles, using the first 128 history events with repeated items removed and recent events weighted more highly. Same-stratum earlier donors, frozen OOF fit; conditional logistic residual L2=0.02.",
+  "source_shards": 128,
+  "fit_feeds": 7533,
+  "coefs": {
+    "profile": [
+      -0.02756729535738468,
+      -0.023547075701277155,
+      -0.005483135585666221,
+      0.034046018869327094,
+      0.0055277814992340316,
+      0.03313120444006624,
+      0.021185545489498296,
+      -0.09001524794723172
+    ],
+    "sham": [
+      0.01460067318441731,
+      -0.02838672737859387,
+      0.022606055612531362,
+      -0.01536799366628741,
+      0.008382593823546731,
+      -0.018897302886833504,
+      -0.014868860219598986,
+      -0.012727075974328898
+    ]
+  },
+  "waves": {
+    "early": {
+      "n": 2069,
+      "candidate_coverage": 0.311970375643954,
+      "positive_coverage": 0.41632,
+      "ndcg": {
+        "incumbent": 0.37999996367008193,
+        "profile": 0.3799891587973844,
+        "sham": 0.3800088529299428
+      },
+      "paired": {
+        "profile-incumbent": {
+          "delta_ndcg": -1.0804872697453336e-05,
+          "ci95": [
+            -3.936457130053188e-05,
+            1.695228192380451e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 169,
+          "degraded_feeds": 134
+        },
+        "profile-sham": {
+          "delta_ndcg": -1.9694132558327164e-05,
+          "ci95": [
+            -5.100261914092399e-05,
+            1.0936256055120429e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 166,
+          "degraded_feeds": 146
+        },
+        "sham-incumbent": {
+          "delta_ndcg": 8.889259860873827e-06,
+          "ci95": [
+            -3.452871103647154e-06,
+            2.1743878095282265e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 2066,
+          "feeds": 2069,
+          "improved_feeds": 90,
+          "degraded_feeds": 75
+        }
+      },
+      "changed_first": 0
+    },
+    "late": {
+      "n": 4811,
+      "candidate_coverage": 0.30097142260796966,
+      "positive_coverage": 0.4055155549517729,
+      "ndcg": {
+        "incumbent": 0.38059048279388674,
+        "profile": 0.3805942144461393,
+        "sham": 0.3805909350542833
+      },
+      "paired": {
+        "profile-incumbent": {
+          "delta_ndcg": 3.731652252581219e-06,
+          "ci95": [
+            -1.4351701560324161e-05,
+            2.2583265709244745e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 329,
+          "degraded_feeds": 332
+        },
+        "profile-sham": {
+          "delta_ndcg": 3.2793918560086296e-06,
+          "ci95": [
+            -1.7813642985179443e-05,
+            2.501211272613552e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 366,
+          "degraded_feeds": 354
+        },
+        "sham-incumbent": {
+          "delta_ndcg": 4.5226039657258946e-07,
+          "ci95": [
+            -1.2683119674297353e-05,
+            1.2597167003131547e-05
+          ],
+          "samples": 5000,
+          "seed": 20261117,
+          "user_clusters": 4809,
+          "feeds": 4811,
+          "improved_feeds": 173,
+          "degraded_feeds": 197
+        }
+      },
+      "changed_first": 0
+    }
+  }
+}

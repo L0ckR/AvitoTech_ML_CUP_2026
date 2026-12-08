@@ -1,0 +1,21 @@
+{
+  "id": "local_position_pairs",
+  "source": "64 prepared official production shards from the existing matched-position pilot",
+  "positives": "Same feed, known user and candidate, before a further positive at least four positions before the maximum original position",
+  "adjacent": "Two distinct same-category listings at original positions 2s and 2s+1 with opposite labels, before the further positive",
+  "nonadjacent": "The same positives paired to a different negative of the same category and same slate, same side of the positive, at least four positions away, in the same sixteen-position bin and before the further positive",
+  "matching": "Equal numbers of positive-earlier and positive-later pairs within category, UTC day and coarse position bin",
+  "shuffled": "Permute the rewarded side within each balanced group, keeping both physical candidate rows and the earlier/later reward counts",
+  "prod_fit": "Before UTC day 20712, 4/5 known user cohorts",
+  "prod_held": ["UTC days 20713–20714", "UTC day 20715"],
+  "prod_held_filter": "Use the remaining known user cohort, previously unseen by any teacher",
+  "pair_teacher": "96 iterations of identical LightGBM and Bradley–Terry in each arm, original positions excluded from teacher features",
+  "randomized_fit": "7533 before FIT_END, held users removed, archived OOF r02 ranks",
+  "randomized_heads": "32 fixed LightGBM iterations over the same category-slot pairs and shared inputs; teacher output and within-feed rank added where defined",
+  "randomized_validation": [2069, 4811],
+  "rank_policy": "Allow reordering only among items of the same category, preserve incumbent SID on 51–119 candidate feeds",
+  "primary": "Adjacent versus nonadjacent under the fixed SID policy on the two chronological randomized validation splits",
+  "secondary": "Adjacent versus target shuffle, common features and incumbent; P paired log loss contrasts and R candidate pair diagnostics",
+  "inference_scope": "Actual view/examination is unobserved",
+  "seed": 20261119
+}

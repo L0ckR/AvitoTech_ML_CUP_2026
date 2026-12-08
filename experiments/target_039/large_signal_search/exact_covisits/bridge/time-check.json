@@ -1,0 +1,97 @@
+{
+  "input_fields": [
+    "feed_id",
+    "timestamp",
+    "user_id",
+    "history__item_id",
+    "item_id"
+  ],
+  "reference_sha256": "226cd99095f5311d31b0b6313ce080a55c53110c05143994ebd8a8d501e667b2",
+  "no_labels_read": true,
+  "known_donor_snapshots": 13765,
+  "verified_candidates": 1389971,
+  "verified_feeds": 14423,
+  "full_replay": {
+    "past_foreign": {
+      "column": 0,
+      "hits": 4648,
+      "mismatches": 0
+    },
+    "past_incl_self": {
+      "column": 2,
+      "hits": 4648,
+      "mismatches": 0
+    },
+    "ever_foreign": {
+      "column": 3,
+      "hits": 9409,
+      "mismatches": 0
+    }
+  },
+  "rounding": {
+    "unrestricted_only": {
+      "candidates": 4761,
+      "feeds": 2816,
+      "timestamp_blocks": 983
+    },
+    "admitting_equal_timestamps_only_would_add": {
+      "candidates": 10,
+      "feeds": 7,
+      "timestamp_blocks": 6
+    },
+    "strictly_future_only": {
+      "candidates": 4751,
+      "feeds": 2813,
+      "timestamp_blocks": 983
+    },
+    "eligible_witness_exists_at_equal_rounded_second": {
+      "candidates": 10,
+      "feeds": 7,
+      "timestamp_blocks": 6
+    },
+    "prior_self_only": {
+      "candidates": 0,
+      "feeds": 0,
+      "timestamp_blocks": 0
+    },
+    "own_equal_time_before_exclusions": {
+      "candidates": 0,
+      "feeds": 0,
+      "timestamp_blocks": 0
+    }
+  },
+  "direct_raw_set_replay": {
+    "seed": 207196,
+    "sampled_strata_complete_timestamp_blocks": {
+      "tie_effect": {
+        "eligible_blocks": 6,
+        "sampled_blocks": 6
+      },
+      "time_effect": {
+        "eligible_blocks": 983,
+        "sampled_blocks": 24
+      },
+      "earlier_own_snapshot": {
+        "eligible_blocks": 24,
+        "sampled_blocks": 24
+      },
+      "same_uid_at_same_time": {
+        "eligible_blocks": 0,
+        "sampled_blocks": 0
+      },
+      "uniform": {
+        "eligible_blocks": 1240,
+        "sampled_blocks": 24
+      }
+    },
+    "timestamp_blocks": 76,
+    "feeds": 924,
+    "rows": 89222,
+    "mismatch_any_replayed_field": 0,
+    "strict_candidate_witnesses": 320,
+    "relax_time_new": 326,
+    "allow_equal_time_new": 10,
+    "same_time_own_witness_before_exclusions": 0,
+    "any_past_self_unique_to_self": 0
+  }
+}

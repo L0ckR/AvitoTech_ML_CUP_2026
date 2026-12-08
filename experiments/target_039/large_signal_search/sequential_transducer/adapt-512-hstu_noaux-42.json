@@ -1,0 +1,99 @@
+{
+  "arm": "hstu_noaux",
+  "seed": 42,
+  "production_shards": 512,
+  "source_sha256": "6a24fc006b95a221112c5f0776f569b0812eef80928415cecc76fd8156a13326",
+  "groups": {
+    "fit": {
+      "feeds": 5006,
+      "candidates": 465096,
+      "positives": 7678,
+      "first_timestamp": 1790024448,
+      "last_timestamp": 1790085248,
+      "identified_buyers": 4782,
+      "feed_ids_sha256": "cf12ca7ba6b2f75a09e95ca659e91e58e6404f6fc01931cdf48dcc003e373a69"
+    },
+    "calibration": {
+      "feeds": 2524,
+      "candidates": 261151,
+      "positives": 3802,
+      "first_timestamp": 1790085376,
+      "last_timestamp": 1790110848,
+      "identified_buyers": 2404,
+      "feed_ids_sha256": "5afc5b15ce40fa5d3411e76e19e5ca8b2d5cc8d44f30eabbff3ec322f3334143"
+    },
+    "early": {
+      "feeds": 2069,
+      "candidates": 202266,
+      "positives": 3125,
+      "first_timestamp": 1790197248,
+      "last_timestamp": 1790233728,
+      "identified_buyers": 1967,
+      "feed_ids_sha256": "1a670c87ac284f86cd2c9591a9b5f83e911a1b0b68b8a694674c866acea75bb2"
+    },
+    "late": {
+      "feeds": 4811,
+      "candidates": 459944,
+      "positives": 7361,
+      "first_timestamp": 1790233856,
+      "last_timestamp": 1790283648,
+      "identified_buyers": 4588,
+      "feed_ids_sha256": "f8e019195c2808cbb438b1810bdd286af9262a09be8d7ffc06a7dd3f46d9cc37"
+    }
+  },
+  "zero_known_buyer_overlap_fit_cal_and_external": true,
+  "device": "cuda",
+  "source_validation": {
+    "path": "/tmp/avito-sequential-transducer/predictions/hstu_noaux-42-source.parquet",
+    "sha256": "3c8390dd4a9f8b3642e5064c54b5f90ea34c5bd83aa5bf65a4025dbcfb11178e",
+    "rows": 1389971,
+    "feeds": 14423
+  },
+  "training": {
+    "epochs": 5,
+    "steps": 395,
+    "batch_size": 64,
+    "visits": 25030,
+    "mean_listnet_by_epoch": [
+      3.79079993800835,
+      3.779806379789931,
+      3.7730019390702103,
+      3.76777785194906,
+      3.7647690254833237
+    ],
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "lr_first": 0.0001,
+    "lr_last": 2e-05,
+    "elapsed_seconds": 5.67165600694716,
+    "frozen_production_parameters": [
+      "edge.weight",
+      "position.weight"
+    ],
+    "unused_auxiliary_only_parameters": [
+      "hist_key.bias",
+      "hist_key.weight",
+      "hist_query.bias",
+      "hist_query.weight"
+    ],
+    "changed_parameter_tensors": 34,
+    "epoch_schedule_sha256": [
+      "18d14d2be22e341667580573bfbd97e6505273a74f36dcb74b1551212d4994e1",
+      "24864caf7201815fdae413e8ff773f6027769173844f0fafab7ed0ec35b5fbfd",
+      "e63cffe835b64418ef38a531d48b53955d04dba53d5740f0be6085d34f578e74",
+      "158977460932e3b1c50bc67bcf3abeb4cce06a8785e8e684ee9c8cb69394bbff",
+      "7aef617442c02a35231f5d206252344de937c460aa9c8454afacfb224b4ab760"
+    ],
+    "dropout_seeds_sha256": "3495c006896738a71eafbfdb96d69920e46f5369e6dd1ade8ea4fa5d479c7862"
+  },
+  "adapted_sha256": "d7d2c2383ce36632687273c4405288b0d20636aa0c343c22dfc7e24e5840acc7",
+  "adapt_validation": {
+    "path": "/tmp/avito-sequential-transducer/predictions/hstu_noaux-42-adapt.parquet",
+    "sha256": "49828f1eb4bed4c21fa7e0050b152a2d09ca00f6e78c10994f637ef6187cabe6",
+    "rows": 1389971,
+    "feeds": 14423
+  },
+  "process_peak_allocated_bytes": 795143680,
+  "process_peak_reserved_bytes": 908066816
+}

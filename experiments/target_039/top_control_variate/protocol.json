@@ -1,0 +1,11 @@
+{
+  "idea": "Use the frozen production teacher as a control variate for estimating the randomized pair-gradient moment.",
+  "publication": "https://arxiv.org/abs/2311.01453",
+  "fit": "Only randomized feeds of width <=50 up to 1790110848, excluding any known user also in holdout. No production target columns loaded.",
+  "source": "Sixteen evenly spaced among the 64 available prepared production shards, all before randomized fit. Restrict to width <=50 and omit known randomized users.",
+  "pairs": "Same frozen LightGBM top-1 to ranks 2 and 3 in both domains. Predict label difference divided by IDCG through a soft-target logistic objective. At evaluation, allow a single swap if the r02 first item is in the same tree top 3, using latent utility differences estimated relative to the tree leader and the exact rank discount. Keep the incumbent outside short feeds.",
+  "covariate_matching": "Cross-fit three source logistic regressions on the pair features, without target labels, and cap the density ratio at ten. Report feed-level ESS, standardized balance and transferred teacher moment gap.",
+  "arms": "Same regularized R-only head with control-variate gradient coefficient estimated from the fit response covariance, no correction, and correction using teacher scores shuffled separately within each source and width/position band. All controls have the same R design and Hessian.",
+  "target_and_gradient": "For both domains the imputed target is signed difference of frozen tree probabilities. Add only 0.5(lambda)(E_R[phi m]-E_P,w[phi m]) to the gradient of the randomized loss. Use true label differences with IDCG for the randomized supervised term.",
+  "evaluation": "All official chronological held feeds, per-feed full NDCG and paired bootstrap versus the fixed SID policy and the R-only control. Two chronological waves. No test data or held labels enter the fit."
+}

@@ -1,0 +1,130 @@
+{
+  "split": "val",
+  "arm": "panel2",
+  "dtype": "float32",
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "released_device": "Tesla T4",
+  "archived_prior_sha256": "8196fe48d75732ddf907925ce04c15af8fcd2716d2905d8923affb5e7816fee2",
+  "columns": [
+    "item_log_views",
+    "item_engagement",
+    "item_log_history_users"
+  ],
+  "column_indices": [
+    30,
+    31,
+    32
+  ],
+  "normalization": "archive fp32 subtract / scale, clamp [-10,10]",
+  "fold_paths": {
+    "0": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-0.pt",
+      "sha256": "88aaa49997ca3adc9492b2649757ab3335bdee1b017556249e1b426bff4cdd38",
+      "feeds": 2515
+    },
+    "1": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-1.pt",
+      "sha256": "0868a77557d6d3bc4d386a26ebdec653ef8cd4792378f74ef3167282d987c465",
+      "feeds": 2513
+    },
+    "2": {
+      "path": "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof-nn-seed-666-fold-2.pt",
+      "sha256": "314665b76ea4387a6deb322fbf9dee666c8274107c898200a94153c3693a89f4",
+      "feeds": 2515
+    },
+    "3": {
+      "path": "/home/lockr/projects/AvitoTech_ML_CUP_2026/solution/history-neural-fulltrain-r02/seed-666/model.pt",
+      "sha256": "60bb8ec01c6230ef5e04126e351bb0ab80d66b7a8b6272fdca7063379962f6ca",
+      "feeds": 6880
+    }
+  },
+  "scored": 1389971,
+  "keys_sha256": "cb264c77d0032040b950be7934dae446efb7138b97f5209e6d285d3263a796bd",
+  "prediction_sha256": "5700b7f831745ddbe8065f7da716669795241a0192f07e3cd02b5d93da564f37",
+  "keyed_table_sha256": "12001da7631d17211dabe21b581cba7670685a7e1bdcefb6947296e132ba36fb",
+  "prior_changes": {
+    "0": [
+      950,
+      80954,
+      16.48163604736328
+    ],
+    "1": [
+      890,
+      79876,
+      16.48163604736328
+    ],
+    "2": [
+      963,
+      78811,
+      16.48163604736328
+    ],
+    "3": [
+      2205,
+      192755,
+      16.48163604736328
+    ]
+  },
+  "raw_changes": {
+    "unique_items": 1239391,
+    "row_changed_per_field": [
+      293348,
+      338369,
+      229911
+    ],
+    "row_rms_delta": [
+      0.34691906787919247,
+      0.1194791622410711,
+      0.3086130008974178
+    ],
+    "max_abs_delta": [
+      2.5649492740631104,
+      2.764935791492462,
+      2.4849066734313965
+    ],
+    "raw_candidate_means": [
+      0.17955926626917507,
+      1.000020713669416,
+      0.12272352080119969
+    ]
+  },
+  "roster_sha256": "6ba9554cd3783b0bb7abe7350aa61658a5e697e3b25d8873cbcae869eb21cc92",
+  "archive_files": {
+    "/tmp/avito-fulltrain/hypothesis-results/hypotheses-r02/h1/oof_nn_seed-666.parquet": "6622900f875cfc5681b77643147392ef98ecf98d0737a6d8867d88b2886773a2",
+    "/tmp/avito-fulltrain/results/train-r02/seed-666/validation_predictions.parquet": "56cfe2f4eb0592afeef73fd83ca2e2606d0f727b1b4731b22ae2a6780a233bce"
+  },
+  "raw_prediction_deltas_to_native": {
+    "fit": {
+      "rows": 465096,
+      "changed": 464848,
+      "p50_abs": 0.007883250713348389,
+      "p95_abs": 0.2375650256872177,
+      "rms": 0.10515983679173613,
+      "max_abs": 4.915402114391327
+    },
+    "cal": {
+      "rows": 261151,
+      "changed": 261008,
+      "p50_abs": 0.007815718650817871,
+      "p95_abs": 0.23640167713165283,
+      "rms": 0.1038440382411649,
+      "max_abs": 3.840296506881714
+    },
+    "early": {
+      "rows": 202266,
+      "changed": 202086,
+      "p50_abs": 0.006506681442260742,
+      "p95_abs": 0.21712809801101685,
+      "rms": 0.0951822929639427,
+      "max_abs": 3.4559914469718933
+    },
+    "late": {
+      "rows": 459944,
+      "changed": 459388,
+      "p50_abs": 0.006172589957714081,
+      "p95_abs": 0.2149563450366257,
+      "rms": 0.09396448399438766,
+      "max_abs": 4.479918956756592
+    }
+  }
+}

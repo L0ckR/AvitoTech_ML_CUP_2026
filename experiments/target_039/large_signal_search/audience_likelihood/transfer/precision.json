@@ -1,0 +1,1236 @@
+{
+  "training_precision": "TF32 mixed-resolution matmuls, FP32 weights",
+  "primary_predictions": "strict FP32 for source and official with TF32 disabled; same checkpoints and stored reference-mean vectors",
+  "hold_cpu_fp32": {
+    "real": {
+      "conditional": {
+        "cpu": 0.6034774658856195,
+        "tf32": 0.6034520705651305
+      },
+      "foreign_items": {
+        "cpu": 0.502742694612806,
+        "tf32": 0.5028273456811025
+      },
+      "case_vs_display": {
+        "cpu": 0.6022415602884909,
+        "tf32": 0.6022415602884909
+      },
+      "raw_cosine": {
+        "cpu": 0.5804100497748281,
+        "tf32": 0.5804100497748281
+      },
+      "raw_case_vs_display": {
+        "cpu": 0.630438831138049,
+        "tf32": 0.630438831138049
+      }
+    },
+    "owner_sham": {
+      "conditional": {
+        "cpu": 0.4987302339755528,
+        "tf32": 0.49862018758676735
+      },
+      "foreign_items": {
+        "cpu": 0.5008211153624759,
+        "tf32": 0.5008549757897944
+      },
+      "case_vs_display": {
+        "cpu": 0.5279263874310094,
+        "tf32": 0.5279433176446687
+      },
+      "raw_cosine": {
+        "cpu": 0.5804100497748281,
+        "tf32": 0.5804100497748281
+      },
+      "raw_case_vs_display": {
+        "cpu": 0.630438831138049,
+        "tf32": 0.630438831138049
+      }
+    },
+    "item_sham": {
+      "conditional": {
+        "cpu": 0.5026580435445095,
+        "tf32": 0.5025564622625538
+      },
+      "foreign_items": {
+        "cpu": 0.5014983239088477,
+        "tf32": 0.5015152541225071
+      },
+      "case_vs_display": {
+        "cpu": 0.5340381945620154,
+        "tf32": 0.5340297294551857
+      },
+      "raw_cosine": {
+        "cpu": 0.5804100497748281,
+        "tf32": 0.5804100497748281
+      },
+      "raw_case_vs_display": {
+        "cpu": 0.630438831138049,
+        "tf32": 0.630438831138049
+      }
+    },
+    "adapt_from_real": {
+      "case_balanced_pair_accuracy": {
+        "cpu": 0.5582559108734131,
+        "tf32": 0.5582559704780579
+      },
+      "aggregate_case_accuracy": {
+        "cpu": 0.5572755336761475,
+        "tf32": 0.5572755336761475
+      }
+    },
+    "adapt_from_owner_sham": {
+      "case_balanced_pair_accuracy": {
+        "cpu": 0.5255417823791504,
+        "tf32": 0.5255417823791504
+      },
+      "aggregate_case_accuracy": {
+        "cpu": 0.5417956709861755,
+        "tf32": 0.5417956709861755
+      }
+    },
+    "adapt_from_init": {
+      "case_balanced_pair_accuracy": {
+        "cpu": 0.5546439290046692,
+        "tf32": 0.5546439290046692
+      },
+      "aggregate_case_accuracy": {
+        "cpu": 0.5696594715118408,
+        "tf32": 0.569659411907196
+      }
+    },
+    "adapt_sham_targets": {
+      "case_balanced_pair_accuracy": {
+        "cpu": 0.5531991720199585,
+        "tf32": 0.5531991720199585
+      },
+      "aggregate_case_accuracy": {
+        "cpu": 0.5510835647583008,
+        "tf32": 0.5510835647583008
+      }
+    }
+  },
+  "raw_score_differences": {
+    "late-same": {
+      "real": {
+        "rows": 43316,
+        "different": 42938,
+        "max_abs": 0.0018792152404785156,
+        "rms": 0.00041963362575583835
+      },
+      "owner_sham": {
+        "rows": 43316,
+        "different": 42937,
+        "max_abs": 0.0007017254829406738,
+        "rms": 0.0001518127540694932
+      },
+      "item_sham": {
+        "rows": 43316,
+        "different": 42939,
+        "max_abs": 0.0005671083927154541,
+        "rms": 0.00013235350784723232
+      },
+      "cosine": {
+        "rows": 43316,
+        "different": 0,
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "real_foreign": {
+        "rows": 43316,
+        "different": 42938,
+        "max_abs": 0.0017044544219970703,
+        "rms": 0.00040152690053194386
+      },
+      "adapt_from_real": {
+        "rows": 43316,
+        "different": 42936,
+        "max_abs": 0.0012233257293701172,
+        "rms": 0.00024315853157801603
+      },
+      "adapt_from_owner_sham": {
+        "rows": 43316,
+        "different": 42935,
+        "max_abs": 0.0007733702659606934,
+        "rms": 0.00023054233748681462
+      },
+      "adapt_from_init": {
+        "rows": 43316,
+        "different": 42937,
+        "max_abs": 0.0013123750686645508,
+        "rms": 0.0002863953735945208
+      },
+      "adapt_sham_targets": {
+        "rows": 43316,
+        "different": 42938,
+        "max_abs": 0.0008733272552490234,
+        "rms": 0.0002112104288782231
+      }
+    },
+    "late-diff": {
+      "real": {
+        "rows": 9892,
+        "different": 9803,
+        "max_abs": 0.0019025802612304688,
+        "rms": 0.00042566872433061147
+      },
+      "owner_sham": {
+        "rows": 9892,
+        "different": 9804,
+        "max_abs": 0.0005536600947380066,
+        "rms": 0.00015360310255546573
+      },
+      "item_sham": {
+        "rows": 9892,
+        "different": 9802,
+        "max_abs": 0.0005123615264892578,
+        "rms": 0.0001357988287618782
+      },
+      "cosine": {
+        "rows": 9892,
+        "different": 0,
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "real_foreign": {
+        "rows": 9892,
+        "different": 9803,
+        "max_abs": 0.0015747547149658203,
+        "rms": 0.00040770033471211267
+      },
+      "adapt_from_real": {
+        "rows": 9892,
+        "different": 9803,
+        "max_abs": 0.001237630844116211,
+        "rms": 0.0002535630227153705
+      },
+      "adapt_from_owner_sham": {
+        "rows": 9892,
+        "different": 9803,
+        "max_abs": 0.0007240623235702515,
+        "rms": 0.00023246037106689713
+      },
+      "adapt_from_init": {
+        "rows": 9892,
+        "different": 9803,
+        "max_abs": 0.0010540485382080078,
+        "rms": 0.0002940832097494217
+      },
+      "adapt_sham_targets": {
+        "rows": 9892,
+        "different": 9804,
+        "max_abs": 0.0009299516677856445,
+        "rms": 0.00021105087175776353
+      }
+    },
+    "late-same-near": {
+      "real": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.001617431640625,
+        "rms": 0.00047635586963836303
+      },
+      "owner_sham": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.000632166862487793,
+        "rms": 0.0002059190787766679
+      },
+      "item_sham": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0006887577474117279,
+        "rms": 0.00016677524984769527
+      },
+      "cosine": {
+        "rows": 2720,
+        "different": 0,
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "real_foreign": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0016138553619384766,
+        "rms": 0.0004489636218752572
+      },
+      "adapt_from_real": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0011997222900390625,
+        "rms": 0.00031458883077567745
+      },
+      "adapt_from_owner_sham": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0008059591054916382,
+        "rms": 0.00025351161921145
+      },
+      "adapt_from_init": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0014967918395996094,
+        "rms": 0.0003745293855853265
+      },
+      "adapt_sham_targets": {
+        "rows": 2720,
+        "different": 2700,
+        "max_abs": 0.0012166500091552734,
+        "rms": 0.0002772108463350611
+      }
+    },
+    "late-diff-near": {
+      "real": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.001657247543334961,
+        "rms": 0.0005012068380008544
+      },
+      "owner_sham": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0005488097667694092,
+        "rms": 0.00019600102844586096
+      },
+      "item_sham": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0005848407745361328,
+        "rms": 0.0001871977711272604
+      },
+      "cosine": {
+        "rows": 544,
+        "different": 0,
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "real_foreign": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0015060901641845703,
+        "rms": 0.0004759112608172472
+      },
+      "adapt_from_real": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.001027822494506836,
+        "rms": 0.00033175383357328484
+      },
+      "adapt_from_owner_sham": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0007407963275909424,
+        "rms": 0.0002587417426608333
+      },
+      "adapt_from_init": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0015136003494262695,
+        "rms": 0.0004016618268982372
+      },
+      "adapt_sham_targets": {
+        "rows": 544,
+        "different": 536,
+        "max_abs": 0.0009608268737792969,
+        "rms": 0.0002749804851217313
+      }
+    },
+    "val": {
+      "real": {
+        "rows": 1389971,
+        "different": 1359855,
+        "max_abs": 0.002258777618408203,
+        "rms": 0.0004846817809926882
+      },
+      "owner_sham": {
+        "rows": 1389971,
+        "different": 1359843,
+        "max_abs": 0.0008316636085510254,
+        "rms": 0.00020507830782582047
+      },
+      "item_sham": {
+        "rows": 1389971,
+        "different": 1359805,
+        "max_abs": 0.0007533431053161621,
+        "rms": 0.00016689304190298465
+      },
+      "cosine": {
+        "rows": 1389971,
+        "different": 0,
+        "max_abs": 0.0,
+        "rms": 0.0
+      },
+      "real_foreign": {
+        "rows": 1389971,
+        "different": 1359842,
+        "max_abs": 0.002378106117248535,
+        "rms": 0.000469483384901536
+      },
+      "adapt_from_real": {
+        "rows": 1389971,
+        "different": 1359828,
+        "max_abs": 0.0020911097526550293,
+        "rms": 0.00031352116427661746
+      },
+      "adapt_from_owner_sham": {
+        "rows": 1389971,
+        "different": 1359867,
+        "max_abs": 0.0009597539901733398,
+        "rms": 0.00024785121887386055
+      },
+      "adapt_from_init": {
+        "rows": 1389971,
+        "different": 1359831,
+        "max_abs": 0.0019189715385437012,
+        "rms": 0.00036089701300519766
+      },
+      "adapt_sham_targets": {
+        "rows": 1389971,
+        "different": 1359828,
+        "max_abs": 0.0012809038162231445,
+        "rms": 0.0002545113259044104
+      }
+    }
+  },
+  "protected_ndcg": {
+    "pretrain": {
+      "real": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 7.15645334635346e-05,
+            "strict_fp32": 7.15645334635346e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -4.75271539457721e-05,
+            "strict_fp32": -4.75271539457721e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -5.167091976388886e-05,
+            "strict_fp32": -5.1569538326985196e-05,
+            "change": 1.0138143690366683e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "owner_sham": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 0.00015145079994029415,
+            "strict_fp32": 0.0001467102415622857,
+            "change": -4.740558378008448e-06,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -0.0002566024366360549,
+            "strict_fp32": -0.0002566024366360549,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.0003466736853037376,
+            "strict_fp32": -0.00034699548245999536,
+            "change": -3.217971562577372e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "item_sham": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 0.0001478344953194996,
+            "strict_fp32": 0.00014874419774983276,
+            "change": 9.097024303331657e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 0.00024913590447316525,
+            "strict_fp32": 0.00024913590447316525,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.00016896582660499488,
+            "strict_fp32": -0.00016936751825643066,
+            "change": -4.016916514357758e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real_foreign": {
+        "dose_before": 0.0,
+        "dose_after": 0.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "cosine": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 5.2237437425523674e-05,
+            "strict_fp32": 5.2237437425523674e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -0.00027179785934610106,
+            "strict_fp32": -0.00027179785934610106,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.00019397802113197752,
+            "strict_fp32": -0.00019397802113197752,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real_above_cosine": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 3.116324818144345e-06,
+            "strict_fp32": 3.544752093776424e-06,
+            "change": 4.284272756320788e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -6.402388472278003e-05,
+            "strict_fp32": -6.402388472278003e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -6.739947892327637e-05,
+            "strict_fp32": -6.733297682563752e-05,
+            "change": 6.650209763885216e-08,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "owner_sham_dose_of_real": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": -4.886560392654575e-06,
+            "strict_fp32": -4.886560392654575e-06,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 4.113275781612485e-05,
+            "strict_fp32": 4.113275781612485e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -2.437742058413422e-06,
+            "strict_fp32": -2.437742058413422e-06,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "item_sham_dose_of_real": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 1.3197230219129537e-06,
+            "strict_fp32": 1.3197230219129537e-06,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 1.859207002060087e-05,
+            "strict_fp32": 1.859207002060087e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": 2.2002849186148367e-06,
+            "strict_fp32": 2.2002849186148367e-06,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real_foreign_dose_of_real": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": -1.2944685249264914e-06,
+            "strict_fp32": -9.051515556408374e-07,
+            "change": 3.89316969285654e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 1.6747936048672e-05,
+            "strict_fp32": 1.6747936048672e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -7.552518692729778e-05,
+            "strict_fp32": -7.552518692729778e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real_unseen_only": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": -0.00010918025182325316,
+            "strict_fp32": -0.00010918025182325316,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -1.7847714099242846e-05,
+            "strict_fp32": -1.7847714099242846e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.0001030750217422459,
+            "strict_fp32": -0.00010297305982499331,
+            "change": 1.0196191725258847e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      }
+    },
+    "adapt": {
+      "adapt_from_real": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 7.842411949757246e-05,
+            "strict_fp32": 7.842411949757246e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -5.727413493038265e-05,
+            "strict_fp32": -5.727413493038265e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.00011614030431754332,
+            "strict_fp32": -0.00011644798777792249,
+            "change": -3.076834603791753e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_owner_sham": {
+        "dose_before": 0.0,
+        "dose_after": 0.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_init": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 8.972856644313577e-05,
+            "strict_fp32": 8.972856644313577e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -8.285540520919971e-05,
+            "strict_fp32": -8.30037833692044e-05,
+            "change": -1.483781600046931e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.0002036495755933459,
+            "strict_fp32": -0.00020330368978577063,
+            "change": 3.458858075752779e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_sham_targets": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 7.025417860545674e-05,
+            "strict_fp32": 7.025417860545674e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -2.4244615568852612e-05,
+            "strict_fp32": -2.4302877737482864e-05,
+            "change": -5.826216863025172e-08,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -1.9922295243755788e-05,
+            "strict_fp32": -1.9936770929167245e-05,
+            "change": -1.4475685411457503e-08,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real": {
+        "dose_before": 0.5,
+        "dose_after": 0.5,
+        "waves": {
+          "cal": {
+            "original_tf32": 7.15645334635346e-05,
+            "strict_fp32": 7.15645334635346e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -4.75271539457721e-05,
+            "strict_fp32": -4.75271539457721e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -5.167091976388886e-05,
+            "strict_fp32": -5.1569538326985196e-05,
+            "change": 1.0138143690366683e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "cosine": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 5.2237437425523674e-05,
+            "strict_fp32": 5.2237437425523674e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -0.00027179785934610106,
+            "strict_fp32": -0.00027179785934610106,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.00019397802113197752,
+            "strict_fp32": -0.00019397802113197752,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_real_above_cosine": {
+        "dose_before": 0.0,
+        "dose_after": 0.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": 0.0,
+            "strict_fp32": 0.0,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_owner_sham_dose_of_adapt_from_real": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": -1.2246441463274376e-05,
+            "strict_fp32": -1.2246441463274376e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -3.9254878192377075e-05,
+            "strict_fp32": -3.9254878192377075e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": 1.4610502444915087e-06,
+            "strict_fp32": 1.4610502444915087e-06,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_init_dose_of_adapt_from_real": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": -9.596128696309081e-05,
+            "strict_fp32": -9.596128696309081e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": 0.00015931437313835068,
+            "strict_fp32": 0.00015931437313835068,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -5.774640802430692e-05,
+            "strict_fp32": -5.774640802430692e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_sham_targets_dose_of_adapt_from_real": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 7.650728485821757e-05,
+            "strict_fp32": 7.650728485821757e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -1.400507952665872e-05,
+            "strict_fp32": -1.400507952665872e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -1.1942659026696997e-05,
+            "strict_fp32": -1.0429900503042191e-05,
+            "change": 1.5127585236548062e-06,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "real_dose_of_adapt_from_real": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": 9.61354152697458e-05,
+            "strict_fp32": 9.61354152697458e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -4.046329320253466e-05,
+            "strict_fp32": -4.046329320253466e-05,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -0.00020499643679766327,
+            "strict_fp32": -0.00020489086101797656,
+            "change": 1.055757796867055e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      },
+      "adapt_from_real_unseen_only": {
+        "dose_before": 1.0,
+        "dose_after": 1.0,
+        "waves": {
+          "cal": {
+            "original_tf32": -0.00010702384350705592,
+            "strict_fp32": -0.00010702384350705592,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "early": {
+            "original_tf32": -0.0001439368825124805,
+            "strict_fp32": -0.0001439368825124805,
+            "change": 0.0,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          },
+          "late": {
+            "original_tf32": -3.2267806501639474e-05,
+            "strict_fp32": -3.254863229875096e-05,
+            "change": -2.8082579711148924e-07,
+            "change_top1_helped": 0,
+            "change_top1_hurt": 0
+          }
+        }
+      }
+    }
+  },
+  "source_assignment_differences": {
+    "pretrain": {
+      "late-same": {
+        "real": {
+          "original_tf32": 0.5385077107766183,
+          "strict_fp32": 0.5386000554067781,
+          "change": 9.234463015983518e-05
+        },
+        "owner_sham": {
+          "original_tf32": 0.50378612983655,
+          "strict_fp32": 0.5036937852063903,
+          "change": -9.234463015972416e-05
+        },
+        "item_sham": {
+          "original_tf32": 0.5069258472619818,
+          "strict_fp32": 0.5071105365223012,
+          "change": 0.00018468926031944832
+        },
+        "real_foreign": {
+          "original_tf32": 0.4987071751777634,
+          "strict_fp32": 0.4987071751777634,
+          "change": 0.0
+        },
+        "cosine": {
+          "original_tf32": 0.5453412134084403,
+          "strict_fp32": 0.5453412134084403,
+          "change": 0.0
+        }
+      },
+      "late-diff": {
+        "real": {
+          "original_tf32": 0.6170642943792964,
+          "strict_fp32": 0.6174686615446826,
+          "change": 0.0004043671653861658
+        },
+        "owner_sham": {
+          "original_tf32": 0.4872624342903356,
+          "strict_fp32": 0.4872624342903356,
+          "change": 0.0
+        },
+        "item_sham": {
+          "original_tf32": 0.49211484027496966,
+          "strict_fp32": 0.49211484027496966,
+          "change": 0.0
+        },
+        "real_foreign": {
+          "original_tf32": 0.5600485240598463,
+          "strict_fp32": 0.5596441568944601,
+          "change": -0.0004043671653861658
+        },
+        "cosine": {
+          "original_tf32": 0.6247472705216336,
+          "strict_fp32": 0.6247472705216336,
+          "change": 0.0
+        }
+      },
+      "late-same-near": {
+        "real": {
+          "original_tf32": 0.5220588235294118,
+          "strict_fp32": 0.5220588235294118,
+          "change": 0.0
+        },
+        "owner_sham": {
+          "original_tf32": 0.47352941176470587,
+          "strict_fp32": 0.47352941176470587,
+          "change": 0.0
+        },
+        "item_sham": {
+          "original_tf32": 0.5029411764705882,
+          "strict_fp32": 0.5044117647058823,
+          "change": 0.0014705882352941124
+        },
+        "real_foreign": {
+          "original_tf32": 0.5235294117647059,
+          "strict_fp32": 0.5235294117647059,
+          "change": 0.0
+        },
+        "cosine": {
+          "original_tf32": 0.4985294117647059,
+          "strict_fp32": 0.4985294117647059,
+          "change": 0.0
+        }
+      },
+      "late-diff-near": {
+        "real": {
+          "original_tf32": 0.6176470588235294,
+          "strict_fp32": 0.6176470588235294,
+          "change": 0.0
+        },
+        "owner_sham": {
+          "original_tf32": 0.4338235294117647,
+          "strict_fp32": 0.4338235294117647,
+          "change": 0.0
+        },
+        "item_sham": {
+          "original_tf32": 0.4485294117647059,
+          "strict_fp32": 0.4485294117647059,
+          "change": 0.0
+        },
+        "real_foreign": {
+          "original_tf32": 0.6029411764705882,
+          "strict_fp32": 0.6029411764705882,
+          "change": 0.0
+        },
+        "cosine": {
+          "original_tf32": 0.625,
+          "strict_fp32": 0.625,
+          "change": 0.0
+        }
+      }
+    },
+    "adapt": {
+      "late-same": {
+        "adapt_from_real": {
+          "original_tf32": 0.5382306768861391,
+          "strict_fp32": 0.5381383322559793,
+          "change": -9.234463015983518e-05
+        },
+        "adapt_from_owner_sham": {
+          "original_tf32": 0.5233631914304183,
+          "strict_fp32": 0.5232708468002586,
+          "change": -9.234463015972416e-05
+        },
+        "adapt_from_init": {
+          "original_tf32": 0.5102502539477329,
+          "strict_fp32": 0.5104349432080525,
+          "change": 0.00018468926031955935
+        },
+        "adapt_sham_targets": {
+          "original_tf32": 0.5381383322559793,
+          "strict_fp32": 0.5385077107766183,
+          "change": 0.00036937852063900767
+        },
+        "real": {
+          "original_tf32": 0.5385077107766183,
+          "strict_fp32": 0.5386000554067781,
+          "change": 9.234463015983518e-05
+        },
+        "cosine": {
+          "original_tf32": 0.5453412134084403,
+          "strict_fp32": 0.5453412134084403,
+          "change": 0.0
+        }
+      },
+      "late-diff": {
+        "adapt_from_real": {
+          "original_tf32": 0.6162555600485241,
+          "strict_fp32": 0.6162555600485241,
+          "change": 0.0
+        },
+        "adapt_from_owner_sham": {
+          "original_tf32": 0.545086938940558,
+          "strict_fp32": 0.5446825717751719,
+          "change": -0.0004043671653861658
+        },
+        "adapt_from_init": {
+          "original_tf32": 0.5224423776789324,
+          "strict_fp32": 0.5224423776789324,
+          "change": 0.0
+        },
+        "adapt_sham_targets": {
+          "original_tf32": 0.6190861302062273,
+          "strict_fp32": 0.6190861302062273,
+          "change": 0.0
+        },
+        "real": {
+          "original_tf32": 0.6170642943792964,
+          "strict_fp32": 0.6174686615446826,
+          "change": 0.0004043671653861658
+        },
+        "cosine": {
+          "original_tf32": 0.6247472705216336,
+          "strict_fp32": 0.6247472705216336,
+          "change": 0.0
+        }
+      },
+      "late-same-near": {
+        "adapt_from_real": {
+          "original_tf32": 0.5205882352941177,
+          "strict_fp32": 0.5205882352941177,
+          "change": 0.0
+        },
+        "adapt_from_owner_sham": {
+          "original_tf32": 0.48970588235294116,
+          "strict_fp32": 0.48970588235294116,
+          "change": 0.0
+        },
+        "adapt_from_init": {
+          "original_tf32": 0.49411764705882355,
+          "strict_fp32": 0.49411764705882355,
+          "change": 0.0
+        },
+        "adapt_sham_targets": {
+          "original_tf32": 0.5294117647058824,
+          "strict_fp32": 0.5294117647058824,
+          "change": 0.0
+        },
+        "real": {
+          "original_tf32": 0.5220588235294118,
+          "strict_fp32": 0.5220588235294118,
+          "change": 0.0
+        },
+        "cosine": {
+          "original_tf32": 0.4985294117647059,
+          "strict_fp32": 0.4985294117647059,
+          "change": 0.0
+        }
+      },
+      "late-diff-near": {
+        "adapt_from_real": {
+          "original_tf32": 0.6102941176470589,
+          "strict_fp32": 0.6102941176470589,
+          "change": 0.0
+        },
+        "adapt_from_owner_sham": {
+          "original_tf32": 0.4632352941176471,
+          "strict_fp32": 0.4632352941176471,
+          "change": 0.0
+        },
+        "adapt_from_init": {
+          "original_tf32": 0.5367647058823529,
+          "strict_fp32": 0.5367647058823529,
+          "change": 0.0
+        },
+        "adapt_sham_targets": {
+          "original_tf32": 0.6176470588235294,
+          "strict_fp32": 0.6176470588235294,
+          "change": 0.0
+        },
+        "real": {
+          "original_tf32": 0.6176470588235294,
+          "strict_fp32": 0.6176470588235294,
+          "change": 0.0
+        },
+        "cosine": {
+          "original_tf32": 0.625,
+          "strict_fp32": 0.625,
+          "change": 0.0
+        }
+      }
+    }
+  }
+}

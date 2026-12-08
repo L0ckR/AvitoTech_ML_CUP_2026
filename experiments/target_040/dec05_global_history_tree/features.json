@@ -1,0 +1,122 @@
+{
+  "global_roster": 630241,
+  "global_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+  "pilot": 32768,
+  "ranker_feeds": 32768,
+  "correction": 4096,
+  "unique_source_plus_policy_plus_donors": 131229,
+  "donors": 65536,
+  "donor_known_buyers": 62476,
+  "donor_anonymous": 3060,
+  "donors_sha256": "a14823cec37cf4f8d2f2d589acd8d8e683346360b288d241ff70a5927c6c6fb8",
+  "overlap_with_source_targets": 0,
+  "overlap_with_known_eval_buyers": 0,
+  "time_rule": "Only donor timestamps strictly lower than query, with other known buyer; every donor strictly predates all validation and test queries. First available eligible snapshot per known buyer in donor pool, to avoid picking snapshots by future revisits.",
+  "seed": 512823,
+  "rewired_nonempty_histories": 64301,
+  "original_nonempty_histories": 64320,
+  "median_seconds_earlier": 3584.0,
+  "no_equal_or_future_time": true,
+  "donor_pairing_sha256": "f9a4af21cd6e8ffb2cf2a4222c8c78e3f1e38f018caf3d170059f7304d3d13a8",
+  "item_count": 6713196,
+  "donor_events": 11561266,
+  "splits": {
+    "train": {
+      "feeds": 32768,
+      "rows": 2422698,
+      "nonzero": [
+        21863,
+        341765,
+        21863,
+        348198,
+        304831,
+        58215,
+        49072,
+        51456,
+        346,
+        346
+      ],
+      "manual_checks": 50,
+      "features": [
+        "seq_cv_invd20",
+        "seq_cv_pop",
+        "seq_cv_norm",
+        "it_hist_all_luo",
+        "it_hist_et1_luo",
+        "it_hist_et2_luo",
+        "it_hist_et3_luo",
+        "it_hist_et4_luo"
+      ],
+      "shuffled_columns": [
+        "seq_cv_invd20",
+        "seq_cv_norm"
+      ],
+      "fidx_sha256": "ec0ff891a3c7a1c446b2adffbce54da816b7fdcbf8115b75bb9872c5db61b1ff"
+    },
+    "val": {
+      "feeds": 14423,
+      "rows": 1389971,
+      "nonzero": [
+        9610,
+        198861,
+        9610,
+        200814,
+        173137,
+        37527,
+        29256,
+        31886,
+        177,
+        177
+      ],
+      "manual_checks": 54,
+      "features": [
+        "seq_cv_invd20",
+        "seq_cv_pop",
+        "seq_cv_norm",
+        "it_hist_all_luo",
+        "it_hist_et1_luo",
+        "it_hist_et2_luo",
+        "it_hist_et3_luo",
+        "it_hist_et4_luo"
+      ],
+      "shuffled_columns": [
+        "seq_cv_invd20",
+        "seq_cv_norm"
+      ],
+      "fidx_sha256": "49a2750682e68d025b65490c6119bd2c8811e5dc3a25ad825b5bd70bad630a7f"
+    },
+    "test": {
+      "feeds": 28595,
+      "rows": 2904806,
+      "nonzero": [
+        17336,
+        374925,
+        17336,
+        376759,
+        322954,
+        70794,
+        54445,
+        61228,
+        298,
+        298
+      ],
+      "manual_checks": 54,
+      "features": [
+        "seq_cv_invd20",
+        "seq_cv_pop",
+        "seq_cv_norm",
+        "it_hist_all_luo",
+        "it_hist_et1_luo",
+        "it_hist_et2_luo",
+        "it_hist_et3_luo",
+        "it_hist_et4_luo"
+      ],
+      "shuffled_columns": [
+        "seq_cv_invd20",
+        "seq_cv_norm"
+      ],
+      "fidx_sha256": "72d240a891080adbe8fcc06ec61717046e7d866f97d035dd6dc3c09a80ded380"
+    }
+  },
+  "unique_including_every_preextracted_source_matrix_feed": 156135
+}

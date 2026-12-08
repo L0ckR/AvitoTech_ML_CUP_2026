@@ -1,0 +1,18 @@
+{
+  "seed": 20261119,
+  "objective": "Learn an antisymmetric score s(u,A)+s(v,B)-s(u,B)-s(v,A) from real positive assignments. The score cancels each user's intercept and each item's global utility.",
+  "production": {
+    "source": "62 official verified raw shards, remove every known randomized user and duplicate item rows within feed",
+    "fit": "Production feeds before September 15 UTC. Remove any user present in the exact held witness.",
+    "witness": "At or after September 17 UTC, two different users saw both same-category listings the same day with opposite recorded labels. Exact same relative production order and neither positive at the characteristic terminal position. Select closest original positions, then time. Keep both cross-feed item-vector cosines at least .999.",
+    "matched_exchange": "Use one observed positive with another displayed candidate of the same category, f2 zero branch and at most 8 previous original positions. Require candidate-vector cosine at least .65 and raw f1 difference at most .15. Pair different users within day/category/positive pos band/slate-length/f2 branch/positive-count group. Require user cosine at least .6, each pair's positive and display item cosines at least .65 and differ at most .10.",
+    "controls": "Calibrated plain cosine on exact fits, exact reciprocal matrix, positive exchange matrix, same-user-pairs display-exchange matrix, and matched positive assignment sign shuffle. All matrices have the same 16×16 bases from early matched exchange. Report tighter original placement sensitivity separately."
+  },
+  "randomized": {
+    "fit": "7,533 first labeled feeds with original user-overlap exclusions and keyed OOF r02",
+    "held": "2,069 early and 4,811 late, complete 662,210 official candidate keys and target values",
+    "assessment": "Equal 48-tree ListNet heads on common numeric/history/r02 inputs with and without each frozen matrix score. Blend fixed 25% of the new rank and preserve exact incumbent SID on feeds of width 51–119.",
+    "primary": "Positive exchange to matched display membership and signed target shuffle. Ordinary baseline and exact-reciprocal result reported for reference."
+  },
+  "test_predictions": false
+}

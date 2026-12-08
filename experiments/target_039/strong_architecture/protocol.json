@@ -1,0 +1,18 @@
+{
+  "id": "short-slate-neighbor-ranker-039",
+  "data": "Randomized validation feeds with at most 50 candidates",
+  "seed": 666,
+  "fit_cutoff_inclusive": 1790110848,
+  "early_cutoff_inclusive": 1790233728,
+  "inputs": "Three strictly user-OOF r02 ranks on fit, archived r02 seed scores on evaluation, raw normalized 128D vectors, candidate features and category",
+  "architecture": "64-wide permutation-equivariant graph readout with exactly six edges per candidate when available and an initially zero residual over the exact r02 normal-score rank",
+  "control": "Same graph functions and edge descriptors, random candidate neighbors within the same feed",
+  "treatment": "Nearest candidate neighbors by raw vector cosine within the same feed",
+  "epochs": 6,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "loss": "ListNet",
+  "selection": "Fixed final epoch 6, direct model score",
+  "primary": "Full-list NDCG on both fixed chronological short-feed slices, treatment vs control",
+  "secondary": "Both arms vs r02, top-1 and top-3 positive hit rates, checkpoint reads without test access"
+}

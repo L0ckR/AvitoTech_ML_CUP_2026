@@ -1,0 +1,368 @@
+{
+  "ordinary": {
+    "all": {
+      "pairs": 78740,
+      "buyers": 55073,
+      "model": {
+        "stock": {
+          "correct": 0.6316595952442919,
+          "log_loss": 0.628864894109239
+        },
+        "real": {
+          "correct": 0.6510454161993936,
+          "log_loss": 0.612331364355403
+        },
+        "sham": {
+          "correct": 0.6324679019102785,
+          "log_loss": 0.6285904348380622
+        },
+        "no_sequence": {
+          "correct": 0.6501902885607241,
+          "log_loss": 0.6123090026433514
+        }
+      }
+    },
+    "seen_in_both_layouts": {
+      "pairs": 68422,
+      "buyers": 49831,
+      "model": {
+        "stock": {
+          "correct": 0.6298591620630111,
+          "log_loss": 0.6300711540524626
+        },
+        "real": {
+          "correct": 0.6480233028907548,
+          "log_loss": 0.6143682770188331
+        },
+        "sham": {
+          "correct": 0.6306994625962737,
+          "log_loss": 0.6297760589578418
+        },
+        "no_sequence": {
+          "correct": 0.6473807182562776,
+          "log_loss": 0.6142871726368637
+        }
+      }
+    },
+    "same_category": {
+      "pairs": 11342,
+      "buyers": 10296,
+      "model": {
+        "stock": {
+          "correct": 0.5494957588707589,
+          "log_loss": 0.6783648747141662
+        },
+        "real": {
+          "correct": 0.5517798174048174,
+          "log_loss": 0.6728955883539964
+        },
+        "sham": {
+          "correct": 0.54996114996115,
+          "log_loss": 0.6783684050281337
+        },
+        "no_sequence": {
+          "correct": 0.5515855672105672,
+          "log_loss": 0.6727089535819479
+        }
+      }
+    },
+    "A_won": {
+      "pairs": 40702,
+      "buyers": 33255,
+      "model": {
+        "stock": {
+          "correct": 0.6332947426452162,
+          "log_loss": 0.6315706367007669
+        },
+        "real": {
+          "correct": 0.651959605071919,
+          "log_loss": 0.613292142345835
+        },
+        "sham": {
+          "correct": 0.6322302410665063,
+          "log_loss": 0.6312445352363375
+        },
+        "no_sequence": {
+          "correct": 0.65120733724252,
+          "log_loss": 0.6130721718227451
+        }
+      }
+    },
+    "B_won": {
+      "pairs": 38038,
+      "buyers": 31171,
+      "model": {
+        "stock": {
+          "correct": 0.6330221466534065,
+          "log_loss": 0.6243702959705113
+        },
+        "real": {
+          "correct": 0.6517040411493588,
+          "log_loss": 0.6095275758609825
+        },
+        "sham": {
+          "correct": 0.6357351384299509,
+          "log_loss": 0.6242114637967185
+        },
+        "no_sequence": {
+          "correct": 0.6507180819779068,
+          "log_loss": 0.6096630717036894
+        }
+      }
+    },
+    "training_feeds": 216580,
+    "training_trials": 313358
+  },
+  "weights": {
+    "primary": {
+      "scale": [
+        0.25753016065362094
+      ],
+      "coef": [
+        0.9943848206274698,
+        0.012043305373327054
+      ]
+    },
+    "sham_increment": {
+      "scale": [
+        0.03846917655406217
+      ],
+      "coef": [
+        1.0002948936384688,
+        -0.0033323844591747385
+      ]
+    },
+    "direct": {
+      "scale": [
+        0.6998155547731143
+      ],
+      "coef": [
+        0.9883250647215658,
+        0.016662798140180877
+      ]
+    },
+    "stock": {
+      "scale": [
+        0.6349376172836213
+      ],
+      "coef": [
+        0.996270320557861,
+        0.006581001375111484
+      ]
+    },
+    "no_sequence_increment": {
+      "scale": [
+        0.25765707967646495
+      ],
+      "coef": [
+        0.9936963618873421,
+        0.013668560750097772
+      ]
+    },
+    "sequence_only": {
+      "scale": [
+        0.03892407262819823
+      ],
+      "coef": [
+        1.0005507569105594,
+        -0.011159141159122246
+      ]
+    }
+  },
+  "half_weights": {
+    "first": {
+      "scale": [
+        0.25801053594596673
+      ],
+      "coef": [
+        1.0142161189565704,
+        0.004900089601988065
+      ]
+    },
+    "second": {
+      "scale": [
+        0.2570835266463245
+      ],
+      "coef": [
+        0.9747688102145381,
+        0.01932045459973058
+      ]
+    }
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "base": 0.3836177174603258,
+      "vs_base": {
+        "primary": {
+          "ndcg": 0.38300010414485053,
+          "delta": -0.0006176133154752458,
+          "public_mix": -0.000576703062106115,
+          "first_fixed": 2,
+          "first_lost": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_increment": {
+          "ndcg": 0.3838124366922714,
+          "delta": 0.0001947192319455966,
+          "public_mix": 0.00021853241937458707,
+          "first_fixed": 1,
+          "first_lost": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct": {
+          "ndcg": 0.38320698882416043,
+          "delta": -0.00041072863616537864,
+          "public_mix": -0.0004136543900433292,
+          "first_fixed": 0,
+          "first_lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "stock": {
+          "ndcg": 0.3834818494271207,
+          "delta": -0.00013586803320510675,
+          "public_mix": -0.00013653828650658862,
+          "first_fixed": 0,
+          "first_lost": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "no_sequence_increment": {
+          "ndcg": 0.3828633355376377,
+          "delta": -0.0007543819226880961,
+          "public_mix": -0.0007213673904852054,
+          "first_fixed": 2,
+          "first_lost": 6,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sequence_only": {
+          "ndcg": 0.3829231074595119,
+          "delta": -0.0006946100008138464,
+          "public_mix": -0.0006858302315195933,
+          "first_fixed": 1,
+          "first_lost": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "first": {
+          "ndcg": 0.3831683114117263,
+          "delta": -0.00044940604859952047,
+          "public_mix": -0.0004476628053089037,
+          "first_fixed": 1,
+          "first_lost": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "second": {
+          "ndcg": 0.38252304351611094,
+          "delta": -0.001094673944214872,
+          "public_mix": -0.0010408870420658678,
+          "first_fixed": 2,
+          "first_lost": 7,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "vs_control": {
+        "ndcg": 0.38300010414485053,
+        "delta": -0.0008123325474208423,
+        "public_mix": -0.0007952354814807022,
+        "first_fixed": 2,
+        "first_lost": 6,
+        "deep_to_top10": 0,
+        "top10_to_deep": 0
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "base": 0.3829634213681394,
+      "vs_base": {
+        "primary": {
+          "ndcg": 0.38321522875690445,
+          "delta": 0.00025180738876506403,
+          "public_mix": 0.0002628234443606241,
+          "first_fixed": 5,
+          "first_lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sham_increment": {
+          "ndcg": 0.3829651740539176,
+          "delta": 1.752685778158481e-06,
+          "public_mix": 3.511746740836802e-05,
+          "first_fixed": 1,
+          "first_lost": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "direct": {
+          "ndcg": 0.38296105960638216,
+          "delta": -2.3617617572428326e-06,
+          "public_mix": 1.287831938350156e-05,
+          "first_fixed": 5,
+          "first_lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "stock": {
+          "ndcg": 0.3827589621839246,
+          "delta": -0.00020445918421482494,
+          "public_mix": -0.00020886332055279052,
+          "first_fixed": 2,
+          "first_lost": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "no_sequence_increment": {
+          "ndcg": 0.3831275706682991,
+          "delta": 0.0001641493001596787,
+          "public_mix": 0.00018634529056243303,
+          "first_fixed": 7,
+          "first_lost": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "sequence_only": {
+          "ndcg": 0.38253923747856794,
+          "delta": -0.0004241838895714552,
+          "public_mix": -0.00035086010299078526,
+          "first_fixed": 5,
+          "first_lost": 9,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "first": {
+          "ndcg": 0.3829748376652185,
+          "delta": 1.1416297079052302e-05,
+          "public_mix": 1.4056336821995898e-05,
+          "first_fixed": 0,
+          "first_lost": 1,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "second": {
+          "ndcg": 0.382924404498931,
+          "delta": -3.901686920840666e-05,
+          "public_mix": -6.2951440119540934e-06,
+          "first_fixed": 9,
+          "first_lost": 9,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "vs_control": {
+        "ndcg": 0.38321522875690445,
+        "delta": 0.00025005470298690555,
+        "public_mix": 0.00022770597695225616,
+        "first_fixed": 6,
+        "first_lost": 3,
+        "deep_to_top10": 0,
+        "top10_to_deep": 0
+      }
+    }
+  }
+}

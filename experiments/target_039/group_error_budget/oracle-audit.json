@@ -1,0 +1,35 @@
+{
+  "method": "Independent direct enumeration of orders of reachable positives for <=6 positives, uncompressed recursive suffix DP above this, direct calculation for one positive-bearing group. Each inspected row in r02 order. Within-group oracle fills the original group's first m slots where m is its number of positives. Single promotion keeps the best full group stable promotion or original r02.",
+  "group_source_sha256": "064c3033a668f1660f829e3b403def4069cd92f1da3f0f932ddb124322c92106",
+  "max_absolute_dcg_diff_vs_mixed_radix": 1.7763568394002505e-15,
+  "checked_feeds_by_method": {
+    "sole_positive_group": 5539,
+    "explicit_order_enumeration": 1261,
+    "recursive_dp": 80
+  },
+  "max_recursive_states": 233280,
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "r02": 0.37869647302774423,
+      "inside": 0.5940416418906742,
+      "interleaved_groups": 0.6601778012352385,
+      "single_promoted_group_or_r02": 0.6415295040038712,
+      "single_promotion_gain": 0.262833030976127,
+      "interaction": 0.12447702990183152,
+      "shapley_interleaved_groups": 0.3437198431584101,
+      "shapley_inside": 0.27758368381384574
+    },
+    "late": {
+      "feeds": 4811,
+      "r02": 0.3792395877099338,
+      "inside": 0.5997923145109199,
+      "interleaved_groups": 0.6599621592435702,
+      "single_promoted_group_or_r02": 0.6418310875139599,
+      "single_promotion_gain": 0.2625914998040261,
+      "interaction": 0.11948511395544381,
+      "shapley_interleaved_groups": 0.34046512851135824,
+      "shapley_inside": 0.280295283778708
+    }
+  }
+}

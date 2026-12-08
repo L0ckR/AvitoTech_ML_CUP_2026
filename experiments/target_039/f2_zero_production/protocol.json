@@ -1,0 +1,17 @@
+{
+  "source": "64 existing prepared official production shards, overlapping raw shards verified on keys, categories, position, label and f2",
+  "position": "Discard candidates less than four positions from the maximum original position, and use the frozen nine-bin seed-666 r02 position offset only in conditional production likelihood",
+  "selected_groups": "Same feed and category with at least one positive and one negative among candidates with f2 equal exactly to zero, IDs valid and distinct within the feed",
+  "production_fit": "Known users before UTC day 20712 excluding one user-hash fold and all known randomized users",
+  "production_validation": ["UTC days 20713–20714", "UTC day 20715"],
+  "teacher_arms": {
+    "exact": "Exact f2-zero sublist",
+    "matched": "Same count of positives and negatives in each archived position bucket of each feed-category, prefer nonzero donors where available",
+    "pool": "All published f2 values among the same supported categories and feeds"
+  },
+  "teacher_optimizer": "96 fixed LightGBM iterations with common inputs and the same conditional ListNet formulation",
+  "randomized_readout": "Four 32-round paired logistic heads on all 7533 user-disjoint eligible R fit feeds, with no teacher or one frozen teacher score plus its slate percentile",
+  "evaluation": "Keep the true f2-zero slots and categories, plus all incumbent SID positions in feeds with 51–119 candidates. Measure direct 25% blends and matched R readouts on 2069 and 4811 held feeds.",
+  "primary": "Exact versus matched R readout under fixed slots and SID gate",
+  "seed": 20261119
+}

@@ -1,0 +1,71 @@
+{
+  "all": {
+    "fit_pairs": 7979,
+    "feeds": 2086,
+    "accuracy": {
+      "r02": 0.6517107406943226,
+      "true_additive": 0.5251284622133099,
+      "true_duel": 0.519237999749342,
+      "shuffled": 0.5043238501065297,
+      "r02_and_sizes": 0.6512094247399424,
+      "plus_true_duel": 0.6509587667627522,
+      "plus_shuffled_duel": 0.6507081087855621
+    },
+    "oof_logloss": {
+      "r02_and_sizes": 0.6214251593457556,
+      "plus_true_duel": 0.6214725196345724,
+      "plus_shuffled_duel": 0.6213597712525863
+    },
+    "oof_logloss_reductions_vs": {
+      "r02_and_sizes": {
+        "mean": -4.736028881673324e-05,
+        "ci95": [
+          -0.000275765298300335,
+          0.00016449049054655926
+        ]
+      },
+      "plus_shuffled_duel": {
+        "mean": -0.00011274838198611178,
+        "ci95": [
+          -0.0006886374009420233,
+          0.0004639997991359272
+        ]
+      }
+    }
+  },
+  "historical_both_won": {
+    "fit_pairs": 4398,
+    "feeds": 1768,
+    "accuracy": {
+      "r02": 0.6434743065029559,
+      "true_additive": 0.5168258299226921,
+      "true_duel": 0.5163710777626194,
+      "shuffled": 0.5027285129604365,
+      "r02_and_sizes": 0.6434743065029559,
+      "plus_true_duel": 0.644156434743065,
+      "plus_shuffled_duel": 0.6434743065029559
+    },
+    "oof_logloss": {
+      "r02_and_sizes": 0.6243797037082353,
+      "plus_true_duel": 0.6243917493510166,
+      "plus_shuffled_duel": 0.6242145682780738
+    },
+    "oof_logloss_reductions_vs": {
+      "r02_and_sizes": {
+        "mean": -1.2045642781401374e-05,
+        "ci95": [
+          -0.00025938420809167885,
+          0.0002442195455830282
+        ]
+      },
+      "plus_shuffled_duel": {
+        "mean": -0.00017718107294283544,
+        "ci95": [
+          -0.0009078760789916343,
+          0.000522902135791565
+        ]
+      }
+    }
+  },
+  "scope": "Randomized initial 7,533 feeds exclusively. First 5 different groups: one head has target and the whole opponent group has none. All preceding production data for fixed source model; deployment positions hidden, hence all source position terms zeroed. Pair-weighted, user-grouped OOF logistic includes r02 depth, fractional rank difference and group-size ratio with or without one source logit. This is conditional pair prediction; full ranking NDCG is not measured."
+}

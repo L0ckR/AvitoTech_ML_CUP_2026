@@ -1,0 +1,27 @@
+{
+  "title": "Category basket of newer distinct high-code history events",
+  "source": "62 official archived production shards, prepared randomized archive and its raw histories",
+  "seed": 20261119,
+  "history": {"target_prefix": 16, "context_suffix": 128, "categories": 53},
+  "production": {
+    "sample": "feed_id modulo 11 equals zero, earliest eligible feed for each known user, exclude every known randomized user",
+    "fit": "strictly before 2026-09-15 00:00 UTC, user hash buckets 1–6 out of 7",
+    "held": "at or after 2026-09-17 00:00 UTC, user hash bucket 0",
+    "arms": {
+      "high": "Distinct known item IDs within prefix with at least one type code greater than 1",
+      "all": "For each example uniformly draw the same number of distinct known item IDs from the prefix regardless of known type",
+      "placebo": "Roll actual high basket across different users within same target count and context length bin"
+    },
+    "exclusions": "All target IDs appearing anywhere older in the raw history, unknown item IDs, unknown types/categories, conflicting category assignments, users with no qualifying high events",
+    "architecture": "Identical 96-round LightGBM with group-normalized label mass over all 53 category codes, same data features without labels from impressions or user snapshot embedding",
+    "primary": "Held history category cross entropy on the true high basket, high versus size-matched all-event training"
+  },
+  "randomized": {
+    "fit": "7,533 available labeled feeds with OOF rank anchors, excluding known held users",
+    "held": "2,069 early and 4,811 late strictly subsequent randomized feeds",
+    "offset": "Shared scalar per category group using common category_mass inputs including f3 and history counts, optional category pretext log probability",
+    "primary": "High-basket category offset versus size-matched all-basket category offset, mean full-feed NDCG by temporal wave",
+    "secondary": "Held category loss, common-only and placebo control, incumbent SID retained on 51–119 with 25% rank blend elsewhere",
+    "test_predictions": false
+  }
+}

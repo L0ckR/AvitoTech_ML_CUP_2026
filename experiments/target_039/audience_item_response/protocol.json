@@ -1,0 +1,35 @@
+{
+  "question": "Does past production response specific to a buyer segment and an item segment improve full-list randomized NDCG over archived r02?",
+  "bank": {
+    "local_production_shards": 62,
+    "propensity_and_prototypes_shards": 8,
+    "disjoint_response_table_shards": 54,
+    "source_cutoff": "before the earliest randomized impression; exclude all identifiable randomized users from production",
+    "user_clusters": 24,
+    "item_clusters_per_category_max": 32,
+    "smoothing_expected_mass_per_cell": 8,
+    "score": "twice-centered smoothed log observed/expected by user and category-specific item prototype; soft top-two prototypes at scoring",
+    "placebo": "shuffle whole user assignments within production shard, UTC day and feed-length group; keep labels, item prototypes and exposure model fixed"
+  },
+  "calibration": {
+    "fit_end": 1790110848,
+    "early_end": 1790233728,
+    "eligible": "7,533 earlier randomized feeds after excluding known users shared with either evaluation wave",
+    "anchor": "logit of within-feed percentile of the three-seed OOF r02 ordinal rank, using (ordinal-0.5)/size",
+    "scale": "separate candidate-weighted RMS of within-feed deviations over eligible randomized fit for the real and placebo table; divide raw scores by RMS and clip to [-4,4]",
+    "objective": "feed-equal ListNet using uniform mass over observed positives and every candidate in the denominator; two coefficients jointly fit on OOF real table, no held labels",
+    "base_slope_bounds": [0.1, 3],
+    "signal_coefficient_bounds": [0, 2],
+    "primary": "rank every candidate by calibrated r02 plus a nonnegative coefficient times real score; apply exactly the same anchor slope and coefficient with the placebo table",
+    "fixed_sensitivity": "base-only OOF calibrated slope plus 0.15 logit per fit SD of the true or placebo score"
+  },
+  "evaluation": {
+    "primary": "paired full-list mean NDCG differences vs official r02 and vs exposure-matched placebo on both temporal waves",
+    "waves_feeds": [2069, 4811],
+    "held_rows": 662210,
+    "uncertainty": "95% paired user-cluster bootstrap with 5000 draws; repeated use of historical holdouts makes intervals descriptive",
+    "depth": "positive items entering/leaving top ten and changes past position one",
+    "diagnostic_signal_strength": "within each held feed compare raw real/placebo table scores on observed-positive and unmarked candidates, then restrict comparisons to candidates in the same decile of r02 rank. Average eligible pairs per feed and give each eligible feed equal weight, with ties worth 0.5; descriptive only",
+    "promotion": "positive on both waves against both baselines with lower interval bounds above zero; compare effect magnitude with Public gap 0.0187292688"
+  }
+}

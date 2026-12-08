@@ -1,0 +1,1271 @@
+{
+  "definition": "seen means present in either early 2x2 fit roster, pair unordered; query is assignment of two real buyers to opposite choices; exact ties count 0.5; accuracy also macro-averaged over distinct unordered item pairs",
+  "cutoff": 1789689600,
+  "training": {
+    "early-same": {
+      "rows": 103930,
+      "unique_buyers": 207860,
+      "unique_item_ids": 160069,
+      "unique_item_pairs": 103930,
+      "latest": 1789689472
+    },
+    "early-diff": {
+      "rows": 38699,
+      "unique_buyers": 77398,
+      "unique_item_ids": 62774,
+      "unique_item_pairs": 38699,
+      "latest": 1789689472
+    },
+    "union": {
+      "rows": 142629,
+      "unique_buyers": 255142,
+      "unique_item_pairs": 142629,
+      "unique_item_ids": 201735
+    }
+  },
+  "source_weight_sha256": "91a3c20cf66b1fea300a8f7866913117dce9211ea4073446e4989c0e1000031f",
+  "source_report_sha256": "97826108fb39027223a203c2ddd21e90a3189a7b9f169c29383368b974a9e3b7",
+  "exact_reproduction_of_published_full_sample_scores": true,
+  "within_period_overlap": {
+    "early": {
+      "buyers_shared_across_same_and_diff": 30116,
+      "feeds_shared_across_same_and_diff": 27920,
+      "pairs_shared_across_same_and_diff": 0
+    },
+    "late": {
+      "buyers_shared_across_same_and_diff": 1711,
+      "feeds_shared_across_same_and_diff": 1693,
+      "pairs_shared_across_same_and_diff": 0
+    }
+  },
+  "holdout": {
+    "late-same": {
+      "overlap": {
+        "unique_buyers": 21658,
+        "buyer_ids_seen_in_fit": 0,
+        "buyer_ids_seen_in_entire_early_train": 0,
+        "unique_item_ids": 19455,
+        "unique_item_ids_seen": 3694,
+        "unique_item_ids_novel": 15761,
+        "a_id_seen_rows": 2304,
+        "b_id_seen_rows": 2286,
+        "unique_item_pairs": 10829,
+        "unique_item_pairs_seen": 76,
+        "unique_item_pairs_seen_in_source_early_same": 76,
+        "unique_item_pairs_seen_in_source_early_diff": 0,
+        "earliest_time": 1789689600,
+        "latest_time": 1789851648
+      },
+      "groups": {
+        "all": {
+          "comparisons": 10829,
+          "unique_pairs": 10829,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5633022439745129,
+              "unique_pair_balanced_accuracy": 0.5633022439745129,
+              "correct": 6099,
+              "ties": 2
+            },
+            "real": {
+              "accuracy": 0.5710591929079324,
+              "unique_pair_balanced_accuracy": 0.5710591929079324,
+              "correct": 6184,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5693969895650568,
+              "unique_pair_balanced_accuracy": 0.5693969895650568,
+              "correct": 6166,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5693046449348971,
+              "unique_pair_balanced_accuracy": 0.5693046449348971,
+              "correct": 6165,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 505,
+              "harmed_strict": 421,
+              "delta": 0.007756948933419494
+            },
+            "shuffled": {
+              "fixed_strict": 405,
+              "harmed_strict": 387,
+              "delta": 0.00166220334287559
+            },
+            "bag": {
+              "fixed_strict": 394,
+              "harmed_strict": 375,
+              "delta": 0.0017545479730353142
+            }
+          }
+        },
+        "known_pair": {
+          "comparisons": 76,
+          "unique_pairs": 76,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.631578947368421,
+              "unique_pair_balanced_accuracy": 0.631578947368421,
+              "correct": 48,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.631578947368421,
+              "unique_pair_balanced_accuracy": 0.631578947368421,
+              "correct": 48,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6052631578947368,
+              "unique_pair_balanced_accuracy": 0.6052631578947368,
+              "correct": 46,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.618421052631579,
+              "unique_pair_balanced_accuracy": 0.618421052631579,
+              "correct": 47,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 2,
+              "harmed_strict": 2,
+              "delta": 0.0
+            },
+            "shuffled": {
+              "fixed_strict": 2,
+              "harmed_strict": 0,
+              "delta": 0.02631578947368418
+            },
+            "bag": {
+              "fixed_strict": 1,
+              "harmed_strict": 0,
+              "delta": 0.013157894736842035
+            }
+          }
+        },
+        "novel_pair": {
+          "comparisons": 10753,
+          "unique_pairs": 10753,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5628196782293313,
+              "unique_pair_balanced_accuracy": 0.5628196782293313,
+              "correct": 6051,
+              "ties": 2
+            },
+            "real": {
+              "accuracy": 0.5706314516879011,
+              "unique_pair_balanced_accuracy": 0.5706314516879011,
+              "correct": 6136,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5691434948386497,
+              "unique_pair_balanced_accuracy": 0.5691434948386497,
+              "correct": 6120,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5689575002324933,
+              "unique_pair_balanced_accuracy": 0.5689575002324933,
+              "correct": 6118,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 503,
+              "harmed_strict": 419,
+              "delta": 0.00781177345856976
+            },
+            "shuffled": {
+              "fixed_strict": 403,
+              "harmed_strict": 387,
+              "delta": 0.001487956849251404
+            },
+            "bag": {
+              "fixed_strict": 393,
+              "harmed_strict": 375,
+              "delta": 0.0016739514554078294
+            }
+          }
+        },
+        "novel_pair_both_ids_seen": {
+          "comparisons": 818,
+          "unique_pairs": 818,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5122249388753056,
+              "unique_pair_balanced_accuracy": 0.5122249388753056,
+              "correct": 419,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5061124694376528,
+              "unique_pair_balanced_accuracy": 0.5061124694376528,
+              "correct": 414,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5232273838630807,
+              "unique_pair_balanced_accuracy": 0.5232273838630807,
+              "correct": 428,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5207823960880196,
+              "unique_pair_balanced_accuracy": 0.5207823960880196,
+              "correct": 426,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 28,
+              "harmed_strict": 33,
+              "delta": -0.006112469437652868
+            },
+            "shuffled": {
+              "fixed_strict": 23,
+              "harmed_strict": 37,
+              "delta": -0.017114914425427896
+            },
+            "bag": {
+              "fixed_strict": 25,
+              "harmed_strict": 37,
+              "delta": -0.014669926650366816
+            }
+          }
+        },
+        "one_id_seen": {
+          "comparisons": 2802,
+          "unique_pairs": 2802,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5538900785153462,
+              "unique_pair_balanced_accuracy": 0.5538900785153462,
+              "correct": 1552,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5649536045681656,
+              "unique_pair_balanced_accuracy": 0.5649536045681656,
+              "correct": 1583,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5585296216987866,
+              "unique_pair_balanced_accuracy": 0.5585296216987866,
+              "correct": 1565,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5596002855103498,
+              "unique_pair_balanced_accuracy": 0.5596002855103498,
+              "correct": 1568,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 143,
+              "harmed_strict": 112,
+              "delta": 0.01106352605281935
+            },
+            "shuffled": {
+              "fixed_strict": 117,
+              "harmed_strict": 99,
+              "delta": 0.0064239828693789525
+            },
+            "bag": {
+              "fixed_strict": 111,
+              "harmed_strict": 96,
+              "delta": 0.005353319057815775
+            }
+          }
+        },
+        "neither_id_seen": {
+          "comparisons": 7133,
+          "unique_pairs": 7133,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5721295387634936,
+              "unique_pair_balanced_accuracy": 0.5721295387634936,
+              "correct": 4080,
+              "ties": 2
+            },
+            "real": {
+              "accuracy": 0.580260759848591,
+              "unique_pair_balanced_accuracy": 0.580260759848591,
+              "correct": 4139,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5785784382447778,
+              "unique_pair_balanced_accuracy": 0.5785784382447778,
+              "correct": 4127,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5781578578438245,
+              "unique_pair_balanced_accuracy": 0.5781578578438245,
+              "correct": 4124,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 332,
+              "harmed_strict": 274,
+              "delta": 0.008131221085097451
+            },
+            "shuffled": {
+              "fixed_strict": 263,
+              "harmed_strict": 251,
+              "delta": 0.0016823216038132083
+            },
+            "bag": {
+              "fixed_strict": 257,
+              "harmed_strict": 242,
+              "delta": 0.0021029020047665936
+            }
+          }
+        }
+      }
+    },
+    "late-diff": {
+      "overlap": {
+        "unique_buyers": 4946,
+        "buyer_ids_seen_in_fit": 0,
+        "buyer_ids_seen_in_entire_early_train": 0,
+        "unique_item_ids": 4648,
+        "unique_item_ids_seen": 891,
+        "unique_item_ids_novel": 3757,
+        "a_id_seen_rows": 499,
+        "b_id_seen_rows": 514,
+        "unique_item_pairs": 2473,
+        "unique_item_pairs_seen": 1,
+        "unique_item_pairs_seen_in_source_early_same": 0,
+        "unique_item_pairs_seen_in_source_early_diff": 1,
+        "earliest_time": 1789689728,
+        "latest_time": 1789851520
+      },
+      "groups": {
+        "all": {
+          "comparisons": 2473,
+          "unique_pairs": 2473,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6384957541447634,
+              "unique_pair_balanced_accuracy": 0.6384957541447634,
+              "correct": 1579,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6526486049332794,
+              "unique_pair_balanced_accuracy": 0.6526486049332794,
+              "correct": 1614,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.644561261625556,
+              "unique_pair_balanced_accuracy": 0.644561261625556,
+              "correct": 1594,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6486049332794177,
+              "unique_pair_balanced_accuracy": 0.6486049332794177,
+              "correct": 1604,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 190,
+              "harmed_strict": 155,
+              "delta": 0.014152850788515914
+            },
+            "shuffled": {
+              "fixed_strict": 156,
+              "harmed_strict": 136,
+              "delta": 0.008087343307723316
+            },
+            "bag": {
+              "fixed_strict": 153,
+              "harmed_strict": 143,
+              "delta": 0.004043671653861658
+            }
+          }
+        },
+        "known_pair": {
+          "comparisons": 1,
+          "unique_pairs": 1,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.0,
+              "unique_pair_balanced_accuracy": 0.0,
+              "correct": 0,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.0,
+              "unique_pair_balanced_accuracy": 0.0,
+              "correct": 0,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.0,
+              "unique_pair_balanced_accuracy": 0.0,
+              "correct": 0,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.0,
+              "unique_pair_balanced_accuracy": 0.0,
+              "correct": 0,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "shuffled": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            }
+          }
+        },
+        "novel_pair": {
+          "comparisons": 2472,
+          "unique_pairs": 2472,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6387540453074434,
+              "unique_pair_balanced_accuracy": 0.6387540453074434,
+              "correct": 1579,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6529126213592233,
+              "unique_pair_balanced_accuracy": 0.6529126213592233,
+              "correct": 1614,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6448220064724919,
+              "unique_pair_balanced_accuracy": 0.6448220064724919,
+              "correct": 1594,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6488673139158576,
+              "unique_pair_balanced_accuracy": 0.6488673139158576,
+              "correct": 1604,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 190,
+              "harmed_strict": 155,
+              "delta": 0.014158576051779947
+            },
+            "shuffled": {
+              "fixed_strict": 156,
+              "harmed_strict": 136,
+              "delta": 0.008090614886731462
+            },
+            "bag": {
+              "fixed_strict": 153,
+              "harmed_strict": 143,
+              "delta": 0.004045307443365731
+            }
+          }
+        },
+        "novel_pair_both_ids_seen": {
+          "comparisons": 143,
+          "unique_pairs": 143,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6153846153846154,
+              "unique_pair_balanced_accuracy": 0.6153846153846154,
+              "correct": 88,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6083916083916084,
+              "unique_pair_balanced_accuracy": 0.6083916083916084,
+              "correct": 87,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5874125874125874,
+              "unique_pair_balanced_accuracy": 0.5874125874125874,
+              "correct": 84,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5944055944055944,
+              "unique_pair_balanced_accuracy": 0.5944055944055944,
+              "correct": 85,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.006993006993006978
+            },
+            "shuffled": {
+              "fixed_strict": 9,
+              "harmed_strict": 6,
+              "delta": 0.020979020979021046
+            },
+            "bag": {
+              "fixed_strict": 10,
+              "harmed_strict": 8,
+              "delta": 0.013986013986014068
+            }
+          }
+        },
+        "one_id_seen": {
+          "comparisons": 725,
+          "unique_pairs": 725,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6289655172413793,
+              "unique_pair_balanced_accuracy": 0.6289655172413793,
+              "correct": 456,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6482758620689655,
+              "unique_pair_balanced_accuracy": 0.6482758620689655,
+              "correct": 470,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6482758620689655,
+              "unique_pair_balanced_accuracy": 0.6482758620689655,
+              "correct": 470,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6551724137931034,
+              "unique_pair_balanced_accuracy": 0.6551724137931034,
+              "correct": 475,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 61,
+              "harmed_strict": 47,
+              "delta": 0.0193103448275862
+            },
+            "shuffled": {
+              "fixed_strict": 48,
+              "harmed_strict": 48,
+              "delta": 0.0
+            },
+            "bag": {
+              "fixed_strict": 47,
+              "harmed_strict": 52,
+              "delta": -0.006896551724137945
+            }
+          }
+        },
+        "neither_id_seen": {
+          "comparisons": 1604,
+          "unique_pairs": 1604,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6452618453865336,
+              "unique_pair_balanced_accuracy": 0.6452618453865336,
+              "correct": 1035,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6589775561097256,
+              "unique_pair_balanced_accuracy": 0.6589775561097256,
+              "correct": 1057,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6483790523690773,
+              "unique_pair_balanced_accuracy": 0.6483790523690773,
+              "correct": 1040,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6508728179551122,
+              "unique_pair_balanced_accuracy": 0.6508728179551122,
+              "correct": 1044,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 121,
+              "harmed_strict": 99,
+              "delta": 0.013715710723191998
+            },
+            "shuffled": {
+              "fixed_strict": 99,
+              "harmed_strict": 82,
+              "delta": 0.010598503740648302
+            },
+            "bag": {
+              "fixed_strict": 96,
+              "harmed_strict": 83,
+              "delta": 0.008104738154613433
+            }
+          }
+        }
+      }
+    },
+    "late-same-near": {
+      "overlap": {
+        "unique_buyers": 1360,
+        "buyer_ids_seen_in_fit": 0,
+        "buyer_ids_seen_in_entire_early_train": 0,
+        "unique_item_ids": 1306,
+        "unique_item_ids_seen": 263,
+        "unique_item_ids_novel": 1043,
+        "a_id_seen_rows": 145,
+        "b_id_seen_rows": 137,
+        "unique_item_pairs": 680,
+        "unique_item_pairs_seen": 5,
+        "unique_item_pairs_seen_in_source_early_same": 5,
+        "unique_item_pairs_seen_in_source_early_diff": 0,
+        "earliest_time": 1789690368,
+        "latest_time": 1789851520
+      },
+      "groups": {
+        "all": {
+          "comparisons": 680,
+          "unique_pairs": 680,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5411764705882353,
+              "unique_pair_balanced_accuracy": 0.5411764705882353,
+              "correct": 368,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.55,
+              "unique_pair_balanced_accuracy": 0.55,
+              "correct": 374,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5602941176470588,
+              "unique_pair_balanced_accuracy": 0.5602941176470588,
+              "correct": 381,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5529411764705883,
+              "unique_pair_balanced_accuracy": 0.5529411764705883,
+              "correct": 376,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 31,
+              "harmed_strict": 25,
+              "delta": 0.008823529411764786
+            },
+            "shuffled": {
+              "fixed_strict": 21,
+              "harmed_strict": 28,
+              "delta": -0.010294117647058787
+            },
+            "bag": {
+              "fixed_strict": 23,
+              "harmed_strict": 25,
+              "delta": -0.002941176470588225
+            }
+          }
+        },
+        "known_pair": {
+          "comparisons": 5,
+          "unique_pairs": 5,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.4,
+              "unique_pair_balanced_accuracy": 0.4,
+              "correct": 2,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.4,
+              "unique_pair_balanced_accuracy": 0.4,
+              "correct": 2,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.2,
+              "unique_pair_balanced_accuracy": 0.2,
+              "correct": 1,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.4,
+              "unique_pair_balanced_accuracy": 0.4,
+              "correct": 2,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "shuffled": {
+              "fixed_strict": 1,
+              "harmed_strict": 0,
+              "delta": 0.2
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            }
+          }
+        },
+        "novel_pair": {
+          "comparisons": 675,
+          "unique_pairs": 675,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5422222222222223,
+              "unique_pair_balanced_accuracy": 0.5422222222222223,
+              "correct": 366,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5511111111111111,
+              "unique_pair_balanced_accuracy": 0.5511111111111111,
+              "correct": 372,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.562962962962963,
+              "unique_pair_balanced_accuracy": 0.562962962962963,
+              "correct": 380,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.554074074074074,
+              "unique_pair_balanced_accuracy": 0.554074074074074,
+              "correct": 374,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 31,
+              "harmed_strict": 25,
+              "delta": 0.008888888888888835
+            },
+            "shuffled": {
+              "fixed_strict": 20,
+              "harmed_strict": 28,
+              "delta": -0.011851851851851891
+            },
+            "bag": {
+              "fixed_strict": 23,
+              "harmed_strict": 25,
+              "delta": -0.002962962962962945
+            }
+          }
+        },
+        "novel_pair_both_ids_seen": {
+          "comparisons": 51,
+          "unique_pairs": 51,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5294117647058824,
+              "unique_pair_balanced_accuracy": 0.5294117647058824,
+              "correct": 27,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5490196078431373,
+              "unique_pair_balanced_accuracy": 0.5490196078431373,
+              "correct": 28,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5882352941176471,
+              "unique_pair_balanced_accuracy": 0.5882352941176471,
+              "correct": 30,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5882352941176471,
+              "unique_pair_balanced_accuracy": 0.5882352941176471,
+              "correct": 30,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 2,
+              "harmed_strict": 1,
+              "delta": 0.019607843137254943
+            },
+            "shuffled": {
+              "fixed_strict": 0,
+              "harmed_strict": 2,
+              "delta": -0.039215686274509776
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 2,
+              "delta": -0.039215686274509776
+            }
+          }
+        },
+        "one_id_seen": {
+          "comparisons": 170,
+          "unique_pairs": 170,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5235294117647059,
+              "unique_pair_balanced_accuracy": 0.5235294117647059,
+              "correct": 89,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5176470588235295,
+              "unique_pair_balanced_accuracy": 0.5176470588235295,
+              "correct": 88,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5411764705882353,
+              "unique_pair_balanced_accuracy": 0.5411764705882353,
+              "correct": 92,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5294117647058824,
+              "unique_pair_balanced_accuracy": 0.5294117647058824,
+              "correct": 90,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.00588235294117645
+            },
+            "shuffled": {
+              "fixed_strict": 6,
+              "harmed_strict": 10,
+              "delta": -0.0235294117647058
+            },
+            "bag": {
+              "fixed_strict": 7,
+              "harmed_strict": 9,
+              "delta": -0.0117647058823529
+            }
+          }
+        },
+        "neither_id_seen": {
+          "comparisons": 454,
+          "unique_pairs": 454,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5506607929515418,
+              "unique_pair_balanced_accuracy": 0.5506607929515418,
+              "correct": 250,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5638766519823789,
+              "unique_pair_balanced_accuracy": 0.5638766519823789,
+              "correct": 256,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5682819383259912,
+              "unique_pair_balanced_accuracy": 0.5682819383259912,
+              "correct": 258,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.5594713656387665,
+              "unique_pair_balanced_accuracy": 0.5594713656387665,
+              "correct": 254,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 21,
+              "harmed_strict": 15,
+              "delta": 0.013215859030837107
+            },
+            "shuffled": {
+              "fixed_strict": 14,
+              "harmed_strict": 16,
+              "delta": -0.004405286343612258
+            },
+            "bag": {
+              "fixed_strict": 16,
+              "harmed_strict": 14,
+              "delta": 0.004405286343612369
+            }
+          }
+        }
+      },
+      "membership_in_main_late": {
+        "identical_six_columns": 383,
+        "not_in_main": 297,
+        "distinct_item_pairs_in_main": 432,
+        "rows_with_item_pair_in_main": 432,
+        "rows_with_both_feeds_in_main": 488,
+        "rows_with_both_buyers_in_main": 490,
+        "rows_with_one_buyer_in_main": 190,
+        "rows_with_neither_buyer_in_main": 0
+      }
+    },
+    "late-diff-near": {
+      "overlap": {
+        "unique_buyers": 272,
+        "buyer_ids_seen_in_fit": 0,
+        "buyer_ids_seen_in_entire_early_train": 0,
+        "unique_item_ids": 267,
+        "unique_item_ids_seen": 46,
+        "unique_item_ids_novel": 221,
+        "a_id_seen_rows": 26,
+        "b_id_seen_rows": 22,
+        "unique_item_pairs": 136,
+        "unique_item_pairs_seen": 1,
+        "unique_item_pairs_seen_in_source_early_same": 0,
+        "unique_item_pairs_seen_in_source_early_diff": 1,
+        "earliest_time": 1789691008,
+        "latest_time": 1789850240
+      },
+      "groups": {
+        "all": {
+          "comparisons": 136,
+          "unique_pairs": 136,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6176470588235294,
+              "unique_pair_balanced_accuracy": 0.6176470588235294,
+              "correct": 84,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6691176470588235,
+              "unique_pair_balanced_accuracy": 0.6691176470588235,
+              "correct": 91,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6764705882352942,
+              "unique_pair_balanced_accuracy": 0.6764705882352942,
+              "correct": 92,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6764705882352942,
+              "unique_pair_balanced_accuracy": 0.6764705882352942,
+              "correct": 92,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 18,
+              "harmed_strict": 11,
+              "delta": 0.051470588235294046
+            },
+            "shuffled": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.007352941176470673
+            },
+            "bag": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.007352941176470673
+            }
+          }
+        },
+        "known_pair": {
+          "comparisons": 1,
+          "unique_pairs": 1,
+          "scores": {
+            "cosine": {
+              "accuracy": 1.0,
+              "unique_pair_balanced_accuracy": 1.0,
+              "correct": 1,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 1.0,
+              "unique_pair_balanced_accuracy": 1.0,
+              "correct": 1,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 1.0,
+              "unique_pair_balanced_accuracy": 1.0,
+              "correct": 1,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 1.0,
+              "unique_pair_balanced_accuracy": 1.0,
+              "correct": 1,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "shuffled": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            }
+          }
+        },
+        "novel_pair": {
+          "comparisons": 135,
+          "unique_pairs": 135,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.6148148148148148,
+              "unique_pair_balanced_accuracy": 0.6148148148148148,
+              "correct": 83,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6666666666666666,
+              "unique_pair_balanced_accuracy": 0.6666666666666666,
+              "correct": 90,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.674074074074074,
+              "unique_pair_balanced_accuracy": 0.674074074074074,
+              "correct": 91,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.674074074074074,
+              "unique_pair_balanced_accuracy": 0.674074074074074,
+              "correct": 91,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 18,
+              "harmed_strict": 11,
+              "delta": 0.051851851851851816
+            },
+            "shuffled": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.007407407407407418
+            },
+            "bag": {
+              "fixed_strict": 8,
+              "harmed_strict": 9,
+              "delta": -0.007407407407407418
+            }
+          }
+        },
+        "novel_pair_both_ids_seen": {
+          "comparisons": 8,
+          "unique_pairs": 8,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.75,
+              "unique_pair_balanced_accuracy": 0.75,
+              "correct": 6,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.5,
+              "unique_pair_balanced_accuracy": 0.5,
+              "correct": 4,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.5,
+              "unique_pair_balanced_accuracy": 0.5,
+              "correct": 4,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.625,
+              "unique_pair_balanced_accuracy": 0.625,
+              "correct": 5,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 0,
+              "harmed_strict": 2,
+              "delta": -0.25
+            },
+            "shuffled": {
+              "fixed_strict": 0,
+              "harmed_strict": 0,
+              "delta": 0.0
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 1,
+              "delta": -0.125
+            }
+          }
+        },
+        "one_id_seen": {
+          "comparisons": 30,
+          "unique_pairs": 30,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.7,
+              "unique_pair_balanced_accuracy": 0.7,
+              "correct": 21,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.7333333333333333,
+              "unique_pair_balanced_accuracy": 0.7333333333333333,
+              "correct": 22,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.8,
+              "unique_pair_balanced_accuracy": 0.8,
+              "correct": 24,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.8,
+              "unique_pair_balanced_accuracy": 0.8,
+              "correct": 24,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 2,
+              "harmed_strict": 1,
+              "delta": 0.033333333333333326
+            },
+            "shuffled": {
+              "fixed_strict": 0,
+              "harmed_strict": 2,
+              "delta": -0.06666666666666676
+            },
+            "bag": {
+              "fixed_strict": 0,
+              "harmed_strict": 2,
+              "delta": -0.06666666666666676
+            }
+          }
+        },
+        "neither_id_seen": {
+          "comparisons": 97,
+          "unique_pairs": 97,
+          "scores": {
+            "cosine": {
+              "accuracy": 0.5773195876288659,
+              "unique_pair_balanced_accuracy": 0.5773195876288659,
+              "correct": 56,
+              "ties": 0
+            },
+            "real": {
+              "accuracy": 0.6597938144329897,
+              "unique_pair_balanced_accuracy": 0.6597938144329897,
+              "correct": 64,
+              "ties": 0
+            },
+            "shuffled": {
+              "accuracy": 0.6494845360824743,
+              "unique_pair_balanced_accuracy": 0.6494845360824743,
+              "correct": 63,
+              "ties": 0
+            },
+            "bag": {
+              "accuracy": 0.6391752577319587,
+              "unique_pair_balanced_accuracy": 0.6391752577319587,
+              "correct": 62,
+              "ties": 0
+            }
+          },
+          "real_vs": {
+            "cosine": {
+              "fixed_strict": 16,
+              "harmed_strict": 8,
+              "delta": 0.08247422680412375
+            },
+            "shuffled": {
+              "fixed_strict": 8,
+              "harmed_strict": 7,
+              "delta": 0.010309278350515427
+            },
+            "bag": {
+              "fixed_strict": 8,
+              "harmed_strict": 6,
+              "delta": 0.020618556701030966
+            }
+          }
+        }
+      },
+      "membership_in_main_late": {
+        "identical_six_columns": 106,
+        "not_in_main": 30,
+        "distinct_item_pairs_in_main": 109,
+        "rows_with_item_pair_in_main": 109,
+        "rows_with_both_feeds_in_main": 112,
+        "rows_with_both_buyers_in_main": 112,
+        "rows_with_one_buyer_in_main": 24,
+        "rows_with_neither_buyer_in_main": 0
+      }
+    }
+  }
+}

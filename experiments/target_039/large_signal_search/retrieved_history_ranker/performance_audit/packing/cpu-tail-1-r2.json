@@ -1,0 +1,23 @@
+{
+  "sample": "tail",
+  "width": 1,
+  "repeat": 2,
+  "threads": 2,
+  "model": "native v9 train+backward+AdamW CPU bf16",
+  "warmup_steps": 1,
+  "steps": 16,
+  "physical_forwards": 41,
+  "feeds": 349,
+  "candidates": 101914,
+  "train_seconds": 21.633226651058067,
+  "read_and_sha_seconds": 0.06912642199313268,
+  "packing_seconds": 0.003452726057730615,
+  "read_pack_train_seconds": 21.70580579910893,
+  "all_group_gathers_checked": true,
+  "source_slices_tensor_mib_lower_bound": 181.1009578704834,
+  "sample_largest_packed_tensor_mib": 2.109865188598633,
+  "base_rss_mib": 862.47265625,
+  "rss_after_pack_mib": 1368.51171875,
+  "process_peak_rss_mib": 1395.8359375,
+  "gpu_measurement": false
+}

@@ -1,0 +1,72 @@
+{
+  "features": [
+    "nearest_other_cosine",
+    "nearest_other_cosine_z",
+    "near90_fraction",
+    "near95_log_count",
+    "near98_fraction",
+    "near95_user_cosine_advantage",
+    "near95_f1_advantage",
+    "near95_f4_advantage",
+    "near95_recent_cosine_advantage",
+    "same_category_near95_fraction",
+    "win_fraction_8",
+    "soft_competition_8",
+    "near_best_fraction_8",
+    "win_fraction_32",
+    "soft_competition_32",
+    "near_best_fraction_32",
+    "win_fraction_all",
+    "soft_competition_all",
+    "near_best_fraction_all",
+    "recent_minus_prior_category_share",
+    "recent_minus_prior_similarity",
+    "recent_category_share_z",
+    "win_fraction_32_z",
+    "recent_minus_older_soft_competition"
+  ],
+  "dimension": 24,
+  "device": "cuda",
+  "cases": [
+    {
+      "case": "ties_missing_and_padding",
+      "feeds": 4,
+      "width": 9,
+      "history": 44,
+      "live_rows": 14,
+      "max_numpy_error": 1.8396930356878727e-07,
+      "max_permutation_error": 1.1920928955078125e-07,
+      "informative_columns": 24
+    },
+    {
+      "case": "no_history",
+      "feeds": 4,
+      "width": 9,
+      "history": 0,
+      "live_rows": 14,
+      "max_numpy_error": 3.872298035556554e-07,
+      "max_permutation_error": 0.0,
+      "informative_columns": 9
+    },
+    {
+      "case": "one_candidate",
+      "feeds": 4,
+      "width": 1,
+      "history": 3,
+      "live_rows": 3,
+      "max_numpy_error": 1.904654323148236e-09,
+      "max_permutation_error": 0.0,
+      "informative_columns": 9
+    },
+    {
+      "case": "canonical_val_shard_0",
+      "feeds": 12,
+      "width": 99,
+      "history": 256,
+      "live_rows": 443,
+      "max_numpy_error": 5.140978436513066e-06,
+      "max_permutation_error": 4.76837158203125e-07,
+      "informative_columns": 24
+    }
+  ]
+}

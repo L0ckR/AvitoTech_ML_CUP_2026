@@ -1,0 +1,191 @@
+{
+  "weight": 0.125,
+  "source_sha256": "beb319695cab9b1a2a9eefe17188352847640756a0dc235fba0c243463c73f53",
+  "historical_sha256": {
+    "oof": "682f5b1a26b84f9143e9ab179ef20361bd7d3b48c9d853feeff5a4d68ab64d43",
+    "temporal": "39d4d4b27f759d4bed153d98bbee2d33da45132588709acc6d744efb783e165a",
+    "test": "a97fdb1a8af04f53705d7b79b6e550972aecb4f46416d74d4bb97c7393591df6"
+  },
+  "selection": {
+    "forward": "historical",
+    "leave_fold_out": [
+      "historical",
+      "historical",
+      "historical",
+      "historical",
+      "historical"
+    ]
+  },
+  "official": {
+    "forward": {
+      "historical": {
+        "clean_early": 0.3962165691034352,
+        "late": 0.397448142359056
+      },
+      "source": {
+        "clean_early": 0.3953101540129046,
+        "late": 0.3971418270792561
+      },
+      "ft": {
+        "clean_early": 0.39508073318871917,
+        "late": 0.39704637579571367
+      },
+      "increment": {
+        "clean_early": 0.3957410511645411,
+        "late": 0.397068235205577
+      },
+      "selected": {
+        "clean_early": 0.3962165691034352,
+        "late": 0.397448142359056
+      }
+    },
+    "oof": {
+      "historical": {
+        "all": 0.3964476498421286
+      },
+      "source": {
+        "all": 0.39594509046714427
+      },
+      "ft": {
+        "all": 0.3960981517604519
+      },
+      "increment": {
+        "all": 0.39624300806734253
+      },
+      "selected": {
+        "all": 0.3964476498421286
+      }
+    }
+  },
+  "pairs": {
+    "forward": {
+      "ft_vs_source": {
+        "clean_early": {
+          "delta_ndcg": -0.00022942082418553615,
+          "cluster_bootstrap_ci95": [
+            -0.0009179121726054069,
+            0.000521287491790615
+          ],
+          "better_feeds": 276,
+          "worse_feeds": 289
+        },
+        "late": {
+          "delta_ndcg": -9.545128354161882e-05,
+          "cluster_bootstrap_ci95": [
+            -0.0004246063052584635,
+            0.00022934365560313516
+          ],
+          "better_feeds": 666,
+          "worse_feeds": 734
+        }
+      },
+      "ft_vs_historical": {
+        "clean_early": {
+          "delta_ndcg": -0.0011358359147171607,
+          "cluster_bootstrap_ci95": [
+            -0.0021880281744016484,
+            -8.349385755275601e-05
+          ],
+          "better_feeds": 485,
+          "worse_feeds": 543
+        },
+        "late": {
+          "delta_ndcg": -0.0004017665633430217,
+          "cluster_bootstrap_ci95": [
+            -0.0010245300631978131,
+            0.00022418202374847843
+          ],
+          "better_feeds": 1136,
+          "worse_feeds": 1193
+        }
+      },
+      "increment_vs_historical": {
+        "clean_early": {
+          "delta_ndcg": -0.00047551793889452854,
+          "cluster_bootstrap_ci95": [
+            -0.0011061932617729478,
+            5.1485133054052306e-05
+          ],
+          "better_feeds": 309,
+          "worse_feeds": 283
+        },
+        "late": {
+          "delta_ndcg": -0.0003799071534793369,
+          "cluster_bootstrap_ci95": [
+            -0.0007158595937734083,
+            -7.535672465646877e-05
+          ],
+          "better_feeds": 631,
+          "worse_feeds": 712
+        }
+      },
+      "selected_vs_historical": {
+        "clean_early": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        },
+        "late": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        }
+      }
+    },
+    "oof": {
+      "ft_vs_source": {
+        "all": {
+          "delta_ndcg": 0.0001530612933074401,
+          "cluster_bootstrap_ci95": [
+            -0.00011366456160369656,
+            0.0004161304334227705
+          ],
+          "better_feeds": 2149,
+          "worse_feeds": 2276
+        }
+      },
+      "ft_vs_historical": {
+        "all": {
+          "delta_ndcg": -0.0003494980816768787,
+          "cluster_bootstrap_ci95": [
+            -0.0007847916730161125,
+            6.570665957486495e-05
+          ],
+          "better_feeds": 3398,
+          "worse_feeds": 3601
+        }
+      },
+      "increment_vs_historical": {
+        "all": {
+          "delta_ndcg": -0.0002046417747860758,
+          "cluster_bootstrap_ci95": [
+            -0.00041077748582547694,
+            -3.2325745843922655e-06
+          ],
+          "better_feeds": 2052,
+          "worse_feeds": 2286
+        }
+      },
+      "selected_vs_historical": {
+        "all": {
+          "delta_ndcg": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "better_feeds": 0,
+          "worse_feeds": 0
+        }
+      }
+    }
+  },
+  "submission": null
+}

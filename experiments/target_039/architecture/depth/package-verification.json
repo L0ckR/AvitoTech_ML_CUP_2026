@@ -1,0 +1,53 @@
+{
+  "r02_bundle_sha256": "a5f3ffba286ffa009f786c2bed29b88b00ae2e2d1ca9de05aef5f206665dbcae",
+  "density_bundle_sha256": "dabc48030b587d722f47f3967be9921d77eb367015b187e9ce2ee056a8d1b549",
+  "flat_imports": [
+    "kaggle_depth",
+    "assess_depth",
+    "train_depth",
+    "grow_checkpoint",
+    "kaggle_density",
+    "train_density",
+    "assess_density",
+    "neural_train"
+  ],
+  "local_cuda_available": false,
+  "real_production_shards_for_smoke": [
+    "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+    "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+  ],
+  "batch_extremes_from_those_shards": {
+    "max_candidate_feed": {
+      "part": "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "feed_id": 1011785,
+      "candidates": 297,
+      "history": 3
+    },
+    "max_history_feed": {
+      "part": "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "feed_id": 1460,
+      "candidates": 37,
+      "history": 256
+    }
+  },
+  "cpu_eval_logit_max_delta": 0.0,
+  "cpu_memory_shape_results": {
+    "2": {
+      "batch": 32,
+      "padded_candidates": 297,
+      "padded_history": 256,
+      "loss": 4.558804512023926,
+      "device": "cpu",
+      "peak_cuda_allocated_bytes": null
+    },
+    "4": {
+      "batch": 32,
+      "padded_candidates": 297,
+      "padded_history": 256,
+      "loss": 4.574312686920166,
+      "device": "cpu",
+      "peak_cuda_allocated_bytes": null
+    }
+  },
+  "archived_assessment_and_template_export_ok": true
+}

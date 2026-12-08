@@ -1,0 +1,49 @@
+{
+  "state": "prepared_not_trained",
+  "prepared_at_utc": "2026-11-17T17:16:13.259950+00:00",
+  "requires_completed_main_campaign": true,
+  "files": {
+    "h1_features.py": "5fb2a49b4a7758c0c9f900a3c5918b718bd47767e976550b1a101c5b2b9c9779",
+    "run.py": "1b3cddac6cfd27383eb92b9debf63af729e8c9c8b39272e8aea075caafee32c4",
+    "tests.py": "6229741f5065ee93a34d2d84db096b98923ecf4c02966d5b6629b14a1a88dbe9"
+  },
+  "protocol_sha256": "f634c6ffb5c3b5d9e2e5f0c2c02dd2162d89ec489e5bd11356d208b0decbb8cd",
+  "checks": {
+    "synthetic_ensemble_order_parity": true,
+    "nonoverlapping_gate_swaps": true,
+    "mirrored_pair_antisymmetry": true,
+    "feed_total_training_weight_one": true,
+    "user_group_isolation_missing_user_per_feed": true,
+    "compile": true
+  },
+  "runtime_dependencies": [
+    "torch",
+    "numpy",
+    "polars",
+    "catboost",
+    "lightgbm",
+    "scikit-learn",
+    "joblib"
+  ],
+  "tree_bundle_files": [
+    "catboost.cbm",
+    "lightgbm.txt",
+    "manifest.json",
+    "report.json"
+  ],
+  "main_run_files": [
+    "campaign.json",
+    "ensemble-validation.parquet",
+    "submission-ensemble.parquet",
+    "seed-{666,42,2026}/{pretrained.pt,run.json,validation_predictions.parquet,submission.parquet}"
+  ],
+  "local_real_model_training_performed": false,
+  "lightgbm_oof_audit": {
+    "released_sha256": "4475ed6164dea61bed72ae044d0e55bb11cb0b7eb7b6290b35319a279ed33624",
+    "original_model": "/tmp/avito-ml-cup-2026/main-train-r01/lightgbm_binned.txt",
+    "original_report": "/tmp/avito-ml-cup-2026/main-train-r01/run.json",
+    "source_report_sha256": "7e7033153fc4a4f5a6a62c00d4249fd685009feca1b2b22148c35faf456e7e87",
+    "fit": "production-only",
+    "early_stopping": "tuning_frame only, excludes7543 adaptation feeds; independently read config.adapt=true and source train.py routing"
+  }
+}

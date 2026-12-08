@@ -1,0 +1,235 @@
+{
+  "training": {
+    "uniform": {
+      "protocol": {
+        "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+        "global_panel_feeds": 630241,
+        "total_train": 3151208,
+        "source_fidx_sha256": {
+          "uniform": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+          "adapted": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e"
+        },
+        "arm_train_feeds": 16384,
+        "union_labeled_feeds": 32768,
+        "policy_fit_feeds": 32768,
+        "policy_fit_plus_union": 65220,
+        "global_screen_rows": 3151208,
+        "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+        "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "seed": 512590,
+        "epochs": 4,
+        "optimizer_batch": 64,
+        "microbatch": 32
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "actual_device": "cuda",
+      "initial_gpu_free_bytes": 15817768960,
+      "peak_reserved_bytes": 710934528,
+      "epochs_seconds": [
+        33.224,
+        31.869,
+        30.957,
+        31.484
+      ],
+      "capped_candidate_counts": [
+        966253,
+        966253,
+        966253,
+        966253
+      ],
+      "steps": 1024
+    },
+    "adapted": {
+      "protocol": {
+        "global_panel_sha256": "f063b26f89febf3a68f39bfa29cecfac399e91f2595aa438288026bc21480a4c",
+        "global_panel_feeds": 630241,
+        "total_train": 3151208,
+        "source_fidx_sha256": {
+          "uniform": "7602de81cfc3fa08124959e76d34309e441f87929197f7e55e8e3638447fd126",
+          "adapted": "feec1d2d8b52b4cfc639d3186ad909e941ef5e4b6ccaab3138091c7f7a4c9f6e"
+        },
+        "arm_train_feeds": 16384,
+        "union_labeled_feeds": 32768,
+        "policy_fit_feeds": 32768,
+        "policy_fit_plus_union": 65220,
+        "global_screen_rows": 3151208,
+        "training": "fixed four epochs, same initialization and batches of length-sorted ordinals, AdamW maximum LR .001, cosine, weight decay .0001; click CE + .30 auxiliary production-position CE",
+        "device_policy": "Source/evaluation data on CPU, transfer minibatches, CUDA allocator limit 2.25 GiB, choose GPU only with at least 5 GiB free",
+        "archive_model_sha256": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "seed": 512590,
+        "epochs": 4,
+        "optimizer_batch": 64,
+        "microbatch": 32
+      },
+      "init_sha256": "e840041b8068535536387936a656c20075a6a0d6688b35255f0de82f97c2838b",
+      "actual_device": "cuda",
+      "initial_gpu_free_bytes": 15710814208,
+      "peak_reserved_bytes": 710934528,
+      "epochs_seconds": [
+        36.37,
+        31.796,
+        34.988,
+        32.486
+      ],
+      "capped_candidate_counts": [
+        967074,
+        967074,
+        967074,
+        967074
+      ],
+      "steps": 1024
+    }
+  },
+  "metrics": {
+    "uniform": {
+      "all": 0.3521512069614464,
+      "early": 0.34964033933596683,
+      "late": 0.35341110857260216,
+      "early_disjoint": 0.34949718918607153
+    },
+    "adapted": {
+      "all": 0.35588464342633574,
+      "early": 0.3515705110697888,
+      "late": 0.3570632667252382,
+      "early_disjoint": 0.3519599742127354
+    },
+    "equal": {
+      "all": 0.361210714965029,
+      "early": 0.35865552969340225,
+      "late": 0.3625586869236351,
+      "early_disjoint": 0.3588972758804004
+    }
+  },
+  "paired": {
+    "adapted_minus_uniform": {
+      "all": {
+        "delta_ndcg": 0.0037334364648896044,
+        "cluster_bootstrap_ci95": [
+          0.0010551815122704972,
+          0.00630377654962362
+        ],
+        "better_feeds": 6848,
+        "worse_feeds": 6237
+      },
+      "early": {
+        "delta_ndcg": 0.0019301717338232646,
+        "cluster_bootstrap_ci95": [
+          -0.005083335984383482,
+          0.00913801128258683
+        ],
+        "better_feeds": 989,
+        "worse_feeds": 910
+      },
+      "late": {
+        "delta_ndcg": 0.0036521581526358614,
+        "cluster_bootstrap_ci95": [
+          -0.00104588298602752,
+          0.008431233512778644
+        ],
+        "better_feeds": 2274,
+        "worse_feeds": 2066
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.0024627850266649596,
+        "cluster_bootstrap_ci95": [
+          -0.004801862268911996,
+          0.00933419002653093
+        ],
+        "better_feeds": 982,
+        "worse_feeds": 900
+      }
+    },
+    "equal_minus_uniform": {
+      "all": {
+        "delta_ndcg": 0.009059508003582408,
+        "cluster_bootstrap_ci95": [
+          0.00712414506375665,
+          0.010820207102469916
+        ],
+        "better_feeds": 7152,
+        "worse_feeds": 4939
+      },
+      "early": {
+        "delta_ndcg": 0.009015190357436188,
+        "cluster_bootstrap_ci95": [
+          0.003814306356805887,
+          0.013980023182578585
+        ],
+        "better_feeds": 1053,
+        "worse_feeds": 700
+      },
+      "late": {
+        "delta_ndcg": 0.00914757835103252,
+        "cluster_bootstrap_ci95": [
+          0.006160505775567612,
+          0.012261794538713832
+        ],
+        "better_feeds": 2359,
+        "worse_feeds": 1661
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.009400086694329438,
+        "cluster_bootstrap_ci95": [
+          0.004533213288037195,
+          0.014343108289417414
+        ],
+        "better_feeds": 1045,
+        "worse_feeds": 691
+      }
+    },
+    "equal_minus_adapted": {
+      "all": {
+        "delta_ndcg": 0.005326071538692802,
+        "cluster_bootstrap_ci95": [
+          0.0035838586996184752,
+          0.007154344200004086
+        ],
+        "better_feeds": 6565,
+        "worse_feeds": 5523
+      },
+      "early": {
+        "delta_ndcg": 0.007085018623612922,
+        "cluster_bootstrap_ci95": [
+          0.0021435046052489487,
+          0.011817873118281082
+        ],
+        "better_feeds": 951,
+        "worse_feeds": 805
+      },
+      "late": {
+        "delta_ndcg": 0.005495420198396659,
+        "cluster_bootstrap_ci95": [
+          0.0023385319433017917,
+          0.008576587776468206
+        ],
+        "better_feeds": 2187,
+        "worse_feeds": 1818
+      },
+      "early_disjoint": {
+        "delta_ndcg": 0.006937301667664477,
+        "cluster_bootstrap_ci95": [
+          0.0021969315154007968,
+          0.011609802106793372
+        ],
+        "better_feeds": 939,
+        "worse_feeds": 800
+      }
+    }
+  },
+  "scope": "Two E125 networks trained from random initialization on matched subsets of the same global manifest; click-free policy scores all source impression metadata. No other train donors or pretrained weights, and no val labels in training, epoch choice or fixed mean.",
+  "mean": "Fixed equal mean after standardization within each feed",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "best_on_clean_early": "equal",
+  "submissions": {
+    "equal": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_e125/equal-submission.parquet",
+      "rows": 2904806,
+      "sha256": "01f95b4087f7522e068b820019207405934da8c4a52d087f58193fa537d644b6"
+    }
+  },
+  "test_adapted_vs_uniform": {
+    "top1_changed": 21752,
+    "top10_set_changed": 25756
+  }
+}

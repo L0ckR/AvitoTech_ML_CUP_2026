@@ -1,0 +1,19 @@
+{
+  "source": "https://arxiv.org/html/2602.14110v1#S3.SS3.SSS2",
+  "mechanism": "Separate feature groups condition four attention queries over the same event history. The reference averages the mixed queries before repeating them; both arms retain individual feature groups in the prediction head and distinct trainable query identifiers.",
+  "fit": "7,533 earliest randomized feeds, removing known users appearing after the cutoff. The shortlist is built from three archived user-grouped OOF r02 predictions.",
+  "held": "The two chronological windows of 2,069 and 4,811 feeds. The shortlist is built from archived r02 and kept fixed. Predictions and their hashes are recorded before held labels are loaded.",
+  "history_limit": 64,
+  "shortlist_size": 8,
+  "query_groups": ["candidate and user embeddings and their product", "f1-f3 raw and within-feed ranks", "f4-f5 raw and within-feed ranks", "category, feed and history sizes, r02 logits and ranks"],
+  "architecture": "Four width-16 groups, lightweight parameter-free head mixing, one event-attention pass over normalized item vectors and category/type/source/recency codes, a width-32 feed-forward output, and a zero-initialized bounded residual on ordered r02 shortlist slots.",
+  "seeds": [666, 42],
+  "epochs": 6,
+  "batch_size": 128,
+  "optimizer": "AdamW lr=0.001 weight_decay=0.03; fixed seeded batch order and equal initialization in each pair",
+  "loss": "Listwise cross-entropy normalized by number of positives in the shortlist; feeds with none have no ranking gradient.",
+  "policy": "Only exchange ranks from occupied r02 top-eight slots. Preserve the incumbent SID policy on feeds containing 51-119 candidates. Average the raw shortlist logits of two seeds.",
+  "primary": "NDCG on the entire held windows. Paired per-user bootstrap for grouped versus shared and grouped mixed with the fixed SID policy versus its incumbent. Synthetic per-feed clusters for unknown IDs.",
+  "secondary": "Directional preference on all positive-negative same-category pairs in r02's original top three, NDCG on predeclared size segments, fraction of rankings changed and oracle headroom among the fixed shortlist.",
+  "deployment": "Local diagnostic only. Reused evaluation windows and the single low-cost attention block cannot establish the benefit of scaling a full MixFormer."
+}

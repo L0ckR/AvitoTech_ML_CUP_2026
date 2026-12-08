@@ -1,0 +1,24 @@
+{
+  "scope": "One-seed bounded CPU ranking screen; all model parameters trained from scratch",
+  "arms": {
+    "dense": "Original r02 width 128, 2 blocks, full history256",
+    "induced": "Same inputs, width, 2 blocks and head, 16 learned history slots plus exact 32 recent events, 16 candidate slots per block, shared attention projections inside each block"
+  },
+  "source": "The same fixed 4096 complete production feeds from r02 terminal-mask fixture source shards, and the same seeded sample of 2048 randomized feeds from the first 7543",
+  "training": {
+    "batch_size": 32,
+    "production_updates": 128,
+    "randomized_updates": 64,
+    "common_rng_seed": 666,
+    "common_input_and_head_initialization": true,
+    "objective": "ListNet; fresh trainable position bias only during production, as in r02",
+    "optimizer": "FP32 AdamW, freshly initialized in each phase",
+    "production_learning_rate": 0.0005,
+    "production_position_learning_rate": 0.01,
+    "randomized_learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "norm_clip": 1.0,
+    "evaluation_checkpoint_selection": false
+  },
+  "evaluation": "All 2069 early and 4811 late official randomized feeds, candidate keys and targets match archived r02. Paired NDCG against dense control and archived r02. Only CPU; no test predictions or remote."
+}

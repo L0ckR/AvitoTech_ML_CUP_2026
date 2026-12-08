@@ -1,0 +1,4616 @@
+{
+  "teacher": {
+    "fields": [
+      "category_id",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "embedding_dot",
+      "embedding_cosine",
+      "embedding_missing",
+      "history_item_id_count",
+      "history_item_id_recency",
+      "history_category_id_count",
+      "history_category_id_recency",
+      "history_cosine_max",
+      "history_cosine_mean",
+      "feed_size",
+      "feed_category_count",
+      "f1_feed_rank",
+      "f1_feed_diff",
+      "f2_feed_rank",
+      "f2_feed_diff",
+      "f3_feed_rank",
+      "f3_feed_diff",
+      "f4_feed_rank",
+      "f4_feed_diff",
+      "f5_feed_rank",
+      "f5_feed_diff",
+      "embedding_dot_feed_rank",
+      "embedding_dot_feed_diff",
+      "embedding_cosine_feed_rank",
+      "embedding_cosine_feed_diff"
+    ],
+    "mean": -4.563322599821302,
+    "scale": 0.9007318407450928,
+    "fit_feeds": 7543,
+    "tune_ndcg_full": 0.35671193241246796,
+    "late_ndcg_full": 0.3613949165505868
+  },
+  "production_shards": [
+    {
+      "shard": "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 482732,
+      "feeds": 6133,
+      "selected_rows": 60128,
+      "positives": 10580,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 481552,
+      "feeds": 6139,
+      "selected_rows": 60188,
+      "positives": 10655,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 467015,
+      "feeds": 6147,
+      "selected_rows": 58373,
+      "positives": 10525,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": true,
+      "rows": 473866,
+      "feeds": 6162,
+      "selected_rows": 58814,
+      "positives": 10494,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 488238,
+      "feeds": 6169,
+      "selected_rows": 60860,
+      "positives": 10748,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 482687,
+      "feeds": 6172,
+      "selected_rows": 60336,
+      "positives": 10899,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 487531,
+      "feeds": 6176,
+      "selected_rows": 60704,
+      "positives": 10722,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": true,
+      "rows": 482852,
+      "feeds": 6173,
+      "selected_rows": 60423,
+      "positives": 10756,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 481846,
+      "feeds": 6165,
+      "selected_rows": 60406,
+      "positives": 10426,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 488579,
+      "feeds": 6170,
+      "selected_rows": 61071,
+      "positives": 10905,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 483558,
+      "feeds": 6168,
+      "selected_rows": 60371,
+      "positives": 11007,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": true,
+      "rows": 483248,
+      "feeds": 6133,
+      "selected_rows": 60260,
+      "positives": 10701,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 480753,
+      "feeds": 6148,
+      "selected_rows": 60145,
+      "positives": 10685,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 474443,
+      "feeds": 6136,
+      "selected_rows": 59091,
+      "positives": 10582,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": false,
+      "rows": 469864,
+      "feeds": 6134,
+      "selected_rows": 58925,
+      "positives": 10380,
+      "zero_positive_feeds": 0
+    },
+    {
+      "shard": "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "holdout": true,
+      "rows": 481291,
+      "feeds": 6133,
+      "selected_rows": 60373,
+      "positives": 10464,
+      "zero_positive_feeds": 0
+    }
+  ],
+  "production_comparison": {
+    "raw_end_mode_vs_control": {
+      "delta_loss_per_candidate": -0.0005556933622112403,
+      "ci95": [
+        -0.0006397313034955994,
+        -0.00047321856561193497
+      ],
+      "candidate_rows": 239870,
+      "user_clusters": 22788
+    },
+    "score_interaction_vs_same_end_mode": {
+      "delta_loss_per_candidate": -5.870579800723893e-05,
+      "ci95": [
+        -0.00015983142197475688,
+        4.450051720262847e-05
+      ],
+      "candidate_rows": 239870,
+      "user_clusters": 22788
+    },
+    "losses": {
+      "control": 0.08912255947341174,
+      "raw_end_mode": 0.0885668661112005,
+      "score_interaction": 0.08850816031319327
+    },
+    "absolute_position_score_interaction": [
+      0.5331276399263453,
+      0.35196669712858714,
+      0.22152774163472325,
+      0.09331293289271224,
+      0.0797078408182778,
+      -0.007157216798373846,
+      -0.1091573821404819,
+      -0.19343212828747824,
+      -0.2184819131970957
+    ],
+    "tail_score_interaction_below_30": [
+      -0.4779954234255275,
+      -0.10172000103450049,
+      0.4783399542062025,
+      -0.09197641302266528,
+      -0.007086834170437422,
+      0.032084070141156606,
+      0.053767169764818386
+    ],
+    "tail_score_interaction_from_30": [
+      0.6330409274674029,
+      0.10555193912569438,
+      -0.06865343351161032,
+      -0.09439354146337249,
+      -0.0056538536369268215,
+      0.07455331649416486,
+      0.22155633504282715
+    ]
+  },
+  "randomized_hashed_position_negative_control": {
+    "raw_end_mode_vs_control": {
+      "delta_loss_per_candidate": 1.4233510586596509e-05,
+      "ci95": [
+        4.487254906328016e-06,
+        2.382446635667047e-05
+      ],
+      "candidate_rows": 459944,
+      "user_clusters": 4809
+    },
+    "score_interaction_vs_same_end_mode": {
+      "delta_loss_per_candidate": 2.3247506011148387e-05,
+      "ci95": [
+        -2.786159546866546e-06,
+        4.867037462553752e-05
+      ],
+      "candidate_rows": 459944,
+      "user_clusters": 4809
+    },
+    "losses": {
+      "control": 0.07433924154309708,
+      "raw_end_mode": 0.0743534750536837,
+      "score_interaction": 0.07437672255969484
+    },
+    "absolute_position_score_interaction": [
+      0.06206855541621801,
+      0.04319801306638721,
+      0.0456938892161532,
+      0.02275262210248097,
+      0.07252872276930407,
+      0.08505428809867491,
+      0.09005561746126711,
+      0.16529682576725205,
+      0.2739846158212315
+    ],
+    "tail_score_interaction_below_30": [
+      -0.018278424063664797,
+      -0.01230934829680518,
+      -0.0416567340920884,
+      -0.02439076650145165,
+      -0.015099334418349998,
+      0.06628284743662652,
+      0.04879239510779464
+    ],
+    "tail_score_interaction_from_30": [
+      0.09150451793169123,
+      0.09467835133715957,
+      0.05789848516566181,
+      0.11721865101061102,
+      0.09005295766340776,
+      0.14359855191794846,
+      0.26234099952042955
+    ]
+  },
+  "heldout_production_buckets": [
+    {
+      "group": "absolute",
+      "bucket": 0,
+      "rows": 2602,
+      "ctr": 0.10607225211375865,
+      "low_rows": 97,
+      "high_rows": 2157,
+      "ctr_low": 0.0,
+      "ctr_high": 0.1186833565136764,
+      "teacher_mean": 1.6814008054219822,
+      "teacher_unadjusted_log_odds_slope": 0.4015706327233358
+    },
+    {
+      "group": "absolute",
+      "bucket": 1,
+      "rows": 5296,
+      "ctr": 0.07685045317220544,
+      "low_rows": 313,
+      "high_rows": 4045,
+      "ctr_low": 0.006389776357827476,
+      "ctr_high": 0.09394313967861558,
+      "teacher_mean": 1.410638573058135,
+      "teacher_unadjusted_log_odds_slope": 0.5880879456466854
+    },
+    {
+      "group": "absolute",
+      "bucket": 2,
+      "rows": 5505,
+      "ctr": 0.061943687556766575,
+      "low_rows": 379,
+      "high_rows": 4072,
+      "ctr_low": 0.005277044854881266,
+      "ctr_high": 0.07735756385068762,
+      "teacher_mean": 1.312267182904016,
+      "teacher_unadjusted_log_odds_slope": 0.7569536053330648
+    },
+    {
+      "group": "absolute",
+      "bucket": 3,
+      "rows": 12814,
+      "ctr": 0.04658966755111597,
+      "low_rows": 898,
+      "high_rows": 9271,
+      "ctr_low": 0.011135857461024499,
+      "ctr_high": 0.05598101607162118,
+      "teacher_mean": 1.215347061184971,
+      "teacher_unadjusted_log_odds_slope": 0.6770928581542165
+    },
+    {
+      "group": "absolute",
+      "bucket": 4,
+      "rows": 22455,
+      "ctr": 0.03593854375417502,
+      "low_rows": 1944,
+      "high_rows": 15261,
+      "ctr_low": 0.006687242798353909,
+      "ctr_high": 0.04691697791756766,
+      "teacher_mean": 0.9989381284205767,
+      "teacher_unadjusted_log_odds_slope": 0.7519447408387536
+    },
+    {
+      "group": "absolute",
+      "bucket": 5,
+      "rows": 36705,
+      "ctr": 0.02430186623075875,
+      "low_rows": 5667,
+      "high_rows": 20076,
+      "ctr_low": 0.005999647079583554,
+      "ctr_high": 0.035415421398685,
+      "teacher_mean": 0.5679721348152738,
+      "teacher_unadjusted_log_odds_slope": 0.7264698600932482
+    },
+    {
+      "group": "absolute",
+      "bucket": 6,
+      "rows": 52356,
+      "ctr": 0.016387806555122623,
+      "low_rows": 11366,
+      "high_rows": 21290,
+      "ctr_low": 0.003959176491289812,
+      "ctr_high": 0.027524659464537343,
+      "teacher_mean": 0.2241760377854081,
+      "teacher_unadjusted_log_odds_slope": 0.8767876250315466
+    },
+    {
+      "group": "absolute",
+      "bucket": 7,
+      "rows": 61108,
+      "ctr": 0.011896969300255286,
+      "low_rows": 17945,
+      "high_rows": 14817,
+      "ctr_low": 0.004179437169127891,
+      "ctr_high": 0.021529324424647365,
+      "teacher_mean": -0.08854532416047865,
+      "teacher_unadjusted_log_odds_slope": 0.7895019545801353
+    },
+    {
+      "group": "absolute",
+      "bucket": 8,
+      "rows": 41029,
+      "ctr": 0.009724828779643667,
+      "low_rows": 14903,
+      "high_rows": 5307,
+      "ctr_low": 0.0040260350265047306,
+      "ctr_high": 0.019031467872621066,
+      "teacher_mean": -0.2986005272347554,
+      "teacher_unadjusted_log_odds_slope": 0.7886339908501067
+    },
+    {
+      "group": "end",
+      "bucket": 0,
+      "rows": 3093,
+      "ctr": 0.18040737148399613,
+      "low_rows": 174,
+      "high_rows": 2306,
+      "ctr_low": 0.15517241379310345,
+      "ctr_high": 0.1769297484822203,
+      "teacher_mean": 1.3376283927102777,
+      "teacher_unadjusted_log_odds_slope": -0.2554900004998488
+    },
+    {
+      "group": "end",
+      "bucket": 1,
+      "rows": 2809,
+      "ctr": 0.030615877536489856,
+      "low_rows": 319,
+      "high_rows": 1875,
+      "ctr_low": 0.006269592476489028,
+      "ctr_high": 0.0416,
+      "teacher_mean": 1.1099125817012636,
+      "teacher_unadjusted_log_odds_slope": 0.5783563731283514
+    },
+    {
+      "group": "end",
+      "bucket": 2,
+      "rows": 2897,
+      "ctr": 0.20573006558508802,
+      "low_rows": 311,
+      "high_rows": 1976,
+      "ctr_low": 0.012861736334405145,
+      "ctr_high": 0.2965587044534413,
+      "teacher_mean": 1.246770689924959,
+      "teacher_unadjusted_log_odds_slope": 1.4505780479060497
+    },
+    {
+      "group": "end",
+      "bucket": 3,
+      "rows": 2753,
+      "ctr": 0.028332727933163823,
+      "low_rows": 317,
+      "high_rows": 1804,
+      "ctr_low": 0.0,
+      "ctr_high": 0.038802660753880266,
+      "teacher_mean": 1.1134083628262728,
+      "teacher_unadjusted_log_odds_slope": 0.6227429631862297
+    },
+    {
+      "group": "end",
+      "bucket": 4,
+      "rows": 10981,
+      "ctr": 0.02668245150714871,
+      "low_rows": 1335,
+      "high_rows": 7212,
+      "ctr_low": 0.0044943820224719105,
+      "ctr_high": 0.037298946200776485,
+      "teacher_mean": 1.07582882816409,
+      "teacher_unadjusted_log_odds_slope": 0.7819810099744426
+    },
+    {
+      "group": "end",
+      "bucket": 5,
+      "rows": 19642,
+      "ctr": 0.02443742999694532,
+      "low_rows": 2599,
+      "high_rows": 12367,
+      "ctr_low": 0.001923816852635629,
+      "ctr_high": 0.035174254063232796,
+      "teacher_mean": 0.8871279186634672,
+      "teacher_unadjusted_log_odds_slope": 0.9026408755901002
+    },
+    {
+      "group": "end",
+      "bucket": 6,
+      "rows": 197695,
+      "ctr": 0.016252307847947595,
+      "low_rows": 48457,
+      "high_rows": 68756,
+      "ctr_low": 0.004065460098644159,
+      "ctr_high": 0.02991738902786666,
+      "teacher_mean": 0.14580985743448308,
+      "teacher_unadjusted_log_odds_slope": 0.8375990538118594
+    }
+  ],
+  "repeat_audit": {
+    "repeated_user_item_pairs": 1409,
+    "rows": 2820,
+    "variable_position": 1399,
+    "variable_position_and_target": 28,
+    "pairs_within_day_variable_position_and_target": 19,
+    "median_time_between_first_and_last_seconds": 108032.0
+  },
+  "raw_production_tail_audit": {
+    "rows": 7690055,
+    "feeds": 98458,
+    "multi_positive_feeds": 32998,
+    "feeds_with_position_gaps": 84368,
+    "total_positive_targets": 170529,
+    "positive_targets_at_regime_specific_spike": 34699,
+    "candidate_rows_at_regime_specific_spike": 96044,
+    "heldout_positive_targets_at_regime_specific_spike": 8796,
+    "heldout_positive_targets": 42415,
+    "timestamp_quartiles_upper_inclusive": [
+      1788881440,
+      1789128704,
+      1789410816
+    ],
+    "timestamp_stability": [
+      {
+        "holdout": false,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 12433,
+        "positives": 3361,
+        "rate": 0.2703289632429824
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 11490,
+        "positives": 228,
+        "rate": 0.019843342036553524
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 6007,
+        "positives": 52,
+        "rate": 0.008656567338105544
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 5596,
+        "positives": 3160,
+        "rate": 0.5646890636168692
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 12207,
+        "positives": 3232,
+        "rate": 0.2647661178012616
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 11273,
+        "positives": 219,
+        "rate": 0.019426949347999645
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 6299,
+        "positives": 63,
+        "rate": 0.010001587553579933
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 5865,
+        "positives": 3351,
+        "rate": 0.5713554987212276
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 12309,
+        "positives": 3190,
+        "rate": 0.25915996425379806
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 11357,
+        "positives": 207,
+        "rate": 0.01822664436030642
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 6109,
+        "positives": 70,
+        "rate": 0.011458503846783435
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 5659,
+        "positives": 3169,
+        "rate": 0.5599929316133593
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 12377,
+        "positives": 3251,
+        "rate": 0.26266461985941664
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 11309,
+        "positives": 214,
+        "rate": 0.01892298169599434
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 6116,
+        "positives": 69,
+        "rate": 0.011281883584041858
+      },
+      {
+        "holdout": false,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 5639,
+        "positives": 3189,
+        "rate": 0.5655258024472424
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 4048,
+        "positives": 1086,
+        "rate": 0.2682806324110672
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 3737,
+        "positives": 74,
+        "rate": 0.019801980198019802
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 2127,
+        "positives": 20,
+        "rate": 0.009402914903620122
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 0,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 1970,
+        "positives": 1144,
+        "rate": 0.5807106598984771
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 4042,
+        "positives": 1102,
+        "rate": 0.272637308263236
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 3745,
+        "positives": 66,
+        "rate": 0.017623497997329773
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 2076,
+        "positives": 22,
+        "rate": 0.010597302504816955
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 1,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 1912,
+        "positives": 1087,
+        "rate": 0.5685146443514645
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 4132,
+        "positives": 1128,
+        "rate": 0.27299128751210067
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 3829,
+        "positives": 71,
+        "rate": 0.01854270044398015
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 2062,
+        "positives": 26,
+        "rate": 0.012609117361784675
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 2,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 1902,
+        "positives": 1114,
+        "rate": 0.5856992639327024
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": false,
+        "distance": 0,
+        "candidates": 4106,
+        "positives": 1088,
+        "rate": 0.26497808085728203
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": false,
+        "distance": 2,
+        "candidates": 3773,
+        "positives": 78,
+        "rate": 0.020673204346673735
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": true,
+        "distance": 0,
+        "candidates": 2008,
+        "positives": 29,
+        "rate": 0.01444223107569721
+      },
+      {
+        "holdout": true,
+        "timestamp_quartile": 3,
+        "max_pos_below_30": true,
+        "distance": 2,
+        "candidates": 1847,
+        "positives": 1047,
+        "rate": 0.5668651867893882
+      }
+    ],
+    "near_cutoff_stability": [
+      {
+        "holdout": false,
+        "max_pos": 25,
+        "distance": 0,
+        "candidates": 760,
+        "rate": 0.0013157894736842105
+      },
+      {
+        "holdout": false,
+        "max_pos": 25,
+        "distance": 2,
+        "candidates": 696,
+        "rate": 0.47126436781609193
+      },
+      {
+        "holdout": false,
+        "max_pos": 26,
+        "distance": 0,
+        "candidates": 740,
+        "rate": 0.006756756756756757
+      },
+      {
+        "holdout": false,
+        "max_pos": 26,
+        "distance": 2,
+        "candidates": 667,
+        "rate": 0.4302848575712144
+      },
+      {
+        "holdout": false,
+        "max_pos": 27,
+        "distance": 0,
+        "candidates": 683,
+        "rate": 0.01171303074670571
+      },
+      {
+        "holdout": false,
+        "max_pos": 27,
+        "distance": 2,
+        "candidates": 621,
+        "rate": 0.42028985507246375
+      },
+      {
+        "holdout": false,
+        "max_pos": 28,
+        "distance": 0,
+        "candidates": 632,
+        "rate": 0.004746835443037975
+      },
+      {
+        "holdout": false,
+        "max_pos": 28,
+        "distance": 2,
+        "candidates": 560,
+        "rate": 0.42678571428571427
+      },
+      {
+        "holdout": false,
+        "max_pos": 29,
+        "distance": 0,
+        "candidates": 731,
+        "rate": 0.03283173734610123
+      },
+      {
+        "holdout": false,
+        "max_pos": 29,
+        "distance": 2,
+        "candidates": 667,
+        "rate": 0.3793103448275862
+      },
+      {
+        "holdout": false,
+        "max_pos": 30,
+        "distance": 0,
+        "candidates": 1739,
+        "rate": 0.13571017826336976
+      },
+      {
+        "holdout": false,
+        "max_pos": 30,
+        "distance": 2,
+        "candidates": 1587,
+        "rate": 0.18273471959672338
+      },
+      {
+        "holdout": false,
+        "max_pos": 31,
+        "distance": 0,
+        "candidates": 547,
+        "rate": 0.4040219378427788
+      },
+      {
+        "holdout": false,
+        "max_pos": 31,
+        "distance": 2,
+        "candidates": 488,
+        "rate": 0.018442622950819672
+      },
+      {
+        "holdout": false,
+        "max_pos": 32,
+        "distance": 0,
+        "candidates": 538,
+        "rate": 0.3736059479553903
+      },
+      {
+        "holdout": false,
+        "max_pos": 32,
+        "distance": 2,
+        "candidates": 475,
+        "rate": 0.03368421052631579
+      },
+      {
+        "holdout": false,
+        "max_pos": 33,
+        "distance": 0,
+        "candidates": 545,
+        "rate": 0.4091743119266055
+      },
+      {
+        "holdout": false,
+        "max_pos": 33,
+        "distance": 2,
+        "candidates": 495,
+        "rate": 0.020202020202020204
+      },
+      {
+        "holdout": false,
+        "max_pos": 34,
+        "distance": 0,
+        "candidates": 511,
+        "rate": 0.40117416829745595
+      },
+      {
+        "holdout": false,
+        "max_pos": 34,
+        "distance": 2,
+        "candidates": 463,
+        "rate": 0.017278617710583154
+      },
+      {
+        "holdout": false,
+        "max_pos": 35,
+        "distance": 0,
+        "candidates": 520,
+        "rate": 0.4115384615384615
+      },
+      {
+        "holdout": false,
+        "max_pos": 35,
+        "distance": 2,
+        "candidates": 476,
+        "rate": 0.02100840336134454
+      },
+      {
+        "holdout": false,
+        "max_pos": 36,
+        "distance": 0,
+        "candidates": 534,
+        "rate": 0.3895131086142322
+      },
+      {
+        "holdout": false,
+        "max_pos": 36,
+        "distance": 2,
+        "candidates": 498,
+        "rate": 0.02610441767068273
+      },
+      {
+        "holdout": false,
+        "max_pos": 37,
+        "distance": 0,
+        "candidates": 475,
+        "rate": 0.3957894736842105
+      },
+      {
+        "holdout": false,
+        "max_pos": 37,
+        "distance": 2,
+        "candidates": 427,
+        "rate": 0.0234192037470726
+      },
+      {
+        "holdout": false,
+        "max_pos": 38,
+        "distance": 0,
+        "candidates": 488,
+        "rate": 0.38114754098360654
+      },
+      {
+        "holdout": false,
+        "max_pos": 38,
+        "distance": 2,
+        "candidates": 446,
+        "rate": 0.02242152466367713
+      },
+      {
+        "holdout": false,
+        "max_pos": 39,
+        "distance": 0,
+        "candidates": 505,
+        "rate": 0.3584158415841584
+      },
+      {
+        "holdout": false,
+        "max_pos": 39,
+        "distance": 2,
+        "candidates": 468,
+        "rate": 0.03205128205128205
+      },
+      {
+        "holdout": false,
+        "max_pos": 40,
+        "distance": 0,
+        "candidates": 505,
+        "rate": 0.40594059405940597
+      },
+      {
+        "holdout": false,
+        "max_pos": 40,
+        "distance": 2,
+        "candidates": 454,
+        "rate": 0.024229074889867842
+      },
+      {
+        "holdout": true,
+        "max_pos": 25,
+        "distance": 0,
+        "candidates": 243,
+        "rate": 0.012345679012345678
+      },
+      {
+        "holdout": true,
+        "max_pos": 25,
+        "distance": 2,
+        "candidates": 219,
+        "rate": 0.4383561643835616
+      },
+      {
+        "holdout": true,
+        "max_pos": 26,
+        "distance": 0,
+        "candidates": 220,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos": 26,
+        "distance": 2,
+        "candidates": 197,
+        "rate": 0.43147208121827413
+      },
+      {
+        "holdout": true,
+        "max_pos": 27,
+        "distance": 0,
+        "candidates": 241,
+        "rate": 0.008298755186721992
+      },
+      {
+        "holdout": true,
+        "max_pos": 27,
+        "distance": 2,
+        "candidates": 219,
+        "rate": 0.3881278538812785
+      },
+      {
+        "holdout": true,
+        "max_pos": 28,
+        "distance": 0,
+        "candidates": 212,
+        "rate": 0.0047169811320754715
+      },
+      {
+        "holdout": true,
+        "max_pos": 28,
+        "distance": 2,
+        "candidates": 191,
+        "rate": 0.43455497382198954
+      },
+      {
+        "holdout": true,
+        "max_pos": 29,
+        "distance": 0,
+        "candidates": 244,
+        "rate": 0.045081967213114756
+      },
+      {
+        "holdout": true,
+        "max_pos": 29,
+        "distance": 2,
+        "candidates": 224,
+        "rate": 0.36160714285714285
+      },
+      {
+        "holdout": true,
+        "max_pos": 30,
+        "distance": 0,
+        "candidates": 595,
+        "rate": 0.15126050420168066
+      },
+      {
+        "holdout": true,
+        "max_pos": 30,
+        "distance": 2,
+        "candidates": 541,
+        "rate": 0.14602587800369685
+      },
+      {
+        "holdout": true,
+        "max_pos": 31,
+        "distance": 0,
+        "candidates": 209,
+        "rate": 0.42105263157894735
+      },
+      {
+        "holdout": true,
+        "max_pos": 31,
+        "distance": 2,
+        "candidates": 187,
+        "rate": 0.0106951871657754
+      },
+      {
+        "holdout": true,
+        "max_pos": 32,
+        "distance": 0,
+        "candidates": 201,
+        "rate": 0.4527363184079602
+      },
+      {
+        "holdout": true,
+        "max_pos": 32,
+        "distance": 2,
+        "candidates": 182,
+        "rate": 0.038461538461538464
+      },
+      {
+        "holdout": true,
+        "max_pos": 33,
+        "distance": 0,
+        "candidates": 197,
+        "rate": 0.39593908629441626
+      },
+      {
+        "holdout": true,
+        "max_pos": 33,
+        "distance": 2,
+        "candidates": 188,
+        "rate": 0.0425531914893617
+      },
+      {
+        "holdout": true,
+        "max_pos": 34,
+        "distance": 0,
+        "candidates": 176,
+        "rate": 0.375
+      },
+      {
+        "holdout": true,
+        "max_pos": 34,
+        "distance": 2,
+        "candidates": 160,
+        "rate": 0.01875
+      },
+      {
+        "holdout": true,
+        "max_pos": 35,
+        "distance": 0,
+        "candidates": 192,
+        "rate": 0.3645833333333333
+      },
+      {
+        "holdout": true,
+        "max_pos": 35,
+        "distance": 2,
+        "candidates": 176,
+        "rate": 0.011363636363636364
+      },
+      {
+        "holdout": true,
+        "max_pos": 36,
+        "distance": 0,
+        "candidates": 154,
+        "rate": 0.38311688311688313
+      },
+      {
+        "holdout": true,
+        "max_pos": 36,
+        "distance": 2,
+        "candidates": 138,
+        "rate": 0.028985507246376812
+      },
+      {
+        "holdout": true,
+        "max_pos": 37,
+        "distance": 0,
+        "candidates": 160,
+        "rate": 0.4375
+      },
+      {
+        "holdout": true,
+        "max_pos": 37,
+        "distance": 2,
+        "candidates": 150,
+        "rate": 0.03333333333333333
+      },
+      {
+        "holdout": true,
+        "max_pos": 38,
+        "distance": 0,
+        "candidates": 181,
+        "rate": 0.4198895027624309
+      },
+      {
+        "holdout": true,
+        "max_pos": 38,
+        "distance": 2,
+        "candidates": 167,
+        "rate": 0.011976047904191617
+      },
+      {
+        "holdout": true,
+        "max_pos": 39,
+        "distance": 0,
+        "candidates": 148,
+        "rate": 0.39864864864864863
+      },
+      {
+        "holdout": true,
+        "max_pos": 39,
+        "distance": 2,
+        "candidates": 136,
+        "rate": 0.014705882352941176
+      },
+      {
+        "holdout": true,
+        "max_pos": 40,
+        "distance": 0,
+        "candidates": 157,
+        "rate": 0.37579617834394907
+      },
+      {
+        "holdout": true,
+        "max_pos": 40,
+        "distance": 2,
+        "candidates": 137,
+        "rate": 0.029197080291970802
+      }
+    ],
+    "bucket_rates": [
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 0,
+        "candidates": 7364,
+        "positives": 79,
+        "rate": 0.010727865290602934
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 1,
+        "candidates": 6736,
+        "positives": 414,
+        "rate": 0.061460807600950115
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 2,
+        "candidates": 7040,
+        "positives": 4922,
+        "rate": 0.6991477272727272
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 3,
+        "candidates": 6701,
+        "positives": 480,
+        "rate": 0.0716310998358454
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 4,
+        "candidates": 6709,
+        "positives": 613,
+        "rate": 0.09136980175883141
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 5,
+        "candidates": 5542,
+        "positives": 619,
+        "rate": 0.11169252977264525
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 0,
+        "distance": 6,
+        "candidates": 4139,
+        "positives": 468,
+        "rate": 0.11307079004590481
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 0,
+        "candidates": 9576,
+        "positives": 109,
+        "rate": 0.011382623224728487
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 1,
+        "candidates": 8501,
+        "positives": 444,
+        "rate": 0.052229149511822136
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 2,
+        "candidates": 8835,
+        "positives": 4826,
+        "rate": 0.546236559139785
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 3,
+        "candidates": 8440,
+        "positives": 375,
+        "rate": 0.04443127962085308
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 4,
+        "candidates": 8444,
+        "positives": 376,
+        "rate": 0.04452865940312648
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 5,
+        "candidates": 8428,
+        "positives": 399,
+        "rate": 0.0473421926910299
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 10,
+        "distance": 6,
+        "candidates": 8485,
+        "positives": 417,
+        "rate": 0.04914555097230407
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 0,
+        "candidates": 7591,
+        "positives": 66,
+        "rate": 0.008694506652614939
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 1,
+        "candidates": 6763,
+        "positives": 263,
+        "rate": 0.038888067425698655
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 2,
+        "candidates": 6884,
+        "positives": 3121,
+        "rate": 0.4533701336432307
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 3,
+        "candidates": 6785,
+        "positives": 219,
+        "rate": 0.03227708179808401
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 4,
+        "candidates": 6743,
+        "positives": 227,
+        "rate": 0.03366454100548717
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 5,
+        "candidates": 6726,
+        "positives": 237,
+        "rate": 0.0352363960749331
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 20,
+        "distance": 6,
+        "candidates": 6747,
+        "positives": 226,
+        "rate": 0.03349636875648437
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 0,
+        "candidates": 6402,
+        "positives": 2063,
+        "rate": 0.32224304904717277
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 1,
+        "candidates": 5814,
+        "positives": 347,
+        "rate": 0.059683522531819744
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 2,
+        "candidates": 5823,
+        "positives": 391,
+        "rate": 0.06714751846127426
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 3,
+        "candidates": 5799,
+        "positives": 136,
+        "rate": 0.023452319365407828
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 4,
+        "candidates": 5809,
+        "positives": 154,
+        "rate": 0.02651058702014116
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 5,
+        "candidates": 5800,
+        "positives": 128,
+        "rate": 0.022068965517241378
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 30,
+        "distance": 6,
+        "candidates": 5756,
+        "positives": 147,
+        "rate": 0.02553856845031272
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 0,
+        "candidates": 4537,
+        "positives": 1652,
+        "rate": 0.3641172581000661
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 1,
+        "candidates": 4153,
+        "positives": 106,
+        "rate": 0.02552371779436552
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 2,
+        "candidates": 4118,
+        "positives": 79,
+        "rate": 0.019184069936862554
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 3,
+        "candidates": 4094,
+        "positives": 84,
+        "rate": 0.02051783097215437
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 4,
+        "candidates": 4101,
+        "positives": 94,
+        "rate": 0.022921238722262864
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 5,
+        "candidates": 4113,
+        "positives": 95,
+        "rate": 0.023097495745198152
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 40,
+        "distance": 6,
+        "candidates": 4114,
+        "positives": 104,
+        "rate": 0.025279533300923675
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 0,
+        "candidates": 4055,
+        "positives": 1398,
+        "rate": 0.34475955610357584
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 1,
+        "candidates": 3706,
+        "positives": 78,
+        "rate": 0.021046950890447922
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 2,
+        "candidates": 3694,
+        "positives": 61,
+        "rate": 0.016513264753654576
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 3,
+        "candidates": 3712,
+        "positives": 72,
+        "rate": 0.01939655172413793
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 4,
+        "candidates": 3671,
+        "positives": 78,
+        "rate": 0.021247616453282485
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 5,
+        "candidates": 3692,
+        "positives": 61,
+        "rate": 0.016522210184182016
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 50,
+        "distance": 6,
+        "candidates": 3711,
+        "positives": 86,
+        "rate": 0.023174346537321477
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 0,
+        "candidates": 3351,
+        "positives": 1065,
+        "rate": 0.3178155774395703
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 1,
+        "candidates": 3100,
+        "positives": 52,
+        "rate": 0.016774193548387096
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 2,
+        "candidates": 3057,
+        "positives": 52,
+        "rate": 0.01701014066077854
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 3,
+        "candidates": 3052,
+        "positives": 44,
+        "rate": 0.014416775884665793
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 4,
+        "candidates": 3065,
+        "positives": 53,
+        "rate": 0.01729200652528548
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 5,
+        "candidates": 3056,
+        "positives": 52,
+        "rate": 0.017015706806282723
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 60,
+        "distance": 6,
+        "candidates": 3079,
+        "positives": 74,
+        "rate": 0.024033777200389735
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 0,
+        "candidates": 3018,
+        "positives": 871,
+        "rate": 0.2886017229953612
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 1,
+        "candidates": 2757,
+        "positives": 51,
+        "rate": 0.018498367791077257
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 2,
+        "candidates": 2773,
+        "positives": 47,
+        "rate": 0.01694915254237288
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 3,
+        "candidates": 2746,
+        "positives": 44,
+        "rate": 0.016023306627822288
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 4,
+        "candidates": 2759,
+        "positives": 50,
+        "rate": 0.01812250815512867
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 5,
+        "candidates": 2732,
+        "positives": 50,
+        "rate": 0.018301610541727673
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 70,
+        "distance": 6,
+        "candidates": 2762,
+        "positives": 40,
+        "rate": 0.01448225923244026
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 0,
+        "candidates": 2708,
+        "positives": 763,
+        "rate": 0.28175775480059084
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 1,
+        "candidates": 2479,
+        "positives": 33,
+        "rate": 0.013311819281968536
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 2,
+        "candidates": 2484,
+        "positives": 37,
+        "rate": 0.014895330112721417
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 3,
+        "candidates": 2482,
+        "positives": 31,
+        "rate": 0.01248992747784045
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 4,
+        "candidates": 2485,
+        "positives": 29,
+        "rate": 0.011670020120724347
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 5,
+        "candidates": 2490,
+        "positives": 30,
+        "rate": 0.012048192771084338
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 80,
+        "distance": 6,
+        "candidates": 2466,
+        "positives": 39,
+        "rate": 0.015815085158150853
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 0,
+        "candidates": 2252,
+        "positives": 555,
+        "rate": 0.2464476021314387
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 1,
+        "candidates": 2063,
+        "positives": 38,
+        "rate": 0.018419777023751818
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 2,
+        "candidates": 2086,
+        "positives": 30,
+        "rate": 0.014381591562799617
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 3,
+        "candidates": 2074,
+        "positives": 30,
+        "rate": 0.01446480231436837
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 4,
+        "candidates": 2072,
+        "positives": 30,
+        "rate": 0.01447876447876448
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 5,
+        "candidates": 2070,
+        "positives": 30,
+        "rate": 0.014492753623188406
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 90,
+        "distance": 6,
+        "candidates": 2060,
+        "positives": 25,
+        "rate": 0.012135922330097087
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 0,
+        "candidates": 2056,
+        "positives": 518,
+        "rate": 0.2519455252918288
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 1,
+        "candidates": 1890,
+        "positives": 23,
+        "rate": 0.01216931216931217
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 2,
+        "candidates": 1865,
+        "positives": 21,
+        "rate": 0.011260053619302948
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 3,
+        "candidates": 1870,
+        "positives": 24,
+        "rate": 0.012834224598930482
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 4,
+        "candidates": 1902,
+        "positives": 18,
+        "rate": 0.00946372239747634
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 5,
+        "candidates": 1867,
+        "positives": 21,
+        "rate": 0.011247991430101767
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 100,
+        "distance": 6,
+        "candidates": 1884,
+        "positives": 25,
+        "rate": 0.01326963906581741
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 0,
+        "candidates": 1834,
+        "positives": 433,
+        "rate": 0.2360959651035987
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 1,
+        "candidates": 1692,
+        "positives": 24,
+        "rate": 0.014184397163120567
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 2,
+        "candidates": 1691,
+        "positives": 18,
+        "rate": 0.010644589000591367
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 3,
+        "candidates": 1699,
+        "positives": 17,
+        "rate": 0.010005885815185403
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 4,
+        "candidates": 1695,
+        "positives": 20,
+        "rate": 0.011799410029498525
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 5,
+        "candidates": 1683,
+        "positives": 24,
+        "rate": 0.0142602495543672
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 110,
+        "distance": 6,
+        "candidates": 1711,
+        "positives": 23,
+        "rate": 0.013442431326709527
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 0,
+        "candidates": 1564,
+        "positives": 406,
+        "rate": 0.2595907928388747
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 1,
+        "candidates": 1447,
+        "positives": 18,
+        "rate": 0.01243953006219765
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 2,
+        "candidates": 1443,
+        "positives": 10,
+        "rate": 0.00693000693000693
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 3,
+        "candidates": 1451,
+        "positives": 19,
+        "rate": 0.013094417643004824
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 4,
+        "candidates": 1452,
+        "positives": 14,
+        "rate": 0.009641873278236915
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 5,
+        "candidates": 1448,
+        "positives": 16,
+        "rate": 0.011049723756906077
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 120,
+        "distance": 6,
+        "candidates": 1457,
+        "positives": 18,
+        "rate": 0.012354152367879203
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 0,
+        "candidates": 1447,
+        "positives": 356,
+        "rate": 0.2460262612301313
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 1,
+        "candidates": 1341,
+        "positives": 21,
+        "rate": 0.015659955257270694
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 2,
+        "candidates": 1345,
+        "positives": 12,
+        "rate": 0.008921933085501859
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 3,
+        "candidates": 1325,
+        "positives": 19,
+        "rate": 0.014339622641509434
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 4,
+        "candidates": 1339,
+        "positives": 16,
+        "rate": 0.01194921583271098
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 5,
+        "candidates": 1332,
+        "positives": 11,
+        "rate": 0.008258258258258258
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 130,
+        "distance": 6,
+        "candidates": 1338,
+        "positives": 16,
+        "rate": 0.01195814648729447
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 0,
+        "candidates": 1336,
+        "positives": 270,
+        "rate": 0.20209580838323354
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 1,
+        "candidates": 1253,
+        "positives": 15,
+        "rate": 0.011971268954509178
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 2,
+        "candidates": 1235,
+        "positives": 13,
+        "rate": 0.010526315789473684
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 3,
+        "candidates": 1237,
+        "positives": 9,
+        "rate": 0.007275666936135812
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 4,
+        "candidates": 1231,
+        "positives": 14,
+        "rate": 0.011372867587327376
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 5,
+        "candidates": 1225,
+        "positives": 7,
+        "rate": 0.005714285714285714
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 140,
+        "distance": 6,
+        "candidates": 1229,
+        "positives": 13,
+        "rate": 0.010577705451586655
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 0,
+        "candidates": 1197,
+        "positives": 268,
+        "rate": 0.22389306599832914
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 1,
+        "candidates": 1126,
+        "positives": 10,
+        "rate": 0.008880994671403197
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 2,
+        "candidates": 1112,
+        "positives": 12,
+        "rate": 0.01079136690647482
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 3,
+        "candidates": 1121,
+        "positives": 10,
+        "rate": 0.008920606601248885
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 4,
+        "candidates": 1113,
+        "positives": 12,
+        "rate": 0.01078167115902965
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 5,
+        "candidates": 1112,
+        "positives": 11,
+        "rate": 0.009892086330935251
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 150,
+        "distance": 6,
+        "candidates": 1117,
+        "positives": 7,
+        "rate": 0.006266786034019696
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 0,
+        "candidates": 1049,
+        "positives": 230,
+        "rate": 0.219256434699714
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 1,
+        "candidates": 968,
+        "positives": 6,
+        "rate": 0.006198347107438017
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 2,
+        "candidates": 972,
+        "positives": 5,
+        "rate": 0.0051440329218107
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 3,
+        "candidates": 976,
+        "positives": 5,
+        "rate": 0.005122950819672131
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 4,
+        "candidates": 982,
+        "positives": 8,
+        "rate": 0.008146639511201629
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 5,
+        "candidates": 985,
+        "positives": 10,
+        "rate": 0.01015228426395939
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 160,
+        "distance": 6,
+        "candidates": 975,
+        "positives": 4,
+        "rate": 0.0041025641025641026
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 0,
+        "candidates": 1032,
+        "positives": 219,
+        "rate": 0.21220930232558138
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 1,
+        "candidates": 952,
+        "positives": 8,
+        "rate": 0.008403361344537815
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 2,
+        "candidates": 961,
+        "positives": 10,
+        "rate": 0.01040582726326743
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 3,
+        "candidates": 958,
+        "positives": 7,
+        "rate": 0.007306889352818371
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 4,
+        "candidates": 964,
+        "positives": 10,
+        "rate": 0.01037344398340249
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 5,
+        "candidates": 965,
+        "positives": 3,
+        "rate": 0.0031088082901554403
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 170,
+        "distance": 6,
+        "candidates": 965,
+        "positives": 7,
+        "rate": 0.007253886010362694
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 0,
+        "candidates": 895,
+        "positives": 172,
+        "rate": 0.19217877094972066
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 1,
+        "candidates": 832,
+        "positives": 4,
+        "rate": 0.004807692307692308
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 2,
+        "candidates": 829,
+        "positives": 3,
+        "rate": 0.0036188178528347406
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 3,
+        "candidates": 812,
+        "positives": 5,
+        "rate": 0.006157635467980296
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 4,
+        "candidates": 822,
+        "positives": 5,
+        "rate": 0.006082725060827251
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 5,
+        "candidates": 825,
+        "positives": 5,
+        "rate": 0.006060606060606061
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 180,
+        "distance": 6,
+        "candidates": 832,
+        "positives": 6,
+        "rate": 0.007211538461538462
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 0,
+        "candidates": 869,
+        "positives": 167,
+        "rate": 0.19217491369390102
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 1,
+        "candidates": 812,
+        "positives": 1,
+        "rate": 0.0012315270935960591
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 2,
+        "candidates": 822,
+        "positives": 4,
+        "rate": 0.004866180048661801
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 3,
+        "candidates": 822,
+        "positives": 2,
+        "rate": 0.0024330900243309003
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 4,
+        "candidates": 812,
+        "positives": 6,
+        "rate": 0.007389162561576354
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 5,
+        "candidates": 813,
+        "positives": 3,
+        "rate": 0.0036900369003690036
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 190,
+        "distance": 6,
+        "candidates": 806,
+        "positives": 3,
+        "rate": 0.0037220843672456576
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 0,
+        "candidates": 794,
+        "positives": 159,
+        "rate": 0.20025188916876574
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 1,
+        "candidates": 730,
+        "positives": 5,
+        "rate": 0.00684931506849315
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 2,
+        "candidates": 743,
+        "positives": 2,
+        "rate": 0.0026917900403768506
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 3,
+        "candidates": 746,
+        "positives": 5,
+        "rate": 0.006702412868632708
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 4,
+        "candidates": 743,
+        "positives": 4,
+        "rate": 0.005383580080753701
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 5,
+        "candidates": 743,
+        "positives": 8,
+        "rate": 0.010767160161507403
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 200,
+        "distance": 6,
+        "candidates": 735,
+        "positives": 6,
+        "rate": 0.00816326530612245
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 0,
+        "candidates": 734,
+        "positives": 152,
+        "rate": 0.20708446866485014
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 1,
+        "candidates": 675,
+        "positives": 8,
+        "rate": 0.011851851851851851
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 2,
+        "candidates": 684,
+        "positives": 4,
+        "rate": 0.005847953216374269
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 3,
+        "candidates": 686,
+        "positives": 3,
+        "rate": 0.004373177842565598
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 4,
+        "candidates": 681,
+        "positives": 5,
+        "rate": 0.007342143906020558
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 5,
+        "candidates": 681,
+        "positives": 1,
+        "rate": 0.0014684287812041115
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 210,
+        "distance": 6,
+        "candidates": 689,
+        "positives": 5,
+        "rate": 0.00725689404934688
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 0,
+        "candidates": 728,
+        "positives": 143,
+        "rate": 0.19642857142857142
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 1,
+        "candidates": 684,
+        "positives": 5,
+        "rate": 0.007309941520467836
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 2,
+        "candidates": 697,
+        "positives": 6,
+        "rate": 0.00860832137733142
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 3,
+        "candidates": 678,
+        "positives": 7,
+        "rate": 0.01032448377581121
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 4,
+        "candidates": 678,
+        "positives": 10,
+        "rate": 0.014749262536873156
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 5,
+        "candidates": 684,
+        "positives": 4,
+        "rate": 0.005847953216374269
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 220,
+        "distance": 6,
+        "candidates": 683,
+        "positives": 2,
+        "rate": 0.0029282576866764276
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 0,
+        "candidates": 714,
+        "positives": 129,
+        "rate": 0.18067226890756302
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 1,
+        "candidates": 659,
+        "positives": 6,
+        "rate": 0.009104704097116844
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 2,
+        "candidates": 664,
+        "positives": 5,
+        "rate": 0.007530120481927711
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 3,
+        "candidates": 667,
+        "positives": 5,
+        "rate": 0.0074962518740629685
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 4,
+        "candidates": 662,
+        "positives": 2,
+        "rate": 0.0030211480362537764
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 5,
+        "candidates": 672,
+        "positives": 3,
+        "rate": 0.004464285714285714
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 230,
+        "distance": 6,
+        "candidates": 678,
+        "positives": 6,
+        "rate": 0.008849557522123894
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 0,
+        "candidates": 738,
+        "positives": 126,
+        "rate": 0.17073170731707318
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 1,
+        "candidates": 692,
+        "positives": 6,
+        "rate": 0.008670520231213872
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 2,
+        "candidates": 701,
+        "positives": 3,
+        "rate": 0.0042796005706134095
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 3,
+        "candidates": 696,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 4,
+        "candidates": 709,
+        "positives": 4,
+        "rate": 0.005641748942172073
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 5,
+        "candidates": 699,
+        "positives": 7,
+        "rate": 0.010014306151645207
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 240,
+        "distance": 6,
+        "candidates": 692,
+        "positives": 5,
+        "rate": 0.0072254335260115606
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 0,
+        "candidates": 810,
+        "positives": 135,
+        "rate": 0.16666666666666666
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 1,
+        "candidates": 773,
+        "positives": 7,
+        "rate": 0.009055627425614488
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 2,
+        "candidates": 756,
+        "positives": 3,
+        "rate": 0.003968253968253968
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 3,
+        "candidates": 759,
+        "positives": 7,
+        "rate": 0.00922266139657444
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 4,
+        "candidates": 758,
+        "positives": 8,
+        "rate": 0.010554089709762533
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 5,
+        "candidates": 761,
+        "positives": 9,
+        "rate": 0.011826544021024968
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 250,
+        "distance": 6,
+        "candidates": 758,
+        "positives": 5,
+        "rate": 0.006596306068601583
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 0,
+        "candidates": 909,
+        "positives": 152,
+        "rate": 0.16721672167216722
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 1,
+        "candidates": 848,
+        "positives": 6,
+        "rate": 0.007075471698113208
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 2,
+        "candidates": 851,
+        "positives": 4,
+        "rate": 0.004700352526439483
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 3,
+        "candidates": 842,
+        "positives": 4,
+        "rate": 0.004750593824228029
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 4,
+        "candidates": 865,
+        "positives": 5,
+        "rate": 0.005780346820809248
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 5,
+        "candidates": 849,
+        "positives": 6,
+        "rate": 0.007067137809187279
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 260,
+        "distance": 6,
+        "candidates": 855,
+        "positives": 5,
+        "rate": 0.005847953216374269
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 0,
+        "candidates": 1025,
+        "positives": 149,
+        "rate": 0.14536585365853658
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 1,
+        "candidates": 961,
+        "positives": 4,
+        "rate": 0.004162330905306972
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 2,
+        "candidates": 959,
+        "positives": 15,
+        "rate": 0.01564129301355579
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 3,
+        "candidates": 949,
+        "positives": 8,
+        "rate": 0.008429926238145416
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 4,
+        "candidates": 956,
+        "positives": 6,
+        "rate": 0.006276150627615063
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 5,
+        "candidates": 958,
+        "positives": 4,
+        "rate": 0.0041753653444676405
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 270,
+        "distance": 6,
+        "candidates": 964,
+        "positives": 6,
+        "rate": 0.006224066390041493
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 0,
+        "candidates": 1354,
+        "positives": 197,
+        "rate": 0.14549483013293943
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 1,
+        "candidates": 1272,
+        "positives": 6,
+        "rate": 0.0047169811320754715
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 2,
+        "candidates": 1264,
+        "positives": 11,
+        "rate": 0.00870253164556962
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 3,
+        "candidates": 1269,
+        "positives": 8,
+        "rate": 0.006304176516942475
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 4,
+        "candidates": 1272,
+        "positives": 8,
+        "rate": 0.006289308176100629
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 5,
+        "candidates": 1265,
+        "positives": 5,
+        "rate": 0.003952569169960474
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 280,
+        "distance": 6,
+        "candidates": 1252,
+        "positives": 7,
+        "rate": 0.005591054313099041
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 0,
+        "candidates": 1918,
+        "positives": 286,
+        "rate": 0.14911366006256518
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 1,
+        "candidates": 1814,
+        "positives": 20,
+        "rate": 0.011025358324145534
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 2,
+        "candidates": 1800,
+        "positives": 10,
+        "rate": 0.005555555555555556
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 3,
+        "candidates": 1809,
+        "positives": 15,
+        "rate": 0.008291873963515755
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 4,
+        "candidates": 1790,
+        "positives": 16,
+        "rate": 0.008938547486033519
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 5,
+        "candidates": 1804,
+        "positives": 20,
+        "rate": 0.011086474501108648
+      },
+      {
+        "holdout": false,
+        "max_pos_begins": 290,
+        "distance": 6,
+        "candidates": 1791,
+        "positives": 21,
+        "rate": 0.011725293132328308
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 0,
+        "candidates": 2521,
+        "positives": 26,
+        "rate": 0.010313367711225704
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 1,
+        "candidates": 2315,
+        "positives": 140,
+        "rate": 0.06047516198704104
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 2,
+        "candidates": 2409,
+        "positives": 1737,
+        "rate": 0.7210460772104608
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 3,
+        "candidates": 2285,
+        "positives": 158,
+        "rate": 0.06914660831509847
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 4,
+        "candidates": 2312,
+        "positives": 195,
+        "rate": 0.08434256055363322
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 5,
+        "candidates": 1889,
+        "positives": 179,
+        "rate": 0.09475913181577554
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 0,
+        "distance": 6,
+        "candidates": 1469,
+        "positives": 160,
+        "rate": 0.10891763104152484
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 0,
+        "candidates": 3225,
+        "positives": 46,
+        "rate": 0.014263565891472868
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 1,
+        "candidates": 2848,
+        "positives": 180,
+        "rate": 0.06320224719101124
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 2,
+        "candidates": 2933,
+        "positives": 1618,
+        "rate": 0.5516535969996591
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 3,
+        "candidates": 2863,
+        "positives": 133,
+        "rate": 0.04645476772616137
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 4,
+        "candidates": 2833,
+        "positives": 112,
+        "rate": 0.039534062830921285
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 5,
+        "candidates": 2834,
+        "positives": 129,
+        "rate": 0.04551870148200424
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 10,
+        "distance": 6,
+        "candidates": 2816,
+        "positives": 129,
+        "rate": 0.04580965909090909
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 0,
+        "candidates": 2527,
+        "positives": 25,
+        "rate": 0.009893153937475268
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 1,
+        "candidates": 2265,
+        "positives": 89,
+        "rate": 0.039293598233995586
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 2,
+        "candidates": 2289,
+        "positives": 1037,
+        "rate": 0.45303626037570993
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 3,
+        "candidates": 2246,
+        "positives": 94,
+        "rate": 0.041852181656277826
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 4,
+        "candidates": 2250,
+        "positives": 70,
+        "rate": 0.03111111111111111
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 5,
+        "candidates": 2238,
+        "positives": 77,
+        "rate": 0.034405719392314564
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 20,
+        "distance": 6,
+        "candidates": 2233,
+        "positives": 67,
+        "rate": 0.03000447828034035
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 0,
+        "candidates": 2213,
+        "positives": 747,
+        "rate": 0.3375508359692725
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 1,
+        "candidates": 2002,
+        "positives": 131,
+        "rate": 0.06543456543456544
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 2,
+        "candidates": 2025,
+        "positives": 114,
+        "rate": 0.056296296296296296
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 3,
+        "candidates": 2024,
+        "positives": 48,
+        "rate": 0.023715415019762844
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 4,
+        "candidates": 2004,
+        "positives": 56,
+        "rate": 0.027944111776447105
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 5,
+        "candidates": 2000,
+        "positives": 44,
+        "rate": 0.022
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 30,
+        "distance": 6,
+        "candidates": 2000,
+        "positives": 47,
+        "rate": 0.0235
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 0,
+        "candidates": 1516,
+        "positives": 560,
+        "rate": 0.36939313984168864
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 1,
+        "candidates": 1378,
+        "positives": 31,
+        "rate": 0.022496371552975326
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 2,
+        "candidates": 1376,
+        "positives": 34,
+        "rate": 0.024709302325581394
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 3,
+        "candidates": 1373,
+        "positives": 30,
+        "rate": 0.021849963583394028
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 4,
+        "candidates": 1369,
+        "positives": 29,
+        "rate": 0.021183345507669833
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 5,
+        "candidates": 1383,
+        "positives": 25,
+        "rate": 0.018076644974692697
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 40,
+        "distance": 6,
+        "candidates": 1354,
+        "positives": 23,
+        "rate": 0.016986706056129987
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 0,
+        "candidates": 1210,
+        "positives": 398,
+        "rate": 0.32892561983471075
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 1,
+        "candidates": 1123,
+        "positives": 24,
+        "rate": 0.0213713268032057
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 2,
+        "candidates": 1101,
+        "positives": 19,
+        "rate": 0.01725703905540418
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 3,
+        "candidates": 1108,
+        "positives": 17,
+        "rate": 0.015342960288808664
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 4,
+        "candidates": 1100,
+        "positives": 21,
+        "rate": 0.019090909090909092
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 5,
+        "candidates": 1080,
+        "positives": 28,
+        "rate": 0.025925925925925925
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 50,
+        "distance": 6,
+        "candidates": 1097,
+        "positives": 25,
+        "rate": 0.022789425706472195
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 0,
+        "candidates": 1076,
+        "positives": 364,
+        "rate": 0.3382899628252788
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 1,
+        "candidates": 981,
+        "positives": 20,
+        "rate": 0.020387359836901122
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 2,
+        "candidates": 984,
+        "positives": 18,
+        "rate": 0.018292682926829267
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 3,
+        "candidates": 991,
+        "positives": 13,
+        "rate": 0.013118062563067608
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 4,
+        "candidates": 985,
+        "positives": 17,
+        "rate": 0.017258883248730966
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 5,
+        "candidates": 987,
+        "positives": 17,
+        "rate": 0.017223910840932118
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 60,
+        "distance": 6,
+        "candidates": 984,
+        "positives": 18,
+        "rate": 0.018292682926829267
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 0,
+        "candidates": 977,
+        "positives": 273,
+        "rate": 0.27942681678607983
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 1,
+        "candidates": 892,
+        "positives": 11,
+        "rate": 0.01233183856502242
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 2,
+        "candidates": 899,
+        "positives": 10,
+        "rate": 0.011123470522803115
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 3,
+        "candidates": 894,
+        "positives": 19,
+        "rate": 0.021252796420581657
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 4,
+        "candidates": 901,
+        "positives": 15,
+        "rate": 0.016648168701442843
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 5,
+        "candidates": 891,
+        "positives": 11,
+        "rate": 0.012345679012345678
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 70,
+        "distance": 6,
+        "candidates": 892,
+        "positives": 14,
+        "rate": 0.01569506726457399
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 0,
+        "candidates": 892,
+        "positives": 257,
+        "rate": 0.2881165919282511
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 1,
+        "candidates": 810,
+        "positives": 10,
+        "rate": 0.012345679012345678
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 2,
+        "candidates": 829,
+        "positives": 19,
+        "rate": 0.022919179734620022
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 3,
+        "candidates": 824,
+        "positives": 14,
+        "rate": 0.01699029126213592
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 4,
+        "candidates": 825,
+        "positives": 12,
+        "rate": 0.014545454545454545
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 5,
+        "candidates": 816,
+        "positives": 17,
+        "rate": 0.020833333333333332
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 80,
+        "distance": 6,
+        "candidates": 805,
+        "positives": 5,
+        "rate": 0.006211180124223602
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 0,
+        "candidates": 768,
+        "positives": 219,
+        "rate": 0.28515625
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 1,
+        "candidates": 715,
+        "positives": 12,
+        "rate": 0.016783216783216783
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 2,
+        "candidates": 717,
+        "positives": 11,
+        "rate": 0.015341701534170154
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 3,
+        "candidates": 715,
+        "positives": 4,
+        "rate": 0.005594405594405594
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 4,
+        "candidates": 701,
+        "positives": 9,
+        "rate": 0.012838801711840228
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 5,
+        "candidates": 712,
+        "positives": 7,
+        "rate": 0.009831460674157303
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 90,
+        "distance": 6,
+        "candidates": 710,
+        "positives": 15,
+        "rate": 0.02112676056338028
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 0,
+        "candidates": 680,
+        "positives": 169,
+        "rate": 0.2485294117647059
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 1,
+        "candidates": 622,
+        "positives": 8,
+        "rate": 0.012861736334405145
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 2,
+        "candidates": 637,
+        "positives": 3,
+        "rate": 0.004709576138147566
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 3,
+        "candidates": 622,
+        "positives": 7,
+        "rate": 0.011254019292604502
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 4,
+        "candidates": 630,
+        "positives": 12,
+        "rate": 0.01904761904761905
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 5,
+        "candidates": 627,
+        "positives": 9,
+        "rate": 0.014354066985645933
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 100,
+        "distance": 6,
+        "candidates": 629,
+        "positives": 10,
+        "rate": 0.01589825119236884
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 0,
+        "candidates": 578,
+        "positives": 151,
+        "rate": 0.26124567474048443
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 1,
+        "candidates": 534,
+        "positives": 8,
+        "rate": 0.0149812734082397
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 2,
+        "candidates": 526,
+        "positives": 4,
+        "rate": 0.0076045627376425855
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 3,
+        "candidates": 526,
+        "positives": 4,
+        "rate": 0.0076045627376425855
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 4,
+        "candidates": 514,
+        "positives": 6,
+        "rate": 0.011673151750972763
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 5,
+        "candidates": 534,
+        "positives": 8,
+        "rate": 0.0149812734082397
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 110,
+        "distance": 6,
+        "candidates": 527,
+        "positives": 2,
+        "rate": 0.003795066413662239
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 0,
+        "candidates": 522,
+        "positives": 137,
+        "rate": 0.2624521072796935
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 1,
+        "candidates": 477,
+        "positives": 6,
+        "rate": 0.012578616352201259
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 2,
+        "candidates": 480,
+        "positives": 8,
+        "rate": 0.016666666666666666
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 3,
+        "candidates": 483,
+        "positives": 4,
+        "rate": 0.008281573498964804
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 4,
+        "candidates": 491,
+        "positives": 4,
+        "rate": 0.008146639511201629
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 5,
+        "candidates": 487,
+        "positives": 4,
+        "rate": 0.008213552361396304
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 120,
+        "distance": 6,
+        "candidates": 475,
+        "positives": 3,
+        "rate": 0.00631578947368421
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 0,
+        "candidates": 477,
+        "positives": 112,
+        "rate": 0.2348008385744235
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 1,
+        "candidates": 437,
+        "positives": 3,
+        "rate": 0.006864988558352402
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 2,
+        "candidates": 437,
+        "positives": 4,
+        "rate": 0.009153318077803204
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 3,
+        "candidates": 444,
+        "positives": 2,
+        "rate": 0.0045045045045045045
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 4,
+        "candidates": 436,
+        "positives": 4,
+        "rate": 0.009174311926605505
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 5,
+        "candidates": 437,
+        "positives": 9,
+        "rate": 0.020594965675057208
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 130,
+        "distance": 6,
+        "candidates": 436,
+        "positives": 3,
+        "rate": 0.006880733944954129
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 0,
+        "candidates": 447,
+        "positives": 95,
+        "rate": 0.21252796420581654
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 1,
+        "candidates": 414,
+        "positives": 3,
+        "rate": 0.007246376811594203
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 2,
+        "candidates": 411,
+        "positives": 4,
+        "rate": 0.009732360097323601
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 3,
+        "candidates": 406,
+        "positives": 6,
+        "rate": 0.014778325123152709
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 4,
+        "candidates": 403,
+        "positives": 5,
+        "rate": 0.01240694789081886
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 5,
+        "candidates": 418,
+        "positives": 3,
+        "rate": 0.007177033492822967
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 140,
+        "distance": 6,
+        "candidates": 411,
+        "positives": 2,
+        "rate": 0.004866180048661801
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 0,
+        "candidates": 409,
+        "positives": 103,
+        "rate": 0.25183374083129584
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 1,
+        "candidates": 377,
+        "positives": 5,
+        "rate": 0.013262599469496022
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 2,
+        "candidates": 383,
+        "positives": 6,
+        "rate": 0.015665796344647518
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 3,
+        "candidates": 379,
+        "positives": 3,
+        "rate": 0.0079155672823219
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 4,
+        "candidates": 376,
+        "positives": 7,
+        "rate": 0.018617021276595744
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 5,
+        "candidates": 381,
+        "positives": 1,
+        "rate": 0.0026246719160104987
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 150,
+        "distance": 6,
+        "candidates": 387,
+        "positives": 3,
+        "rate": 0.007751937984496124
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 0,
+        "candidates": 364,
+        "positives": 82,
+        "rate": 0.22527472527472528
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 1,
+        "candidates": 339,
+        "positives": 2,
+        "rate": 0.0058997050147492625
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 2,
+        "candidates": 340,
+        "positives": 4,
+        "rate": 0.011764705882352941
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 3,
+        "candidates": 337,
+        "positives": 8,
+        "rate": 0.02373887240356083
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 4,
+        "candidates": 342,
+        "positives": 1,
+        "rate": 0.0029239766081871343
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 5,
+        "candidates": 339,
+        "positives": 1,
+        "rate": 0.0029498525073746312
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 160,
+        "distance": 6,
+        "candidates": 328,
+        "positives": 5,
+        "rate": 0.01524390243902439
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 0,
+        "candidates": 317,
+        "positives": 64,
+        "rate": 0.20189274447949526
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 1,
+        "candidates": 294,
+        "positives": 1,
+        "rate": 0.003401360544217687
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 2,
+        "candidates": 297,
+        "positives": 2,
+        "rate": 0.006734006734006734
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 3,
+        "candidates": 295,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 4,
+        "candidates": 297,
+        "positives": 1,
+        "rate": 0.003367003367003367
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 5,
+        "candidates": 292,
+        "positives": 3,
+        "rate": 0.010273972602739725
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 170,
+        "distance": 6,
+        "candidates": 295,
+        "positives": 3,
+        "rate": 0.010169491525423728
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 0,
+        "candidates": 298,
+        "positives": 62,
+        "rate": 0.2080536912751678
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 1,
+        "candidates": 285,
+        "positives": 3,
+        "rate": 0.010526315789473684
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 2,
+        "candidates": 276,
+        "positives": 3,
+        "rate": 0.010869565217391304
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 3,
+        "candidates": 282,
+        "positives": 1,
+        "rate": 0.0035460992907801418
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 4,
+        "candidates": 284,
+        "positives": 2,
+        "rate": 0.007042253521126761
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 5,
+        "candidates": 276,
+        "positives": 1,
+        "rate": 0.0036231884057971015
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 180,
+        "distance": 6,
+        "candidates": 280,
+        "positives": 1,
+        "rate": 0.0035714285714285713
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 0,
+        "candidates": 282,
+        "positives": 60,
+        "rate": 0.2127659574468085
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 1,
+        "candidates": 264,
+        "positives": 3,
+        "rate": 0.011363636363636364
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 2,
+        "candidates": 262,
+        "positives": 2,
+        "rate": 0.007633587786259542
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 3,
+        "candidates": 261,
+        "positives": 4,
+        "rate": 0.01532567049808429
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 4,
+        "candidates": 259,
+        "positives": 1,
+        "rate": 0.003861003861003861
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 5,
+        "candidates": 267,
+        "positives": 3,
+        "rate": 0.011235955056179775
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 190,
+        "distance": 6,
+        "candidates": 266,
+        "positives": 3,
+        "rate": 0.011278195488721804
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 0,
+        "candidates": 274,
+        "positives": 54,
+        "rate": 0.19708029197080293
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 1,
+        "candidates": 259,
+        "positives": 1,
+        "rate": 0.003861003861003861
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 2,
+        "candidates": 259,
+        "positives": 1,
+        "rate": 0.003861003861003861
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 3,
+        "candidates": 261,
+        "positives": 1,
+        "rate": 0.0038314176245210726
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 4,
+        "candidates": 256,
+        "positives": 6,
+        "rate": 0.0234375
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 5,
+        "candidates": 259,
+        "positives": 3,
+        "rate": 0.011583011583011582
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 200,
+        "distance": 6,
+        "candidates": 251,
+        "positives": 4,
+        "rate": 0.01593625498007968
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 0,
+        "candidates": 259,
+        "positives": 55,
+        "rate": 0.21235521235521235
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 1,
+        "candidates": 243,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 2,
+        "candidates": 243,
+        "positives": 3,
+        "rate": 0.012345679012345678
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 3,
+        "candidates": 243,
+        "positives": 1,
+        "rate": 0.00411522633744856
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 4,
+        "candidates": 243,
+        "positives": 1,
+        "rate": 0.00411522633744856
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 5,
+        "candidates": 244,
+        "positives": 2,
+        "rate": 0.00819672131147541
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 210,
+        "distance": 6,
+        "candidates": 241,
+        "positives": 2,
+        "rate": 0.008298755186721992
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 0,
+        "candidates": 242,
+        "positives": 42,
+        "rate": 0.17355371900826447
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 1,
+        "candidates": 224,
+        "positives": 2,
+        "rate": 0.008928571428571428
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 2,
+        "candidates": 232,
+        "positives": 4,
+        "rate": 0.017241379310344827
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 3,
+        "candidates": 224,
+        "positives": 1,
+        "rate": 0.004464285714285714
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 4,
+        "candidates": 224,
+        "positives": 1,
+        "rate": 0.004464285714285714
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 5,
+        "candidates": 226,
+        "positives": 2,
+        "rate": 0.008849557522123894
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 220,
+        "distance": 6,
+        "candidates": 224,
+        "positives": 2,
+        "rate": 0.008928571428571428
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 0,
+        "candidates": 248,
+        "positives": 34,
+        "rate": 0.13709677419354838
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 1,
+        "candidates": 236,
+        "positives": 2,
+        "rate": 0.00847457627118644
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 2,
+        "candidates": 233,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 3,
+        "candidates": 237,
+        "positives": 1,
+        "rate": 0.004219409282700422
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 4,
+        "candidates": 241,
+        "positives": 1,
+        "rate": 0.004149377593360996
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 5,
+        "candidates": 237,
+        "positives": 2,
+        "rate": 0.008438818565400843
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 230,
+        "distance": 6,
+        "candidates": 235,
+        "positives": 1,
+        "rate": 0.00425531914893617
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 0,
+        "candidates": 269,
+        "positives": 47,
+        "rate": 0.17472118959107807
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 1,
+        "candidates": 250,
+        "positives": 4,
+        "rate": 0.016
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 2,
+        "candidates": 256,
+        "positives": 2,
+        "rate": 0.0078125
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 3,
+        "candidates": 246,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 4,
+        "candidates": 255,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 5,
+        "candidates": 251,
+        "positives": 3,
+        "rate": 0.01195219123505976
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 240,
+        "distance": 6,
+        "candidates": 258,
+        "positives": 1,
+        "rate": 0.003875968992248062
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 0,
+        "candidates": 261,
+        "positives": 51,
+        "rate": 0.19540229885057472
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 1,
+        "candidates": 251,
+        "positives": 2,
+        "rate": 0.00796812749003984
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 2,
+        "candidates": 244,
+        "positives": 3,
+        "rate": 0.012295081967213115
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 3,
+        "candidates": 243,
+        "positives": 1,
+        "rate": 0.00411522633744856
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 4,
+        "candidates": 248,
+        "positives": 4,
+        "rate": 0.016129032258064516
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 5,
+        "candidates": 249,
+        "positives": 4,
+        "rate": 0.01606425702811245
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 250,
+        "distance": 6,
+        "candidates": 245,
+        "positives": 1,
+        "rate": 0.004081632653061225
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 0,
+        "candidates": 288,
+        "positives": 52,
+        "rate": 0.18055555555555555
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 1,
+        "candidates": 268,
+        "positives": 5,
+        "rate": 0.018656716417910446
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 2,
+        "candidates": 270,
+        "positives": 1,
+        "rate": 0.003703703703703704
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 3,
+        "candidates": 269,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 4,
+        "candidates": 272,
+        "positives": 2,
+        "rate": 0.007352941176470588
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 5,
+        "candidates": 270,
+        "positives": 1,
+        "rate": 0.003703703703703704
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 260,
+        "distance": 6,
+        "candidates": 272,
+        "positives": 4,
+        "rate": 0.014705882352941176
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 0,
+        "candidates": 328,
+        "positives": 56,
+        "rate": 0.17073170731707318
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 1,
+        "candidates": 317,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 2,
+        "candidates": 312,
+        "positives": 3,
+        "rate": 0.009615384615384616
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 3,
+        "candidates": 307,
+        "positives": 2,
+        "rate": 0.006514657980456026
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 4,
+        "candidates": 310,
+        "positives": 2,
+        "rate": 0.0064516129032258064
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 5,
+        "candidates": 311,
+        "positives": 3,
+        "rate": 0.00964630225080386
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 270,
+        "distance": 6,
+        "candidates": 309,
+        "positives": 1,
+        "rate": 0.003236245954692557
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 0,
+        "candidates": 492,
+        "positives": 83,
+        "rate": 0.16869918699186992
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 1,
+        "candidates": 455,
+        "positives": 6,
+        "rate": 0.013186813186813187
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 2,
+        "candidates": 460,
+        "positives": 1,
+        "rate": 0.002173913043478261
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 3,
+        "candidates": 456,
+        "positives": 5,
+        "rate": 0.010964912280701754
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 4,
+        "candidates": 455,
+        "positives": 3,
+        "rate": 0.006593406593406593
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 5,
+        "candidates": 465,
+        "positives": 1,
+        "rate": 0.002150537634408602
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 280,
+        "distance": 6,
+        "candidates": 452,
+        "positives": 0,
+        "rate": 0.0
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 0,
+        "candidates": 641,
+        "positives": 77,
+        "rate": 0.12012480499219969
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 1,
+        "candidates": 607,
+        "positives": 11,
+        "rate": 0.018121911037891267
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 2,
+        "candidates": 595,
+        "positives": 6,
+        "rate": 0.010084033613445379
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 3,
+        "candidates": 595,
+        "positives": 6,
+        "rate": 0.010084033613445379
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 4,
+        "candidates": 602,
+        "positives": 4,
+        "rate": 0.006644518272425249
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 5,
+        "candidates": 605,
+        "positives": 3,
+        "rate": 0.0049586776859504135
+      },
+      {
+        "holdout": true,
+        "max_pos_begins": 290,
+        "distance": 6,
+        "candidates": 608,
+        "positives": 2,
+        "rate": 0.003289473684210526
+      }
+    ]
+  }
+}

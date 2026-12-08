@@ -1,0 +1,222 @@
+{
+  "kernel": "locker222/avito-039-production-coverage-20261119",
+  "version": 1,
+  "url": "https://www.kaggle.com/code/locker222/avito-039-production-coverage-20261119",
+  "accelerator": "NvidiaTeslaT4",
+  "timeout_seconds": 7200,
+  "private": true,
+  "network_enabled_in_run": false,
+  "script_sha256": "629b34359a8d8be151e92203f47af4f855132cf12385ab9f6abb034623fa6295",
+  "build": {
+    "module": "experiments.target_039.production_coverage.full_run",
+    "kernel_inputs": {
+      "archive": "locker222/avito-full-archive-20261117/1",
+      "prepared": "locker222/avito-neural-full-prep-20261117/1",
+      "r02": "locker222/avito-neural-full-seeds-r02-20261117/1",
+      "sid": "locker222/avito-sid-next-item-20261118/1"
+    },
+    "mounts": {
+      "archive": {
+        "kernel": "archive",
+        "file": "competition.zip",
+        "bytes": 19246962474
+      },
+      "archive_receipt": {
+        "kernel": "archive",
+        "file": "archive.json",
+        "bytes": 340,
+        "sha256": "62b6846da060c63b6ed9e774b32979022315686ce56201c4c6628b30de84c597"
+      },
+      "preparation": {
+        "kernel": "prepared",
+        "file": "prepared/preparation.json",
+        "bytes": 345718,
+        "sha256": "3b4dfa6917fd60212e9d509c54d9ee0237959374a8429ad1961ba32dd224dea7"
+      },
+      "prior_map": {
+        "kernel": "prepared",
+        "file": "prepared/prior-map.json",
+        "bytes": 9797,
+        "sha256": "42b7c0fdc2eaaac6636bd6dfab9b2e029992b90a81bcad1aba08acc91d250a49"
+      },
+      "campaign": {
+        "kernel": "r02",
+        "file": "campaign.json",
+        "bytes": 3042,
+        "sha256": "5627de9da70aac5aa02e92738e56f2430f6eef34365ee72d3073c42e7e7a4f4b"
+      },
+      "ensemble": {
+        "kernel": "r02",
+        "file": "ensemble-validation.parquet",
+        "bytes": 2586727,
+        "sha256": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db"
+      },
+      "sid": {
+        "kernel": "sid",
+        "file": "comparison/per_feed.parquet",
+        "bytes": 525268,
+        "sha256": "eeae973dcdc50fa39819dd014849b4021fd5f52f6f5642fd79b90d62ed383108"
+      },
+      "seed-666/pretrain-last.pt": {
+        "kernel": "r02",
+        "file": "seed-666/pretrain-last.pt",
+        "bytes": 8786855,
+        "sha256": "1f8cd5daf5fdf966f387c701db5f9c7cb6fbd06136c1cf70fc1afbbbf1380496"
+      },
+      "seed-666/pretrained.pt": {
+        "kernel": "r02",
+        "file": "seed-666/pretrained.pt",
+        "bytes": 2912181,
+        "sha256": "894455fd3bf6ba44fa7b86ba4db5e68c64e48be8c459b95f45d898977042fdc3"
+      },
+      "seed-666/run.json": {
+        "kernel": "r02",
+        "file": "seed-666/run.json",
+        "bytes": 47961,
+        "sha256": "d5e47485117e110ce5d0f33464d84314c49ec4819d6a12dd347d3da168f6e76a"
+      },
+      "seed-42/pretrain-last.pt": {
+        "kernel": "r02",
+        "file": "seed-42/pretrain-last.pt",
+        "bytes": 8786855,
+        "sha256": "87db304224e1c22a5216460124539ca3705c164f0ad3dce45b97c435888983ee"
+      },
+      "seed-42/pretrained.pt": {
+        "kernel": "r02",
+        "file": "seed-42/pretrained.pt",
+        "bytes": 2912181,
+        "sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473"
+      },
+      "seed-42/run.json": {
+        "kernel": "r02",
+        "file": "seed-42/run.json",
+        "bytes": 47605,
+        "sha256": "e0dbc6790cb1f097ab428df32299125da5a1ffb62d1076232b2de95f940b130a"
+      }
+    },
+    "archive_sha256_recorded_at_source": "f77cd999b916df23ab02ff3fa212903d4a13596862081da8ba17e5214bed7771",
+    "seeds": [
+      666,
+      42
+    ],
+    "exposures": 65536,
+    "batch_size": 64,
+    "r_epochs": 4,
+    "source_shards": [
+      "part-00000-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00002-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00007-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00012-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00015-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00021-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00032-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00054-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00057-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00079-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00099-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00118-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00121-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00126-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00129-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00153-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00154-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00158-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00174-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00181-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00188-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00191-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00194-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00206-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00222-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00256-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00258-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00268-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00270-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00277-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00280-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00281-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00286-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00288-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00297-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00301-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00306-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00307-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00318-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00333-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00336-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00339-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00351-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00357-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00361-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00382-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00387-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00398-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00399-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00418-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00422-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00430-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00450-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00455-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00457-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00477-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00479-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00486-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00493-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00496-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00509-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet",
+      "part-00510-e3428b2d-e8b5-4109-8f1d-0bb6189ed749-c000.zstd.parquet"
+    ],
+    "inventory_sha256": "43d4d9926fc6b55a3d2657f3702e4492fedacb198097d3eb68fe8568d06f513e",
+    "sources_sha256": {
+      "evaluate.py": "f2b53d760de46f54273f427f0fd180f93d9b4cc57e53f18559990cfb4beb2423",
+      "features.py": "6c869de8546da1c16bf30197cb4c2c77fbd58c44ad76f239feb395ef268ff8d6",
+      "item_priors.py": "e441da1789f90a590b2eb79760aa3864dff054c3145a65581f3babf10df0eafe",
+      "neural_data.py": "f0ace4c08d83e102b6545fc514cfcc255f9e3d73af5ebf5f7f7419a3e27319bf",
+      "neural_model.py": "3d78f285951a8e2b41448a0445ecf2fd90f1f99209d1290b5af9bb46b8363371",
+      "neural_prepare.py": "610dd373e0337c00fc4e7f604c00ae876b34acad1d79a115ba56b88d804e440e",
+      "neural_stream.py": "68bd02107a56256aaf2db1ea9cd2079f3ae205fd11cedef3247d6992970ef2ee",
+      "neural_train.py": "fe1b8194ba9dc8f34d2bcb091d0e49608e6fd372939f3c2d6f75e2257abec6cb",
+      "experiments/neural_fulltrain_20261117/compare.py": "78da7cff1fbb7841054e24d0977804393a015ffe77e7a2c0b8e3cb7000bbc83e",
+      "experiments/target_039/production_coverage/full_run.py": "b7d0ead69a2610767e74a26ec944fea6cf528ee1e6f7f53adb517461b3eb8631",
+      "experiments/target_039/production_coverage/full_stage.py": "6af78b6200a0babb0870992eb94397dc8f99b46e9cd02073079f1f2f47988e62",
+      "experiments/target_039/production_coverage/full_compare.py": "eeb29b9f09e26f69f10dd821d31c9bee42d43e8aec21b19097b681ef97f66d04",
+      "experiments/target_039/production_coverage/near_natural.py": "90bab53995ca41f322c006182364d1b874d0f53007845a5f279fb694a84afb5c",
+      "experiments/target_039/production_coverage/plan.py": "7775e83d2c227ec2c740217e84fd25957f0199b6d3bf07541ededb54ce5fdf83"
+    }
+  },
+  "state": "complete",
+  "last_observed_utc": "2026-11-19T13:53:58+00:00",
+  "first_running_observed_utc": "2026-11-19T13:32:41+00:00",
+  "observed_progress": {
+    "production_selection": {
+      "eligible_production_feeds": 381087,
+      "matched_pool_feeds": 309292,
+      "selected_feeds": 65536,
+      "selected_candidate_rows": 5111548,
+      "selected_candidate_mean": 77.99603271484375,
+      "eligible_candidate_mean": 78.1693445328757,
+      "candidate_width_tvd": 0.0030575617155252643,
+      "reserve_quartets": 15
+    },
+    "latest_staging": {
+      "staged_shards": 62,
+      "staged_feeds": 65536
+    },
+    "latest_production_step": {
+      "seed": 666,
+      "phase": "production",
+      "successful": 128,
+      "total": 1024,
+      "overflow_retries": 0
+    }
+  },
+  "result_report_sha256": "51662286a0bc7d327b791128eb1ed12d65ed50c878afe35f6cc3d0cd4ec27b77",
+  "remote_training_sha256": "140fc6c5eafbae73af71e951fb68b473ec1ac8d953d9162ca4fbef67adfc8440",
+  "independent_replay": {
+    "per_feed_values_exact": true,
+    "validation_comparisons_exact": true,
+    "local_forecast_directory": "/tmp/avito-production-coverage-kaggle-results-v1",
+    "forecast_files_verified": 10,
+    "official_candidate_keys_per_forecast": 662210
+  }
+}

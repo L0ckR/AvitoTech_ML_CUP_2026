@@ -1,0 +1,485 @@
+{
+  "roster_rule": "Consecutive strictly ordered unique timestamp endpoints within 72 hours on the same side of CUT, smallest time gap then earliest anchor per known buyer, before observing embeddings; official known validation buyers excluded.",
+  "source_shards": 512,
+  "split_cutoff": 1789689600,
+  "state_valid": "Both signed 128D vectors have nonzero norm. Identical states remain in training.",
+  "stable_diagnostic": "Both nonzero, horizon <= 24 hours, independent of the next direction.",
+  "history": "All raw events in published newest-first order; hist_mask includes events with missing vectors; hist_repeat is true only after the first occurrence of a known ID.",
+  "candidate_flags": "Every original row is preserved. cand_dup marks all occurrences of a repeated known ID in the same slate. cand_seen uses exact item IDs in anchor history. A vector is available only for a nonnegative table index with nonzero norm.",
+  "pair_rule": "Deterministic positive among unique positive items with an eligible same-category negative, both vector-covered and absent from history. Negative no deeper than deepest observed positive. Near minimizes slot gap; hard minimizes old-user cosine gap + 0.05 * min(slot gap,32)/32. Ties by gap then item. Both diagnostics may select the same negative.",
+  "data": {
+    "train": {
+      "feeds": 216156,
+      "candidates": 17677279,
+      "distinct_known_users": 216156,
+      "zero_users": 5766,
+      "max_history": 256,
+      "history_events": 47341642,
+      "history_events_missing_vector": 4994042,
+      "history_repeat_event_rows": 13801555,
+      "length_256_history": 129796,
+      "candidate_rows_missing_vector": 520,
+      "candidate_duplicate_id_rows": 0,
+      "candidate_rows_seen_in_prior_history": 0,
+      "candidate_unknown_id_rows": 0,
+      "splits": {
+        "train": {
+          "feeds": 198033,
+          "available_state_pairs": 186799,
+          "zero_anchor": 5619,
+          "zero_next": 5800,
+          "exact_vectors_equal_nonzero": 57,
+          "stable_24h_available": 96573,
+          "gap_hours_min_p05_median_p95_max": [
+            0.035555555555555556,
+            0.5688888888888889,
+            23.288888888888888,
+            67.05777777777777,
+            72.0
+          ],
+          "angle_degrees_min_p05_median_p95_max": [
+            0.0,
+            7.738458153719108,
+            22.310683153601502,
+            40.627548821740874,
+            79.44940885307008
+          ],
+          "cosine_min_p05_median_p95_max": [
+            0.18310365080833435,
+            0.7589583158493042,
+            0.9251389503479004,
+            0.9908930420875549,
+            1.0
+          ],
+          "eligible_original_choice_pairs": 159013,
+          "near_and_hard_identical": 70281,
+          "near_position_gap_median": 2.0,
+          "hard_position_gap_median": 5.0
+        },
+        "held": {
+          "feeds": 18123,
+          "available_state_pairs": 17852,
+          "zero_anchor": 147,
+          "zero_next": 124,
+          "exact_vectors_equal_nonzero": 3,
+          "stable_24h_available": 14551,
+          "gap_hours_min_p05_median_p95_max": [
+            0.035555555555555556,
+            0.24888888888888888,
+            9.137777777777778,
+            32.14222222222222,
+            43.413333333333334
+          ],
+          "angle_degrees_min_p05_median_p95_max": [
+            0.0,
+            6.576054561121474,
+            19.135146052545718,
+            37.98205770286861,
+            83.75302564728754
+          ],
+          "cosine_min_p05_median_p95_max": [
+            0.10881438106298447,
+            0.7882035106420517,
+            0.9447480142116547,
+            0.9934207141399384,
+            1.0
+          ],
+          "eligible_original_choice_pairs": 15271,
+          "near_and_hard_identical": 6566,
+          "near_position_gap_median": 2.0,
+          "hard_position_gap_median": 5.0
+        }
+      },
+      "sha256": "cbde1044178ea8286840837d1311cf53979090354789d71234040f2974c83b6e"
+    },
+    "val": {
+      "feeds": 14423,
+      "candidates": 1389971,
+      "distinct_known_users": 13740,
+      "zero_users": 205,
+      "max_history": 256,
+      "history_events": 2499547,
+      "history_events_missing_vector": 355067,
+      "history_repeat_event_rows": 809233,
+      "length_256_history": 4176,
+      "candidate_rows_missing_vector": 214,
+      "candidate_duplicate_id_rows": 0,
+      "candidate_rows_seen_in_prior_history": 0,
+      "candidate_unknown_id_rows": 0,
+      "sha256": "6859cd3bb371c375d842f7a210226b11b900db60de2d1c10ba704bce7f47bd55"
+    }
+  },
+  "independent_raw_replay": {
+    "train": {
+      "raw_feeds_checked": 32,
+      "all_candidate_rows_checked": 1969,
+      "all_history_events_checked": 7043,
+      "paired_examples_checked": 16,
+      "max_float64_hard_cost_discrepancy": 0.0
+    },
+    "val": {
+      "raw_feeds_checked": 24,
+      "all_candidate_rows_checked": 3230,
+      "all_history_events_checked": 4159,
+      "paired_examples_checked": 0,
+      "max_float64_hard_cost_discrepancy": 0.0
+    }
+  },
+  "held_direction_oracle": {
+    "uses_future_source_for_diagnostic_only": true,
+    "angular_change_min_sine": 1e-09,
+    "score_tie_epsilon": 1e-12,
+    "explanation": "Each score is a dot product of the unit state or unit tangent with the difference of the unit positive and unit negative listing vectors. Identical/degenerate directions excluded consistently from all three comparisons.",
+    "source_held": {
+      "pair_neg": {
+        "all": {
+          "total_rows_with_both_states": 15271,
+          "unchanged_direction": 2,
+          "evaluated": 15269,
+          "original_user": {
+            "correct": 8327,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5453860763638745,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 9599,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6286921212915056,
+            "fixed_vs_original": 1960,
+            "harmed_vs_original": 688
+          },
+          "actual_unit_tangent": {
+            "correct": 10587,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6933983888925274,
+            "fixed_vs_original": 5251,
+            "harmed_vs_original": 2991
+          }
+        },
+        "le_24h": {
+          "total_rows_with_both_states": 12482,
+          "unchanged_direction": 2,
+          "evaluated": 12480,
+          "original_user": {
+            "correct": 6785,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5437099358974359,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 7853,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.629286858974359,
+            "fixed_vs_original": 1575,
+            "harmed_vs_original": 507
+          },
+          "actual_unit_tangent": {
+            "correct": 8782,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.7037259615384616,
+            "fixed_vs_original": 4372,
+            "harmed_vs_original": 2375
+          }
+        },
+        "le_1h": {
+          "total_rows_with_both_states": 2145,
+          "unchanged_direction": 1,
+          "evaluated": 2144,
+          "original_user": {
+            "correct": 1192,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.5559701492537313,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 1358,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.6333955223880597,
+            "fixed_vs_original": 213,
+            "harmed_vs_original": 47
+          },
+          "actual_unit_tangent": {
+            "correct": 1559,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.7271455223880597,
+            "fixed_vs_original": 743,
+            "harmed_vs_original": 376
+          }
+        },
+        "matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 8532,
+          "unchanged_direction": 2,
+          "evaluated": 8530,
+          "original_user": {
+            "correct": 4437,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5202227432590856,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 5384,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6312426729191091,
+            "fixed_vs_original": 1522,
+            "harmed_vs_original": 575
+          },
+          "actual_unit_tangent": {
+            "correct": 5819,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6822391559202814,
+            "fixed_vs_original": 2955,
+            "harmed_vs_original": 1573
+          }
+        },
+        "le_24h_matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 6973,
+          "unchanged_direction": 2,
+          "evaluated": 6971,
+          "original_user": {
+            "correct": 3628,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5205135561612394,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 4414,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6332663893272127,
+            "fixed_vs_original": 1220,
+            "harmed_vs_original": 434
+          },
+          "actual_unit_tangent": {
+            "correct": 4828,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6926552861856262,
+            "fixed_vs_original": 2448,
+            "harmed_vs_original": 1248
+          }
+        },
+        "le_1h_matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 1210,
+          "unchanged_direction": 1,
+          "evaluated": 1209,
+          "original_user": {
+            "correct": 619,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.5119933829611248,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 758,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.6269644334160464,
+            "fixed_vs_original": 182,
+            "harmed_vs_original": 43
+          },
+          "actual_unit_tangent": {
+            "correct": 878,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.7262200165425972,
+            "fixed_vs_original": 442,
+            "harmed_vs_original": 183
+          }
+        }
+      },
+      "pair_hard": {
+        "all": {
+          "total_rows_with_both_states": 15271,
+          "unchanged_direction": 2,
+          "evaluated": 15269,
+          "original_user": {
+            "correct": 7773,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.509103412142249,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 9920,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6497151090444692,
+            "fixed_vs_original": 3391,
+            "harmed_vs_original": 1244
+          },
+          "actual_unit_tangent": {
+            "correct": 10582,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6930709280241011,
+            "fixed_vs_original": 5423,
+            "harmed_vs_original": 2614
+          }
+        },
+        "le_24h": {
+          "total_rows_with_both_states": 12482,
+          "unchanged_direction": 2,
+          "evaluated": 12480,
+          "original_user": {
+            "correct": 6341,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5081330128205128,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 8162,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6540464743589743,
+            "fixed_vs_original": 2773,
+            "harmed_vs_original": 952
+          },
+          "actual_unit_tangent": {
+            "correct": 8774,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.7030849358974359,
+            "fixed_vs_original": 4511,
+            "harmed_vs_original": 2078
+          }
+        },
+        "le_1h": {
+          "total_rows_with_both_states": 2145,
+          "unchanged_direction": 1,
+          "evaluated": 2144,
+          "original_user": {
+            "correct": 1103,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.5144589552238806,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 1402,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.6539179104477612,
+            "fixed_vs_original": 423,
+            "harmed_vs_original": 124
+          },
+          "actual_unit_tangent": {
+            "correct": 1529,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.7131529850746269,
+            "fixed_vs_original": 764,
+            "harmed_vs_original": 338
+          }
+        },
+        "matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 11084,
+          "unchanged_direction": 2,
+          "evaluated": 11082,
+          "original_user": {
+            "correct": 5662,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5109637249593936,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 7235,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6529056127052879,
+            "fixed_vs_original": 2563,
+            "harmed_vs_original": 990
+          },
+          "actual_unit_tangent": {
+            "correct": 7575,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6835859953077061,
+            "fixed_vs_original": 3828,
+            "harmed_vs_original": 1915
+          }
+        },
+        "le_24h_matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 9069,
+          "unchanged_direction": 2,
+          "evaluated": 9067,
+          "original_user": {
+            "correct": 4647,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.5125730671666483,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 5971,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.658597110400353,
+            "fixed_vs_original": 2081,
+            "harmed_vs_original": 757
+          },
+          "actual_unit_tangent": {
+            "correct": 6287,
+            "ties": 1,
+            "accuracy_half_for_tie": 0.6934487702657991,
+            "fixed_vs_original": 3169,
+            "harmed_vs_original": 1529
+          }
+        },
+        "le_1h_matched_oldcos05_pos12": {
+          "total_rows_with_both_states": 1589,
+          "unchanged_direction": 1,
+          "evaluated": 1588,
+          "original_user": {
+            "correct": 807,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.5081863979848866,
+            "fixed_vs_original": 0,
+            "harmed_vs_original": 0
+          },
+          "actual_next_user": {
+            "correct": 1033,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.6505037783375315,
+            "fixed_vs_original": 327,
+            "harmed_vs_original": 101
+          },
+          "actual_unit_tangent": {
+            "correct": 1123,
+            "ties": 0,
+            "accuracy_half_for_tie": 0.7071788413098237,
+            "fixed_vs_original": 563,
+            "harmed_vs_original": 247
+          }
+        }
+      }
+    }
+  },
+  "runtime_information_boundary": {
+    "runtime_input_builder": "packed + get + StateForecaster.forward",
+    "sample_anchor_feeds": 12,
+    "candidate_rows": 654,
+    "unchanged_runtime_context_arrays": 12,
+    "substituted_fields": [
+      "next_user",
+      "next_ts",
+      "next_feed",
+      "uid",
+      "state_valid",
+      "held",
+      "stable",
+      "target",
+      "slot",
+      "pair_pos",
+      "pair_neg",
+      "pair_hard"
+    ],
+    "max_absolute_output_change_full_and_history_only": 0.0,
+    "complete_temporal_mask_check": {
+      "train": {
+        "all_feed_masks_checked": 216156,
+        "true_events": 47341642,
+        "sum_original_lengths": 47341642
+      },
+      "val": {
+        "all_feed_masks_checked": 14423,
+        "true_events": 2499547,
+        "sum_original_lengths": 2499547
+      }
+    }
+  }
+}

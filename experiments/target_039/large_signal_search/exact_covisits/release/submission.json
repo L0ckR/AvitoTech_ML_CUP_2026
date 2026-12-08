@@ -1,0 +1,70 @@
+{
+  "test_rows": 2904806,
+  "test_feeds": 28595,
+  "supported_candidates": 395257,
+  "supported_feeds": 26094,
+  "mixed_support_feeds": 26094,
+  "changed_feeds": 24856,
+  "changed_candidates": 1723352,
+  "changed_first": 6812,
+  "changed_top10_memberships": 31496,
+  "entered_top10_witnessed": 31496,
+  "base_tied_candidate_surplus": 7,
+  "output_tied_candidate_surplus": 5,
+  "rank_differences_from_unrounded_due_to_float32_ties": 0,
+  "new_top1_witnessed": 6812,
+  "unexpected_witness_down": 0,
+  "unexpected_nonwitness_up": 0,
+  "output": "/home/lockr/projects/AvitoTech_ML_CUP_2026/experiments/target_039/large_signal_search/exact_covisits/release/submission-choice-exact-witness.parquet",
+  "bytes": 21787953,
+  "sha256": "9bccdc354872d5bbec114017f8055f8880ec20c34d37d057c4628e65586d7bf8",
+  "input_sha256": {
+    "template": "7837aabc8084c244c30c3da6ed28fdd666fda5ea6ae19075c00bb4204de7b53c",
+    "incumbent_before_choice": "12da0a14792dba5d1e5c3bf12bd906356f98c326546398349247d75fc96a4234",
+    "r02": {
+      "42": "a973bc992ba41be3c69054380aa7127fb7318d47598afc23af4a4db9ca2c43c9",
+      "666": "33221ef1cd2324e9e20fc997deea4db525c3b831c98a2f7ceaba1d8b08b725cb",
+      "2026": "c79c9634c0dba5f0cf7613a8db78bf6ee29297c76efcb943c80f3ee0488f7b42"
+    },
+    "choice_experts": {
+      "42": "28f2a4f1f879c8740b768779dc4c1b682bc3b3973bdfe4ce430637f8047d3c3a",
+      "666": "821623803ca21b96a53b6080ff4857fff14b48bf70615f6fcd729785d08a9bf4"
+    },
+    "choice_release": "a1c5228a223abbda22407e7c21edc5b5db5ccbda4e31576e5788db4a45bad350",
+    "witness": "6faa5f5680a5e57cc8232667adc71ecc943342b15832109b33a36db4bcdae529",
+    "exact_covisits_results": "142d5fdeb66c30bf96f8f195730c33915869e022c9bdd036bc64dcb495a18c53"
+  },
+  "calibration_feeds": 7533,
+  "witness_calibration": {
+    "base": 0.9688960653194577,
+    "expert": 0.08677847138632244,
+    "scale": 0.35135163588708607
+  },
+  "effective_bonus_in_choice_logit_units": 0.25491349270975117,
+  "native_choice_reconstruction": "All float32 scores exactly equal the archived two-seed choice release.",
+  "witness_reconstruction_max_score_difference": 0.0,
+  "template_schema_order_keys_unique": "passed",
+  "validation": {
+    "early": {
+      "ndcg": 0.38202014324596756,
+      "delta": 0.0005490023890582739,
+      "improved": 430,
+      "harmed": 831,
+      "first_fixed": 42,
+      "first_lost": 39
+    },
+    "late": {
+      "ndcg": 0.38240310926928,
+      "delta": 0.0012816011361032398,
+      "improved": 1032,
+      "harmed": 1788,
+      "first_fixed": 76,
+      "first_lost": 82
+    }
+  },
+  "schema": {
+    "feed_id": "Int32",
+    "item_id": "Int32",
+    "score": "Float32"
+  }
+}

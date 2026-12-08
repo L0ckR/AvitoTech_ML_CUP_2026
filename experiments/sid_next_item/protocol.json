@@ -1,0 +1,18 @@
+{
+  "experiment": "Avito SID pretraining on the next distinct item",
+  "starting_point": "Frozen snapshot of SID prefix pilot version 1, runs/semantic/warm.pt, before selection/adaptation on randomized feeds. This model derives from the 512-shard r02 seed666 checkpoint plus the same 64 production ranking shards. All conditions start from the same learned weights.",
+  "optimization_seeds": [666, 42],
+  "production_shards": "4+8k, k=0..63, from the official archive. All production feed timestamps precede randomized impressions. Auxiliary construction reads history vectors/IDs/categories and feed metadata, never impression labels.",
+  "corpus": "Earliest available production feed for each known user. At up to four offsets 0,4,8,12 of newest-first history, target one valid distinct item. Context consists of the following eight strictly older raw positions, at least two with valid SIDs. Exclude an item repeated in its own older context. Hold out approximately 2% of users deterministically for auxiliary diagnostics. No user embedding for the auxiliary task.",
+  "conditions": {
+    "behavioral": "True observed next item for each older context.",
+    "shuffled": "Same contexts and target multiset, reassign target items to different users within category and UTC day of the historical feed snapshot. No event timestamps supplied. Exclude impossible pairs, donor item visible to recipient, and unmatched contexts from both arms identically. Keep held-out users out of training.",
+    "rank_only": "Same new architecture and click training, no auxiliary training."
+  },
+  "auxiliary": "Two passes over matched contexts, batch 1024, AdamW learning rate 0.001. Predict c1 and c2 conditional on c1 with tied ranking/decoding prefix tables. The history encoder combines earlier SID and category embeddings, weighted by recency. Only SID tables update during auxiliary training. Report real-target held-out log loss for both conditions.",
+  "clicks": "Each of the six runs fine-tunes the same model on 7543 randomized fit feeds with ListNet. Use identical batch 64, eight epochs, AdamW learning rate 0.0001, weight decay 0.01, cosine horizon 20 with minimum 0.00001. Initialize the coefficient of the new hierarchical candidate evidence at zero. Choose the earliest best full NDCG among epochs 0..8 on 2069 tune feeds. Score all 4811 late feeds once per selected checkpoint. Original candidate vectors and per-item features remain available to resolve code collisions.",
+  "ensemble": "Frozen weights across within-feed ordinal ranks: each original r02 seed 666,42,2026 contributes 1/4, each of the two new optimization seeds contributes 1/8. Re-rank the sum, resolve ties by ascending item ID. Identical rule for shuffled targets and rank_only. Compare with actual original r02 predictions and verify official keys. No search over weights, seeds or blends.",
+  "primary": ["behavioral ensemble minus original r02", "behavioral ensemble minus shuffled ensemble"],
+  "uncertainty": "Paired full NDCG by feed and user-clustered bootstrap, 5000 resamples, on early and late separately. These chronological slices have been used in earlier experiments. Intervals describe evaluation sampling conditional on the selected fitted models.",
+  "decision": "Report estimates regardless of sign. Recommend replacing r02 only if both primary contrasts have a positive 95% lower bound on both chronological slices. Keep the fixed behavioral blend as an experimental local file even if statistically inconclusive, clearly distinguished from an official Public score."
+}

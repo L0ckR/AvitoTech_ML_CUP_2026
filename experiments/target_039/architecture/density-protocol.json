@@ -1,0 +1,9 @@
+{
+  "anchor": "r02 seed666 production checkpoint after full training, before randomized labels. Both arms inherit the original absolute position offsets.",
+  "density": "Frozen origin classifier with 150 LightGBM rounds and equal total sample mass for earlier production and 7543 randomized-fit impressions. Source fields are slate size and diversity, recent history summaries, embedding availability and energy, and feed summaries of f1–f5. Neither clicks nor absolute positions nor test observations enter its fit. Fit shards differ from both the checked and training shards.",
+  "production": "One epoch on official shards with index modulo 8 in {4,7}, audited against the cached full-run inputs. Use only complete feeds with unchanged labels. Seed 666, epoch shuffle index 2, batch size 64, AdamW LR 0.0001 and weight decay 0.01. Identical paired order and dropout verified.",
+  "treatment": "Preserve original nine absolute position buckets during production training. Multiply each per-feed ListNet cross entropy by sqrt(clip(origin probability odds,0.1,10)), then divide by the total positive-feed weight in the batch.",
+  "control": "Original per-feed ListNet with every feed weighted equally and identical source data, model, schedule, position offsets and seed.",
+  "randomized": "Train both arms on the first 7543 randomized feeds without weighting or position offsets. 8 epochs, AdamW LR 0.0001, cosine horizon 20. Select highest full NDCG on 2069 tune feeds, including epoch 0, earliest tie. Evaluate frozen predictions on 4811 late feeds.",
+  "deployment": "Add each pilot seed's ranks with 25% weight to the original three tuned r02 seeds at 25% each. Publish paired user-cluster 95% bootstrap intervals against both the equally weighted production continuation and archived r02. Randomized epoch selection consumes the tuning slice and the late slice has been used repeatedly. ODS score measured separately."
+}

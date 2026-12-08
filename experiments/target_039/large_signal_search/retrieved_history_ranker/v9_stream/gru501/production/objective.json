@@ -1,0 +1,57 @@
+{
+  "logical_loss_value": [
+    0.015773314982652664,
+    1.3071677684783936
+  ],
+  "independent_max_gradient_error": [
+    0.0,
+    0.0
+  ],
+  "padded_gradient_exact_zero": true,
+  "feeds": 3144052,
+  "candidates": 246153794,
+  "updates": 10523,
+  "first128_updates": 2631,
+  "first128_feeds": 786106,
+  "first128_candidates": 61521946,
+  "recipe": {
+    "architecture": "v23_gru_cvnd",
+    "seed": 501,
+    "pack_width": 8,
+    "external_fields": 28,
+    "protocol_sha256": "36ea521734832ea5a43c8171e0e266b5e33e4527e52bb6f7b1f7d790f3fd3102",
+    "order_sha": "005ca74e873339829eb387719557b443723eda303a1cdcb92379bc1aeb4441ec",
+    "epoch_updates": 10523,
+    "lr": 0.002,
+    "normalization_first_shard_visits": 512,
+    "optimizer": [
+      "AdamW",
+      "Muon"
+    ],
+    "source_blobs": {
+      "model": [
+        "v9_model.py",
+        "d408e84f9fe41498d0a35b5452069a547585de83"
+      ],
+      "data": [
+        "v9_data.py",
+        "d2c13efb67d740dafbc9b4c695459fe234bf0590"
+      ],
+      "context": [
+        "avito_ranker/features/feed_context.py",
+        "20eaabf99defc29297dca8e3bf17cc3658336b56"
+      ],
+      "store": [
+        "avito_ranker/features/store.py",
+        "37523da90cd2660ae18cdd3a03f338b010cfa51b"
+      ],
+      "names": [
+        "avito_ranker/features/names.py",
+        "19684e1970dd2044ca0c4462a9471f2ee16de8d4"
+      ]
+    },
+    "excluded_sha": "64128b021c0f67da8ff6311ee60dd1b6501667bccd27f5eb214c8029b6cc9903",
+    "donor_archive_sha": "4a7bd435022ea9e71a3656e22aa8aee3635ba84a3303ef80193f4313b7bb5b44",
+    "source_eligible_sha": "bbda73b96d1d0e9f426b1227950f4bba5de713dc17f3430baf1da10e99f7fb4d"
+  }
+}

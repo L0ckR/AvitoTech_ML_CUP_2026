@@ -1,0 +1,98 @@
+{
+  "params": {
+    "objective": "binary",
+    "verbosity": -1,
+    "num_threads": 3,
+    "deterministic": true,
+    "force_col_wise": true,
+    "learning_rate": 0.04,
+    "max_depth": 3,
+    "num_leaves": 8,
+    "min_data_in_leaf": 120,
+    "lambda_l2": 2.0,
+    "max_bin": 63,
+    "seed": 724
+  },
+  "trees": 96,
+  "production_check": {
+    "train_pairs": 15170,
+    "test_pairs": 2308,
+    "test_users": 770,
+    "signal": {
+      "logloss": 0.5507044098763219,
+      "accuracy": 0.7123050259965338
+    },
+    "swap": {
+      "logloss": 0.577351472735443,
+      "accuracy": 0.6949740034662045
+    },
+    "no_history": {
+      "logloss": 0.5782258342698281,
+      "accuracy": 0.6954072790294628
+    },
+    "own_on_swap": {
+      "logloss": 0.5982738118912266,
+      "accuracy": 0.6776429809358753
+    }
+  },
+  "oof_ndcg_delta_to_r02": {
+    "signal": -5.3988710744324125e-05,
+    "swap": -1.8631918779046796e-05,
+    "no_history": 2.963082265823134e-06,
+    "own_on_swap": -4.736721453658525e-05
+  },
+  "fit_feeds": 7533,
+  "source_duels": 29806,
+  "source_users": 10120,
+  "anchors": [
+    0.22743619400568887,
+    0.6096997455025188,
+    0.5596061857200367
+  ],
+  "strength": {
+    "signal": 0.06707309451387225,
+    "swap": 0.04024440650233131,
+    "no_history": 0.041072333461916806,
+    "own_on_swap": 0.06707309451387225
+  },
+  "fixed_strength_sensitivity": 0.25,
+  "reloaded_logits_and_orders_verified": true,
+  "model_manifest_sha256": "cad9954d71376ad9d8a0a19398d7be31c3057db82c19b3fa36386ba30acb7366",
+  "feature_schemas": {
+    "history": [
+      "cat_half8",
+      "cos_half16",
+      "cos_half4",
+      "last_cos",
+      "max16",
+      "max4",
+      "max64",
+      "node_half8",
+      "same_node_last",
+      "similar85_half8",
+      "source0_cos_half8",
+      "source1_cos_half8",
+      "source2plus_cos_half8",
+      "top3_mean",
+      "type1_max",
+      "type_gt1_cos_half8",
+      "type_gt1_max",
+      "type_gt1_win_half8",
+      "win_half16",
+      "win_half4",
+      "win_tanh_half8"
+    ],
+    "common": [
+      "common_f1",
+      "common_f2",
+      "common_f3",
+      "common_f4",
+      "common_f5"
+    ]
+  },
+  "sha256": {
+    "production": "dd42d6f5501fd940accfe53381f0e1e205d3f44727c18967400eb51dc657fdfa",
+    "randomized": "c0c53579cf2b5676eb8fadddd6f6d5e7dda16c459fc6d071d58fb6c7ff9ccb16",
+    "predictions": "ab7eeb81087c95d908229a6f2481502d259787c32b81142f99c6150cc1acf0d6"
+  }
+}

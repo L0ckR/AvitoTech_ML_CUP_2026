@@ -1,0 +1,83 @@
+{
+  "all": {
+    "examples": 29806,
+    "feeds": 10146,
+    "users": 10120,
+    "distinct_group_pairs": 14079,
+    "both_winners_different_users": 3252,
+    "both_display_orders_and_both_winners": 2531,
+    "median_lower_head_pos": 5.0
+  },
+  "fit": {
+    "examples": 15170,
+    "feeds": 5083,
+    "users": 5074,
+    "distinct_group_pairs": 8867,
+    "both_winners_different_users": 1649,
+    "both_display_orders_and_both_winners": 1222,
+    "median_lower_head_pos": 5.0
+  },
+  "validation": {
+    "examples": 2308,
+    "feeds": 770,
+    "users": 770,
+    "distinct_group_pairs": 1954,
+    "both_winners_different_users": 130,
+    "both_display_orders_and_both_winners": 82,
+    "median_lower_head_pos": 5.0
+  },
+  "validation_metrics": {
+    "all": {
+      "pairs": 2308,
+      "users": 770,
+      "logloss": {
+        "additive_group": 0.6508429585485062,
+        "head_to_head": 0.6526111559043489,
+        "shuffled_target": 0.6677028038723634
+      },
+      "accuracy": {
+        "additive_group": 0.6048526863084922,
+        "head_to_head": 0.6139514731369151,
+        "shuffled_target": 0.5775563258232236
+      },
+      "logloss_reduction_over_additive": -0.0017681973558427418,
+      "ci95": [
+        -0.005849062473871473,
+        0.0024953852366920567
+      ],
+      "logloss_reduction_over_shuffle": 0.015091647968014519,
+      "shuffle_ci95": [
+        0.002701467099900891,
+        0.027368591286467635
+      ]
+    },
+    "seen_group_pair": {
+      "pairs": 1348,
+      "users": 620,
+      "logloss": {
+        "additive_group": 0.6447598611664586,
+        "head_to_head": 0.6477873088647412,
+        "shuffled_target": 0.6688629590885722
+      },
+      "accuracy": {
+        "additive_group": 0.6164688427299704,
+        "head_to_head": 0.6320474777448071,
+        "shuffled_target": 0.5905044510385756
+      },
+      "logloss_reduction_over_additive": -0.003027447698282676,
+      "ci95": [
+        -0.010112538180904244,
+        0.003950439054998065
+      ],
+      "logloss_reduction_over_shuffle": 0.02107565022383087,
+      "shuffle_ci95": [
+        0.005564737457756618,
+        0.03577898089271509
+      ]
+    }
+  },
+  "shards": 16,
+  "feeds_with_later_witness_before_inspecting_pairs": 31305,
+  "source": "earliest original-position representative of each of two category\u00d7SID groups; distance 1\u20134 and before another observed positive whose own position is at least 4 before end; winner marked, entire competing group unmarked; all known randomized users excluded.",
+  "model": "Fixed symmetric pair-of-groups residual with 8 pseudo-outs above regularized additive group utility and common position advantage by gap and top-position bin. Control keeps earlier-position wins in each day/gap/position bin exactly and shuffles which pair got the win. Fit time before Sep 16, held Sep 17 onwards, disjoint known users."
+}

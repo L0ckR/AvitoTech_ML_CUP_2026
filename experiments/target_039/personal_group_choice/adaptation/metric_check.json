@@ -1,0 +1,206 @@
+{
+  "official_evaluator_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "predictions_sha256": "0ef112f67d5a101a5c715557c2879c48480f65d615b66089093b60673ada01b1",
+  "source": "/tmp/avito-ml-cup-2026/baseline/calculate_metrics.py",
+  "slices": {
+    "early": {
+      "feeds": 2069,
+      "rows": 202266,
+      "positives_min": 1,
+      "positives_max": 30,
+      "feeds_over_30_positives": 0,
+      "no_positives": 0,
+      "models": {
+        "r02": {
+          "tied_feeds": 0,
+          "rows": 202266,
+          "groups": 2069,
+          "positives": 3125,
+          "ndcg": 0.37869647302774423,
+          "ndcg_at_10": 0.25352344452728043,
+          "ndcg_at_30": 0.32140460054555425,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "signal": {
+          "tied_feeds": 0,
+          "rows": 202266,
+          "groups": 2069,
+          "positives": 3125,
+          "ndcg": 0.37861821450753375,
+          "ndcg_at_10": 0.25359009774909497,
+          "ndcg_at_30": 0.3215794670337879,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "swap": {
+          "tied_feeds": 0,
+          "rows": 202266,
+          "groups": 2069,
+          "positives": 3125,
+          "ndcg": 0.3787274312173956,
+          "ndcg_at_10": 0.2534018646640146,
+          "ndcg_at_30": 0.32134263743585795,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        }
+      },
+      "contrasts": {
+        "r02": {
+          "ndcg": -7.825852021048352e-05,
+          "ndcg_at_30": 0.00017486648823367146,
+          "ndcg_at_10": 6.665322181453881e-05
+        },
+        "swap": {
+          "ndcg": -0.00010921670986185905,
+          "ndcg_at_30": 0.00023682959792997726,
+          "ndcg_at_10": 0.0001882330850803693
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "rows": 459944,
+      "positives_min": 1,
+      "positives_max": 56,
+      "feeds_over_30_positives": 1,
+      "no_positives": 0,
+      "models": {
+        "r02": {
+          "tied_feeds": 0,
+          "rows": 459944,
+          "groups": 4811,
+          "positives": 7361,
+          "ndcg": 0.3792395877099338,
+          "ndcg_at_10": 0.2538725877767157,
+          "ndcg_at_30": 0.3236468033591366,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "signal": {
+          "tied_feeds": 0,
+          "rows": 459944,
+          "groups": 4811,
+          "positives": 7361,
+          "ndcg": 0.3792699386930667,
+          "ndcg_at_10": 0.2540436468135994,
+          "ndcg_at_30": 0.32356037054225556,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "swap": {
+          "tied_feeds": 0,
+          "rows": 459944,
+          "groups": 4811,
+          "positives": 7361,
+          "ndcg": 0.3792370117515807,
+          "ndcg_at_10": 0.2539103471962948,
+          "ndcg_at_30": 0.32361404126374455,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        }
+      },
+      "contrasts": {
+        "r02": {
+          "ndcg": 3.0350983132865217e-05,
+          "ndcg_at_30": -8.643281688103244e-05,
+          "ndcg_at_10": 0.00017105903688374724
+        },
+        "swap": {
+          "ndcg": 3.292694148598896e-05,
+          "ndcg_at_30": -5.367072148898533e-05,
+          "ndcg_at_10": 0.00013329961730462747
+        }
+      }
+    },
+    "pooled": {
+      "feeds": 6880,
+      "rows": 662210,
+      "positives_min": 1,
+      "positives_max": 56,
+      "feeds_over_30_positives": 1,
+      "no_positives": 0,
+      "models": {
+        "r02": {
+          "tied_feeds": 0,
+          "rows": 662210,
+          "groups": 6880,
+          "positives": 10486,
+          "ndcg": 0.3790762585998351,
+          "ndcg_at_10": 0.25376759106406027,
+          "ndcg_at_30": 0.3229725130072027,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "signal": {
+          "tied_feeds": 0,
+          "rows": 662210,
+          "groups": 6880,
+          "positives": 10486,
+          "ndcg": 0.37907394780064096,
+          "ndcg_at_10": 0.2539072524801042,
+          "ndcg_at_30": 0.3229646598796069,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        },
+        "swap": {
+          "tied_feeds": 0,
+          "rows": 662210,
+          "groups": 6880,
+          "positives": 10486,
+          "ndcg": 0.37908376725663073,
+          "ndcg_at_10": 0.25375743289988845,
+          "ndcg_at_30": 0.32293096938585203,
+          "groups_without_positives": 0,
+          "independent_numpy_check": "passed"
+        }
+      },
+      "contrasts": {
+        "r02": {
+          "ndcg": -2.310799194160662e-06,
+          "ndcg_at_30": -7.853127595824905e-06,
+          "ndcg_at_10": 0.00013966141604393467
+        },
+        "swap": {
+          "ndcg": -9.819455989767967e-06,
+          "ndcg_at_30": 3.369049375484545e-05,
+          "ndcg_at_10": 0.0001498195802157598
+        }
+      }
+    }
+  },
+  "full_dcg_over_idcg_at_30_diagnostic": {
+    "affected_held_feeds": 1,
+    "feed_size": 153,
+    "positives": 56,
+    "slices": {
+      "early": {
+        "metrics": {
+          "r02": 0.37869647302774423,
+          "signal": 0.37861821450753375,
+          "swap": 0.3787274312173956
+        },
+        "own_minus_r02": -7.825852021048352e-05,
+        "own_minus_swap": -0.00010921670986185905
+      },
+      "late": {
+        "metrics": {
+          "r02": 0.379340905415801,
+          "signal": 0.37937125524535553,
+          "swap": 0.3793383247416099
+        },
+        "own_minus_r02": 3.0349829554521257e-05,
+        "own_minus_swap": 3.293050374564288e-05
+      },
+      "pooled": {
+        "metrics": {
+          "r02": 0.3791471073618885,
+          "signal": 0.37914479575602783,
+          "swap": 0.3791546127210247
+        },
+        "own_minus_r02": -2.311605860672028e-06,
+        "own_minus_swap": -9.816964996856026e-06
+      }
+    }
+  }
+}

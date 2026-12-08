@@ -1,0 +1,234 @@
+{
+  "archives": {
+    "E155": {
+      "file": "E155.zip",
+      "sha256": "ef500cb2482ebdc45346cc765fd60d165ee54dc2dd06aecb69490b76f3482ec8",
+      "members": 14,
+      "notebook": "notebooks/E155/avito-e155-blend-20-equal.ipynb",
+      "stored_cell_outputs": 0,
+      "non_code_members": [],
+      "core_source_sha256": {
+        "data.py": "501f20d4060a3db5d03df72ce74ad0095ce8494db3c0b0145e273438fc060118",
+        "io_utils.py": "59346872f5452f5a84e85c92af757a7e61c4412b7a60275e7d252395f16dd5e7",
+        "model.py": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "run_blend.py": "48011d85f26e199cdcef06743e356536f0eab74fa5cc35002546dd91c524da70",
+        "run_nn.py": "6e999237b12160231a3c841dd39c811018f04bb1a7470cb410ece03cc877c823"
+      },
+      "config": {
+        "exp_id": "E155",
+        "parents": [
+          "E077",
+          "E078",
+          "E050b",
+          "E093",
+          "E093b",
+          "E107c",
+          "E107p",
+          "E107d",
+          "E108b",
+          "E108c",
+          "E108d",
+          "E112",
+          "E113",
+          "E114",
+          "E115",
+          "E137",
+          "E125",
+          "E126",
+          "E139",
+          "E142"
+        ],
+        "how": "z",
+        "compare": [
+          "E144",
+          "E108c"
+        ],
+        "submission": true
+      }
+    },
+    "E125": {
+      "file": "E125.zip",
+      "sha256": "a24ad6a77723d86f5e4fd757399e5186f17563b024771e6404cb24f19b3269a1",
+      "members": 14,
+      "notebook": "notebooks/E125/avito-e125-aux-prod-order.ipynb",
+      "stored_cell_outputs": 0,
+      "non_code_members": [],
+      "core_source_sha256": {
+        "data.py": "501f20d4060a3db5d03df72ce74ad0095ce8494db3c0b0145e273438fc060118",
+        "io_utils.py": "59346872f5452f5a84e85c92af757a7e61c4412b7a60275e7d252395f16dd5e7",
+        "model.py": "86295b3e074aefad6858c8c6ac4b77bd634cf604be87950e74c0361b601f315e",
+        "run_blend.py": "48011d85f26e199cdcef06743e356536f0eab74fa5cc35002546dd91c524da70",
+        "run_nn.py": "6e999237b12160231a3c841dd39c811018f04bb1a7470cb410ece03cc877c823"
+      },
+      "config": {
+        "exp_id": "E125",
+        "model": {
+          "width": 128,
+          "heads": 4,
+          "layers": 1,
+          "hist_layers": 1,
+          "dropout": 0.1,
+          "use_history": false,
+          "cand_self": true,
+          "sim_channels": 16,
+          "sim_proj": 15,
+          "cand_density": 4,
+          "aux_pos": true
+        },
+        "loss": "softmax",
+        "pos_aux_w": 0.3,
+        "train_frac": 0.5,
+        "hist_cap": 256,
+        "tokens": 20000,
+        "eval_tokens": 50000,
+        "epochs": 5,
+        "parent": "E078"
+      }
+    }
+  },
+  "test_sha256": {
+    "E155": "19522cdf1fe45ed624b54dc6e3a1939434197a559fd118f6eb69e3eefed940c0",
+    "E125b": "8ca1f7a9cd78df16bc2011d7a4f5baf7d640626ba72328cf785125accfac2df5"
+  },
+  "feeds": 28595,
+  "rows": 2904806,
+  "validation_provenance": {
+    "source_split": "open_split(\"val\"), full official val by default",
+    "needed_files": [
+      "E155/val_preds.parquet",
+      "val_preds.parquet from the exact E125b run"
+    ],
+    "local_forecast_files_found": false,
+    "builtin_early_late": "Notebook metrics use a median timestamp split, distinct from the project waves.",
+    "runtime_code_identity": "Kaggle bootstrap searches avito-mlcup-2026-code. The notebooks contain no completed run output."
+  },
+  "lineage": {
+    "E125": "Named E155 parent with weight 1/20. Its own E078 parent setting is for metric comparison.",
+    "E125b": "Test file only. The supplied E125 notebook declares experiment E125.",
+    "E155_formula": "Mean of 20 within-feed z scores with population SD + 1e-6 denominator; add 1e-4 times E077 fractional rank, cast to float32."
+  },
+  "E155_feed_signature": {
+    "mean": {
+      "min": 4.991939226287421e-05,
+      "p05": 4.9979239702224734e-05,
+      "p50": 5.00000447032476e-05,
+      "p95": 5.002061089428479e-05,
+      "p99": 5.003319628405989e-05,
+      "max": 5.011508862177531e-05
+    },
+    "max_abs_error_vs_0.00005": 1.1508862177530459e-07,
+    "std": {
+      "min": 0.5915960840099048,
+      "p05": 0.9516403887084263,
+      "p50": 0.9761057205244129,
+      "p95": 0.9892441325402488,
+      "p99": 0.9934489074806584,
+      "max": 0.9993697286614138
+    }
+  },
+  "necessary_condition": {
+    "hypothesis": "E125b test scores are the E125 scores used for one of the twenty votes.",
+    "mathematical_bound": "std(E155 - z(E125b)/20) <= 19/20 + 1e-4*sqrt((1-1/n^2)/12) before roundoff",
+    "arithmetic": "Float64 audit of stored Float32 scores. No slack in the displayed bound.",
+    "residual_std": {
+      "min": 0.5519505707876202,
+      "p05": 0.9042390144620512,
+      "p50": 0.927457353318004,
+      "p95": 0.9399153291013442,
+      "p99": 0.9439097239010906,
+      "max": 0.94943479053097
+    },
+    "plain_std_above_0_95": 0,
+    "violations": 0,
+    "min_candidate_count": 5,
+    "max_candidate_count": 300,
+    "tightest_feed": {
+      "feed_id": 55629,
+      "n": 8,
+      "std": 0.94943479053097,
+      "upper": 0.9500286410980935,
+      "margin": 0.0005938505671234662
+    },
+    "by_size": {
+      "1-5": {
+        "feeds": 405,
+        "residual_std": {
+          "min": 0.5519505707876202,
+          "p05": 0.8267088049904187,
+          "p50": 0.9303691578451152,
+          "p95": 0.9455180329244536,
+          "p99": 0.9477195177697413,
+          "max": 0.9490988867118234
+        },
+        "min_bound_minus_std": 0.0009293975594240056,
+        "violations": 0
+      },
+      "6-10": {
+        "feeds": 1757,
+        "residual_std": {
+          "min": 0.6690624470171277,
+          "p05": 0.8717778788609436,
+          "p50": 0.9281000103223211,
+          "p95": 0.9440347191276256,
+          "p99": 0.9467111575635825,
+          "max": 0.94943479053097
+        },
+        "min_bound_minus_std": 0.0005938505671234662,
+        "violations": 0
+      },
+      "11-20": {
+        "feeds": 2734,
+        "residual_std": {
+          "min": 0.7842547700920383,
+          "p05": 0.8888369710351447,
+          "p50": 0.927279318135575,
+          "p95": 0.9411500373394165,
+          "p99": 0.9443554528895837,
+          "max": 0.947789986211008
+        },
+        "min_bound_minus_std": 0.0022387957688903004,
+        "violations": 0
+      },
+      "21-50": {
+        "feeds": 6436,
+        "residual_std": {
+          "min": 0.8343197014560503,
+          "p05": 0.9036729081765081,
+          "p50": 0.9277771143181446,
+          "p95": 0.9398210966016549,
+          "p99": 0.9433341480261106,
+          "max": 0.9467687359515101
+        },
+        "min_bound_minus_std": 0.003260123378387547,
+        "violations": 0
+      },
+      "51-100": {
+        "feeds": 6108,
+        "residual_std": {
+          "min": 0.8683960862153643,
+          "p05": 0.9081844538787766,
+          "p50": 0.9273990465666486,
+          "p95": 0.9391523886881757,
+          "p99": 0.9424860809471938,
+          "max": 0.9473185245217981
+        },
+        "min_bound_minus_std": 0.0027103398700053516,
+        "violations": 0
+      },
+      "101-300": {
+        "feeds": 11155,
+        "residual_std": {
+          "min": 0.8502946836036193,
+          "p05": 0.9106059279452487,
+          "p50": 0.9272494621011208,
+          "p95": 0.9384140684920474,
+          "p99": 0.9418965477136632,
+          "max": 0.9468158750972304
+        },
+        "min_bound_minus_std": 0.0032129922267493116,
+        "violations": 0
+      }
+    },
+    "interpretation": "Passing this inequality is compatible with membership but does not establish identity."
+  }
+}

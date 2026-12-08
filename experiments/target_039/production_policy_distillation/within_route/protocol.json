@@ -1,0 +1,47 @@
+{
+  "seed": 20261119,
+  "threads": 3,
+  "production": {
+    "prepared_shards": 24,
+    "held_shard_index_modulo_6": 5,
+    "feed_id_modulus": 4,
+    "held_days": 2,
+    "exclude_known_held_randomized_users": true,
+    "strata": ["feed_id", "category_id", "f2_default", "f5_default"],
+    "minimum_stratum_size": 2,
+    "relevance_grades": 8,
+    "teacher": {
+      "objective": "lambdarank",
+      "num_boost_round": 96,
+      "num_leaves": 31,
+      "min_data_in_leaf": 256,
+      "learning_rate": 0.07,
+      "lambda_l2": 5.0,
+      "max_bin": 63,
+      "lambdarank_truncation_level": 12
+    },
+    "control": "Permute relevance grades within each identical stratum"
+  },
+  "randomized": {
+    "fit_end": 1790110848,
+    "tune_end": 1790233728,
+    "eligible_fit_feeds": 7533,
+    "early_feeds": 2069,
+    "late_feeds": 4811,
+    "held_candidates": 662210,
+    "teacher_features": ["within-stratum centered score", "within-stratum normalized score rank"],
+    "readout": {
+      "objective": "ListNet residual over three-seed r02 OOF ranks",
+      "num_boost_round": 64,
+      "num_leaves": 15,
+      "min_data_in_leaf": 256,
+      "learning_rate": 0.035,
+      "lambda_l2": 6.0,
+      "max_bin": 63
+    },
+    "blend_weight": 0.25,
+    "sid_preserved_candidate_counts": [51, 119],
+    "primary_readout": "Late NDCG with 25% true-teacher rank blend minus incumbent SID",
+    "paired_user_bootstrap_draws": 5000
+  }
+}

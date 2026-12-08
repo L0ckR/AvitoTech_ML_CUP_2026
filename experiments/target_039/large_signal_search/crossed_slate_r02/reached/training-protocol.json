@@ -1,0 +1,190 @@
+{
+  "source_checkpoint_sha256": "3c5cb441049a348033f64ec60b3b4ef0218c25c17290410a43d0e96640a03473",
+  "same_init_all_arms": true,
+  "identical_step_order_and_dropout_seeds": true,
+  "arms": [
+    "reached",
+    "matched",
+    "shuffled"
+  ],
+  "rows_per_arm": 5088,
+  "steps": 159,
+  "effective_batch": 32,
+  "micro_batch": 4,
+  "learning_rate": 3e-05,
+  "teacher_anchor": 1.0,
+  "weight_decay": 0.01,
+  "training_passes": 1,
+  "shuffle_seed": 72143,
+  "schedule_sha256": "30743785a2ffcc60b6e0a6be2c0970efd3b464575977a5c6a7ea8ed06a76359d",
+  "roster_sha256": {
+    "reached": "c2b079fc000c1025a9e3b22fba6cba2be52e8be2ce63b072522ed604eb3ddf39",
+    "matched": "3b4ec3c88b658d0497e7f08d9188c94357366df48cdeba98a761594cf21931b9"
+  },
+  "gpu_limit": 0.28,
+  "source_match": {
+    "diff": {
+      "source": 38699,
+      "unstable_item_categories_excluded": 0,
+      "source_clean": 4739,
+      "chosen_per_arm": 992,
+      "exact_blocks": 800,
+      "clean_share_retained": 0.20932686220721672,
+      "feature_columns": [
+        "first_1",
+        "first_2",
+        "last_1",
+        "last_2",
+        "gap_1",
+        "gap_2",
+        "length_1",
+        "length_2"
+      ],
+      "mean_clean": [
+        37.07963709677419,
+        39.20564516129032,
+        94.48588709677419,
+        98.87701612903226,
+        57.40625,
+        59.671370967741936,
+        167.84879032258064,
+        172.3014112903226
+      ],
+      "mean_matched": [
+        39.16935483870968,
+        39.86088709677419,
+        100.02016129032258,
+        102.32762096774194,
+        60.850806451612904,
+        62.466733870967744,
+        161.31451612903226,
+        163.00604838709677
+      ],
+      "std_difference": [
+        -0.050824263190376424,
+        -0.015753504714647277,
+        -0.08198401714217904,
+        -0.052487023655196,
+        -0.06581311835860999,
+        -0.056202359985782144,
+        0.08004965025471027,
+        0.11883322349144287
+      ],
+      "absolute_difference_median": [
+        6.0,
+        7.0,
+        16.0,
+        17.0,
+        9.0,
+        12.0,
+        26.0,
+        28.0
+      ],
+      "absolute_difference_p90": [
+        33.0,
+        30.0,
+        52.0,
+        51.0,
+        43.0,
+        42.0,
+        79.89999999999998,
+        88.89999999999998
+      ],
+      "exact_blocks_fields": [
+        "cat_A",
+        "cat_B",
+        "A_earlier_both",
+        "length1[50,119]",
+        "length2[50,119]",
+        "first1>20",
+        "first2>20",
+        "gap1>20",
+        "gap2>20"
+      ]
+    },
+    "same": {
+      "source": 103930,
+      "unstable_item_categories_excluded": 22,
+      "source_clean": 11640,
+      "chosen_per_arm": 4096,
+      "exact_blocks": 1097,
+      "clean_share_retained": 0.3518900343642612,
+      "feature_columns": [
+        "first_1",
+        "first_2",
+        "last_1",
+        "last_2",
+        "gap_1",
+        "gap_2",
+        "length_1",
+        "length_2"
+      ],
+      "mean_clean": [
+        32.575439453125,
+        32.363037109375,
+        82.582763671875,
+        84.56396484375,
+        50.00732421875,
+        52.200927734375,
+        151.399169921875,
+        150.517822265625
+      ],
+      "mean_matched": [
+        32.9404296875,
+        32.71533203125,
+        83.5869140625,
+        85.473876953125,
+        50.646484375,
+        52.758544921875,
+        147.30322265625,
+        145.445068359375
+      ],
+      "std_difference": [
+        -0.009418553782543184,
+        -0.00890157420897187,
+        -0.01592564516812791,
+        -0.01397649388603347,
+        -0.013790510409219435,
+        -0.011601677186787802,
+        0.04934950301128707,
+        0.06079860578041631
+      ],
+      "absolute_difference_median": [
+        3.0,
+        3.0,
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        15.0,
+        15.0
+      ],
+      "absolute_difference_p90": [
+        13.0,
+        13.0,
+        20.0,
+        22.0,
+        17.0,
+        18.0,
+        50.0,
+        50.0
+      ],
+      "exact_blocks_fields": [
+        "cat_A",
+        "cat_B",
+        "A_earlier_both",
+        "length1[50,119]",
+        "length2[50,119]",
+        "first1>20",
+        "first2>20",
+        "gap1>20",
+        "gap2>20"
+      ]
+    }
+  },
+  "loss": {
+    "equal_quartet_ordinary_gradient_at_tie": true,
+    "sham_sign_reverses_assignment_gradient": true,
+    "teacher_ignores_padding_and_per_feed_shift": true
+  }
+}

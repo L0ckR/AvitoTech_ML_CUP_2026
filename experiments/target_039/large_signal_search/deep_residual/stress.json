@@ -1,0 +1,183 @@
+{
+  "design": "Post-primary stress diagnostic. All true labels excluded when choosing intervention size; fixed aim: a promoted 31+ item in top 10 for 25% of eligible OOF feeds. Separate per-arm magnitude, no selection on later waves. The use of later-wave features for ranking is per-slate only.",
+  "calibration": {
+    "specialist": {
+      "coefficient": 0.2772514982318878,
+      "calibration_fraction": 0.25078534031413613,
+      "eligible_cal_feeds": 1910
+    },
+    "within_band_rotation": {
+      "coefficient": 0.26904825998306275,
+      "calibration_fraction": 0.25078534031413613,
+      "eligible_cal_feeds": 1910
+    },
+    "ordinary": {
+      "coefficient": 0.26580785346984864,
+      "calibration_fraction": 0.25078534031413613,
+      "eligible_cal_feeds": 1910
+    },
+    "without_geometry": {
+      "coefficient": 0.27821372581481935,
+      "calibration_fraction": 0.25078534031413613,
+      "eligible_cal_feeds": 1910
+    }
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "feeds_with_a_promoted_dark_top10": {
+        "release": 0,
+        "specialist": 302,
+        "within_band_rotation": 340,
+        "ordinary": 304,
+        "without_geometry": 291
+      },
+      "versus_release": {
+        "specialist": {
+          "delta_ndcg": 0.0001259343729102357,
+          "delta_public": 0.00017144275659392613,
+          "entries_top10": 587,
+          "positive_entries": 19,
+          "positive_displaced": 9,
+          "helped": 196,
+          "harmed": 627,
+          "firsts_fixed": 1,
+          "firsts_lost": 2
+        },
+        "within_band_rotation": {
+          "delta_ndcg": -0.0009171795318904988,
+          "delta_public": -0.0010032874921086748,
+          "entries_top10": 625,
+          "positive_entries": 7,
+          "positive_displaced": 8,
+          "helped": 183,
+          "harmed": 664,
+          "firsts_fixed": 0,
+          "firsts_lost": 2
+        },
+        "ordinary": {
+          "delta_ndcg": -0.00024014197506263768,
+          "delta_public": -0.000267929046753885,
+          "entries_top10": 566,
+          "positive_entries": 11,
+          "positive_displaced": 10,
+          "helped": 214,
+          "harmed": 612,
+          "firsts_fixed": 0,
+          "firsts_lost": 1
+        },
+        "without_geometry": {
+          "delta_ndcg": -0.0002838187374070963,
+          "delta_public": -0.00028184493301352,
+          "entries_top10": 572,
+          "positive_entries": 15,
+          "positive_displaced": 7,
+          "helped": 188,
+          "harmed": 634,
+          "firsts_fixed": 0,
+          "firsts_lost": 2
+        }
+      },
+      "specialist_vs_ordinary": {
+        "delta_ndcg": 0.00036607634797287334,
+        "delta_public": 0.0004393718033478111,
+        "entries_top10": 535,
+        "positive_entries": 16,
+        "positive_displaced": 7,
+        "helped": 334,
+        "harmed": 388,
+        "firsts_fixed": 1,
+        "firsts_lost": 1
+      },
+      "specialist_vs_rotation": {
+        "delta_ndcg": 0.0010431139048007348,
+        "delta_public": 0.001174730248702601,
+        "entries_top10": 681,
+        "positive_entries": 19,
+        "positive_displaced": 8,
+        "helped": 408,
+        "harmed": 374,
+        "firsts_fixed": 1,
+        "firsts_lost": 0
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "feeds_with_a_promoted_dark_top10": {
+        "release": 0,
+        "specialist": 699,
+        "within_band_rotation": 755,
+        "ordinary": 658,
+        "without_geometry": 692
+      },
+      "versus_release": {
+        "specialist": {
+          "delta_ndcg": -0.00031843208512164286,
+          "delta_public": -0.00037841657847349346,
+          "entries_top10": 1393,
+          "positive_entries": 18,
+          "positive_displaced": 27,
+          "helped": 435,
+          "harmed": 1419,
+          "firsts_fixed": 1,
+          "firsts_lost": 1
+        },
+        "within_band_rotation": {
+          "delta_ndcg": -0.0003959427445329181,
+          "delta_public": -0.0004414291917515597,
+          "entries_top10": 1439,
+          "positive_entries": 15,
+          "positive_displaced": 27,
+          "helped": 474,
+          "harmed": 1443,
+          "firsts_fixed": 0,
+          "firsts_lost": 0
+        },
+        "ordinary": {
+          "delta_ndcg": 0.0003116073165962882,
+          "delta_public": 0.000368074392951683,
+          "entries_top10": 1277,
+          "positive_entries": 23,
+          "positive_displaced": 27,
+          "helped": 452,
+          "harmed": 1414,
+          "firsts_fixed": 4,
+          "firsts_lost": 0
+        },
+        "without_geometry": {
+          "delta_ndcg": -0.00017635323907366234,
+          "delta_public": -0.00018430600324959712,
+          "entries_top10": 1378,
+          "positive_entries": 20,
+          "positive_displaced": 24,
+          "helped": 428,
+          "harmed": 1428,
+          "firsts_fixed": 1,
+          "firsts_lost": 0
+        }
+      },
+      "specialist_vs_ordinary": {
+        "delta_ndcg": -0.000630039401717931,
+        "delta_public": -0.0007464909714251766,
+        "entries_top10": 1263,
+        "positive_entries": 21,
+        "positive_displaced": 26,
+        "helped": 779,
+        "harmed": 872,
+        "firsts_fixed": 1,
+        "firsts_lost": 5
+      },
+      "specialist_vs_rotation": {
+        "delta_ndcg": 7.751065941127527e-05,
+        "delta_public": 6.30126132780662e-05,
+        "entries_top10": 1603,
+        "positive_entries": 22,
+        "positive_displaced": 19,
+        "helped": 898,
+        "harmed": 854,
+        "firsts_fixed": 1,
+        "firsts_lost": 1
+      }
+    }
+  }
+}

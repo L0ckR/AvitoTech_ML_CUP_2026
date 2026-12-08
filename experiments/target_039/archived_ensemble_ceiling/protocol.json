@@ -1,0 +1,15 @@
+{
+  "purpose": "Determine whether complementary archived scores support a new candidate at the scale of the 0.39 Public target.",
+  "fit": "None. Use fixed archived scores and exact official held labels for evaluation only.",
+  "families": {
+    "depth": ["depth2", "depth4"],
+    "joint": ["sequential", "interleaved"],
+    "density": ["control", "density"],
+    "event": ["resume/broad", "resume/conditional", "seed42/broad", "seed42/conditional"]
+  },
+  "score_rule": "Use ordinal ranks within each feed, breaking source ties by ascending item_id. Average the three original r02 seed ranks for the 75% slot. For the 25% slot use an individual checkpoint, an equal mean of one family's checkpoints, or an equal mean of the four family means. Rank the blended score with the same tie rule.",
+  "routing": "Preserve incumbent SID for widths 51–119. Evaluate fixed consensus on widths <=50, >=120, and their union.",
+  "oracle": "On each evaluated feed take the best exact NDCG among fifteen fixed 75:25 policies (ten checkpoints, four family means, four-family consensus) or the incumbent. The oracle uses known validation labels, applies only to this finite collection, and emits no test score.",
+  "validation": "Use the original 2,069 early and 4,811 late official feeds. Use paired 5,000-draw bootstrap by user and one cluster per feed with unknown user. Early and late were already examined in earlier experiments, so all estimates are exploratory.",
+  "test": "Use only template keys and archived prediction scores to check ability to reproduce the fixed long policy. Verify both existing submitted files against stored receipts. No test labels, generated submission, or uploads."
+}

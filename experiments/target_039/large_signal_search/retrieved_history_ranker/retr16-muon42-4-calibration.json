@@ -1,0 +1,82 @@
+{
+  "parent_file": "submission-covisits-kernel-conditional-pairs.parquet",
+  "parent_sha256": "b0297dba34bca325b4cd0f5dc261e3c5269c0647672f7063c8ee64d89ae768ae",
+  "parent_public": 0.3732885861341888,
+  "previous_public": 0.3727161009,
+  "validation_sha256": "a570840d44d9100d7aed8c1d5080d269abdf5d186fba2de69662c71f87951f82",
+  "input_file": "/tmp/avito-retrieved-history-ranker/predictions/retr16-muon42-4-val.parquet",
+  "input_sha256": "cedbe38b0408a6de6e953338847c658c717dd68171e72bd128dd6ae1321fff2b",
+  "rows_checked": 1389971,
+  "blending": "Standardize each member by its feed population SD. Blend in float64 and emit float32. Endpoints return the raw scores.",
+  "calibration_objective": "Maximize mean full NDCG with pessimistic ties and choose the lowest weight among exact maxima.",
+  "parent_pair_alpha": 0.125,
+  "parent_pair_alpha_chosen_on_same_2524_calibration": true,
+  "calibration_grid": [
+    0.0,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "calibration_full_ndcg": [
+    0.3663650757878742,
+    0.3668212308158763,
+    0.36630934633116846,
+    0.3658753511318502,
+    0.3656444723088846,
+    0.3642041668923339,
+    0.363715846985503,
+    0.36267357742005657,
+    0.3593828772367908,
+    0.3554329759639308,
+    0.35313122543004566
+  ],
+  "selected_weight": 0.03125,
+  "waves": {
+    "cal": {
+      "feeds": 2524,
+      "rows": 261151,
+      "positives": 3802,
+      "previous_ndcg": 0.36537320340111124,
+      "parent_ndcg": 0.36636507578787475,
+      "parent_vs_previous_delta": 0.00099187238676296,
+      "standalone_ndcg": 0.3531312254300463,
+      "selected_ndcg": 0.3668212308158763,
+      "selected_vs_parent": {
+        "delta": 0.0004561550280021233,
+        "top1_helped": 6,
+        "top1_hurt": 3,
+        "top1_changed": 80,
+        "feeds_helped": 535,
+        "feeds_hurt": 481,
+        "deep_positives_before": 1427,
+        "deep_rise_any": 463,
+        "deep_to_top30": 11,
+        "top30_to_deep": 11,
+        "deep_to_top10": 0,
+        "top10_to_deep": 0
+      },
+      "standalone_vs_parent": {
+        "delta": -0.013233850357828555,
+        "top1_helped": 114,
+        "top1_hurt": 132,
+        "top1_changed": 1850,
+        "feeds_helped": 1023,
+        "feeds_hurt": 1294,
+        "deep_positives_before": 1427,
+        "deep_rise_any": 755,
+        "deep_to_top30": 228,
+        "top30_to_deep": 308,
+        "deep_to_top10": 37,
+        "top10_to_deep": 59
+      }
+    }
+  },
+  "eligible": null
+}

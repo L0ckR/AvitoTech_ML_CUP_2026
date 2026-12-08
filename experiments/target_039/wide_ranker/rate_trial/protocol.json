@@ -1,0 +1,13 @@
+{
+  "seeds": [666, 42],
+  "model_width": 256,
+  "starting_checkpoint": "Finished production checkpoint from the original 128/256 trial, same for all arms within each seed",
+  "multipliers": {"equal": 1.0, "scaled_80": 0.8, "scaled_55": 0.55},
+  "base_learning_rates": [0.0001, 0.0000994459753267812],
+  "data": {"unique_fit_feeds": 7533, "visits": 15066, "epochs": 2, "batch_size": 64, "updates": 236},
+  "optimizer": "Fresh AdamW with the original v1 listnet, batches, RNG and synchronized FP16",
+  "primary": "Wide 0.8 vs wide 1.0 at late on 4811 feeds, equal-rank two-seed ensemble",
+  "secondary": ["0.55 vs 1.0", "Same full evaluation early", "Archived v1 narrow control", "Fixed 25% rank blend retaining SID on 51–119"],
+  "held_candidates": 662210,
+  "test_predictions": false
+}

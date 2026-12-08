@@ -1,0 +1,253 @@
+{
+  "training_feeds": 7492,
+  "training_sha": "178752725e8a42e5e2321f67bed4c03c4874348444c8ce8414426bf139a5974e",
+  "gate_sha": "0405ce0aa62c23347aa7405f12158abe18e2e689bb85cbc13ada95c61d5e23bb",
+  "parameters": {
+    "objective": "lambdarank",
+    "lambdarank_truncation_level": 300,
+    "label_gain": [
+      0,
+      1
+    ],
+    "metric": "None",
+    "num_leaves": 7,
+    "min_data_in_leaf": 600,
+    "learning_rate": 0.045,
+    "max_bin": 63,
+    "lambda_l2": 8.0,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "seed": 71103
+  },
+  "rounds": 50,
+  "features": [
+    "graph",
+    "light",
+    "gru",
+    "r02",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f1_rank",
+    "f2_rank",
+    "f3_rank",
+    "f4_rank",
+    "f5_rank",
+    "f1_z",
+    "f2_z",
+    "f3_z",
+    "f4_z",
+    "f5_z",
+    "cos_user",
+    "max_history",
+    "centrality",
+    "ctx_nd_hcent",
+    "ctx_nd_knn_f1",
+    "ctx_nd_knn_h",
+    "ctx_nd_knn_h_dev",
+    "ctx_nd_knn_u",
+    "ctx_nd_knn_u_dev",
+    "ctx_nd_max",
+    "ctx_nd_top5h",
+    "ctx_nd_top5u",
+    "ctx_nd_ucent",
+    "ctx_hn_top1w",
+    "ctx_hn_rrw",
+    "ctx_hn_bestrk",
+    "ctx_hn_margin",
+    "ctx_hn_soft05",
+    "ctx_hn_e1_rrw",
+    "ctx_hs_mutual",
+    "ctx_hs_k128",
+    "ctx_hs_e1",
+    "ctx_hs_t10",
+    "population_history_buyers",
+    "population_shown_buyers",
+    "population_history_to_shown",
+    "population_history_rank",
+    "population_shown_rank",
+    "population_history_to_shown_rank",
+    "population_covisits_degree_1_4",
+    "population_covisits_degree_5_32",
+    "population_covisits_degree_33plus",
+    "population_any_covisit",
+    "log_size",
+    "log_history",
+    "anonymous",
+    "candidate_missing",
+    "same_category_slate",
+    "history_category_8",
+    "history_category_32",
+    "history_category_256",
+    "seq_cv_invd20",
+    "seq_cv_pop",
+    "seq_cv_norm",
+    "audience_log_all",
+    "audience_log_type_1",
+    "audience_log_type_2",
+    "audience_log_type_3",
+    "audience_log_type_4",
+    "audience_log_type_5",
+    "audience_log_type_6",
+    "audience_log_type_7",
+    "audience_log_type_8",
+    "audience_log_type_9",
+    "audience_log_type_10",
+    "audience_midrank",
+    "audience_signed_z",
+    "audience_gap",
+    "covisit_midrank",
+    "candidate_centrality",
+    "history_best",
+    "history_top_three",
+    "history_best_log_position",
+    "history_match_exists"
+  ],
+  "shrinkage": 0.5,
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "base": 0.3884513289434625,
+        "experts": 0.3889753461682526,
+        "context": 0.388182528524722,
+        "issued_swa512": 0.39080576133831907
+      },
+      "paired": {
+        "context_minus_experts": {
+          "delta": -0.0007928176435305927,
+          "ci95": [
+            -0.002067929266849475,
+            0.0003719046546427596
+          ],
+          "better": 403,
+          "worse": 376
+        },
+        "experts_minus_base": {
+          "delta": 0.0005240172247901126,
+          "ci95": [
+            -0.00031785871537332673,
+            0.001442592625838872
+          ],
+          "better": 328,
+          "worse": 355
+        },
+        "context_minus_base": {
+          "delta": -0.0002688004187404799,
+          "ci95": [
+            -0.0014847593325791764,
+            0.0008444700628202215
+          ],
+          "better": 410,
+          "worse": 401
+        },
+        "context_minus_issued_swa512": {
+          "delta": -0.002623232813597034,
+          "ci95": [
+            -0.006846454877474509,
+            0.0015946833177937047
+          ],
+          "better": 865,
+          "worse": 804
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "base": 0.39338004018436035,
+        "experts": 0.39374085702151906,
+        "context": 0.3929866524333825,
+        "issued_swa512": 0.39122878751217943
+      },
+      "paired": {
+        "context_minus_experts": {
+          "delta": -0.0007542045881365465,
+          "ci95": [
+            -0.0015878778626310093,
+            5.931054343959789e-05
+          ],
+          "better": 865,
+          "worse": 895
+        },
+        "experts_minus_base": {
+          "delta": 0.0003608168371586611,
+          "ci95": [
+            -4.0352031824333515e-05,
+            0.0007781784410521609
+          ],
+          "better": 772,
+          "worse": 773
+        },
+        "context_minus_base": {
+          "delta": -0.00039338775097788554,
+          "ci95": [
+            -0.0012706399904833568,
+            0.0004698805327920172
+          ],
+          "better": 902,
+          "worse": 953
+        },
+        "context_minus_issued_swa512": {
+          "delta": 0.001757864921203056,
+          "ci95": [
+            -0.0009970694440272403,
+            0.004657336202057927
+          ],
+          "better": 1885,
+          "worse": 1879
+        }
+      }
+    },
+    "both": {
+      "feeds": 6880,
+      "ndcg": {
+        "base": 0.39189784489985197,
+        "experts": 0.39230774045823297,
+        "context": 0.3915419238916647,
+        "issued_swa512": 0.39110157222820896
+      },
+      "paired": {
+        "context_minus_experts": {
+          "delta": -0.0007658165665682735,
+          "ci95": [
+            -0.0014634106581764203,
+            -8.875222556049292e-05
+          ],
+          "better": 1268,
+          "worse": 1271
+        },
+        "experts_minus_base": {
+          "delta": 0.00040989555838096827,
+          "ci95": [
+            2.8549644074581687e-05,
+            0.0008004584496092544
+          ],
+          "better": 1100,
+          "worse": 1128
+        },
+        "context_minus_base": {
+          "delta": -0.0003559210081873053,
+          "ci95": [
+            -0.0010777499404445443,
+            0.0003268766460440182
+          ],
+          "better": 1312,
+          "worse": 1354
+        },
+        "context_minus_issued_swa512": {
+          "delta": 0.0004403516634557615,
+          "ci95": [
+            -0.0019266036995776831,
+            0.0026991995109262993
+          ],
+          "better": 2750,
+          "worse": 2683
+        }
+      }
+    }
+  }
+}

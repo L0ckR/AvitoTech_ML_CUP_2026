@@ -1,0 +1,228 @@
+{
+  "early_grid": {
+    "('constant', 0.0)": 0.37474088528844474,
+    "('constant', 0.35)": 0.37472259111944295,
+    "('constant', 0.7)": 0.37484288055548143,
+    "('constant', 1.0)": 0.3746238353937491,
+    "('linear', 0.0)": 0.37474088528844474,
+    "('linear', 0.35)": 0.37443194739309366,
+    "('linear', 0.7)": 0.37463103428090005,
+    "('linear', 1.0)": 0.3756482353466793,
+    "('tree', 0.0)": 0.37474088528844474,
+    "('tree', 0.35)": 0.3748153906973687,
+    "('tree', 0.7)": 0.37444538129232724,
+    "('tree', 1.0)": 0.37563807913988456
+  },
+  "choice": [
+    "linear",
+    1.0
+  ],
+  "temporal": {
+    "single": {
+      "early": 0.3747408852884442,
+      "late": 0.38253894006770506,
+      "held": 0.3801938564429488
+    },
+    "mixture": {
+      "early": 0.37564823534667907,
+      "late": 0.3821667523250804,
+      "held": 0.3802064599372396
+    },
+    "tree": {
+      "early": 0.3756380791398844,
+      "late": 0.3821115764573702,
+      "held": 0.3801648226855816
+    }
+  },
+  "temporal_pairs": {
+    "mixture": {
+      "early": {
+        "delta_ndcg": 0.0009073500582345459,
+        "cluster_bootstrap_ci95": [
+          -0.0005245639071636322,
+          0.00232768086579475
+        ],
+        "better_feeds": 371,
+        "worse_feeds": 377
+      },
+      "late": {
+        "delta_ndcg": -0.00037218774262471927,
+        "cluster_bootstrap_ci95": [
+          -0.0013219157598668106,
+          0.0005497857392036697
+        ],
+        "better_feeds": 863,
+        "worse_feeds": 877
+      },
+      "held": {
+        "delta_ndcg": 1.26034942906616e-05,
+        "cluster_bootstrap_ci95": [
+          -0.000773639981028616,
+          0.0007874007224726572
+        ],
+        "better_feeds": 1234,
+        "worse_feeds": 1254
+      }
+    },
+    "tree": {
+      "early": {
+        "delta_ndcg": 0.0008971938514398259,
+        "cluster_bootstrap_ci95": [
+          -0.0004782073771177632,
+          0.002260507506893351
+        ],
+        "better_feeds": 364,
+        "worse_feeds": 352
+      },
+      "late": {
+        "delta_ndcg": -0.0004273636103343731,
+        "cluster_bootstrap_ci95": [
+          -0.0013024009388433932,
+          0.00043277367937273316
+        ],
+        "better_feeds": 816,
+        "worse_feeds": 838
+      },
+      "held": {
+        "delta_ndcg": -2.9033757367684523e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0007852542894082973,
+          0.0007144126920446167
+        ],
+        "better_feeds": 1180,
+        "worse_feeds": 1190
+      }
+    }
+  },
+  "oof": {
+    "single": {
+      "all": 0.38116845183261094,
+      "calibration": 0.38159298399551556,
+      "early": 0.3754567832781027,
+      "late": 0.3829864754557239,
+      "held": 0.3807220956424202
+    },
+    "mixture": {
+      "all": 0.3810808853837187,
+      "calibration": 0.3818754148252766,
+      "early": 0.37547069157058915,
+      "late": 0.3822736311753824,
+      "held": 0.38022780529713257
+    },
+    "tree": {
+      "all": 0.3811181801526069,
+      "calibration": 0.38179180887156977,
+      "early": 0.37602875908098865,
+      "late": 0.3822772486560108,
+      "held": 0.3803981607300283
+    }
+  },
+  "oof_pairs": {
+    "mixture": {
+      "all": {
+        "delta_ndcg": -8.756644889203926e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0005161969956306551,
+          0.00036118136944487863
+        ],
+        "better_feeds": 2586,
+        "worse_feeds": 2607
+      },
+      "calibration": {
+        "delta_ndcg": 0.00028243082976130303,
+        "cluster_bootstrap_ci95": [
+          -0.0002444930122625574,
+          0.0008450455277380692
+        ],
+        "better_feeds": 1357,
+        "worse_feeds": 1334
+      },
+      "early": {
+        "delta_ndcg": 1.3908292486644692e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0012312927279003111,
+          0.0012706211562191574
+        ],
+        "better_feeds": 375,
+        "worse_feeds": 380
+      },
+      "late": {
+        "delta_ndcg": -0.0007128442803410462,
+        "cluster_bootstrap_ci95": [
+          -0.0015160151675998339,
+          9.610662058003502e-05
+        ],
+        "better_feeds": 851,
+        "worse_feeds": 893
+      },
+      "held": {
+        "delta_ndcg": -0.000494290345285742,
+        "cluster_bootstrap_ci95": [
+          -0.0012011477263733025,
+          0.00021456607033173262
+        ],
+        "better_feeds": 1226,
+        "worse_feeds": 1273
+      }
+    },
+    "tree": {
+      "all": {
+        "delta_ndcg": -5.027168000404012e-05,
+        "cluster_bootstrap_ci95": [
+          -0.0004962448978437383,
+          0.00039762092074594043
+        ],
+        "better_feeds": 2479,
+        "worse_feeds": 2506
+      },
+      "calibration": {
+        "delta_ndcg": 0.00019882487605394193,
+        "cluster_bootstrap_ci95": [
+          -0.0003251940970975829,
+          0.0007558411687180599
+        ],
+        "better_feeds": 1285,
+        "worse_feeds": 1284
+      },
+      "early": {
+        "delta_ndcg": 0.000571975802886006,
+        "cluster_bootstrap_ci95": [
+          -0.0005638201610246418,
+          0.0017797389316933545
+        ],
+        "better_feeds": 364,
+        "worse_feeds": 362
+      },
+      "late": {
+        "delta_ndcg": -0.0007092267997126354,
+        "cluster_bootstrap_ci95": [
+          -0.001533731161205188,
+          6.737919871485141e-05
+        ],
+        "better_feeds": 827,
+        "worse_feeds": 859
+      },
+      "held": {
+        "delta_ndcg": -0.0003239349123904566,
+        "cluster_bootstrap_ci95": [
+          -0.001029061541087626,
+          0.0003896790461522891
+        ],
+        "better_feeds": 1191,
+        "worse_feeds": 1221
+      }
+    }
+  },
+  "test": {
+    "single": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_count/strict/pure-single.parquet",
+      "rows": 2904806,
+      "sha256": "9411d6ecffea4657c1784323665da32fe8f7e3dbf19c55b06234da75f4507604"
+    },
+    "mixture": {
+      "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_count/strict/pure-mixture.parquet",
+      "rows": 2904806,
+      "sha256": "5fdbf31eb1947cc8833ac7b32cde58909c677f536ea06dafc2b5aa511b3f19e9"
+    }
+  }
+}

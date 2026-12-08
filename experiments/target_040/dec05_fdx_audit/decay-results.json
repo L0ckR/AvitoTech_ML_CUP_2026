@@ -1,0 +1,459 @@
+{
+  "protocol": {
+    "source_feeds": 24576,
+    "candidate_rows": 2428082,
+    "seed": 4519,
+    "epochs": 5,
+    "initialization": "same native random weights and identical source-derived dense scaling",
+    "source_fidx_sha256": "b64ee448b0b8d122871b6828bc02ba7e5d1c613fea70f77e3cfc421791f708f9",
+    "selected_from_160000": true,
+    "positive_buyer_overlap_with_val_and_test": 0,
+    "ordered_fidx_and_microbatch_boundaries_sha256": "e29f6d77691d4a41b79b57d3df0660d2d87dc72266f9ae1a7682e541e3cfff6a",
+    "microbatches": [
+      369,
+      369,
+      369,
+      369,
+      369
+    ],
+    "physical_caps": {
+      "candidates": 8192,
+      "feeds": 128
+    },
+    "schemes": {
+      "micro-wd020": {
+        "steps": 1845,
+        "weight_decay": 0.02,
+        "accum": 1,
+        "warmup_steps": 92,
+        "lr_sum": 3.051616061966303,
+        "decay_only_factor": 0.9407917510459831
+      },
+      "micro-wd005": {
+        "steps": 1845,
+        "weight_decay": 0.005,
+        "accum": 1,
+        "warmup_steps": 92,
+        "lr_sum": 3.051616061966303,
+        "decay_only_factor": 0.9848576637099101
+      },
+      "accum4-wd020": {
+        "steps": 465,
+        "weight_decay": 0.02,
+        "accum": 4,
+        "warmup_steps": 23,
+        "lr_sum": 0.7706215662951006,
+        "decay_only_factor": 0.9847054466511184
+      }
+    },
+    "dense_input_count": 95,
+    "first_linear_shape": [
+      384,
+      95
+    ],
+    "initial_parameters_sha256": "1345cac781735fa966c1cd6352d4eda518fd0ace7828bbcff4fe35a483040fe2"
+  },
+  "matched_final_dropout_rng_sha256": "9d7333d9950aed59d68b6ab2e981a838629181b5de60e9b08afaad2eee5e2e71",
+  "official": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "solo": {
+    "micro-wd020": {
+      "all": 0.34874049866875306,
+      "early": 0.3459982287376225,
+      "late": 0.34922149400536107
+    },
+    "micro-wd005": {
+      "all": 0.3479070210556243,
+      "early": 0.3482624936971275,
+      "late": 0.34516615731279493
+    },
+    "accum4-wd020": {
+      "all": 0.3495951112619218,
+      "early": 0.34256241390971853,
+      "late": 0.34741382548595523
+    }
+  },
+  "paired_vs_small_default": {
+    "micro-wd005": {
+      "all": {
+        "delta_ndcg": -0.000833477613128546,
+        "cluster_bootstrap_ci95": [
+          -0.0027661343124425314,
+          0.0012439374114438996
+        ],
+        "better_feeds": 6278,
+        "worse_feeds": 6268
+      },
+      "early": {
+        "delta_ndcg": 0.002264264959504349,
+        "cluster_bootstrap_ci95": [
+          -0.0031394923001563713,
+          0.007818859278964932
+        ],
+        "better_feeds": 914,
+        "worse_feeds": 903
+      },
+      "late": {
+        "delta_ndcg": -0.004055336692565939,
+        "cluster_bootstrap_ci95": [
+          -0.007537637014367756,
+          -0.0006433517613293741
+        ],
+        "better_feeds": 2078,
+        "worse_feeds": 2094
+      }
+    },
+    "accum4-wd020": {
+      "all": {
+        "delta_ndcg": 0.0008546125931686197,
+        "cluster_bootstrap_ci95": [
+          -0.0020291106760889905,
+          0.003951271997378518
+        ],
+        "better_feeds": 6622,
+        "worse_feeds": 6668
+      },
+      "early": {
+        "delta_ndcg": -0.0034358148279042787,
+        "cluster_bootstrap_ci95": [
+          -0.011350967166242978,
+          0.0039770738152979275
+        ],
+        "better_feeds": 938,
+        "worse_feeds": 985
+      },
+      "late": {
+        "delta_ndcg": -0.00180766851940359,
+        "cluster_bootstrap_ci95": [
+          -0.006929797915633124,
+          0.0033682821856224608
+        ],
+        "better_feeds": 2182,
+        "worse_feeds": 2247
+      }
+    }
+  },
+  "selected_on_early": "micro-wd005",
+  "standalone": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_fdx_audit/decay/selected-solo.parquet",
+    "rows": 2904806,
+    "sha256": "a0e5c2a3178b3a2e2710fb7f9b65886cadaadfe3ff5bd88e8ebf614f05313f81"
+  },
+  "transfer": {
+    "strict": {
+      "anchor": "strict-first-native",
+      "anchor_sha256": {
+        "oof-val.npy": "71df881c12fe48823d4cc5543c0f154aecd7abc2b6037583dd08f5f77e64b213",
+        "temporal-val.npy": "5b772cf7cf93999c9041f5031a9c1fff5fd46482cb3c0fcfc2eaed20a9e06425",
+        "test.npy": "6fbdf98c6b9ad79a2c71f8f6df0f53cd5e5172819f346607cbb55582ee81eabf"
+      },
+      "selected": "micro-wd020",
+      "weight": 0.1,
+      "arms": {
+        "micro-wd020": {
+          "weight": 0.1,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.38706597461406406,
+            0.38696838542572715,
+            0.3872862418573455,
+            0.3862376984531346,
+            0.3800227073751512,
+            0.3703414863929877,
+            0.34599822873762276
+          ],
+          "all_oof": {
+            "ndcg": 0.3837726300863375,
+            "anchor": 0.38367429294217564,
+            "paired": {
+              "delta_ndcg": 9.833714416189285e-05,
+              "cluster_bootstrap_ci95": [
+                -0.0001371684933966637,
+                0.0003246476017103011
+              ],
+              "better_feeds": 3888,
+              "worse_feeds": 3731
+            }
+          },
+          "late": {
+            "ndcg": 0.38479254985153344,
+            "anchor": 0.38450858385701014,
+            "paired": {
+              "delta_ndcg": 0.0002839659945232699,
+              "cluster_bootstrap_ci95": [
+                -8.19470829959274e-05,
+                0.000674247638603625
+              ],
+              "better_feeds": 1279,
+              "worse_feeds": 1216
+            }
+          }
+        },
+        "micro-wd005": {
+          "weight": 0.05,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.38706597461406406,
+            0.38708598457246535,
+            0.3869499188584796,
+            0.38603100814718777,
+            0.3838820168979929,
+            0.3734153051172471,
+            0.3482624936971271
+          ],
+          "all_oof": {
+            "ndcg": 0.3837815065963927,
+            "anchor": 0.38367429294217564,
+            "paired": {
+              "delta_ndcg": 0.0001072136542171016,
+              "cluster_bootstrap_ci95": [
+                -1.1533874803790056e-05,
+                0.00023078310253737838
+              ],
+              "better_feeds": 2946,
+              "worse_feeds": 2882
+            }
+          },
+          "late": {
+            "ndcg": 0.38464412152693,
+            "anchor": 0.38450858385701014,
+            "paired": {
+              "delta_ndcg": 0.0001355376699198801,
+              "cluster_bootstrap_ci95": [
+                -7.318296899410524e-05,
+                0.0003576765511086203
+              ],
+              "better_feeds": 953,
+              "worse_feeds": 923
+            }
+          }
+        },
+        "accum4-wd020": {
+          "weight": 0.0,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.38706597461406406,
+            0.38696692777179087,
+            0.3870522302255617,
+            0.3864963565966742,
+            0.38048607151166386,
+            0.3672668241999924,
+            0.3425624139097185
+          ],
+          "all_oof": {
+            "ndcg": 0.38367429294217564,
+            "anchor": 0.38367429294217564,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          },
+          "late": {
+            "ndcg": 0.38450858385701014,
+            "anchor": 0.38450858385701014,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        }
+      },
+      "file": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_fdx_audit/decay/strict.parquet",
+        "rows": 2904806,
+        "sha256": "17c5bdadb319b6a72417e5c4d2790c9c2fc5acbcf2993891525b73e458210dff"
+      }
+    },
+    "historical": {
+      "anchor": "historical-independent",
+      "anchor_sha256": {
+        "oof-val.npy": "c8a51525c3583f6618d2fff6b44e209f17034f4c99dfc5b20eca49fa294ce721",
+        "temporal-val.npy": "8b2631927ca78bd7f72978b9d18beaeee70f60720b882cf2a69bf1c98df38634",
+        "test.npy": "a25a6223ea28c03d44c381b364a103d4bb17b98463a0dc163078126cbb4d6cc9"
+      },
+      "selected": "micro-wd020",
+      "weight": 0.1,
+      "arms": {
+        "micro-wd020": {
+          "weight": 0.1,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.397573925329761,
+            0.3974871604655639,
+            0.3980432895147187,
+            0.39706788141661775,
+            0.38960622364463193,
+            0.3719024115091499,
+            0.34599822873762276
+          ],
+          "all_oof": {
+            "ndcg": 0.3961963286763627,
+            "anchor": 0.39613839612526724,
+            "paired": {
+              "delta_ndcg": 5.7932551095451195e-05,
+              "cluster_bootstrap_ci95": [
+                -0.0004923785484406846,
+                0.0006006845893388597
+              ],
+              "better_feeds": 3974,
+              "worse_feeds": 4164
+            }
+          },
+          "late": {
+            "ndcg": 0.396954106434969,
+            "anchor": 0.39655003306564357,
+            "paired": {
+              "delta_ndcg": 0.00040407336932538795,
+              "cluster_bootstrap_ci95": [
+                -0.0005165073847525073,
+                0.0013047261071247695
+              ],
+              "better_feeds": 1293,
+              "worse_feeds": 1362
+            }
+          }
+        },
+        "micro-wd005": {
+          "weight": 0.0,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.397573925329761,
+            0.39708430291524666,
+            0.3970465358003556,
+            0.39752814159532257,
+            0.39162020152551485,
+            0.3768666725362516,
+            0.3482624936971271
+          ],
+          "all_oof": {
+            "ndcg": 0.39613839612526724,
+            "anchor": 0.39613839612526724,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          },
+          "late": {
+            "ndcg": 0.39655003306564357,
+            "anchor": 0.39655003306564357,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        },
+        "accum4-wd020": {
+          "weight": 0.0,
+          "weights": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.65,
+            1.0
+          ],
+          "early_grid": [
+            0.397573925329761,
+            0.39703973876750714,
+            0.39725145220306013,
+            0.39626712948876985,
+            0.3911381387656979,
+            0.37241348534412905,
+            0.3425624139097185
+          ],
+          "all_oof": {
+            "ndcg": 0.39613839612526724,
+            "anchor": 0.39613839612526724,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          },
+          "late": {
+            "ndcg": 0.39655003306564357,
+            "anchor": 0.39655003306564357,
+            "paired": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        }
+      },
+      "file": {
+        "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_fdx_audit/decay/historical.parquet",
+        "rows": 2904806,
+        "sha256": "8192239747fb44d4ca1fe894c6ce11ffc7dd624b38f74e454226a03cfc98d25b"
+      }
+    }
+  }
+}

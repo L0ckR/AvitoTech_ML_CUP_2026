@@ -1,0 +1,40 @@
+{
+  "recipe": {
+    "members": [
+      {
+        "checkpoint": ".cache/target040/graph192-601/mean-512.pt",
+        "sha256": "3ad590c211a8a18051c4d0022328c2e43331cae8354fbf2d27291fedcf970de5",
+        "fraction": 0.5
+      },
+      {
+        "checkpoint": ".cache/target040/typed256-1537/mean-64.pt",
+        "sha256": "e16f5ab62dfde3f46b472547223aab5b61a4c70683f430e7308e6bd5d9a4760d",
+        "fraction": 0.3
+      },
+      {
+        "checkpoint": ".cache/target040/light192-907/mean-512.pt",
+        "sha256": "edb4292b638961df097bd4bde7d5532555782939ff9e485c05dc7c055f7ea41c",
+        "fraction": 0.15
+      },
+      {
+        "checkpoint": ".cache/target040/gru128-1531/mean-128.pt",
+        "sha256": "aabc3564a2cb5340556eea1c635443fbe02aa979d5ac6cd0f65d01be5128ab60",
+        "fraction": 0.05
+      }
+    ],
+    "click_weight": 0.5,
+    "per_feed_centring": true,
+    "domain": "original training mixture",
+    "precision": "bfloat16 forwards, float64 logit sum",
+    "device": "cpu",
+    "excluded_sha": "533c03254f2e634af4a9fd3ed59b8f27847d1675a3fc27a270b3eae0a1b254b3",
+    "algorithm": 2
+  },
+  "feeds": 34,
+  "candidates": 2337,
+  "split": "train",
+  "part": 61,
+  "max_logit_error": 0.0,
+  "max_soft_target_error": 2.9802322387695312e-08,
+  "permuted_positions_and_reversed_labels_invariant": true
+}

@@ -1,0 +1,17 @@
+{
+  "id": "expected-ndcg-top5-chooser",
+  "data": "Feeds with 5–50 candidates in the official randomized validation",
+  "envelope": "Exactly the five highest exact r02 candidates, all following slots fixed",
+  "primary": "Pair-interaction chooser versus matched transitive chooser on both chronological holdouts, and each versus identity",
+  "inputs": ["Strictly user-OOF r02 and CatBoost on randomized fit", "Absolute and percentile-scaled archived score gaps, contextual and numeric candidate features available at inference"],
+  "group_model": "Three fixed two-of-three user-group fits from H1 folds, averaged only on the two later holdouts. No meta OOF performance reported on fit.",
+  "time_cuts": [1790110848, 1790233728],
+  "fit_user_overlap_handling": "Exclude fit observations for known users occurring in either holdout",
+  "seed": 666,
+  "epochs": 10,
+  "batch": 128,
+  "learning_rate": 0.001,
+  "loss": "Negative exact signed pairwise NDCG exchange gain times the predicted probability of reversing each pair, summed per feed and averaged",
+  "ranks": "Average sigmoid pair wins among the five candidates, descending, exact r02 order on ties",
+  "selection": "None. Evaluate both learned heads at final epoch 10 and identity."
+}

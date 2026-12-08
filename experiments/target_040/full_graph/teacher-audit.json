@@ -1,0 +1,35 @@
+{
+  "recipe": {
+    "members": [
+      {
+        "checkpoint": ".cache/target040/graph192-601/mean-256.pt",
+        "sha256": "a48f4e7b2cbe2f2c0f1dd000f7d6810e30db88e6d8424fc2f8efd2cf22473d47",
+        "fraction": 0.6
+      },
+      {
+        "checkpoint": ".cache/target040/light192-907/mean-256.pt",
+        "sha256": "8eb0aeb35e1422d1ab802cd37a4eed037f550fe404ec5dd75d154e17fd9d4aab",
+        "fraction": 0.2
+      },
+      {
+        "checkpoint": ".cache/target040/gru128-1531/mean-64.pt",
+        "sha256": "e29e3eb8d41adb835650f7fc4be1fd1aa05f48dd4b33d97768dd349794eb7661",
+        "fraction": 0.2
+      }
+    ],
+    "click_weight": 0.5,
+    "per_feed_centring": true,
+    "domain": "original training mixture",
+    "precision": "bfloat16 forwards, float64 logit sum",
+    "device": "cpu",
+    "excluded_sha": "533c03254f2e634af4a9fd3ed59b8f27847d1675a3fc27a270b3eae0a1b254b3",
+    "algorithm": 2
+  },
+  "feeds": 34,
+  "candidates": 2337,
+  "split": "train",
+  "part": 61,
+  "max_logit_error": 1.9073486328125e-06,
+  "max_soft_target_error": 6.705522537231445e-08,
+  "permuted_positions_and_reversed_labels_invariant": true
+}

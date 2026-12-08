@@ -1,0 +1,76 @@
+{
+  "id": "h2_history_status_recovery_20261117",
+  "created_at_utc": "2026-11-17T17:13:25.068038+00:00",
+  "state": "prepared_not_trained",
+  "authorization": "User selected H1 and H2 for training after the main full-train multi-seed campaign completes.",
+  "hypothesis": "A learned missing/recovered-history status can use or discount stale train-only replacement vectors better than the previous frozen-model recovery. Existing NN already sees event codes and zero norms; missingness itself is not new raw information.",
+  "primary_variant": "Recover missing history vectors from past train and add a three-state token embedding before input normalization. Existing tabular features, including history_cosine_max/mean, remain unchanged.",
+  "initial_checkpoint": "main campaign seed-666/pretrained.pt, before randomized fine-tuning; same checkpoint for every arm and fine-tuning seed",
+  "arms": [
+    "control",
+    "status_recovery"
+  ],
+  "fine_tuning_seeds": [
+    666,
+    42
+  ],
+  "architecture": {
+    "history_limit": 256,
+    "numeric_features": 33,
+    "status_codes": {
+      "0": "known reference; fixed zero offset",
+      "1": "missing and not recovered",
+      "2": "recovered from older train vectors"
+    },
+    "status_embedding_initialization": "exact zeros without RNG consumption; state0 fixed via padding_idx=0",
+    "padding": "history padding is separately masked; no offset applied to padding"
+  },
+  "training": {
+    "fit_end": 1790110848,
+    "tune_end": 1790233728,
+    "fit_feeds": 7543,
+    "tuning_feeds": 2069,
+    "late_feeds": 4811,
+    "epochs": 20,
+    "early_stopping": false,
+    "checkpoint_selection": "epoch0..20 by highest tune NDCG; exact ties retain earlier epoch",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "CosineAnnealingLR T_max20 eta_min0.00001",
+    "batch_size": 64,
+    "loss": "listnet",
+    "precision": "FP32 training and inference, TF32 disabled",
+    "gradient_clip": 1.0,
+    "normalization": "reuse initial checkpoint normalizer, fitted only on randomized fit feeds",
+    "paired_randomness": "reset Python/NumPy/Torch CPU+CUDA RNG after model construction; identical explicit DataLoader generator seed; record per-epoch feed-order and RNG hashes; require equality between arms"
+  },
+  "recovery": {
+    "source": "all512 original production train shards, candidate and history item-ID/index pairs only",
+    "temporal_rule": "every train shard max timestamp must be strictly less than earliest supplied val/test timestamp; no production-row training in this study",
+    "wanted_ids": "missing history IDs from supplied val/test may select which past mappings to load; no target or future vectors are used",
+    "invalid_ids": "item_id<=0 excluded; embedding index must be in train table",
+    "conflicts": "exclude an item entirely if multiple known train indices are observed; report count",
+    "zero_vectors": "exclude all-zero replacement vectors; retain missing status",
+    "overwrite_rule": "only original index -1 may be filled; existing vectors always preserved",
+    "numeric_features": "unchanged"
+  },
+  "evaluation": {
+    "primary": "equal-rank ensemble of the two status_recovery fine-tuning seeds versus the matched equal-rank two-seed control ensemble",
+    "ensemble_ties": "smaller item_id first",
+    "per_seed": "report paired NDCG differences and selected epochs; do not select a winning seed",
+    "main_reference": "main three-seed ensemble is a secondary absolute reference with a different training protocol; pair improvement alone does not establish a new global winner",
+    "metric": "official full-list macro NDCG; submitted ordinal Float32 scores avoid ties",
+    "uncertainty": "5000 user-cluster bootstrap replicates and19999 two-sided sign flips; missing user IDs receive separate feed clusters",
+    "family": "exactly two selected learned hypotheses H1/H2; root collector applies Holm to p_replication=max(tune_p,late_p); require positive primary deltas in both slices",
+    "late_selection": "late is evaluated only after per-arm epoch selection; no late-based tuning or variant selection"
+  },
+  "limitations": [
+    "The same late slice has already been reused; significance is exploratory, not pristine confirmation.",
+    "Two fine-tuning seeds share one production-pretrained checkpoint and are not independent production-pretraining seeds.",
+    "Both arms receive the same20-epoch search budget; selected checkpoints may have different update counts.",
+    "Recovery and explicit status are tested as one treatment; their separate effects are not isolated.",
+    "Full-model fine-tuning on7543 feeds may not suffice to learn optimal use of stale vectors.",
+    "CUDA numerical nondeterminism may remain despite paired RNG streams."
+  ]
+}

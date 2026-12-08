@@ -1,0 +1,135 @@
+{
+  "coefs": {
+    "control": [
+      0.6694284226394337,
+      0.00033869982907483,
+      0.03930120151947923,
+      -0.07058221937853408,
+      0.07859424772918053
+    ],
+    "actor": [
+      0.6661011478720782,
+      -0.006964006678122384,
+      0.013033681268420791,
+      -0.004794457648923634,
+      0.0028829178111655232,
+      0.12650561889538195
+    ],
+    "placebo": [
+      0.669422997240414,
+      0.0003657954047172253,
+      0.03907661992150018,
+      -0.07059910803209075,
+      0.07858750999070806,
+      0.0033904433084074514
+    ]
+  },
+  "cuts": {
+    "early": {
+      "active": 27935,
+      "active_feeds": 1863,
+      "active_positives": 546,
+      "active_with_exposure": 19751,
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "control": 0.37461743808569714,
+        "actor": 0.3741046423718769,
+        "placebo": 0.3741295131060735,
+        "restricted_oracle": 0.5080855616105043
+      },
+      "actor_vs": {
+        "r02": {
+          "delta_ndcg": -0.00459183065586738,
+          "ci95": [
+            -0.007928686650169416,
+            -0.0012289833598388392
+          ],
+          "p_signflip_two_sided": 0.0054,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 271,
+          "degraded_feeds": 577
+        },
+        "control": {
+          "delta_ndcg": -0.0005127957138202703,
+          "ci95": [
+            -0.0027368883983246647,
+            0.001572446264846012
+          ],
+          "p_signflip_two_sided": 0.65225,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 350,
+          "degraded_feeds": 344
+        },
+        "placebo": {
+          "delta_ndcg": -2.4870734196575824e-05,
+          "ci95": [
+            -0.0022133255558980753,
+            0.0020761286253790263
+          ],
+          "p_signflip_two_sided": 0.98375,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 349,
+          "degraded_feeds": 344
+        }
+      },
+      "restricted_oracle_delta": 0.12938908858276005,
+      "proposal_oracle_delta": 0.004988918957655883
+    },
+    "late": {
+      "active": 62796,
+      "active_feeds": 4275,
+      "active_positives": 1261,
+      "active_with_exposure": 44164,
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "control": 0.377646026196597,
+        "actor": 0.37633158298526487,
+        "placebo": 0.3775517640201155,
+        "restricted_oracle": 0.5105982311896613
+      },
+      "actor_vs": {
+        "r02": {
+          "delta_ndcg": -0.002908004724666124,
+          "ci95": [
+            -0.005016779748547233,
+            -0.000855673670015358
+          ],
+          "p_signflip_two_sided": 0.00665,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 677,
+          "degraded_feeds": 1235
+        },
+        "control": {
+          "delta_ndcg": -0.001314443211332162,
+          "ci95": [
+            -0.0028797426716755375,
+            0.0002253368589829887
+          ],
+          "p_signflip_two_sided": 0.09925,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 825,
+          "degraded_feeds": 836
+        },
+        "placebo": {
+          "delta_ndcg": -0.0012201810348506463,
+          "ci95": [
+            -0.002779624596137086,
+            0.00031904909813202395
+          ],
+          "p_signflip_two_sided": 0.12125,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 822,
+          "degraded_feeds": 839
+        }
+      },
+      "restricted_oracle_delta": 0.13135864347973034,
+      "proposal_oracle_delta": 0.005326278331997692
+    }
+  }
+}

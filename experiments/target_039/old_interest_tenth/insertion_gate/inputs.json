@@ -1,0 +1,100 @@
+{
+  "file_sha256": "c928d74d511995e75fd3ce458a54523f17faf6e3e851ce738461b27af8ecbd9e",
+  "bytes": 18058477,
+  "sources_sha256": {
+    "candidates": "fb54502ec0ea3e52035ac7386ae996a96833f02b61288dff2e4a2173e3f37184",
+    "folds": "6ba9554cd3783b0bb7abe7350aa61658a5e697e3b25d8873cbcae869eb21cc92",
+    "choices": "37f98fe1a7b3660110f5289e16a6f49513b56c6dad4dc2899130d92b90395bc6"
+  },
+  "coverage": [
+    {
+      "wave": 0,
+      "affected_rows": 84177,
+      "feeds": 5767,
+      "challengers": 5767
+    },
+    {
+      "wave": 1,
+      "affected_rows": 23951,
+      "feeds": 1600,
+      "challengers": 1600
+    },
+    {
+      "wave": 2,
+      "affected_rows": 52442,
+      "feeds": 3603,
+      "challengers": 3603
+    }
+  ],
+  "candidate_features": [
+    "rank",
+    "feed_size",
+    "category_id",
+    "is_challenger",
+    "challenger_rank",
+    "challenger_count",
+    "nn_666_rank",
+    "nn_666_robust",
+    "nn_42_rank",
+    "nn_42_robust",
+    "nn_2026_rank",
+    "nn_2026_robust",
+    "catboost_rank",
+    "catboost_robust",
+    "lightgbm_rank",
+    "lightgbm_robust",
+    "production_rank",
+    "production_robust",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f1_feed_rank",
+    "f2_feed_rank",
+    "f3_feed_rank",
+    "f4_feed_rank",
+    "f5_feed_rank",
+    "embedding_cosine",
+    "embedding_cosine_feed_rank",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "feed_category_count",
+    "item_log_views",
+    "item_engagement",
+    "item_log_history_users",
+    "history_32_max",
+    "history_256_max",
+    "same_category_32_max",
+    "same_category_256_max",
+    "slate_same_category_max",
+    "slate_same_category_mean",
+    "slate_cos_support_85",
+    "history_vector_count",
+    "raw_old_only",
+    "recent_max",
+    "old_max",
+    "recent_n85",
+    "old_n85",
+    "old_n80",
+    "history_length",
+    "old_valid",
+    "true_episodes85",
+    "true_episodes80",
+    "true_span85",
+    "true_last85",
+    "true_gap85",
+    "true_latest_bout85"
+  ],
+  "join_keys": [
+    "feed_id",
+    "item_id"
+  ],
+  "time_cutoffs": {
+    "fit_inclusive": 1790110848,
+    "early_inclusive": 1790233728
+  },
+  "fit_targets": "target_mass uses original full-feed IDCG, fit only; both target and target_mass use -1 on held.",
+  "discount_delta": "discount(new rank) - discount(old rank). Positive on the fixed challenger, negative on shifted ads.",
+  "candidate_selection": "Highest production_rank among raw_old_only with rank >10. Lower original r02 rank breaks a tie."
+}

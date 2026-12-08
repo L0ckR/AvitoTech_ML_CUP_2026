@@ -1,0 +1,634 @@
+{
+  "potential_val_item_ids": 1239391,
+  "excluded_ambiguous_category_item_ids": 14,
+  "lag_cutoff": 1789419648,
+  "lag_source_fold": 0,
+  "postlag_outcome_fold": 1,
+  "lag_item_ids_with_opportunities": 189671,
+  "postlag_item_ids_with_opportunities": 64130,
+  "total_postlag_eligible_buyer_items": 81861,
+  "total_postlag_actual_converted_buyer_items": 11339,
+  "eligible_overlap_fraction_of_postlag_opportunities": 0.6464372533929466,
+  "eligible_overlap_fraction_of_postlag_actual_conversions": 0.6802187141723256,
+  "study_periods": "Snapshots separated at the cutoff, not exact action timestamps. Conversion conditional on an observed repeat.",
+  "item_category_fields_only": [
+    "item_id",
+    "category_id"
+  ],
+  "comparison": "Item ID disjoint from other IDs contributing to its baseline. Global, category, and audience/repeat-cell probabilities from lag fold 0, with fixed strengths 50/32. Item rates shrink with 8 eligible buyers (2/32 sensitivity).",
+  "pair_matching": "Same category, log2 past audience and eligible-buyer counts, binned past events per eligible buyer and views per viewer. Distinct item IDs; half credit for equal scores.",
+  "input_sha256": {
+    "counts": "d2283f34a9aaad2b6447bb8a50845e524028a05470f9d5f097773b5b6844cb1f",
+    "terms": "b9cd8635f2242e45dbec4bf9589b1d31cbaeb21ca17673bf5bff1f93e5081ed9"
+  },
+  "strata": {
+    "all_shared_eligible": {
+      "support": {
+        "items": 37321,
+        "lag_buyers": 2145825,
+        "lag_eligible": 156181,
+        "lag_converted": 23326,
+        "late_eligible": 52918,
+        "late_converted": 7713,
+        "late_placebo": 7424,
+        "late_mutable_true_positive": 2985,
+        "late_mutable_shuffled_positive": 2696,
+        "items_with_lag_mutable_difference": 8014
+      },
+      "logloss_per_late_opportunity": {
+        "global": 0.4160714176606418,
+        "category": 0.3966088986745173,
+        "category_audience_repeats": 0.39804840160986377,
+        "conversion_2": 0.41550424927116586,
+        "placebo_2": 0.4209470169921224,
+        "conversion_8": 0.39208925357172275,
+        "placebo_8": 0.39508076634228545,
+        "conversion_32": 0.39128974172193315,
+        "placebo_32": 0.3927204775923563
+      },
+      "logloss_reduction_vs_popularity": {
+        "global": -0.01802301605077805,
+        "category": 0.0014395029353464484,
+        "category_audience_repeats": 0.0,
+        "conversion_2": -0.017455847661302093,
+        "placebo_2": -0.022898615382258625,
+        "conversion_8": 0.005959148038141016,
+        "placebo_8": 0.002967635267578317,
+        "conversion_32": 0.006758659887930618,
+        "placebo_32": 0.005327924017507479
+      },
+      "real_minus_placebo_logloss_reduction": 0.0029915127705626987,
+      "conditional_pair": {
+        "late_real": {
+          "audience_count": {
+            "comparisons": 328370,
+            "probability": 0.5249337637421202
+          },
+          "eligible_count": {
+            "comparisons": 328370,
+            "probability": 0.4967673660809453
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 328370,
+            "probability": 0.5623488747449523
+          },
+          "raw_conversion_count": {
+            "comparisons": 328370,
+            "probability": 0.5510841428875963
+          },
+          "raw_shuffled_count": {
+            "comparisons": 328370,
+            "probability": 0.5349727441605506
+          },
+          "real_rate": {
+            "comparisons": 328370,
+            "probability": 0.5536528915552578
+          },
+          "placebo_rate": {
+            "comparisons": 328370,
+            "probability": 0.5352909827328928
+          },
+          "smoothed_real": {
+            "comparisons": 328370,
+            "probability": 0.5533468343636752
+          },
+          "smoothed_placebo": {
+            "comparisons": 328370,
+            "probability": 0.5309787739440266
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 328370,
+            "probability": 0.5236196972926881
+          }
+        },
+        "late_placebo": {
+          "audience_count": {
+            "comparisons": 323649,
+            "probability": 0.5208157602835171
+          },
+          "eligible_count": {
+            "comparisons": 323649,
+            "probability": 0.49862196391770097
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 323649,
+            "probability": 0.5447336466357072
+          },
+          "raw_conversion_count": {
+            "comparisons": 323649,
+            "probability": 0.5262599297386984
+          },
+          "raw_shuffled_count": {
+            "comparisons": 323649,
+            "probability": 0.523170162738028
+          },
+          "real_rate": {
+            "comparisons": 323649,
+            "probability": 0.5284366705906708
+          },
+          "placebo_rate": {
+            "comparisons": 323649,
+            "probability": 0.5239966754107073
+          },
+          "smoothed_real": {
+            "comparisons": 323649,
+            "probability": 0.5276673186075038
+          },
+          "smoothed_placebo": {
+            "comparisons": 323649,
+            "probability": 0.5225537542213942
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 323649,
+            "probability": 0.5100680057716848
+          }
+        }
+      },
+      "conditional_pair_also_unordered_high_count_0_to_8plus": {
+        "real_rate": {
+          "comparisons": 111271,
+          "probability": 0.5513790655247099
+        },
+        "placebo_rate": {
+          "comparisons": 111271,
+          "probability": 0.5389589380880913
+        },
+        "smoothed_real": {
+          "comparisons": 111271,
+          "probability": 0.5509971151512972
+        },
+        "smoothed_placebo": {
+          "comparisons": 111271,
+          "probability": 0.5369593155449308
+        },
+        "real_minus_placebo_smoothed": {
+          "comparisons": 111271,
+          "probability": 0.5212229601603293
+        }
+      },
+      "excess_replication": {
+        "weighted_within_cell_correlation": 0.029942480353325324,
+        "slope": 0.16906912870847376
+      }
+    },
+    "early_at_least_3": {
+      "support": {
+        "items": 17828,
+        "lag_buyers": 1726382,
+        "lag_eligible": 129391,
+        "lag_converted": 19847,
+        "late_eligible": 30521,
+        "late_converted": 4792,
+        "late_placebo": 4571,
+        "late_mutable_true_positive": 1740,
+        "late_mutable_shuffled_positive": 1519,
+        "items_with_lag_mutable_difference": 5912
+      },
+      "logloss_per_late_opportunity": {
+        "global": 0.4372616184683833,
+        "category": 0.41381050277742526,
+        "category_audience_repeats": 0.4064342496158852,
+        "conversion_2": 0.41887394569015635,
+        "placebo_2": 0.4253572214941206,
+        "conversion_8": 0.3960354602486243,
+        "placebo_8": 0.4001621285229192,
+        "conversion_32": 0.3956804591857779,
+        "placebo_32": 0.3979036117923579
+      },
+      "logloss_reduction_vs_popularity": {
+        "global": -0.030827368852498094,
+        "category": -0.007376253161540058,
+        "category_audience_repeats": 0.0,
+        "conversion_2": -0.012439696074271145,
+        "placebo_2": -0.018922971878235384,
+        "conversion_8": 0.010398789367260908,
+        "placebo_8": 0.006272121092965988,
+        "conversion_32": 0.010753790430107324,
+        "placebo_32": 0.00853063782352731
+      },
+      "real_minus_placebo_logloss_reduction": 0.00412666827429492,
+      "conditional_pair": {
+        "late_real": {
+          "audience_count": {
+            "comparisons": 174770,
+            "probability": 0.5275361904216971
+          },
+          "eligible_count": {
+            "comparisons": 174770,
+            "probability": 0.49351147222063285
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 174770,
+            "probability": 0.5729644675859701
+          },
+          "raw_conversion_count": {
+            "comparisons": 174770,
+            "probability": 0.5666275676603536
+          },
+          "raw_shuffled_count": {
+            "comparisons": 174770,
+            "probability": 0.5496881615837959
+          },
+          "real_rate": {
+            "comparisons": 174770,
+            "probability": 0.5712135950105853
+          },
+          "placebo_rate": {
+            "comparisons": 174770,
+            "probability": 0.550577902385993
+          },
+          "smoothed_real": {
+            "comparisons": 174770,
+            "probability": 0.5716713394747382
+          },
+          "smoothed_placebo": {
+            "comparisons": 174770,
+            "probability": 0.5503375865423128
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 174770,
+            "probability": 0.5323911426446186
+          }
+        },
+        "late_placebo": {
+          "audience_count": {
+            "comparisons": 168798,
+            "probability": 0.5296063934406806
+          },
+          "eligible_count": {
+            "comparisons": 168798,
+            "probability": 0.4911788054360834
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 168798,
+            "probability": 0.5526635386675197
+          },
+          "raw_conversion_count": {
+            "comparisons": 168798,
+            "probability": 0.5361704522565434
+          },
+          "raw_shuffled_count": {
+            "comparisons": 168798,
+            "probability": 0.5364873991398003
+          },
+          "real_rate": {
+            "comparisons": 168798,
+            "probability": 0.5412445645090581
+          },
+          "placebo_rate": {
+            "comparisons": 168798,
+            "probability": 0.5390140878446427
+          },
+          "smoothed_real": {
+            "comparisons": 168798,
+            "probability": 0.5424768065972345
+          },
+          "smoothed_placebo": {
+            "comparisons": 168798,
+            "probability": 0.5397546179457102
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 168798,
+            "probability": 0.5144077536463703
+          }
+        }
+      },
+      "conditional_pair_also_unordered_high_count_0_to_8plus": {
+        "real_rate": {
+          "comparisons": 66649,
+          "probability": 0.5768428633587901
+        },
+        "placebo_rate": {
+          "comparisons": 66649,
+          "probability": 0.5620264370058066
+        },
+        "smoothed_real": {
+          "comparisons": 66649,
+          "probability": 0.5775480502333118
+        },
+        "smoothed_placebo": {
+          "comparisons": 66649,
+          "probability": 0.5613512580833921
+        },
+        "real_minus_placebo_smoothed": {
+          "comparisons": 66649,
+          "probability": 0.5310882383831715
+        }
+      },
+      "excess_replication": {
+        "weighted_within_cell_correlation": 0.03957973514233427,
+        "slope": 0.18538478623755947
+      }
+    },
+    "early_at_least_8": {
+      "support": {
+        "items": 5204,
+        "lag_buyers": 969770,
+        "lag_eligible": 74760,
+        "lag_converted": 11654,
+        "late_eligible": 12970,
+        "late_converted": 2133,
+        "late_placebo": 1975,
+        "late_mutable_true_positive": 719,
+        "late_mutable_shuffled_positive": 561,
+        "items_with_lag_mutable_difference": 2411
+      },
+      "logloss_per_late_opportunity": {
+        "global": 0.4512947612724938,
+        "category": 0.4222001324523413,
+        "category_audience_repeats": 0.40584341062954526,
+        "conversion_2": 0.3970004691770795,
+        "placebo_2": 0.402079740166702,
+        "conversion_8": 0.38439845592091587,
+        "placebo_8": 0.38861387444341666,
+        "conversion_32": 0.38673046398806443,
+        "placebo_32": 0.38973979623038163
+      },
+      "logloss_reduction_vs_popularity": {
+        "global": -0.04545135064294853,
+        "category": -0.016356721822796016,
+        "category_audience_repeats": 0.0,
+        "conversion_2": 0.00884294145246578,
+        "placebo_2": 0.0037636704628432605,
+        "conversion_8": 0.021444954708629393,
+        "placebo_8": 0.017229536186128602,
+        "conversion_32": 0.019112946641480832,
+        "placebo_32": 0.016103614399163635
+      },
+      "real_minus_placebo_logloss_reduction": 0.004215418522500791,
+      "conditional_pair": {
+        "late_real": {
+          "audience_count": {
+            "comparisons": 82034,
+            "probability": 0.5439330033888388
+          },
+          "eligible_count": {
+            "comparisons": 82034,
+            "probability": 0.4940878172465075
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 82034,
+            "probability": 0.608607406685033
+          },
+          "raw_conversion_count": {
+            "comparisons": 82034,
+            "probability": 0.590011458663481
+          },
+          "raw_shuffled_count": {
+            "comparisons": 82034,
+            "probability": 0.5725248067874296
+          },
+          "real_rate": {
+            "comparisons": 82034,
+            "probability": 0.5953628983104566
+          },
+          "placebo_rate": {
+            "comparisons": 82034,
+            "probability": 0.5745483579979033
+          },
+          "smoothed_real": {
+            "comparisons": 82034,
+            "probability": 0.5935892434844089
+          },
+          "smoothed_placebo": {
+            "comparisons": 82034,
+            "probability": 0.5749689153277909
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 82034,
+            "probability": 0.5464929175707633
+          }
+        },
+        "late_placebo": {
+          "audience_count": {
+            "comparisons": 76328,
+            "probability": 0.55101011424379
+          },
+          "eligible_count": {
+            "comparisons": 76328,
+            "probability": 0.4857850330154072
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 76328,
+            "probability": 0.5876087412220942
+          },
+          "raw_conversion_count": {
+            "comparisons": 76328,
+            "probability": 0.5667775914474373
+          },
+          "raw_shuffled_count": {
+            "comparisons": 76328,
+            "probability": 0.5616156587359815
+          },
+          "real_rate": {
+            "comparisons": 76328,
+            "probability": 0.5737737134472277
+          },
+          "placebo_rate": {
+            "comparisons": 76328,
+            "probability": 0.5657753380148831
+          },
+          "smoothed_real": {
+            "comparisons": 76328,
+            "probability": 0.5761057541138246
+          },
+          "smoothed_placebo": {
+            "comparisons": 76328,
+            "probability": 0.568356304370611
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 76328,
+            "probability": 0.5303099779897286
+          }
+        }
+      },
+      "conditional_pair_also_unordered_high_count_0_to_8plus": {
+        "real_rate": {
+          "comparisons": 47794,
+          "probability": 0.5935682303217977
+        },
+        "placebo_rate": {
+          "comparisons": 47794,
+          "probability": 0.5758463405448383
+        },
+        "smoothed_real": {
+          "comparisons": 47794,
+          "probability": 0.5934113068586016
+        },
+        "smoothed_placebo": {
+          "comparisons": 47794,
+          "probability": 0.575689417081642
+        },
+        "real_minus_placebo_smoothed": {
+          "comparisons": 47794,
+          "probability": 0.5434887224337783
+        }
+      },
+      "excess_replication": {
+        "weighted_within_cell_correlation": 0.0502518421029336,
+        "slope": 0.20348294067936254
+      }
+    },
+    "early_mutable_difference": {
+      "support": {
+        "items": 8014,
+        "lag_buyers": 749263,
+        "lag_eligible": 56825,
+        "lag_converted": 13015,
+        "late_eligible": 13848,
+        "late_converted": 2703,
+        "late_placebo": 2478,
+        "late_mutable_true_positive": 1078,
+        "late_mutable_shuffled_positive": 853,
+        "items_with_lag_mutable_difference": 8014
+      },
+      "logloss_per_late_opportunity": {
+        "global": 0.509161759559355,
+        "category": 0.481628143167575,
+        "category_audience_repeats": 0.4720901501806272,
+        "conversion_2": 0.4854028244842754,
+        "placebo_2": 0.5062015233763595,
+        "conversion_8": 0.45776493352072106,
+        "placebo_8": 0.4691965390083466,
+        "conversion_32": 0.45739044668287016,
+        "placebo_32": 0.4628577835395319
+      },
+      "logloss_reduction_vs_popularity": {
+        "global": -0.03707160937872783,
+        "category": -0.009537992986947796,
+        "category_audience_repeats": 0.0,
+        "conversion_2": -0.013312674303648186,
+        "placebo_2": -0.034111373195732264,
+        "conversion_8": 0.01432521665990616,
+        "placebo_8": 0.002893611172280597,
+        "conversion_32": 0.014699703497757066,
+        "placebo_32": 0.009232366641095335
+      },
+      "real_minus_placebo_logloss_reduction": 0.011431605487625562,
+      "conditional_pair": {
+        "late_real": {
+          "audience_count": {
+            "comparisons": 58417,
+            "probability": 0.5176318537412055
+          },
+          "eligible_count": {
+            "comparisons": 58417,
+            "probability": 0.5010356574284883
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 58417,
+            "probability": 0.5663505486416626
+          },
+          "raw_conversion_count": {
+            "comparisons": 58417,
+            "probability": 0.577272026978448
+          },
+          "raw_shuffled_count": {
+            "comparisons": 58417,
+            "probability": 0.5441652258760292
+          },
+          "real_rate": {
+            "comparisons": 58417,
+            "probability": 0.5790523306571718
+          },
+          "placebo_rate": {
+            "comparisons": 58417,
+            "probability": 0.5397487032884263
+          },
+          "smoothed_real": {
+            "comparisons": 58417,
+            "probability": 0.579103685570981
+          },
+          "smoothed_placebo": {
+            "comparisons": 58417,
+            "probability": 0.5409812212198504
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 58417,
+            "probability": 0.5380796685896229
+          }
+        },
+        "late_placebo": {
+          "audience_count": {
+            "comparisons": 54667,
+            "probability": 0.5147895439661954
+          },
+          "eligible_count": {
+            "comparisons": 54667,
+            "probability": 0.49978963542905225
+          },
+          "prior_any_conversion_count": {
+            "comparisons": 54667,
+            "probability": 0.5368869702014012
+          },
+          "raw_conversion_count": {
+            "comparisons": 54667,
+            "probability": 0.547569831891269
+          },
+          "raw_shuffled_count": {
+            "comparisons": 54667,
+            "probability": 0.5448533850403351
+          },
+          "real_rate": {
+            "comparisons": 54667,
+            "probability": 0.5499661587429345
+          },
+          "placebo_rate": {
+            "comparisons": 54667,
+            "probability": 0.5450454570398962
+          },
+          "smoothed_real": {
+            "comparisons": 54667,
+            "probability": 0.5505606673130042
+          },
+          "smoothed_placebo": {
+            "comparisons": 54667,
+            "probability": 0.5457222821812062
+          },
+          "real_minus_placebo_smoothed": {
+            "comparisons": 54667,
+            "probability": 0.5169663599612198
+          }
+        }
+      },
+      "conditional_pair_also_unordered_high_count_0_to_8plus": {
+        "real_rate": {
+          "comparisons": 28338,
+          "probability": 0.5957548168536947
+        },
+        "placebo_rate": {
+          "comparisons": 28338,
+          "probability": 0.5705766109111441
+        },
+        "smoothed_real": {
+          "comparisons": 28338,
+          "probability": 0.5965311595737173
+        },
+        "smoothed_placebo": {
+          "comparisons": 28338,
+          "probability": 0.5704354576893218
+        },
+        "real_minus_placebo_smoothed": {
+          "comparisons": 28338,
+          "probability": 0.5372291622556284
+        }
+      },
+      "excess_replication": {
+        "weighted_within_cell_correlation": 0.06513563299512876,
+        "slope": 0.20534733953652493
+      }
+    }
+  },
+  "item_halves": {
+    "A": {
+      "items": 18722,
+      "late_eligible": 26576,
+      "logloss_reduction_real_vs_placebo": 0.003264670861284194
+    },
+    "B": {
+      "items": 18599,
+      "late_eligible": 26342,
+      "logloss_reduction_real_vs_placebo": 0.002715928174897513
+    }
+  }
+}

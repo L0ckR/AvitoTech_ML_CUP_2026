@@ -1,0 +1,193 @@
+{
+  "predictions_sha256": "417a7c014438d60c103a2ea2fe20fbc29e0d58515784f03936f43fe9c57a077a",
+  "r02_sha256": "a6c4710d306f0e4798ce70d7bab35a5c55e2194bef5a8adc0e52578e839d95db",
+  "estimand": "Feed-macro differences on the same held labels. NDCG@k normalizes by IDCG@k; Recall@10 is hits at 10 / all feed positives. MRR uses the position of the first positive. Hit@1 is binary.",
+  "uncertainty": "5000 paired user-cluster bootstrap replicates, fixed models, seed 20261117. Each missing user ID forms one feed cluster. Intervals are pointwise; do not cover training, selection or future-day variability.",
+  "known_users_in_both_held_waves": 1,
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "user_clusters": 2066,
+      "distinct_items": 195796,
+      "fraction_of_rows_with_repeated_item": 0.05951074327865286,
+      "known_users": 1967,
+      "feeds_missing_user_id": 99,
+      "utc_from": "2026-09-23T21:00:48+00:00",
+      "utc_to": "2026-09-24T07:08:48+00:00",
+      "scores": {
+        "full_ndcg": {
+          "r02": 0.3786964730277443,
+          "signal": 0.3792225305192403,
+          "delta": 0.0005260574914959501,
+          "paired_ci95": [
+            -0.00011735112667515005,
+            0.0012172254118957958
+          ],
+          "improved": 412,
+          "degraded": 439,
+          "nonzero_delta_feeds": 851
+        },
+        "ndcg_at_5": {
+          "r02": 0.2046652855757459,
+          "signal": 0.2048237353067458,
+          "delta": 0.00015844973099987618,
+          "paired_ci95": [
+            -0.0010676639101045362,
+            0.0013747019482387502
+          ],
+          "improved": 27,
+          "degraded": 19,
+          "nonzero_delta_feeds": 46
+        },
+        "ndcg_at_10": {
+          "r02": 0.25352344452728054,
+          "signal": 0.2536656496129215,
+          "delta": 0.00014220508564089716,
+          "paired_ci95": [
+            -0.001228792818883429,
+            0.0015205204626512166
+          ],
+          "improved": 70,
+          "degraded": 65,
+          "nonzero_delta_feeds": 135
+        },
+        "recall_at_10": {
+          "r02": 0.43472113537966606,
+          "signal": 0.4337309898450546,
+          "delta": -0.0009901455346114604,
+          "paired_ci95": [
+            -0.004875187516528812,
+            0.002888072883086179
+          ],
+          "improved": 14,
+          "degraded": 18,
+          "nonzero_delta_feeds": 32
+        },
+        "mrr": {
+          "r02": 0.23079313534976326,
+          "signal": 0.23147402651580606,
+          "delta": 0.0006808911660428231,
+          "paired_ci95": [
+            -0.0001739974449854787,
+            0.0016356529840643457
+          ],
+          "improved": 333,
+          "degraded": 371,
+          "nonzero_delta_feeds": 704
+        },
+        "hit_at_1": {
+          "r02": 0.1179313678105365,
+          "signal": 0.11889801836636056,
+          "delta": 0.0009666505558240696,
+          "paired_ci95": [
+            0.0,
+            0.0024177949709864605
+          ],
+          "improved": 2,
+          "degraded": 0,
+          "nonzero_delta_feeds": 2
+        }
+      },
+      "utc_days": {
+        "2026-09-23": {
+          "feeds": 392,
+          "full_ndcg_delta": 0.0010173765832941853
+        },
+        "2026-09-24": {
+          "feeds": 1677,
+          "full_ndcg_delta": 0.00041121128756935025
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "user_clusters": 4809,
+      "distinct_items": 435472,
+      "fraction_of_rows_with_repeated_item": 0.09723575043918391,
+      "known_users": 4588,
+      "feeds_missing_user_id": 221,
+      "utc_from": "2026-09-24T07:10:56+00:00",
+      "utc_to": "2026-09-24T21:00:48+00:00",
+      "scores": {
+        "full_ndcg": {
+          "r02": 0.37923958770993094,
+          "signal": 0.37932438695536286,
+          "delta": 8.479924543191653e-05,
+          "paired_ci95": [
+            -0.0002971603335415755,
+            0.0004463281901336672
+          ],
+          "improved": 957,
+          "degraded": 1069,
+          "nonzero_delta_feeds": 2026
+        },
+        "ndcg_at_5": {
+          "r02": 0.20423982026434587,
+          "signal": 0.2041783111696517,
+          "delta": -6.150909469413235e-05,
+          "paired_ci95": [
+            -0.0009606673297962752,
+            0.0007843378553778008
+          ],
+          "improved": 63,
+          "degraded": 56,
+          "nonzero_delta_feeds": 119
+        },
+        "ndcg_at_10": {
+          "r02": 0.2538725877767151,
+          "signal": 0.25428155623173593,
+          "delta": 0.00040896845502081536,
+          "paired_ci95": [
+            -0.0004754056098831601,
+            0.0012970162392587244
+          ],
+          "improved": 189,
+          "degraded": 156,
+          "nonzero_delta_feeds": 345
+        },
+        "recall_at_10": {
+          "r02": 0.4448414399521206,
+          "signal": 0.4456009765539977,
+          "delta": 0.0007595366018770717,
+          "paired_ci95": [
+            -0.0018951687189449607,
+            0.0034064844491081235
+          ],
+          "improved": 42,
+          "degraded": 35,
+          "nonzero_delta_feeds": 77
+        },
+        "mrr": {
+          "r02": 0.22955061332370708,
+          "signal": 0.22958243758448102,
+          "delta": 3.182426077390427e-05,
+          "paired_ci95": [
+            -0.0005322913273540822,
+            0.0005830514314403565
+          ],
+          "improved": 741,
+          "degraded": 897,
+          "nonzero_delta_feeds": 1638
+        },
+        "hit_at_1": {
+          "r02": 0.10725420910413636,
+          "signal": 0.1070463521097485,
+          "delta": -0.00020785699438786114,
+          "paired_ci95": [
+            -0.0010388531061707874,
+            0.0004158004158004158
+          ],
+          "improved": 1,
+          "degraded": 2,
+          "nonzero_delta_feeds": 3
+        }
+      },
+      "utc_days": {
+        "2026-09-24": {
+          "feeds": 4811,
+          "full_ndcg_delta": 8.479924543191653e-05
+        }
+      }
+    }
+  }
+}

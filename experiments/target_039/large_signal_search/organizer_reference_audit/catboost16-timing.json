@@ -1,0 +1,43 @@
+{
+  "versions": {
+    "polars": "1.14.0",
+    "numpy": "1.26.4",
+    "catboost": "1.2.10",
+    "click": "8.1.8",
+    "loguru": "0.7.3"
+  },
+  "python": "3.11.13",
+  "model": "catboost",
+  "stages": {
+    "train": {
+      "seconds": 84.25,
+      "wall_seconds": 84.25814722996438,
+      "max_rss_kib": 10765292,
+      "args": [
+        "/tmp/avito-reference-cat-env/bin/python",
+        "/tmp/avito-ml-cup-2026/baseline/catboost_baseline.py",
+        "train",
+        "--data",
+        "/tmp/avito-reference-audit/data",
+        "--output",
+        "/tmp/avito-reference-audit/catboost16"
+      ]
+    },
+    "predict": {
+      "seconds": 1.64,
+      "wall_seconds": 1.645203104999382,
+      "max_rss_kib": 536360,
+      "args": [
+        "/tmp/avito-reference-cat-env/bin/python",
+        "/tmp/avito-ml-cup-2026/baseline/catboost_baseline.py",
+        "predict",
+        "--data",
+        "/tmp/avito-reference-audit/data",
+        "--model",
+        "/tmp/avito-reference-audit/catboost16/model.cbm",
+        "--output",
+        "/tmp/avito-reference-audit/catboost16-validation.parquet"
+      ]
+    }
+  }
+}

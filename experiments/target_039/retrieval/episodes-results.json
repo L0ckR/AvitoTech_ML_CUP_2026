@@ -1,0 +1,151 @@
+{
+  "changed_episode_boundaries_feeds": 13744,
+  "fit_feeds": 7543,
+  "coefficients": {
+    "calibration": [
+      0.18732294183027554,
+      0.7703233263053402,
+      0.03885562198431578,
+      -0.20928523088164855,
+      -0.17541772812370748
+    ],
+    "fixed": [
+      0.17770772993278441,
+      0.7545210461395061,
+      0.03717486089198045,
+      -0.2441507148471555,
+      -0.17079336312814147,
+      0.023252696208437534,
+      0.04723328106336098,
+      -0.015549760817269822
+    ],
+    "adaptive": [
+      0.17511295529381782,
+      0.7491706227414381,
+      0.03673687949976248,
+      -0.24755263668755628,
+      -0.170817115921819,
+      0.026567233927300343,
+      0.046255163731314386,
+      -0.0034521221562780436
+    ]
+  },
+  "metrics": {
+    "early": {
+      "ndcg": {
+        "r02": 0.3786964730277443,
+        "calibration": 0.3781914509743626,
+        "fixed": 0.3779585736234622,
+        "adaptive": 0.37764878468846347
+      },
+      "contrasts": {
+        "adaptive_vs_r02": {
+          "delta_ndcg": -0.0010476883392808137,
+          "ci95": [
+            -0.003678966158080772,
+            0.0015634980917840198
+          ],
+          "p_signflip_two_sided": 0.42885,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 622,
+          "degraded_feeds": 699
+        },
+        "fixed_vs_r02": {
+          "delta_ndcg": -0.0007378994042820769,
+          "ci95": [
+            -0.003174558357528625,
+            0.0016978520290356794
+          ],
+          "p_signflip_two_sided": 0.553,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 612,
+          "degraded_feeds": 666
+        },
+        "adaptive_vs_fixed": {
+          "delta_ndcg": -0.0003097889349987371,
+          "ci95": [
+            -0.0018474085952683498,
+            0.001205504457261783
+          ],
+          "p_signflip_two_sided": 0.6956,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 432,
+          "degraded_feeds": 424
+        },
+        "adaptive_vs_calibration": {
+          "delta_ndcg": -0.000542666285899127,
+          "ci95": [
+            -0.0026645588184328094,
+            0.0015223367188129926
+          ],
+          "p_signflip_two_sided": 0.60725,
+          "feeds": 2069,
+          "user_clusters": 2066,
+          "improved_feeds": 562,
+          "degraded_feeds": 681
+        }
+      }
+    },
+    "late": {
+      "ndcg": {
+        "r02": 0.37923958770993094,
+        "calibration": 0.3791350518950106,
+        "fixed": 0.37918299339104095,
+        "adaptive": 0.3784674066780912
+      },
+      "contrasts": {
+        "adaptive_vs_r02": {
+          "delta_ndcg": -0.0007721810318397492,
+          "ci95": [
+            -0.002473881180215543,
+            0.0008975554210774294
+          ],
+          "p_signflip_two_sided": 0.3734,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 1481,
+          "degraded_feeds": 1547
+        },
+        "fixed_vs_r02": {
+          "delta_ndcg": -5.659431888996621e-05,
+          "ci95": [
+            -0.0016333322703493756,
+            0.001576617308007996
+          ],
+          "p_signflip_two_sided": 0.9465,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 1453,
+          "degraded_feeds": 1503
+        },
+        "adaptive_vs_fixed": {
+          "delta_ndcg": -0.0007155867129497832,
+          "ci95": [
+            -0.0016711087413284855,
+            0.00018358235705487566
+          ],
+          "p_signflip_two_sided": 0.1337,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 948,
+          "degraded_feeds": 1004
+        },
+        "adaptive_vs_calibration": {
+          "delta_ndcg": -0.0006676452169194441,
+          "ci95": [
+            -0.0021012616361494717,
+            0.0008141651148454156
+          ],
+          "p_signflip_two_sided": 0.3657,
+          "feeds": 4811,
+          "user_clusters": 4809,
+          "improved_feeds": 1407,
+          "degraded_feeds": 1448
+        }
+      }
+    }
+  }
+}

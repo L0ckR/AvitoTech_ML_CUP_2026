@@ -1,0 +1,368 @@
+{
+  "fit_feeds": 7533,
+  "fit_rows": 726714,
+  "input_sha256": "c0bd686d12632c68b15a87fd769d22ee816defebfcde58128df1309e7ebf35d3",
+  "evaluator_sha256": "7aab55b8a80fdee73f76f6dd81d4071c90b7aef09bf9f446810dc06c41757007",
+  "oof_coefficients": {
+    "base": {
+      "base": 1.0026213832961324,
+      "expert": -0.004327480848660471,
+      "scale": 1.3956451435040624
+    },
+    "real": {
+      "base": 1.0028089118026782,
+      "expert": -0.004647762597955304,
+      "scale": 1.4019695845184157
+    },
+    "rotate": {
+      "base": 1.0025227487334676,
+      "expert": -0.004150732256009208,
+      "scale": 1.3956683473391345
+    },
+    "real_residual": {
+      "base": 1.0005407020098573,
+      "expert": -0.0039131326431454646,
+      "scale": 0.08530217163722885
+    },
+    "rotate_residual": {
+      "base": 1.000205060744853,
+      "expert": 0.003946833884957993,
+      "scale": 0.049408355823558556
+    }
+  },
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "candidate_rows": 202266,
+      "covered_feeds": 2041,
+      "covered_candidates": 131338,
+      "feeds_with_covered_positive": 1716,
+      "covered_positives": 2544,
+      "positives": 3125,
+      "ndcg": {
+        "release": 0.38147114085690925,
+        "base": 0.3815777637419606,
+        "real": 0.3815880549053115,
+        "rotate": 0.3815894459866142,
+        "real_residual": 0.381247711985439,
+        "rotate_residual": 0.38145918876206575
+      },
+      "comparisons": {
+        "base_vs_release": {
+          "delta_full_ndcg": 0.00010662288505133769,
+          "delta_public_length_weights": 0.00011334726840877875,
+          "feeds_helped": 139,
+          "feeds_harmed": 176,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "real_vs_release": {
+          "delta_full_ndcg": 0.00011691404840220141,
+          "delta_public_length_weights": 0.00012143586374842358,
+          "feeds_helped": 143,
+          "feeds_harmed": 184,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "rotate_vs_release": {
+          "delta_full_ndcg": 0.00011830512970497759,
+          "delta_public_length_weights": 0.0001246532381248829,
+          "feeds_helped": 138,
+          "feeds_harmed": 166,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "real_residual_vs_release": {
+          "delta_full_ndcg": -0.00022342887147028468,
+          "delta_public_length_weights": -0.00023693662270102538,
+          "feeds_helped": 127,
+          "feeds_harmed": 123,
+          "top1_fixed": 0,
+          "top1_lost": 1
+        },
+        "rotate_residual_vs_release": {
+          "delta_full_ndcg": -1.1952094843492359e-05,
+          "delta_public_length_weights": -1.5213306279728203e-05,
+          "feeds_helped": 126,
+          "feeds_harmed": 149,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        },
+        "real_residual_vs_rotate_residual": {
+          "delta_full_ndcg": -0.00021147677662679236,
+          "delta_public_length_weights": -0.00022172331642129718,
+          "feeds_helped": 199,
+          "feeds_harmed": 170,
+          "top1_fixed": 0,
+          "top1_lost": 1
+        },
+        "real_vs_rotate": {
+          "delta_full_ndcg": -1.3910813027761906e-06,
+          "delta_public_length_weights": -3.2173743764593503e-06,
+          "feeds_helped": 24,
+          "feeds_harmed": 33,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        },
+        "real_vs_base": {
+          "delta_full_ndcg": 1.0291163350863698e-05,
+          "delta_public_length_weights": 8.088595339644854e-06,
+          "feeds_helped": 17,
+          "feeds_harmed": 17,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        },
+        "rotate_vs_base": {
+          "delta_full_ndcg": 1.1682244653639887e-05,
+          "delta_public_length_weights": 1.13059697161042e-05,
+          "feeds_helped": 19,
+          "feeds_harmed": 10,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        }
+      },
+      "oracle": {
+        "uses_validation_labels": true,
+        "each_signal_constant_within_covered_group": {
+          "base": true,
+          "real": true,
+          "rotate": true,
+          "real_residual": true,
+          "rotate_residual": true
+        },
+        "scope": "uncovered candidates form one unchanged internal ordering; covered items retain their choice-release order within each group",
+        "feasible_one_group_top_or_bottom": {
+          "delta_full_ndcg": 0.16943962530430856,
+          "delta_public_length_weights": 0.1675611548374981
+        },
+        "unrestricted_group_interleaving_upper_bound": {
+          "delta_full_ndcg": 0.21006520621942076,
+          "delta_public_length_weights": 0.20820412655502357,
+          "feeds_with_possible_gain": 1664
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "candidate_rows": 459944,
+      "covered_feeds": 4740,
+      "covered_candidates": 299656,
+      "feeds_with_covered_positive": 4040,
+      "covered_positives": 6068,
+      "positives": 7361,
+      "ndcg": {
+        "release": 0.3811215081331767,
+        "base": 0.38105140301864215,
+        "real": 0.38112209455184964,
+        "rotate": 0.38106685499311127,
+        "real_residual": 0.3811833185466462,
+        "rotate_residual": 0.3809648727212245
+      },
+      "comparisons": {
+        "base_vs_release": {
+          "delta_full_ndcg": -7.010511453453226e-05,
+          "delta_public_length_weights": -5.647169203257008e-05,
+          "feeds_helped": 337,
+          "feeds_harmed": 366,
+          "top1_fixed": 2,
+          "top1_lost": 2
+        },
+        "real_vs_release": {
+          "delta_full_ndcg": 5.864186729241715e-07,
+          "delta_public_length_weights": 5.343952750364281e-06,
+          "feeds_helped": 355,
+          "feeds_harmed": 382,
+          "top1_fixed": 2,
+          "top1_lost": 1
+        },
+        "rotate_vs_release": {
+          "delta_full_ndcg": -5.4653140065502043e-05,
+          "delta_public_length_weights": -4.290685405062794e-05,
+          "feeds_helped": 323,
+          "feeds_harmed": 361,
+          "top1_fixed": 2,
+          "top1_lost": 2
+        },
+        "real_residual_vs_release": {
+          "delta_full_ndcg": 6.181041346946294e-05,
+          "delta_public_length_weights": 4.979507295232938e-05,
+          "feeds_helped": 281,
+          "feeds_harmed": 266,
+          "top1_fixed": 1,
+          "top1_lost": 1
+        },
+        "rotate_residual_vs_release": {
+          "delta_full_ndcg": -0.00015663541195223547,
+          "delta_public_length_weights": -0.00015992624937878787,
+          "feeds_helped": 315,
+          "feeds_harmed": 326,
+          "top1_fixed": 2,
+          "top1_lost": 3
+        },
+        "real_residual_vs_rotate_residual": {
+          "delta_full_ndcg": 0.00021844582542169839,
+          "delta_public_length_weights": 0.0002097213223311172,
+          "feeds_helped": 426,
+          "feeds_harmed": 412,
+          "top1_fixed": 2,
+          "top1_lost": 1
+        },
+        "real_vs_rotate": {
+          "delta_full_ndcg": 5.523955873842623e-05,
+          "delta_public_length_weights": 4.8250806800992206e-05,
+          "feeds_helped": 61,
+          "feeds_harmed": 58,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "real_vs_base": {
+          "delta_full_ndcg": 7.069153320745645e-05,
+          "delta_public_length_weights": 6.181564478293436e-05,
+          "feeds_helped": 45,
+          "feeds_harmed": 46,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "rotate_vs_base": {
+          "delta_full_ndcg": 1.5451974469030226e-05,
+          "delta_public_length_weights": 1.3564837981942142e-05,
+          "feeds_helped": 24,
+          "feeds_harmed": 28,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        }
+      },
+      "oracle": {
+        "uses_validation_labels": true,
+        "each_signal_constant_within_covered_group": {
+          "base": true,
+          "real": true,
+          "rotate": true,
+          "real_residual": true,
+          "rotate_residual": true
+        },
+        "scope": "uncovered candidates form one unchanged internal ordering; covered items retain their choice-release order within each group",
+        "feasible_one_group_top_or_bottom": {
+          "delta_full_ndcg": 0.17702631480353934,
+          "delta_public_length_weights": 0.17466968209282163
+        },
+        "unrestricted_group_interleaving_upper_bound": {
+          "delta_full_ndcg": 0.216354541238326,
+          "delta_public_length_weights": 0.21406636834792156,
+          "feeds_with_possible_gain": 3873
+        }
+      }
+    },
+    "pooled": {
+      "feeds": 6880,
+      "candidate_rows": 662210,
+      "covered_feeds": 6781,
+      "covered_candidates": 430994,
+      "feeds_with_covered_positive": 5756,
+      "covered_positives": 8612,
+      "positives": 10486,
+      "ndcg": {
+        "release": 0.3812266520438457,
+        "base": 0.3812096937652332,
+        "real": 0.381262221291866,
+        "rotate": 0.3812240120811283,
+        "real_residual": 0.38120268337584134,
+        "rotate_residual": 0.3811135267747856
+      },
+      "comparisons": {
+        "base_vs_release": {
+          "delta_full_ndcg": -1.6958278612560607e-05,
+          "delta_public_length_weights": -1.596681696875991e-05,
+          "feeds_helped": 476,
+          "feeds_harmed": 542,
+          "top1_fixed": 3,
+          "top1_lost": 2
+        },
+        "real_vs_release": {
+          "delta_full_ndcg": 3.556924802028967e-05,
+          "delta_public_length_weights": 3.247324210486495e-05,
+          "feeds_helped": 498,
+          "feeds_harmed": 566,
+          "top1_fixed": 3,
+          "top1_lost": 1
+        },
+        "rotate_vs_release": {
+          "delta_full_ndcg": -2.639962717373759e-06,
+          "delta_public_length_weights": -3.6696288005624153e-06,
+          "feeds_helped": 461,
+          "feeds_harmed": 527,
+          "top1_fixed": 3,
+          "top1_lost": 2
+        },
+        "real_residual_vs_release": {
+          "delta_full_ndcg": -2.3968668004423368e-05,
+          "delta_public_length_weights": -3.676783500631823e-05,
+          "feeds_helped": 408,
+          "feeds_harmed": 389,
+          "top1_fixed": 1,
+          "top1_lost": 2
+        },
+        "rotate_residual_vs_release": {
+          "delta_full_ndcg": -0.00011312526906008584,
+          "delta_public_length_weights": -0.00011118255237718647,
+          "feeds_helped": 441,
+          "feeds_harmed": 475,
+          "top1_fixed": 2,
+          "top1_lost": 3
+        },
+        "real_residual_vs_rotate_residual": {
+          "delta_full_ndcg": 8.915660105566246e-05,
+          "delta_public_length_weights": 7.441471737086828e-05,
+          "feeds_helped": 625,
+          "feeds_harmed": 582,
+          "top1_fixed": 2,
+          "top1_lost": 2
+        },
+        "real_vs_rotate": {
+          "delta_full_ndcg": 3.8209210737663464e-05,
+          "delta_public_length_weights": 3.614287090542736e-05,
+          "feeds_helped": 85,
+          "feeds_harmed": 91,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "real_vs_base": {
+          "delta_full_ndcg": 5.25275266328503e-05,
+          "delta_public_length_weights": 4.844005907362485e-05,
+          "feeds_helped": 62,
+          "feeds_harmed": 63,
+          "top1_fixed": 1,
+          "top1_lost": 0
+        },
+        "rotate_vs_base": {
+          "delta_full_ndcg": 1.4318315895186824e-05,
+          "delta_public_length_weights": 1.229718816819748e-05,
+          "feeds_helped": 43,
+          "feeds_harmed": 38,
+          "top1_fixed": 0,
+          "top1_lost": 0
+        }
+      },
+      "oracle": {
+        "uses_validation_labels": true,
+        "each_signal_constant_within_covered_group": {
+          "base": true,
+          "real": true,
+          "rotate": true,
+          "real_residual": true,
+          "rotate_residual": true
+        },
+        "scope": "uncovered candidates form one unchanged internal ordering; covered items retain their choice-release order within each group",
+        "feasible_one_group_top_or_bottom": {
+          "delta_full_ndcg": 0.17474479437128523,
+          "delta_public_length_weights": 0.17238832561557296
+        },
+        "unrestricted_group_interleaving_upper_bound": {
+          "delta_full_ndcg": 0.21446316999499535,
+          "delta_public_length_weights": 0.21202859077256267,
+          "feeds_with_possible_gain": 5537
+        }
+      }
+    }
+  }
+}

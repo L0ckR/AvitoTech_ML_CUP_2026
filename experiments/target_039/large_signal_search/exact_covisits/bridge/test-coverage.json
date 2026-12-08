@@ -1,0 +1,198 @@
+{
+  "donor_source": "official validation user histories, all snapshots, two different IDs in the same snapshot",
+  "raw_fields": {
+    "validation": [
+      "feed_id",
+      "user_id",
+      "timestamp",
+      "history__item_id"
+    ],
+    "test": [
+      "feed_id",
+      "user_id",
+      "timestamp",
+      "history__item_id",
+      "item_id"
+    ]
+  },
+  "known_validation_snapshots": 13765,
+  "distinct_known_donors": 13740,
+  "excluded_anonymous_donor_snapshots": 658,
+  "all_donor_snapshots_strictly_precede_all_queries": true,
+  "last_donor_utc": "2026-09-24T21:00:48+00:00",
+  "first_test_utc": "2026-09-25T21:00:48+00:00",
+  "min_gap_seconds": 86400,
+  "anonymous_query_rule": "Known donors only. Unknown query ID cannot be matched to a donor identity. A separate known-query-only coverage is reported.",
+  "test_feeds_with_own_known_donor": 94,
+  "self_only_removed": {
+    "candidates": 8,
+    "feeds": 6
+  },
+  "self_only_would_have_been_new_to_two_banks": {
+    "candidates": 5,
+    "feeds": 4
+  },
+  "only_one_id_pseudo_matches_removed_after_owner_exclusion": {
+    "candidates": 0,
+    "feeds": 0
+  },
+  "exclusive_intersections": {
+    "old0_recent0_val0": {
+      "candidates": 2406392,
+      "feeds": 28595
+    },
+    "old0_recent0_val1": {
+      "candidates": 4011,
+      "feeds": 3313
+    },
+    "old0_recent1_val0": {
+      "candidates": 97480,
+      "feeds": 21304
+    },
+    "old0_recent1_val1": {
+      "candidates": 1666,
+      "feeds": 1474
+    },
+    "old1_recent0_val0": {
+      "candidates": 202483,
+      "feeds": 24517
+    },
+    "old1_recent0_val1": {
+      "candidates": 1847,
+      "feeds": 1674
+    },
+    "old1_recent1_val0": {
+      "candidates": 183052,
+      "feeds": 22778
+    },
+    "old1_recent1_val1": {
+      "candidates": 7875,
+      "feeds": 5178
+    }
+  },
+  "coverage": {
+    "all": {
+      "total_rows": 2904806,
+      "total_feeds": 28595,
+      "two_bank_union": {
+        "candidates": 494403,
+        "feeds": 26712
+      },
+      "val_witness": {
+        "candidates": 15399,
+        "feeds": 8494
+      },
+      "added": {
+        "candidates": 4011,
+        "feeds": 3313
+      },
+      "previously_zero_covered_feeds_newly_covered": 14
+    },
+    "known_target_buyer": {
+      "total_rows": 2769896,
+      "total_feeds": 27416,
+      "two_bank_union": {
+        "candidates": 480503,
+        "feeds": 25892
+      },
+      "val_witness": {
+        "candidates": 15020,
+        "feeds": 8286
+      },
+      "added": {
+        "candidates": 3909,
+        "feeds": 3226
+      },
+      "previously_zero_covered_feeds_newly_covered": 13
+    },
+    "anonymous_target_buyer": {
+      "total_rows": 134910,
+      "total_feeds": 1179,
+      "two_bank_union": {
+        "candidates": 13900,
+        "feeds": 820
+      },
+      "val_witness": {
+        "candidates": 379,
+        "feeds": 208
+      },
+      "added": {
+        "candidates": 102,
+        "feeds": 87
+      },
+      "previously_zero_covered_feeds_newly_covered": 1
+    },
+    "short": {
+      "total_rows": 277519,
+      "total_feeds": 11332,
+      "two_bank_union": {
+        "candidates": 47916,
+        "feeds": 9795
+      },
+      "val_witness": {
+        "candidates": 1548,
+        "feeds": 1346
+      },
+      "added": {
+        "candidates": 395,
+        "feeds": 379
+      },
+      "previously_zero_covered_feeds_newly_covered": 13
+    },
+    "medium": {
+      "total_rows": 624449,
+      "total_feeds": 7704,
+      "two_bank_union": {
+        "candidates": 107187,
+        "feeds": 7507
+      },
+      "val_witness": {
+        "candidates": 3362,
+        "feeds": 2308
+      },
+      "added": {
+        "candidates": 883,
+        "feeds": 786
+      },
+      "previously_zero_covered_feeds_newly_covered": 1
+    },
+    "long": {
+      "total_rows": 2002838,
+      "total_feeds": 9559,
+      "two_bank_union": {
+        "candidates": 339300,
+        "feeds": 9410
+      },
+      "val_witness": {
+        "candidates": 10489,
+        "feeds": 4840
+      },
+      "added": {
+        "candidates": 2733,
+        "feeds": 2148
+      },
+      "previously_zero_covered_feeds_newly_covered": 0
+    }
+  },
+  "raw_replay": {
+    "feeds": 146,
+    "candidate_rows": 17532,
+    "witnessed": 147,
+    "own_uid_only": 8,
+    "mismatches": 0,
+    "seed": 912471
+  },
+  "source_files": {
+    "old": {
+      "path": "/tmp/avito-exact-test/witness.parquet",
+      "sha256": "6faa5f5680a5e57cc8232667adc71ecc943342b15832109b33a36db4bcdae529"
+    },
+    "recent": {
+      "path": "/tmp/avito-recent-witness/test/witness.parquet",
+      "sha256": "1ecdeac2e58e5765bdff24163663332c0f68cd71ad7eebe93728730a7e4b67c4"
+    }
+  },
+  "feature_file": "/tmp/avito-exact-bridge/test-val.parquet",
+  "feature_sha256": "8cc926353d9177a3b4238d9a23afa6ccb3081588b7f4cb7fe114ac643c0ce021",
+  "template_sha256": "7837aabc8084c244c30c3da6ed28fdd666fda5ea6ae19075c00bb4204de7b53c"
+}

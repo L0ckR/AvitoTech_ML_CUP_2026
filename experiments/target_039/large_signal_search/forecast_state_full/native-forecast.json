@@ -1,0 +1,100 @@
+{
+  "time_cutoff": 1789741568,
+  "calibration_feeds": 1755,
+  "held_feeds": 1745,
+  "held_candidates": 142540,
+  "method": "Source-only auxiliary diagnostic after official scoring. The 3500 stable native-r02 buyers are all disjoint from forecasting. The earlier half calibrates a standardized listwise addition; the later half evaluates on the very same full candidate sets for forecast and oracle.",
+  "native_model_exposure": "The frozen r02 may have seen these production slates during its original training.",
+  "weights": {
+    "full": {
+      "base": 0.9563571698819336,
+      "expert": 0.05648330008982715,
+      "scale": 0.03863561504665583
+    },
+    "history": {
+      "base": 0.9560242182084917,
+      "expert": 0.03969633510313123,
+      "scale": 0.03487443284208581
+    },
+    "permuted": {
+      "base": 0.9757235564168663,
+      "expert": 0.017394558451028816,
+      "scale": 0.017305610490041343
+    },
+    "full_minus_history": {
+      "base": 0.9715605539130141,
+      "expert": 0.03515634473836299,
+      "scale": 0.01851327323918932
+    },
+    "permuted_minus_history": {
+      "base": 0.9465981711113927,
+      "expert": -0.03662458426458998,
+      "scale": 0.03267360163943413
+    },
+    "oracle": {
+      "base": 1.025017990045282,
+      "expert": 0.8127064973482624,
+      "scale": 0.09111881915004919
+    }
+  },
+  "ndcg": {
+    "native": 0.39701391643339146,
+    "full": 0.39773036628523484,
+    "history": 0.39804069360936517,
+    "permuted": 0.39728913936282145,
+    "full_minus_history": 0.3967110880464115,
+    "permuted_minus_history": 0.3976100826592857,
+    "oracle": 0.4970695466285239
+  },
+  "versus_native": {
+    "full": {
+      "delta_ndcg": 0.0007164498518433814,
+      "helped": 589,
+      "harmed": 538,
+      "fixed_top1": 13,
+      "spoiled_top1": 13
+    },
+    "history": {
+      "delta_ndcg": 0.001026777175973701,
+      "helped": 509,
+      "harmed": 485,
+      "fixed_top1": 11,
+      "spoiled_top1": 8
+    },
+    "permuted": {
+      "delta_ndcg": 0.00027522292942993405,
+      "helped": 389,
+      "harmed": 388,
+      "fixed_top1": 6,
+      "spoiled_top1": 4
+    },
+    "full_minus_history": {
+      "delta_ndcg": -0.00030282838698003753,
+      "helped": 466,
+      "harmed": 478,
+      "fixed_top1": 10,
+      "spoiled_top1": 9
+    },
+    "permuted_minus_history": {
+      "delta_ndcg": 0.0005961662258943438,
+      "helped": 482,
+      "harmed": 490,
+      "fixed_top1": 11,
+      "spoiled_top1": 8
+    },
+    "oracle": {
+      "delta_ndcg": 0.10005563019513236,
+      "helped": 1104,
+      "harmed": 527,
+      "fixed_top1": 304,
+      "spoiled_top1": 92
+    }
+  },
+  "full_minus_history_vs_shuffle_minus_history": {
+    "delta_ndcg": -0.0008989946128743812,
+    "helped": 532,
+    "harmed": 525,
+    "fixed_top1": 17,
+    "spoiled_top1": 19
+  }
+}

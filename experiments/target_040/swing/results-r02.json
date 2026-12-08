@@ -1,0 +1,78 @@
+{
+  "waves": {
+    "early": {
+      "ndcg": {
+        "parent": 0.3749122794881929,
+        "counts": 0.37709837886738484,
+        "swing": 0.37670703498699526,
+        "issued_swa512": 0.39080576133831907
+      },
+      "delta_counts_to_parent": 0.0021860993791919525,
+      "delta_swing_to_counts": -0.00039134388038955796,
+      "paired_ci95": [
+        -0.0021462961845225403,
+        0.0013401311854540285
+      ],
+      "supported_rows": 8272,
+      "supported_positives": 293,
+      "feeds": 2069
+    },
+    "late": {
+      "ndcg": {
+        "parent": 0.3781434299135828,
+        "counts": 0.37889195771873846,
+        "swing": 0.37907385880166855,
+        "issued_swa512": 0.39122878751217943
+      },
+      "delta_counts_to_parent": 0.0007485278051556632,
+      "delta_swing_to_counts": 0.00018190108293009732,
+      "paired_ci95": [
+        -0.000796353949107715,
+        0.0011827148943483173
+      ],
+      "supported_rows": 18265,
+      "supported_positives": 678,
+      "feeds": 4811
+    }
+  },
+  "coefficients": {
+    "counts": [
+      0.854380400624677,
+      -0.1448609936411801,
+      0.1798288844135234,
+      0.21394532276220737,
+      -0.21180950818504288,
+      0.29279142674184777
+    ],
+    "swing": [
+      0.8550236839436147,
+      -0.183210593320161,
+      0.1814691073127005,
+      0.2453794008344378,
+      -0.46040814451774215,
+      0.334304036314373,
+      0.054387978310235084,
+      0.23832398837296523,
+      0.4507238523390919
+    ]
+  },
+  "features": [
+    "common_sum",
+    "common_max",
+    "pairs_sum",
+    "pairs_max",
+    "anchors",
+    "swing_sum",
+    "swing_max",
+    "swing_per_pair"
+  ],
+  "counts": {
+    "anchor_pairs": 109194,
+    "sampled": 382
+  },
+  "fit_feeds": 7533,
+  "score_path": ".cache/target040/warm_adaptation/candidate-validation.parquet",
+  "score_column": "pretrained",
+  "score_sha256": "5d7736558d1b59afcb6d054e9665e96ec168e184e3ff18f4b2bf965c482b8699",
+  "implementation_sha256": "afcd93bb7ee67fbdf91eb38480e82d521d5ee4170b3e4067aa110c9bd64419be"
+}

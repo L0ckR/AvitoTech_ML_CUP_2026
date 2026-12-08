@@ -1,0 +1,177 @@
+{
+  "source_train_sampled_occurrences": 360763,
+  "source_train_shards": 12,
+  "randomized_fit_feeds": 7543,
+  "randomized_tuning_feeds": 2069,
+  "randomized_late_feeds": 4811,
+  "source_regularization": 0.0001,
+  "transfer_regularization_to_source": 0.003,
+  "ranker_fields": [
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f1_feed_rank",
+    "f2_feed_rank",
+    "f3_feed_rank",
+    "f4_feed_rank",
+    "f5_feed_rank",
+    "f1_feed_diff",
+    "f2_feed_diff",
+    "f3_feed_diff",
+    "f4_feed_diff",
+    "f5_feed_diff",
+    "embedding_dot",
+    "embedding_cosine",
+    "embedding_cosine_feed_rank",
+    "embedding_missing",
+    "history_item_id_count",
+    "history_item_id_recency",
+    "history_category_id_count",
+    "history_category_id_recency",
+    "history_cosine_max",
+    "history_cosine_mean",
+    "feed_size",
+    "feed_category_count"
+  ],
+  "production_raw_max_cutoffs": [
+    9,
+    19,
+    29,
+    39,
+    49,
+    79,
+    119,
+    179,
+    239
+  ],
+  "evaluation": {
+    "tuning": {
+      "mean_ndcg": {
+        "r02": 0.3786964730277443,
+        "source_control": 0.3540393736055165,
+        "source_raw_end_mode": 0.354803384372334,
+        "adapted_control": 0.35393633394246554,
+        "blend_adapted_control": 0.37510672197408584,
+        "adapted_raw_end_mode": 0.3537047843743531,
+        "blend_adapted_raw_end_mode": 0.3751914155535864
+      },
+      "adapted_raw_end_mode_vs_adapted_control": {
+        "delta_ndcg": -0.00023154956811243215,
+        "ci95": [
+          -0.000576128924581741,
+          0.0001039848322911121
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 175,
+        "degraded_feeds": 203
+      },
+      "source_raw_end_mode_vs_source_control": {
+        "delta_ndcg": 0.0007640107668174707,
+        "ci95": [
+          -0.00021596006843926978,
+          0.0018149495408208802
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 276,
+        "degraded_feeds": 310
+      },
+      "blend_adapted_raw_end_mode_vs_blend_adapted_control": {
+        "delta_ndcg": 8.469357950056599e-05,
+        "ci95": [
+          -0.00021778165683660153,
+          0.0005392497850293808
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 82,
+        "degraded_feeds": 88
+      },
+      "blend_adapted_raw_end_mode_vs_r02": {
+        "delta_ndcg": -0.003505057474157883,
+        "ci95": [
+          -0.006638128583894787,
+          -0.0004875955102284314
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 2066,
+        "feeds": 2069,
+        "improved_feeds": 759,
+        "degraded_feeds": 739
+      }
+    },
+    "late": {
+      "mean_ndcg": {
+        "r02": 0.37923958770993094,
+        "source_control": 0.35931387504512313,
+        "source_raw_end_mode": 0.3593348793579964,
+        "adapted_control": 0.3596612919498144,
+        "blend_adapted_control": 0.37773927230739035,
+        "adapted_raw_end_mode": 0.3598689846929002,
+        "blend_adapted_raw_end_mode": 0.3778206689878786
+      },
+      "adapted_raw_end_mode_vs_adapted_control": {
+        "delta_ndcg": 0.00020769274308582165,
+        "ci95": [
+          -0.00022496048150329626,
+          0.0006820614535445626
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 391,
+        "degraded_feeds": 429
+      },
+      "source_raw_end_mode_vs_source_control": {
+        "delta_ndcg": 2.100431287324376e-05,
+        "ci95": [
+          -0.0005026340690791268,
+          0.0005553291747938442
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 595,
+        "degraded_feeds": 694
+      },
+      "blend_adapted_raw_end_mode_vs_blend_adapted_control": {
+        "delta_ndcg": 8.139668048832288e-05,
+        "ci95": [
+          -0.00015802614061002216,
+          0.0003695255500835247
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 196,
+        "degraded_feeds": 213
+      },
+      "blend_adapted_raw_end_mode_vs_r02": {
+        "delta_ndcg": -0.0014189187220523607,
+        "ci95": [
+          -0.003787144256600223,
+          0.0008771707781249894
+        ],
+        "samples": 5000,
+        "seed": 666,
+        "user_clusters": 4809,
+        "feeds": 4811,
+        "improved_feeds": 1802,
+        "degraded_feeds": 1639
+      }
+    }
+  }
+}

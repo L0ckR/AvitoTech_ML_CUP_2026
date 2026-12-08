@@ -1,0 +1,402 @@
+{
+  "coverage": {
+    "early": {
+      "feeds": 2069,
+      "with_recipients": 1899,
+      "candidates": 202266,
+      "recipients": 114114,
+      "positives": 3125,
+      "covered_positives": 1466
+    },
+    "late": {
+      "feeds": 4811,
+      "with_recipients": 4334,
+      "candidates": 459944,
+      "recipients": 257564,
+      "positives": 7361,
+      "covered_positives": 3481
+    }
+  },
+  "doses": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "models": {
+    "real": {
+      "beta": [
+        -0.010329049312870249,
+        -0.006652524596457603,
+        0.022621883741221666
+      ],
+      "scale": 0.5,
+      "calibration": [
+        0.36537320340111124,
+        0.3654375692291428,
+        0.36547833070738545,
+        0.36540660046864737
+      ],
+      "selected": {
+        "early": {
+          "ndcg": 0.38340878065670486,
+          "delta": -0.00020893680362099438,
+          "top1_helped": 0,
+          "top1_hurt": 2,
+          "top1_changed": 12,
+          "feeds_helped": 198,
+          "feeds_hurt": 187,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 183,
+          "deep_to_top30": 7,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38296780108631506,
+          "delta": 4.3797181722744675e-06,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 19,
+          "feeds_helped": 403,
+          "feeds_hurt": 401,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 391,
+          "deep_to_top30": 4,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "full": {
+        "early": {
+          "ndcg": 0.3837461477866214,
+          "delta": 0.00012843032629548037,
+          "top1_helped": 2,
+          "top1_hurt": 2,
+          "top1_changed": 20,
+          "feeds_helped": 290,
+          "feeds_hurt": 266,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 284,
+          "deep_to_top30": 10,
+          "top30_to_deep": 7,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38284753058706233,
+          "delta": -0.00011589078108039154,
+          "top1_helped": 2,
+          "top1_hurt": 3,
+          "top1_changed": 47,
+          "feeds_helped": 598,
+          "feeds_hurt": 609,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 581,
+          "deep_to_top30": 10,
+          "top30_to_deep": 12,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    },
+    "availability": {
+      "beta": [
+        -0.01230785601191291
+      ],
+      "scale": 1.0,
+      "calibration": [
+        0.36537320340111124,
+        0.36537761492951937,
+        0.365451688559448,
+        0.36577522620962444
+      ],
+      "selected": {
+        "early": {
+          "ndcg": 0.3835992084323094,
+          "delta": -1.8509028016103623e-05,
+          "top1_helped": 1,
+          "top1_hurt": 2,
+          "top1_changed": 13,
+          "feeds_helped": 189,
+          "feeds_hurt": 188,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 151,
+          "deep_to_top30": 5,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38301960499451243,
+          "delta": 5.618362636960024e-05,
+          "top1_helped": 3,
+          "top1_hurt": 3,
+          "top1_changed": 37,
+          "feeds_helped": 394,
+          "feeds_hurt": 437,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 298,
+          "deep_to_top30": 9,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "full": {
+        "early": {
+          "ndcg": 0.3835992084323094,
+          "delta": -1.8509028016103623e-05,
+          "top1_helped": 1,
+          "top1_hurt": 2,
+          "top1_changed": 13,
+          "feeds_helped": 189,
+          "feeds_hurt": 188,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 151,
+          "deep_to_top30": 5,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38301960499451243,
+          "delta": 5.618362636960024e-05,
+          "top1_helped": 3,
+          "top1_hurt": 3,
+          "top1_changed": 37,
+          "feeds_helped": 394,
+          "feeds_hurt": 437,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 298,
+          "deep_to_top30": 9,
+          "top30_to_deep": 5,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    },
+    "sham": {
+      "beta": [
+        -0.00022778235380170608,
+        0.028542316395349755,
+        -0.01559264728245546
+      ],
+      "scale": 0.0,
+      "calibration": [
+        0.36537320340111124,
+        0.36536279266704547,
+        0.3653685274508586,
+        0.36527903556425384
+      ],
+      "selected": {
+        "early": {
+          "ndcg": 0.3836177174603257,
+          "delta": 0.0,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 0,
+          "feeds_helped": 0,
+          "feeds_hurt": 0,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 0,
+          "deep_to_top30": 0,
+          "top30_to_deep": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.3829634213681432,
+          "delta": 0.0,
+          "top1_helped": 0,
+          "top1_hurt": 0,
+          "top1_changed": 0,
+          "feeds_helped": 0,
+          "feeds_hurt": 0,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 0,
+          "deep_to_top30": 0,
+          "top30_to_deep": 0,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "full": {
+        "early": {
+          "ndcg": 0.3834946533118729,
+          "delta": -0.00012306414845318333,
+          "top1_helped": 0,
+          "top1_hurt": 2,
+          "top1_changed": 12,
+          "feeds_helped": 210,
+          "feeds_hurt": 223,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 219,
+          "deep_to_top30": 7,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.3830179633978372,
+          "delta": 5.4542029693298155e-05,
+          "top1_helped": 2,
+          "top1_hurt": 0,
+          "top1_changed": 35,
+          "feeds_helped": 503,
+          "feeds_hurt": 531,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 522,
+          "deep_to_top30": 11,
+          "top30_to_deep": 12,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "real_weights": {
+        "early": {
+          "ndcg": 0.3835106327073775,
+          "delta": -0.0001070847529483094,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 13,
+          "feeds_helped": 157,
+          "feeds_hurt": 154,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 147,
+          "deep_to_top30": 4,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.3829620335582041,
+          "delta": -1.3878099396711824e-06,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 19,
+          "feeds_helped": 346,
+          "feeds_hurt": 346,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 322,
+          "deep_to_top30": 2,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    },
+    "common": {
+      "beta": [
+        -0.012371081158204402,
+        0.014352123912890999,
+        -0.010091190352002816
+      ],
+      "scale": 1.0,
+      "calibration": [
+        0.36537320340111124,
+        0.36530875887568526,
+        0.3653902332937365,
+        0.3657100366645015
+      ],
+      "selected": {
+        "early": {
+          "ndcg": 0.38357514060390874,
+          "delta": -4.257685641732888e-05,
+          "top1_helped": 1,
+          "top1_hurt": 3,
+          "top1_changed": 16,
+          "feeds_helped": 237,
+          "feeds_hurt": 221,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 217,
+          "deep_to_top30": 6,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38313233214278475,
+          "delta": 0.00016891077464139086,
+          "top1_helped": 3,
+          "top1_hurt": 2,
+          "top1_changed": 40,
+          "feeds_helped": 524,
+          "feeds_hurt": 480,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 488,
+          "deep_to_top30": 10,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "full": {
+        "early": {
+          "ndcg": 0.38357514060390874,
+          "delta": -4.257685641732888e-05,
+          "top1_helped": 1,
+          "top1_hurt": 3,
+          "top1_changed": 16,
+          "feeds_helped": 237,
+          "feeds_hurt": 221,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 217,
+          "deep_to_top30": 6,
+          "top30_to_deep": 4,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38313233214278475,
+          "delta": 0.00016891077464139086,
+          "top1_helped": 3,
+          "top1_hurt": 2,
+          "top1_changed": 40,
+          "feeds_helped": 524,
+          "feeds_hurt": 480,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 488,
+          "deep_to_top30": 10,
+          "top30_to_deep": 8,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      },
+      "real_weights": {
+        "early": {
+          "ndcg": 0.38349796854991,
+          "delta": -0.00011974891041578148,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 10,
+          "feeds_helped": 152,
+          "feeds_hurt": 156,
+          "deep_positives_before": 1111,
+          "deep_rise_any": 137,
+          "deep_to_top30": 6,
+          "top30_to_deep": 3,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        },
+        "late": {
+          "ndcg": 0.38295023410226087,
+          "delta": -1.3187265882977472e-05,
+          "top1_helped": 0,
+          "top1_hurt": 1,
+          "top1_changed": 17,
+          "feeds_helped": 333,
+          "feeds_hurt": 334,
+          "deep_positives_before": 2561,
+          "deep_rise_any": 314,
+          "deep_to_top30": 3,
+          "top30_to_deep": 2,
+          "deep_to_top10": 0,
+          "top10_to_deep": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "state": "completed",
+  "created_at": "2026-11-17",
+  "objective": "Full official train pretraining with reproducibility across seeds; independent statistical discovery before user-selected new hypothesis training.",
+  "baseline": "solution/history-neural-production/run.json",
+  "seeds": [
+    666,
+    42,
+    2026
+  ],
+  "architecture": {
+    "history_limit": 256,
+    "width": 128,
+    "layers": 2,
+    "feature_count": 33,
+    "loss": "listnet"
+  },
+  "pretraining": {
+    "shards": 512,
+    "epochs": 1,
+    "learning_rate": 0.0005,
+    "position_bias": "9 train-only bins; absent at inference",
+    "item_priors": "8 source shards, leave-one-source-shard-out overrides for those 8; default full priors for other 504",
+    "rationale_epochs": "One full epoch already sees about 10.7 times the examples of the prior 16-shard,3-epoch pretraining; assess scale and seed stability before further epochs."
+  },
+  "finetuning": {
+    "fit_end": 1790110848,
+    "tune_end": 1790233728,
+    "fit_feeds": 7543,
+    "tune_feeds": 2069,
+    "late_feeds": 4811,
+    "epochs": 20,
+    "patience": 6,
+    "learning_rate": 0.0001,
+    "checkpoint_selection": "tune NDCG only, including pre-finetuning checkpoint",
+    "late_reused": true
+  },
+  "seed_aggregation": "Predefined equal-weight within-feed rank mean across all3seeds; per-seed mean/std and paired user-bootstrap vs16-shardbaseline; no best-seed picking onlate.",
+  "kaggle": {
+    "owner": "locker222",
+    "archive_kernel": "locker222/avito-full-archive-20261117",
+    "private": true,
+    "archive_sha256": "f77cd999b916df23ab02ff3fa212903d4a13596862081da8ba17e5214bed7771",
+    "archive_crc_verified": true,
+    "preparation_kernel": "locker222/avito-neural-full-prep-20261117/1",
+    "training_kernel_planned": "locker222/avito-neural-full-seeds-r02-20261117/1",
+    "training_kernel": "locker222/avito-neural-full-seeds-r02-20261117/1"
+  },
+  "feature_discovery": {
+    "training_authorized": true,
+    "status": "completed_user_selected_both",
+    "selection_requires_user": false,
+    "report_directory": "research/feature_discovery_20261117",
+    "selected_hypotheses": [
+      "near_tie_reranker",
+      "missing_recovered_history_representation"
+    ],
+    "training_order": "after full-train campaign finishes",
+    "selection_recorded_at": "2026-11-17T17:02:49.870327+00:00",
+    "screening_report": "research/feature_discovery_20261117/combined_results.json"
+  },
+  "public_score": 0.37060255264364106,
+  "updated_at": "2026-11-18T01:47:02.580208+00:00",
+  "hardware_probe": "gpu-probe.json",
+  "prior_reproduction_check": "prior-verification.json",
+  "execution_report": "execution.json",
+  "independent_comparison": "compare.py",
+  "preparation_audit": "preparation-audit.json",
+  "failed_attempt": "failed-r01",
+  "attempt": "r02",
+  "retry": {
+    "reason": "Repeated train candidates require strict occurrence-key alignment",
+    "preserves_all_rows": true,
+    "alignment_keys": [
+      "feed_id",
+      "item_id",
+      "pos"
+    ],
+    "model_features_unchanged": true,
+    "train_key_preflight_before_gpu_children": true,
+    "fail_fast_seed_runner": true,
+    "data_regression": "duplicate-candidate-audit.json",
+    "preflight_audit": "preflight-independent-audit.json",
+    "failed_attempt": "failed-r01",
+    "package_sha256": "99129cce8ab449835ec3a6fff99701724203971aed0438f51c5bbe65b8692de9"
+  },
+  "comparison": "experiments/neural_fulltrain_20261117/comparison-r02/results.json",
+  "artifacts": "solution/history-neural-fulltrain-r02",
+  "recommended_submission": "solution/history-neural-fulltrain-r02/submission-ensemble.parquet",
+  "previous_16_shard_submission": "User confirmed already submitted; score not explicitly matched to this file.",
+  "public_result": "public-result-r02.json"
+}

@@ -1,0 +1,76 @@
+{
+  "recipe": {
+    "control_sha": "207ce335a66860e040bcb3f9d7d041a43c2007af340310499c3a7b3494c8e3ab",
+    "match_sha": "2378ee5bda1769ed3db775be75890c563b87fbda570a46eaf74e7960c56d4d60",
+    "train_feeds": 7492,
+    "augmented_feeds": 3746,
+    "augmented_candidates": 360746,
+    "selected_sha": "e9cc0ae5b771e82df155f8ef8c1f5bc561d2202043aee583a06771f23b4e6bd2"
+  },
+  "step": 512,
+  "lag_days": 4,
+  "model_sha": "e05cc6a4663e1bfe16072c0986a8a818f41a644245240b2f6512ddddaea6a33d",
+  "forecast_sha": "2f84991a637038e63f213499adfe8f1e3a414d35fbbab5241a0f7a037d05a0b8",
+  "waves": {
+    "early": {
+      "feeds": 2069,
+      "ndcg": {
+        "native_control": 0.3869473049269342,
+        "native_augmented": 0.3867885013273052,
+        "delayed_control": 0.3861385625807469,
+        "delayed_augmented": 0.3860631483721813,
+        "stored": 0.3869473049269342
+      },
+      "paired": {
+        "native": {
+          "delta": -0.000158803599629018,
+          "ci95": [
+            -0.0011382826618034504,
+            0.0007599297140005551
+          ],
+          "better": 377,
+          "worse": 350
+        },
+        "delayed": {
+          "delta": -7.541420856565184e-05,
+          "ci95": [
+            -0.0012535997120482125,
+            0.0010119520954336683
+          ],
+          "better": 419,
+          "worse": 368
+        }
+      }
+    },
+    "late": {
+      "feeds": 4811,
+      "ndcg": {
+        "native_control": 0.3899465138199416,
+        "native_augmented": 0.3901047176718587,
+        "delayed_control": 0.38819704029766394,
+        "delayed_augmented": 0.3885252200758547,
+        "stored": 0.3899465138199416
+      },
+      "paired": {
+        "native": {
+          "delta": 0.00015820385191708794,
+          "ci95": [
+            -0.0006334583072550292,
+            0.0009216638563636928
+          ],
+          "better": 806,
+          "worse": 818
+        },
+        "delayed": {
+          "delta": 0.00032817977819086586,
+          "ci95": [
+            -0.0004101548144609603,
+            0.0011003436639264296
+          ],
+          "better": 891,
+          "worse": 868
+        }
+      }
+    }
+  }
+}

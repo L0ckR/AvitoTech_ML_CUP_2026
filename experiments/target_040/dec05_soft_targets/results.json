@@ -1,0 +1,496 @@
+{
+  "source": {
+    "sampled_feeds": 32768,
+    "eligible_high_random": 43052,
+    "probability_threshold": 0.8,
+    "fit_feeds": 21249,
+    "holdout_feeds": 11489,
+    "read_label_rows": 2078844,
+    "fit_label_rows": 1355838,
+    "removed_crossing_buyer_feeds": 30,
+    "time_boundary_seconds": 1789306368,
+    "common_roster_sha": "3478a56abb90207d696ff326569551cdef51b6c9ccf37545cff508f369bb17be",
+    "fit_sha": "3bca47400cfeff2080a7c16e26b7956a947b81511486b48d603f51ba06cc3121",
+    "hold_sha": "43177cdbae63cfb5a7f3721491f47ab9e44d144b77a8653538495c38b2503755",
+    "in_sample_for_original_teachers": true,
+    "stratification": "randomized-position posterior; equal weight per clicked slate",
+    "fit_recipe": {
+      "form": "raw_logits",
+      "temperature": 0.9008764000687295,
+      "fit_nll": 3.0908376835849243,
+      "trials": {
+        "raw_logits": {
+          "temperature": 0.9008764000687295,
+          "fit_nll": 3.0908376835849243,
+          "fit_nll_at_T1": 3.09332365457385
+        },
+        "z_logits": {
+          "temperature": 1.0199956304281734,
+          "fit_nll": 3.119008033489772,
+          "fit_nll_at_T1": 3.1191057381712826
+        },
+        "raw_prob": {
+          "temperature": 0.8987188966997196,
+          "fit_nll": 3.090954923318651,
+          "fit_nll_at_T1": 3.093535705725838
+        },
+        "z_prob": {
+          "temperature": 1.0168867606548455,
+          "fit_nll": 3.118815573205911,
+          "fit_nll_at_T1": 3.1188848633793866
+        }
+      }
+    },
+    "holdout": {
+      "raw_logits": {
+        "nll": 3.0657871817229343,
+        "clicked_feeds": 11489
+      },
+      "z_logits": {
+        "nll": 3.093145691067903,
+        "clicked_feeds": 11489
+      },
+      "raw_prob": {
+        "nll": 3.06588661319151,
+        "clicked_feeds": 11489
+      },
+      "z_prob": {
+        "nll": 3.093152029445143,
+        "clicked_feeds": 11489
+      },
+      "raw_logits-T1": {
+        "nll": 3.0691631387110787,
+        "clicked_feeds": 11489
+      },
+      "z_logits-T1": {
+        "nll": 3.093182158755606,
+        "clicked_feeds": 11489
+      },
+      "raw_prob-T1": {
+        "nll": 3.0693916472707525,
+        "clicked_feeds": 11489
+      },
+      "z_prob-T1": {
+        "nll": 3.0931755258300515,
+        "clicked_feeds": 11489
+      }
+    },
+    "paired_nll_winner_minus_ref": {
+      "raw_logits-T1": {
+        "cluster_bootstrap_ci95": [
+          -0.004464799587704167,
+          -0.002197011044413304
+        ],
+        "delta_nll": -0.003375956988143895,
+        "lower_nll_feeds": 6852,
+        "higher_nll_feeds": 4637
+      },
+      "z_logits-T1": {
+        "cluster_bootstrap_ci95": [
+          -0.031693135658759274,
+          -0.02293316308943536
+        ],
+        "delta_nll": -0.027394977032671478,
+        "lower_nll_feeds": 6331,
+        "higher_nll_feeds": 5158
+      },
+      "z_logits": {
+        "cluster_bootstrap_ci95": [
+          -0.03166217884620425,
+          -0.022980447380040132
+        ],
+        "delta_nll": -0.027358509344968397,
+        "lower_nll_feeds": 6392,
+        "higher_nll_feeds": 5097
+      }
+    }
+  },
+  "evaluation": {
+    "legacy2": {
+      "members": {
+        "baseline": ".cache/target040/fdx-20pct/baseline-val.npy",
+        "teacher": ".cache/target040/fdx-20pct/teacher-val.npy"
+      },
+      "metrics": {
+        "raw_logits": {
+          "all": {
+            "ndcg": 0.3881101605436434,
+            "nll": 3.7730806200137885,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38942515452445575,
+            "nll": 3.755684157781084,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_logits": {
+          "all": {
+            "ndcg": 0.3881082301175979,
+            "nll": 3.7816452285861883,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3892192962885654,
+            "nll": 3.7668103808940003,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_prob": {
+          "all": {
+            "ndcg": 0.38783354561077477,
+            "nll": 3.7729231169234136,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3891972623544239,
+            "nll": 3.7555303332911327,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_prob": {
+          "all": {
+            "ndcg": 0.38805116368986603,
+            "nll": 3.78144142511914,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3891747651608741,
+            "nll": 3.766725460218341,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_logits-T1": {
+          "all": {
+            "ndcg": 0.3881101605436434,
+            "nll": 3.764780625028967,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38942515452445575,
+            "nll": 3.7476941510794837,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_logits-T1": {
+          "all": {
+            "ndcg": 0.3881082301175979,
+            "nll": 3.7828379888874903,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3892192962885654,
+            "nll": 3.767956635919103,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_prob-T1": {
+          "all": {
+            "ndcg": 0.38788822149463387,
+            "nll": 3.764597802971432,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3892748092209955,
+            "nll": 3.7475303707750505,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_prob-T1": {
+          "all": {
+            "ndcg": 0.3880506120801148,
+            "nll": 3.7824341385765496,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3891642508282188,
+            "nll": 3.767682605399955,
+            "clicked_feeds": 4811
+          }
+        }
+      },
+      "source_selected_versus": {
+        "raw_logits-T1": {
+          "all": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                0.007100682108082981,
+                0.009543593595780627
+              ],
+              "delta_nll": 0.008299994984821587,
+              "lower_nll_feeds": 7303,
+              "higher_nll_feeds": 7120
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          },
+          "late": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                0.005849560429288363,
+                0.010038484936636553
+              ],
+              "delta_nll": 0.007990006701600083,
+              "lower_nll_feeds": 2467,
+              "higher_nll_feeds": 2344
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        },
+        "z_logits-T1": {
+          "all": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.012826318992329142,
+                -0.0066276303602840515
+              ],
+              "delta_nll": -0.009757368873701678,
+              "lower_nll_feeds": 7747,
+              "higher_nll_feeds": 6676
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 1.9304260454619266e-06,
+              "cluster_bootstrap_ci95": [
+                -0.00019279384435548486,
+                0.00020219325741241515
+              ],
+              "better_feeds": 850,
+              "worse_feeds": 894
+            }
+          },
+          "late": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.017298953500086273,
+                -0.006963327047209176
+              ],
+              "delta_nll": -0.012272478138019089,
+              "lower_nll_feeds": 2612,
+              "higher_nll_feeds": 2199
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0002058582358904825,
+              "cluster_bootstrap_ci95": [
+                -0.00015778225432111256,
+                0.0006040473857077414
+              ],
+              "better_feeds": 282,
+              "worse_feeds": 308
+            }
+          }
+        }
+      }
+    },
+    "fresh6": {
+      "members": {
+        "e125_ep2": ".cache/target040/dec04_neural/e125-checkpoints/source-val.npy",
+        "e125_density_covis": ".cache/target040/dec04_neural/e125-density/density-covis/source-val.npy",
+        "e125_epoch5": ".cache/target040/dec04_neural/e125/source-val.npy",
+        "native_exam": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/exam-adapted/early-val.npy",
+        "native_warm_control": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/warm-covis/control-val.npy",
+        "native_warm_covis": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec04_native/warm-covis/covis-val.npy"
+      },
+      "metrics": {
+        "raw_logits": {
+          "all": {
+            "ndcg": 0.3827112285614475,
+            "nll": 3.7846199138154444,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38437860318561246,
+            "nll": 3.767764523566567,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_logits": {
+          "all": {
+            "ndcg": 0.382372427768063,
+            "nll": 3.799015428841543,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38397845133219427,
+            "nll": 3.7843041103969566,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_prob": {
+          "all": {
+            "ndcg": 0.3830120133408424,
+            "nll": 3.7839735644793384,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3845450597086868,
+            "nll": 3.7680704573699364,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_prob": {
+          "all": {
+            "ndcg": 0.382776566984182,
+            "nll": 3.7977515290871433,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38408932736560936,
+            "nll": 3.784007616769033,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_logits-T1": {
+          "all": {
+            "ndcg": 0.3827112285614475,
+            "nll": 3.7854869343576296,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38437860318561246,
+            "nll": 3.7688850271436976,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_logits-T1": {
+          "all": {
+            "ndcg": 0.382372427768063,
+            "nll": 3.7995813998221153,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38397845133219427,
+            "nll": 3.784821547070786,
+            "clicked_feeds": 4811
+          }
+        },
+        "raw_prob-T1": {
+          "all": {
+            "ndcg": 0.3829578510568718,
+            "nll": 3.785554014192752,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.3846124579943422,
+            "nll": 3.769754147055739,
+            "clicked_feeds": 4811
+          }
+        },
+        "z_prob-T1": {
+          "all": {
+            "ndcg": 0.3827282627160701,
+            "nll": 3.798087175051013,
+            "clicked_feeds": 14423
+          },
+          "late": {
+            "ndcg": 0.38406345036026696,
+            "nll": 3.784334993584846,
+            "clicked_feeds": 4811
+          }
+        }
+      },
+      "source_selected_versus": {
+        "raw_logits-T1": {
+          "all": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.0019304180096234478,
+                0.0002110842383690671
+              ],
+              "delta_nll": -0.000867020542184742,
+              "lower_nll_feeds": 8222,
+              "higher_nll_feeds": 6201
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          },
+          "late": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.0029164844461693406,
+                0.0006635149777414808
+              ],
+              "delta_nll": -0.0011205035771307073,
+              "lower_nll_feeds": 2721,
+              "higher_nll_feeds": 2090
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0,
+              "cluster_bootstrap_ci95": [
+                0.0,
+                0.0
+              ],
+              "better_feeds": 0,
+              "worse_feeds": 0
+            }
+          }
+        },
+        "z_logits-T1": {
+          "all": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.01748790635894072,
+                -0.012353862193087409
+              ],
+              "delta_nll": -0.014961486006670518,
+              "lower_nll_feeds": 7882,
+              "higher_nll_feeds": 6541
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.00033880079338435365,
+              "cluster_bootstrap_ci95": [
+                -6.819381700117598e-05,
+                0.0007479261875312569
+              ],
+              "better_feeds": 2499,
+              "worse_feeds": 2443
+            }
+          },
+          "late": {
+            "nll_difference": {
+              "cluster_bootstrap_ci95": [
+                -0.021415044681097076,
+                -0.012928773136248847
+              ],
+              "delta_nll": -0.017057023504218817,
+              "lower_nll_feeds": 2652,
+              "higher_nll_feeds": 2159
+            },
+            "ndcg_difference": {
+              "delta_ndcg": 0.0004001518534186327,
+              "cluster_bootstrap_ci95": [
+                -0.00026967702893770766,
+                0.001084530961829089
+              ],
+              "better_feeds": 805,
+              "worse_feeds": 844
+            }
+          }
+        }
+      }
+    }
+  },
+  "official_scorer_sha256": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "official_scorer_file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_soft_targets/calculate_metrics.py"
+}

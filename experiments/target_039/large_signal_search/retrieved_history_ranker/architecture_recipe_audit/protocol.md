@@ -1,0 +1,5 @@
+# Matched Transformer architecture audit
+
+Fix seed 23, one pass over all 1,024 SHA-bound pre-staged source feeds across 16 original shards, every candidate; ceiling 32 feeds per optimizer step, standard length buckets, same order, same warm-up 500 and base rate 0.001. Fix the native23 dense scaling buffers. Train v9 with AdamW, F6 with AdamW, and the same F6 initialization with AdamW+Muon. Both F6 arms start from the same random weights. All arms learn the same feed-normalized click and position losses, CPU FP32, two threads. Domain is fixed to production on source slates shorter than 50. Here the optimizer comparison ends before the original cooldown. Differences of mean NDCG on a small, disjoint source panel measure only this early trajectory.
+
+Evaluate all primary source-holdout feeds and a deterministic equal-sized random subset of the remainder (seed 113), without supplying labels, positions or train domain probabilities. Report the official full NDCG on each separately. Do not select a checkpoint or issue a submission. Source buyers for every real training feed are checked against the entire source-holdout roster.

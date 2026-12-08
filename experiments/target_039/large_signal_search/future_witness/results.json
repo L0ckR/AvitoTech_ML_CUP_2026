@@ -1,0 +1,326 @@
+{
+  "training_cutoff": 1790075008,
+  "proxy_train_buyers": 3769,
+  "proxy_training_candidates": 301532,
+  "future_witness_labels": 8859,
+  "calibration_feeds": 3756,
+  "temporal_transfer": {
+    "early": {
+      "rows": 171628,
+      "positives": 8271,
+      "feeds": 2069,
+      "feeds_with_positive": 1608,
+      "models": {
+        "personal": {
+          "log_loss": 0.18234048783779144,
+          "auc": 0.8073129327179123,
+          "at_top_among_feeds_with_positive": 0.35696517412935325,
+          "true_future_flags_at_top": 574,
+          "mean_probability": 0.02377857267856598
+        },
+        "anchor": {
+          "log_loss": 0.18400004506111145,
+          "auc": 0.7958952631353416,
+          "at_top_among_feeds_with_positive": 0.3302238805970149,
+          "true_future_flags_at_top": 531,
+          "mean_probability": 0.025035705417394638
+        },
+        "control": {
+          "log_loss": 0.18235933780670166,
+          "auc": 0.800668933685119,
+          "at_top_among_feeds_with_positive": 0.3401741293532338,
+          "true_future_flags_at_top": 547,
+          "mean_probability": 0.024772105738520622
+        }
+      }
+    },
+    "late": {
+      "rows": 392664,
+      "positives": 17946,
+      "feeds": 4811,
+      "feeds_with_positive": 3627,
+      "models": {
+        "personal": {
+          "log_loss": 0.16568191349506378,
+          "auc": 0.8275102877363778,
+          "at_top_among_feeds_with_positive": 0.36118003859939346,
+          "true_future_flags_at_top": 1310,
+          "mean_probability": 0.0238729827105999
+        },
+        "anchor": {
+          "log_loss": 0.16764181852340698,
+          "auc": 0.815468649090783,
+          "at_top_among_feeds_with_positive": 0.3314033636614282,
+          "true_future_flags_at_top": 1202,
+          "mean_probability": 0.02506932057440281
+        },
+        "control": {
+          "log_loss": 0.1665145456790924,
+          "auc": 0.8194528952438901,
+          "at_top_among_feeds_with_positive": 0.33884753239591947,
+          "true_future_flags_at_top": 1229,
+          "mean_probability": 0.024826599285006523
+        }
+      }
+    }
+  },
+  "weights": {
+    "real_residual": {
+      "scale": [
+        0.3951212396598203
+      ],
+      "coef": [
+        0.9837705940970292,
+        0.004944069704883265
+      ]
+    },
+    "control_residual": {
+      "scale": [
+        0.23388366194237137
+      ],
+      "coef": [
+        0.9848695283296759,
+        0.01029884164799339
+      ]
+    },
+    "real_probability": {
+      "scale": [
+        0.04607798997353952
+      ],
+      "coef": [
+        0.9841314677090269,
+        -0.007911122143351514
+      ]
+    },
+    "global_probability": {
+      "scale": [
+        0.04244737697608044
+      ],
+      "coef": [
+        0.9841921973138088,
+        -0.014365526508950736
+      ]
+    },
+    "real_minus_control": {
+      "scale": [
+        0.3636632006383548
+      ],
+      "coef": [
+        0.9842909362005615,
+        -0.001980277449964697
+      ]
+    }
+  },
+  "ndcg": {
+    "recent": {
+      "early": {
+        "feeds": 2069,
+        "baseline": 0.3836177174603258,
+        "versus_base": {
+          "real_residual": {
+            "delta": -0.000310687449087193,
+            "public_lengths": -0.00025545802955520975,
+            "short": -0.000670762367637927,
+            "first_fixed": 2,
+            "first_lost": 2
+          },
+          "control_residual": {
+            "delta": -0.0007117414881162247,
+            "public_lengths": -0.0006670667762262599,
+            "short": -0.0020111330420363818,
+            "first_fixed": 1,
+            "first_lost": 3
+          },
+          "real_probability": {
+            "delta": -0.00019523567699751017,
+            "public_lengths": -0.00016438723152828583,
+            "short": -0.0009394290250181371,
+            "first_fixed": 1,
+            "first_lost": 4
+          },
+          "global_probability": {
+            "delta": -0.0005077137790680615,
+            "public_lengths": -0.0004582200590648479,
+            "short": -0.001759939295182886,
+            "first_fixed": 3,
+            "first_lost": 7
+          },
+          "real_minus_control": {
+            "delta": -0.0001477899385159819,
+            "public_lengths": -0.00015698789840481686,
+            "short": -0.00027343315536768596,
+            "first_fixed": 0,
+            "first_lost": 1
+          }
+        },
+        "real_vs_control": {
+          "delta": 0.0004010540390290317,
+          "public_lengths": 0.00041160874667105007,
+          "short": 0.0013403706743984546,
+          "first_fixed": 5,
+          "first_lost": 3
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "baseline": 0.3829634213681394,
+        "versus_base": {
+          "real_residual": {
+            "delta": 0.00012962615229227163,
+            "public_lengths": 0.00019450613403179494,
+            "short": 0.0004766045286432172,
+            "first_fixed": 5,
+            "first_lost": 2
+          },
+          "control_residual": {
+            "delta": -2.618667642507827e-05,
+            "public_lengths": 2.3499994183669593e-05,
+            "short": -3.347648556248988e-06,
+            "first_fixed": 9,
+            "first_lost": 7
+          },
+          "real_probability": {
+            "delta": -3.459460240178385e-05,
+            "public_lengths": -5.718221022293934e-06,
+            "short": -3.5923622525343586e-05,
+            "first_fixed": 4,
+            "first_lost": 5
+          },
+          "global_probability": {
+            "delta": -0.0001813499066328955,
+            "public_lengths": -0.00010430501527485594,
+            "short": 9.96091464999432e-05,
+            "first_fixed": 8,
+            "first_lost": 12
+          },
+          "real_minus_control": {
+            "delta": -0.00010635518915916344,
+            "public_lengths": -8.299966299135514e-05,
+            "short": -0.00018481287073981005,
+            "first_fixed": 0,
+            "first_lost": 1
+          }
+        },
+        "real_vs_control": {
+          "delta": 0.00015581282871734986,
+          "public_lengths": 0.0001710061398481254,
+          "short": 0.0004799521771994665,
+          "first_fixed": 9,
+          "first_lost": 8
+        }
+      }
+    },
+    "lag": {
+      "early": {
+        "feeds": 2069,
+        "baseline": 0.382307010280058,
+        "versus_base": {
+          "real_residual": {
+            "delta": 6.239680142957974e-05,
+            "public_lengths": 0.0001186099877277204,
+            "short": -2.7931030925851134e-05,
+            "first_fixed": 2,
+            "first_lost": 1
+          },
+          "control_residual": {
+            "delta": -0.0001723422575501916,
+            "public_lengths": -4.349319515993149e-05,
+            "short": -0.0007317763861972503,
+            "first_fixed": 3,
+            "first_lost": 2
+          },
+          "real_probability": {
+            "delta": -0.00047176633817781494,
+            "public_lengths": -0.00041780171158620823,
+            "short": -0.0011017639806604484,
+            "first_fixed": 1,
+            "first_lost": 5
+          },
+          "global_probability": {
+            "delta": -0.0011850673577360415,
+            "public_lengths": -0.0011191330827527654,
+            "short": -0.0026372284202988493,
+            "first_fixed": 1,
+            "first_lost": 7
+          },
+          "real_minus_control": {
+            "delta": 1.8437114733047409e-06,
+            "public_lengths": 1.2386529540783826e-06,
+            "short": 9.327667780485228e-06,
+            "first_fixed": 0,
+            "first_lost": 0
+          },
+          "oracle_later_witness": {
+            "delta": 0.0015204851285387042,
+            "public_lengths": 0.0014213441617094752,
+            "short": 0.0034029334610690895,
+            "first_fixed": 8,
+            "first_lost": 9
+          }
+        },
+        "real_vs_control": {
+          "delta": 0.0002347390589797713,
+          "public_lengths": 0.00016210318288765194,
+          "short": 0.0007038453552713991,
+          "first_fixed": 1,
+          "first_lost": 1
+        }
+      },
+      "late": {
+        "feeds": 4811,
+        "baseline": 0.38202468578808174,
+        "versus_base": {
+          "real_residual": {
+            "delta": 0.00018128529135963983,
+            "public_lengths": 0.00018913902899327407,
+            "short": 0.00023788698195524835,
+            "first_fixed": 5,
+            "first_lost": 1
+          },
+          "control_residual": {
+            "delta": -0.0002755878393701119,
+            "public_lengths": -0.00021851054109305607,
+            "short": -0.00037183670137614044,
+            "first_fixed": 9,
+            "first_lost": 9
+          },
+          "real_probability": {
+            "delta": 7.514713705003054e-05,
+            "public_lengths": 0.00010928373636255264,
+            "short": 0.0002754862121934709,
+            "first_fixed": 4,
+            "first_lost": 3
+          },
+          "global_probability": {
+            "delta": -0.00016057667348213272,
+            "public_lengths": -7.77513134257974e-05,
+            "short": 0.0003129087571502743,
+            "first_fixed": 5,
+            "first_lost": 11
+          },
+          "real_minus_control": {
+            "delta": 9.44576250076157e-05,
+            "public_lengths": 0.00011805590461884622,
+            "short": 0.0002048583594169683,
+            "first_fixed": 2,
+            "first_lost": 0
+          },
+          "oracle_later_witness": {
+            "delta": -0.00012001194104980189,
+            "public_lengths": -0.000101983714548139,
+            "short": -0.0013458646436955075,
+            "first_fixed": 23,
+            "first_lost": 29
+          }
+        },
+        "real_vs_control": {
+          "delta": 0.00045687313072975173,
+          "public_lengths": 0.00040764957008633014,
+          "short": 0.0006097236833313889,
+          "first_fixed": 11,
+          "first_lost": 7
+        }
+      }
+    }
+  }
+}

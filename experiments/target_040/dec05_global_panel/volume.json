@@ -1,0 +1,88 @@
+{
+  "models": {
+    "uniform": {
+      "all": 0.3605829525767361,
+      "late": 0.3674696102174195,
+      "early_disjoint": 0.3533540477417792
+    },
+    "uniform-8k-balanced": {
+      "all": 0.35741371442260517,
+      "late": 0.35996927854585214,
+      "early_disjoint": 0.3527802383154888
+    },
+    "adapted": {
+      "all": 0.3630533715630961,
+      "late": 0.3666267147567908,
+      "early_disjoint": 0.3583555565964546
+    },
+    "adapted-8k-balanced": {
+      "all": 0.36106315745472584,
+      "late": 0.364098370045049,
+      "early_disjoint": 0.3532580740672266
+    }
+  },
+  "paired": {
+    "adapted_minus_adapted-8k-balanced": {
+      "all": {
+        "delta_ndcg": 0.001990214108370231,
+        "cluster_bootstrap_ci95": [
+          -0.00044281236370002865,
+          0.004488890423723891
+        ],
+        "better_feeds": 6424,
+        "worse_feeds": 6307
+      },
+      "late": {
+        "delta_ndcg": 0.002528344711741748,
+        "cluster_bootstrap_ci95": [
+          -0.001812626259142824,
+          0.006584443550249853
+        ],
+        "better_feeds": 2114,
+        "worse_feeds": 2124
+      }
+    },
+    "uniform_minus_uniform-8k-balanced": {
+      "all": {
+        "delta_ndcg": 0.0031692381541311185,
+        "cluster_bootstrap_ci95": [
+          0.000536653145323546,
+          0.0057636897325340376
+        ],
+        "better_feeds": 6564,
+        "worse_feeds": 6268
+      },
+      "late": {
+        "delta_ndcg": 0.007500331671567698,
+        "cluster_bootstrap_ci95": [
+          0.003049774622473667,
+          0.012395658019524646
+        ],
+        "better_feeds": 2232,
+        "worse_feeds": 2032
+      }
+    },
+    "adapted-8k-balanced_minus_uniform-8k-balanced": {
+      "all": {
+        "delta_ndcg": 0.0036494430321205593,
+        "cluster_bootstrap_ci95": [
+          0.000874728317859558,
+          0.006374749358354745
+        ],
+        "better_feeds": 6733,
+        "worse_feeds": 6332
+      },
+      "late": {
+        "delta_ndcg": 0.004129091499196546,
+        "cluster_bootstrap_ci95": [
+          -0.0005192288539258482,
+          0.00895338923762059
+        ],
+        "better_feeds": 2243,
+        "worse_feeds": 2092
+      }
+    }
+  },
+  "selection": "16k remains unchanged. The supplementary nested half alternates the rounding of odd-valued quotas across sorted size/time strata instead of placing rounding ties into shorter-length strata.",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec"
+}

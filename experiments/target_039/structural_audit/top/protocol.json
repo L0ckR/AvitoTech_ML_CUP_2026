@@ -1,0 +1,11 @@
+{
+  "base": "r02 exact archived three-seed rank",
+  "peers": ["depth2", "catboost_position", "interaction_broad_selected", "interaction_conditional_epoch0"],
+  "main_empirical": "Promote a uniquely voted top candidate from at least two peers, only on r02 seed top-1 disagreement",
+  "fixed_peer_audits": "single top-1 swap and top-3 prefix, every feed",
+  "matched_negative_control": "permutation of exact r02 swap depths over edited feeds of same split, feed size and r02 seed disagreement, seed 666",
+  "oracle_edits": ["known-label reorder nested r02 prefixes 3,5,10", "promote one positive from peer top-5 union", "best already offered top-1 or top-3 edit with known labels"],
+  "fixed_strata": ["slate <=50,51-119,>=120", "history zero,1-31,>=32", "single vs multiple positives (oracle descriptor)", "r02 top1 unanimous or disagree"],
+  "splits": [2069,4811],
+  "deadline_gap": 0.0187610549
+}

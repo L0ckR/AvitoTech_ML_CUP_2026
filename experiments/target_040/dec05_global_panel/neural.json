@@ -1,0 +1,75 @@
+{
+  "tree": "adapted",
+  "neural": "adapted",
+  "shares": [
+    0.5,
+    0.5
+  ],
+  "source_supervised_plus_policy": 69281,
+  "metrics": {
+    "tree": {
+      "all": 0.3630533715630961,
+      "late": 0.3666267147567908,
+      "early_disjoint": 0.3583555565964546
+    },
+    "neural": {
+      "all": 0.35588464342633574,
+      "late": 0.3570632667252382,
+      "early_disjoint": 0.3519599742127354
+    },
+    "equal": {
+      "all": 0.36889854262297317,
+      "late": 0.37188423354806627,
+      "early_disjoint": 0.36580697078217866
+    }
+  },
+  "paired": {
+    "equal_minus_tree": {
+      "all": {
+        "delta_ndcg": 0.005845171059877369,
+        "cluster_bootstrap_ci95": [
+          0.003947675295413106,
+          0.007821474784003437
+        ],
+        "better_feeds": 6571,
+        "worse_feeds": 5670
+      },
+      "late": {
+        "delta_ndcg": 0.0052575187912753535,
+        "cluster_bootstrap_ci95": [
+          0.002186257459882444,
+          0.008440797507491455
+        ],
+        "better_feeds": 2124,
+        "worse_feeds": 1895
+      }
+    },
+    "equal_minus_neural": {
+      "all": {
+        "delta_ndcg": 0.013013899196637183,
+        "cluster_bootstrap_ci95": [
+          0.010849363065704325,
+          0.01511997811684053
+        ],
+        "better_feeds": 7343,
+        "worse_feeds": 4948
+      },
+      "late": {
+        "delta_ndcg": 0.01482096682282811,
+        "cluster_bootstrap_ci95": [
+          0.010984402699773913,
+          0.018748932154752273
+        ],
+        "better_feeds": 2437,
+        "worse_feeds": 1640
+      }
+    }
+  },
+  "selection": "Compare early-selected uniform/adapted arm of each modality, then fix equal within-feed z-score weight.",
+  "organizer": "f4d726d406abaff73ec90d3d7579d4132cea1c103465b4d85cc44973875a82ec",
+  "submission": {
+    "file": "/mnt/c/Users/doly2/AppData/Local/AvitoTech_ML_CUP_2026/dec05_global_panel/global-tree-e125-equal-submission.parquet",
+    "rows": 2904806,
+    "sha256": "4af2dee712dde93edf04ecb7c8f0640744115c826caa6d7519605abde3717e1e"
+  }
+}
